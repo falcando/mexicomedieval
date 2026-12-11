@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import LegalTrajectories from "./legal-trajectories";
 import PageContainer from "@/components/layout/PageContainer";
 import { useTranslations } from "@/components/i18n/LocaleProvider";
 import data from "@/lib/data/hispanias.json";
@@ -50,6 +51,9 @@ export default function MedievalLawPage() {
   useEffect(() => {
     function openEntry() {
       const entry = document.getElementById(location.hash.slice(1));
+      if (entry?.classList.contains("mm-index") && entry instanceof HTMLDetailsElement) entry.open = true;
+      const parentIndex = entry?.closest<HTMLDetailsElement>(".mm-index");
+      if (parentIndex) parentIndex.open = true;
       if (!(entry instanceof HTMLDetailsElement) || !entry.classList.contains("mm-card")) return;
       if (entry.closest("[hidden]")) reset();
       entry.open = true;
@@ -65,13 +69,14 @@ export default function MedievalLawPage() {
   },[]);
   return <PageContainer
     pretitle={es ? "Catálogo cronológico de fuentes · ca. 350–1516" : "Chronological source catalogue · c. 350–1516"}
-    title={es ? "Fuentes para la historia del derecho en las Hispanias" : "Sources for the legal history of the Hispanias"}
-    subtitle={es ? "Textos jurídicos y normativos desde la Antigüedad tardía hasta comienzos del siglo XVI." : "Legal and normative texts from Late Antiquity to the early sixteenth century. Catalogue entries in Spanish."}>
+    title={es ? "Ley, fuero y costumbre" : "Law, fueros and custom"}
+    subtitle={es ? "Atlas de los ordenamientos y las culturas jurídicas de las Hispanias, ca. 350–1516." : "An atlas of legal orders and cultures in the Hispanias, c. 350–1516. Entries in Spanish."}>
     <div className="mm-law">
       <nav className="mm-bar" aria-label={es ? "Secciones del recurso" : "Resource sections"}>
-        <a href="#catalogo">{es ? "Catálogo cronológico" : "Timeline"}</a><a href="#programa">{es ? "Programa" : "Research programme"}</a><a href="#debates">{es ? "Historiografía" : "Historiography"}</a>
+        <a href="#trayectorias">{es ? "Trayectorias" : "Pathways"}</a><a href="#catalogo" onClick={()=>{const el=document.querySelector<HTMLDetailsElement>(".mm-index");if(el)el.open=true;}}>{es ? "Catálogo cronológico" : "Timeline"}</a><a href="#programa">{es ? "Programa" : "Research programme"}</a><a href="#debates">{es ? "Historiografía" : "Historiography"}</a>
       </nav>
-      <section id="catalogo">
+      <LegalTrajectories/>
+      <details className="mm-index" id="catalogo"><summary>{es ? "Explorar el catálogo completo" : "Explore the full catalogue"} · {rows.length}</summary>
         <h2>{es ? "Línea cronológica" : "Timeline"}</h2>
         <p lang="es">Cada fecha corresponde a la entidad descrita: acto, compilación, copia, edición u otro testimonio. Las horquillas se sitúan por su inicio. Las referencias posteriores a 1516 y las dataciones abiertas se consultan al final.</p>
         <div className="mm-filters">
@@ -86,7 +91,7 @@ export default function MedievalLawPage() {
             <h3>{g}</h3><ol>{rows.filter(r=>r.group===g).map(r=><li key={r.id} hidden={!matches.has(r.id)}><Entry row={r}/></li>)}</ol>
           </section>)}</div>
         </div>
-      </section>
+      </details>
       <section id="programa" className="mm-reading" lang="es" dangerouslySetInnerHTML={{__html:data.program}}/>
       <section id="debates" className="mm-reading" lang="es" dangerouslySetInnerHTML={{__html:data.debates}}/>
       <p className="mm-version">rc2 · 11 de diciembre de 2026</p>
