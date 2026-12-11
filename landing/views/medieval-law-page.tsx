@@ -1,0 +1,95 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import PageContainer from "@/components/layout/PageContainer";
+import { useTranslations } from "@/components/i18n/LocaleProvider";
+import data from "@/lib/data/hispanias.json";
+import "./medieval-law.css";
+
+const { rows, relations } = data;
+const titles = new Map(rows.map(r => [r.id, r.title]));
+const groups = [...new Set(rows.map(r => r.group))];
+const areas = [...new Set(rows.map(r => r.area))].sort();
+const kinds = [...new Set(rows.map(r => r.kind))].sort();
+const dimensions: Record<string, string> = {
+  D1: "Identificación", D2: "Afirmación documental", D3: "Interpretación historiográfica",
+  D4: "Relaciones", D5: "Reutilización",
+};
+const normal = (v: string) => v.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
+function Entry({ row }: { row: typeof rows[number] }) {
+  const links = relations.filter(link => link.a === row.id || link.b === row.id);
+  return <div className="mm-event">
+    <details id={row.id} className="mm-card">
+      <summary><span className="mm-date">{row.date}</span><strong>{row.title}</strong><small>{row.kind} · {row.area}</small></summary>
+      <div className="mm-description">
+        <p>{row.scope}</p><p>{row.check} · <a href={row.url}>{row.locator || "Consultar la fuente"}</a></p>
+        <details><summary>Cinco dimensiones de validación</summary><ul>{row.controls.map(c =>
+          <li key={c.dim}>{dimensions[c.dim]} · {[c.answer,c.state].filter(Boolean).join(" · ")}</li>
+        )}</ul></details>
+        {links.length > 0 && <details><summary>Relaciones ({links.length})</summary><ul>{links.map(link =>
+          <li key={link.id}><a href={"#"+link.a}>{titles.get(link.a)}</a> · {link.verb} · <a href={"#"+link.b}>{titles.get(link.b)}</a><br/>{link.state}. {link.scope} {link.url && <a href={link.url}>{link.loc || "Referencia"}</a>}</li>
+        )}</ul></details>}
+        <p><a href={"#"+row.id}>Enlace a la ficha {row.id}</a></p>
+      </div>
+    </details>
+  </div>;
+}
+
+export default function MedievalLawPage() {
+  const { locale } = useTranslations();
+  const es = locale === "es";
+  const [query,setQuery] = useState("");
+  const [area,setArea] = useState("");
+  const [kind,setKind] = useState("");
+  const terms = normal(query).trim().split(/\s+/);
+  const matching = rows.filter(r => (!area || r.area===area) && (!kind || r.kind===kind)
+    && terms.every(t => normal([r.id,r.title,r.date,r.kind,r.area,r.scope].join(" ")).includes(t)));
+  const matches = new Set(matching.map(r=>r.id));
+  function reset() { setQuery(""); setArea(""); setKind(""); }
+  useEffect(() => {
+    function openEntry() {
+      const entry = document.getElementById(location.hash.slice(1));
+      if (!(entry instanceof HTMLDetailsElement) || !entry.classList.contains("mm-card")) return;
+      if (entry.closest("[hidden]")) reset();
+      entry.open = true;
+      requestAnimationFrame(()=>entry.scrollIntoView({block:"start"}));
+    }
+    function onClick(e: MouseEvent) {
+      const a = e.target instanceof Element ? e.target.closest("a") : null;
+      if(a?.getAttribute("href") === location.hash) openEntry();
+    }
+    openEntry();
+    window.addEventListener("hashchange",openEntry); document.addEventListener("click",onClick);
+    return ()=>{window.removeEventListener("hashchange",openEntry); document.removeEventListener("click",onClick);};
+  },[]);
+  return <PageContainer
+    pretitle={es ? "Catálogo cronológico de fuentes · ca. 350–1516" : "Chronological source catalogue · c. 350–1516"}
+    title={es ? "Fuentes para la historia del derecho en las Hispanias" : "Sources for the legal history of the Hispanias"}
+    subtitle={es ? "Textos jurídicos y normativos desde la Antigüedad tardía hasta comienzos del siglo XVI." : "Legal and normative texts from Late Antiquity to the early sixteenth century. Catalogue entries in Spanish."}>
+    <div className="mm-law">
+      <nav className="mm-bar" aria-label={es ? "Secciones del recurso" : "Resource sections"}>
+        <a href="#catalogo">{es ? "Catálogo cronológico" : "Timeline"}</a><a href="#programa">{es ? "Programa" : "Research programme"}</a><a href="#debates">{es ? "Historiografía" : "Historiography"}</a>
+      </nav>
+      <section id="catalogo">
+        <h2>{es ? "Línea cronológica" : "Timeline"}</h2>
+        <p lang="es">Cada fecha corresponde a la entidad descrita: acto, compilación, copia, edición u otro testimonio. Las horquillas se sitúan por su inicio. Las referencias posteriores a 1516 y las dataciones abiertas se consultan al final.</p>
+        <div className="mm-filters">
+          <label>{es ? "Buscar en el catálogo" : "Search the catalogue"}<input type="search" value={query} onChange={e=>setQuery(e.target.value)} /></label>
+          <label>{es ? "Área" : "Area"}<select value={area} onChange={e=>setArea(e.target.value)}><option value="">{es?"Todas":"All"}</option>{areas.map(a=><option key={a}>{a}</option>)}</select></label>
+          <label>{es ? "Tipo de entidad" : "Entry type"}<select value={kind} onChange={e=>setKind(e.target.value)}><option value="">{es?"Todos":"All"}</option>{kinds.map(k=><option key={k}>{k}</option>)}</select></label>
+        </div>
+        <div className="mm-status"><span aria-live="polite">{matching.length} / {rows.length} {es?"fichas":"entries"}</span><button onClick={reset}>{es?"Restablecer filtros":"Reset filters"}</button></div>
+        <div className="mm-timeline" lang="es">
+          <aside><nav aria-label="Saltar a un periodo">{groups.map((g,i)=>matching.some(r=>r.group===g) && <a key={g} href={"#periodo-"+i}>{g}</a>)}</nav></aside>
+          <div>{groups.map((g,i)=><section key={g} id={"periodo-"+i} hidden={!matching.some(r=>r.group===g)}>
+            <h3>{g}</h3><ol>{rows.filter(r=>r.group===g).map(r=><li key={r.id} hidden={!matches.has(r.id)}><Entry row={r}/></li>)}</ol>
+          </section>)}</div>
+        </div>
+      </section>
+      <section id="programa" className="mm-reading" lang="es" dangerouslySetInnerHTML={{__html:data.program}}/>
+      <section id="debates" className="mm-reading" lang="es" dangerouslySetInnerHTML={{__html:data.debates}}/>
+      <p className="mm-version">rc2 · 11 de diciembre de 2026</p>
+    </div>
+  </PageContainer>;
+}

@@ -16,16 +16,16 @@ export type ResearchResource = {
 export const RESEARCH_RESOURCES: ResearchResource[] = [
   {
     slug: "culturas-normativas-hispanicas",
-    href: "/recursos/culturas-normativas-hispanicas.html",
+    href: "/recursos/culturas-normativas-hispanicas",
     icon: "menu_book",
     kicker: { es: "Catálogo de investigación", en: "Research catalogue" },
     title: {
-      es: "Culturas normativas hispánicas, ca. 350–1516",
-      en: "Hispanic normative cultures, c. 350–1516",
+      es: "Fuentes para la historia del derecho en las Hispanias, ca. 350–1516",
+      en: "Sources for the legal history of the Hispanias, c. 350–1516",
     },
     description: {
-      es: "Explore las fuentes por área y tipo documental. Cada ficha indica qué afirmaciones sustenta la evidencia y permite seguir las relaciones con otros textos, testimonios y ediciones.",
-      en: "Browse the Spanish-language catalogue by area and type. Entries identify the evidence for individual claims and trace links between texts, witnesses and editions.",
+      es: "Recorra la cronología documental por siglo, área y tipo de entidad. Cada ficha indica qué afirmaciones sustenta la evidencia y permite seguir las relaciones con otros textos, testimonios y ediciones.",
+      en: "Explore the Spanish-language timeline by century, area and entry type. Entries identify the evidence for individual claims and trace links between texts, witnesses and editions.",
     },
   },
   {
