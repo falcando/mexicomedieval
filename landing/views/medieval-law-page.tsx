@@ -71,7 +71,7 @@ export default function MedievalLawPage() {
   return <PageContainer customHeader={<div className="[&>header]:mb-4 [&_h1]:mb-2 [&>[data-testid=section-separator]]:mb-3"><PageHeader
     pretitle={es ? "Catálogo cronológico de fuentes · ca. 350–1516" : "Chronological source catalogue · c. 350–1516"}
     title={es ? "Ley, fuero y costumbre" : "Law, fueros and custom"}
-    subtitle={es ? "Atlas de los ordenamientos y las culturas jurídicas de la península ibérica." : "An atlas of the legal orders and cultures of the Iberian Peninsula. Entries in Spanish."} /></div>}>
+    subtitle={es ? "Atlas de reinos, jurisdicciones y culturas jurídicas." : "An atlas of kingdoms, jurisdictions and legal cultures. Entries in Spanish."} /></div>}>
     <div className="mm-law">
       <div id="introduccion" lang="es" className="mx-auto mb-3 grid max-w-6xl gap-x-8 lg:grid-cols-2">
         <p>En 1011, el juez barcelonés Bonsom terminó de copiar su adaptación de un libro de leyes de los reyes visigodos. ¿Qué había perdurado, para entonces, del derecho que recogía aquel <a href="#H-BO">códice</a>? Podemos seguir la transmisión de sus disposiciones de un manuscrito a otro. Saber quién podía invocarlas ante un juez, y con qué efectos, exige otros testimonios.</p>
