@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import LegalTrajectories from "./legal-trajectories";
+import PageHeader from "@/components/layout/PageHeader";
 import PageContainer from "@/components/layout/PageContainer";
 import { useTranslations } from "@/components/i18n/LocaleProvider";
 import data from "@/lib/data/hispanias.json";
@@ -67,14 +68,14 @@ export default function MedievalLawPage() {
     window.addEventListener("hashchange",openEntry); document.addEventListener("click",onClick);
     return ()=>{window.removeEventListener("hashchange",openEntry); document.removeEventListener("click",onClick);};
   },[]);
-  return <PageContainer
+  return <PageContainer customHeader={<div className="[&>header]:mb-4 [&_h1]:mb-2 [&>[data-testid=section-separator]]:mb-3"><PageHeader
     pretitle={es ? "Catálogo cronológico de fuentes · ca. 350–1516" : "Chronological source catalogue · c. 350–1516"}
     title={es ? "Ley, fuero y costumbre" : "Law, fueros and custom"}
-    subtitle={es ? "Atlas de los ordenamientos y las culturas jurídicas de las Hispanias, ca. 350–1516." : "An atlas of legal orders and cultures in the Hispanias, c. 350–1516. Entries in Spanish."}>
+    subtitle={es ? "Atlas de los ordenamientos y las culturas jurídicas de la península ibérica." : "An atlas of the legal orders and cultures of the Iberian Peninsula. Entries in Spanish."} /></div>}>
     <div className="mm-law">
-      <div id="introduccion" lang="es" className="mb-6 max-w-prose">
+      <div id="introduccion" lang="es" className="mx-auto mb-3 grid max-w-6xl gap-x-8 lg:grid-cols-2">
         <p>En 1011, el juez barcelonés Bonsom terminó de copiar su adaptación de un libro de leyes de los reyes visigodos. ¿Qué había perdurado, para entonces, del derecho que recogía aquel <a href="#H-BO">códice</a>? Podemos seguir la transmisión de sus disposiciones de un manuscrito a otro. Saber quién podía invocarlas ante un juez, y con qué efectos, exige otros testimonios.</p>
-        <p>La distinción importa para el conjunto de las Hispanias. Una sucesión podía reunir dos reinos bajo un mismo soberano y dejar a sus habitantes sujetos a fueros distintos. De ahí el interés de leer las compilaciones regias junto a las consultas de los juristas andalusíes o las ordenanzas de las aljamas judías. En esos escritos se advierte a quién se reconocía autoridad para dirimir una disputa y hasta dónde alcanzaba esa autoridad.</p>
+        <p>Una sucesión podía reunir dos reinos bajo un mismo soberano. ¿Qué ocurría entonces con los fueros de sus concejos, con la autoridad de sus jueces o con las jurisdicciones que ejercían sus aljamas? Seguir la suerte de esas comunidades permite entender cómo se articularon los reinos y las coronas medievales y por qué, al constituirse la Monarquía Hispánica, sus territorios conservaron ordenamientos propios.</p>
       </div>
       <nav className="mm-bar" aria-label={es ? "Secciones del recurso" : "Resource sections"}>
         <a href="#trayectorias">{es ? "Cronología" : "Timeline"}</a><a href="#catalogo" onClick={()=>{const el=document.querySelector<HTMLDetailsElement>(".mm-index");if(el)el.open=true;}}>{es ? "Catálogo completo" : "Full catalogue"}</a><a href="#programa">{es ? "Programa" : "Research programme"}</a><a href="#debates">{es ? "Historiografía" : "Historiography"}</a>
