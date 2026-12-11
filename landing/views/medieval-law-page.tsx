@@ -72,6 +72,10 @@ export default function MedievalLawPage() {
     title={es ? "Ley, fuero y costumbre" : "Law, fueros and custom"}
     subtitle={es ? "Atlas de los ordenamientos y las culturas jurídicas de las Hispanias, ca. 350–1516." : "An atlas of legal orders and cultures in the Hispanias, c. 350–1516. Entries in Spanish."}>
     <div className="mm-law">
+      <div id="introduccion" lang="es" className="mb-6 max-w-prose">
+        <p>En 1011, el juez barcelonés Bonsom terminó de copiar su adaptación de un libro de leyes de los reyes visigodos. ¿Qué había perdurado, para entonces, del derecho que recogía aquel <a href="#H-BO">códice</a>? Podemos seguir la transmisión de sus disposiciones de un manuscrito a otro. Saber quién podía invocarlas ante un juez, y con qué efectos, exige otros testimonios.</p>
+        <p>La distinción importa para el conjunto de las Hispanias. Una sucesión podía reunir dos reinos bajo un mismo soberano y dejar a sus habitantes sujetos a fueros distintos. De ahí el interés de leer las compilaciones regias junto a las consultas de los juristas andalusíes o las ordenanzas de las aljamas judías. En esos escritos se advierte a quién se reconocía autoridad para dirimir una disputa y hasta dónde alcanzaba esa autoridad.</p>
+      </div>
       <nav className="mm-bar" aria-label={es ? "Secciones del recurso" : "Resource sections"}>
         <a href="#trayectorias">{es ? "Cronología" : "Timeline"}</a><a href="#catalogo" onClick={()=>{const el=document.querySelector<HTMLDetailsElement>(".mm-index");if(el)el.open=true;}}>{es ? "Catálogo completo" : "Full catalogue"}</a><a href="#programa">{es ? "Programa" : "Research programme"}</a><a href="#debates">{es ? "Historiografía" : "Historiography"}</a>
       </nav>
