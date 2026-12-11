@@ -24,8 +24,8 @@ export const RESEARCH_RESOURCES: ResearchResource[] = [
       en: "Law, fueros and custom",
     },
     description: {
-      es: "Atlas de los ordenamientos y las culturas jurídicas de las Hispanias, ca. 350–1516. Explore obras de referencia y trayectorias medievales. Cada ficha indica qué afirmaciones sustenta la evidencia y permite seguir las relaciones con otros textos, testimonios y ediciones.",
-      en: "An atlas of legal orders and cultures in the Hispanias, c. 350–1516. Explore landmark texts and medieval legal traditions. Entries identify the evidence for individual claims and trace links between texts, witnesses and editions.",
+      es: "Atlas de los ordenamientos y las culturas jurídicas de las Hispanias, ca. 350–1516. Recorra seis periodos y consulte los ordenamientos de cada espacio político. Cada ficha indica qué afirmaciones sustenta la evidencia y permite seguir las relaciones con otros textos, testimonios y ediciones.",
+      en: "An atlas of legal orders and cultures in the Hispanias, c. 350–1516. Follow six periods and explore the legal orders of each political setting. Entries identify the evidence for individual claims and trace links between texts, witnesses and editions.",
     },
   },
   {

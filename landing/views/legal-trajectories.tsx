@@ -1,43 +1,59 @@
-import { useState } from "react";
+type Evidence = [string, string, string];
+type Branch = { space: string; evidence: Evidence[]; note?: string; source?: [string,string] };
+type Period = { span: string; title: string; change: string; branches: Branch[] };
 
-const paths = [
-  { name:"Asturias, León y Galicia", marks:[["775","H-SI","Diploma de Silo"],["1017, datación discutida","H-FL","Fuero de León"],["1188","H-L1188","Decreta de León"],["1208","N-GAL2","Concesión foral de A Coruña"]] },
-  { name:"Castilla y León", marks:[["1241","H-CO","Mandato para Córdoba"],["Siglo XIII","H-SP","Siete Partidas"],["1348","H-AL","Ordenamiento de Alcalá"],["1505","H-TO","Leyes de Toro"]] },
-  { name:"Navarra", marks:[["Tradición medieval","H-FN","Fuero General de Navarra"],["1330","H-N3","Primer amejoramiento"],["1418","H-N4","Segundo amejoramiento"]] },
-  { name:"Aragón", marks:[["Tradición medieval","H-JA","Fuero de Jaca"],["1247","H-HU","Compilación de Huesca"],["Siglo XIII","H-VM","Vidal Mayor"],["1428","H-TE","Encargo de las Cortes de Teruel"]] },
-  { name:"Condados catalanes y Cataluña", marks:[["1011","H-BO","Códice de Bonushomo"],["Finales del XI–primera mitad del XII, propuesta","H-US","Usatges de Barcelona"],["1272, fase redaccional","H-CT","Costums de Tortosa"]] },
-  { name:"Valencia", marks:[["Antes de 1261","H-CV","Costum de València"],["1261","H-V6","Furs de València"],["1488","H-OR","Capítulos de Orihuela"]] },
-  { name:"Mallorca", marks:[["1334–ca. 1341","H-LR","Llibre dels Reis"],["Datación abierta","H-BZ","Códice Burgues-Zaforteza"]] },
-  { name:"Portugal", marks:[["1220","H-IQ","Pesquisa de Fonte Má y Fão"],["Siglo XV","H-AF","Ordenações Afonsinas"],["1512–1514","H-M1","Ordenações Manuelinas"]] },
-  { name:"Al-Ándalus y Granada", marks:[["456/1064","N-FAT","Consulta sobre dos casas y una cornisa"],["Siglo XIV","H-SM","Formulario de Ibn Salmūn"],["1491","H-GN","Capitulación de Granada"]] },
-  { name:"Comunidades judías", marks:[["Ca. 1270–1310","H-RS","Responsa de Shlomo ibn Adret"],["1432","H-TA","Taqqanot de Valladolid"],["1492","H-DE","Decreto regio de expulsión"]] },
-  { name:"Derechos romano y canónico", marks:[["Siglo VI","H-II2","Instituciones de Justiniano"],["633","H-IVT","IV Concilio de Toledo"],["Ca. 1140","H-DG","Decretum de Graciano"],["1234","H-LX","Liber Extra"]] },
+const periods: Period[] = [
+  { span:"ca. 350–710", title:"De la legislación imperial a las compilaciones visigodas", change:"La selección de leyes romanas en el Breviario de 506 y la promulgación del Liber en 654 permiten seguir dos intervenciones de la realeza visigoda.", branches:[
+    {space:"Hispania en el Imperio romano",evidence:[["399","H-MA","Constitución dirigida a Macrobio y Procliano"],["438","H-TH","Código Teodosiano"]]},
+    {space:"Monarquía visigoda",note:"El Breviario selecciona derecho romano. El Liber permite examinar otra intervención regia en la compilación de leyes.",evidence:[["506","H-BR","Breviario de Alarico"],["633","H-IVT","IV Concilio de Toledo"],["654","H-LI","Liber Iudiciorum"]]},
+    {space:"Derecho romano de Oriente",note:"La compilación justinianea constituye una línea contemporánea cuya recepción medieval puede seguirse por separado.",evidence:[["Siglo VI","H-D1","Digesto, fragmento de Ulpiano"],["Siglo VI","H-II2","Instituciones de Justiniano"]]}
+  ]},
+  { span:"711–999", title:"Al-Ándalus y los poderes cristianos del norte", change:"La conquista de 711 reconfiguró el mapa peninsular. El emirato omeya de Córdoba y el reino asturiano ofrecen dos escalas de autoridad documentadas de manera desigual.", branches:[
+    {space:"Al-Ándalus",note:"Tras la conquista de 711, el gobierno provincial dio paso al emirato omeya independiente en 756 y al califato en 929.",source:["Contexto político omeya","https://www.metmuseum.org/es/essays/the-art-of-the-umayyad-period-in-spain-711-1031"],evidence:[]},
+    {space:"Reino asturiano",note:"El diploma de Silo ofrece una entrada a la práctica regia del siglo VIII. Su tradición diplomática sigue abierta en la ficha.",evidence:[["775","H-SI","Diploma de Silo"]]}
+  ]},
+  { span:"1000–1199", title:"Jurisdicciones locales y nuevas uniones dinásticas", change:"En 1137 se vincularon Aragón y la casa de Barcelona. En 1157 la sucesión de Alfonso VII separó León y Castilla.", branches:[
+    {space:"León y Castilla",note:"La sucesión de 1157 separó los reinos. El fuero de Benavente sitúa una concesión local bajo Fernando II de León.",source:["Fueros locales del reino de León","https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-61.pdf#page=124"],evidence:[["1017, fecha discutida","H-FL","Fuero de León"],["1164","H-B4","Fuero de Benavente"],["1188","H-L1188","Decreta de León"]]},
+    {space:"Condado de Barcelona y reino de Aragón",note:"El códice de Bonushomo pertenece al ámbito condal anterior al acuerdo dinástico de 1137. Este vinculó al rey de Aragón y a la casa de Barcelona.",source:["Archivo de la Corona de Aragón · documento de 1137","https://www.cultura.gob.es/archivos-aca/dam/jcr%3Ad5a2f1fb-b3b4-40b4-846c-a81113df7bd8/expo-700-dossier-cas.pdf#page=4"],evidence:[["1011","H-BO","Códice de Bonushomo"],["Finales del XI–primera mitad del XII, propuesta","H-US","Usatges de Barcelona"]]},
+    {space:"Al-Ándalus",note:"Tras la disolución del califato en 1031, las consultas conservadas permiten descender de la escala dinástica a la actuación de los juristas.",source:["Córdoba omeya hasta 1031","https://www.metmuseum.org/es/essays/the-art-of-the-umayyad-period-in-spain-711-1031"],evidence:[["456/1064","N-FAT","Consulta sobre dos casas y una cornisa"]]},
+    {space:"Navarra y el ámbito local",evidence:[["1164, referencia editorial","H-EN","Fuero de Estella"]]},
+    {space:"Derecho canónico de circulación supraterritorial",evidence:[["Ca. 1140","H-DG","Decretum de Graciano"]]}
+  ]},
+  { span:"1200–1349", title:"Coronas compuestas y derechos territoriales", change:"León y Castilla compartieron soberano desde 1230. En el ámbito aragonés coexistieron derechos territoriales y Mallorca tuvo una dinastía privativa desde 1276 hasta la reincorporación insular de 1343.", branches:[
+    {space:"Galicia, León y Castilla",note:"La concesión a A Coruña precede a la reunión de León y Castilla bajo Fernando III en 1230. El mandato para Córdoba documenta después una decisión concreta de traducción.",source:["Fernando III y la reunión de los reinos","https://revistas.usal.es/uno/index.php/Studia_H_Historia_Medieval/article/download/4438/4454/0#page=13"],evidence:[["1208","N-GAL2","Concesión a A Coruña"],["1241","H-CO","Mandato para Córdoba"],["Siglo XIII","H-SP","Siete Partidas"],["1348","H-AL","Ordenamiento de Alcalá"]]},
+    {space:"Corona de Aragón · Aragón, Cataluña y Valencia",note:"Las compilaciones y costumbres corresponden a jurisdicciones diferenciadas. El estatuto de 1319 permite documentar el vínculo político entre Aragón, Valencia y el condado de Barcelona.",source:["Archivo de la Corona de Aragón · estatuto de 1319","https://www.cultura.gob.es/archivos-aca/actividades/documentos-para-la-historia-de-europa/union-reinos.html"],evidence:[["1247 · Aragón","H-HU","Compilación de Huesca"],["1261 · Valencia","H-V6","Furs"],["1272 · Tortosa","H-CT","Costums, fase redaccional"]]},
+    {space:"Ámbito de la Corona de Aragón · reino de Mallorca",note:"La partición sucesoria de 1276 dio origen a la dinastía privativa mallorquina. El Llibre dels Reis precede a la reincorporación insular de 1343.",source:["Legislación histórica mallorquina","https://www.boe.es/biblioteca_juridica/publicacion.php?id=PUB-LH-2018-85"],evidence:[["1334–ca. 1341","H-LR","Llibre dels Reis"]]},
+    {space:"Reino de Portugal",evidence:[["1220","H-IQ","Pesquisa de Fonte Má y Fão"]]},
+    {space:"Reino de Navarra",evidence:[["1330","H-N3","Primer amejoramiento"]]},
+    {space:"Comunidades judías · circulación de consultas",evidence:[["Ca. 1270–1310","H-RS","Responsa de Shlomo ibn Adret"]]}
+  ]},
+  { span:"1350–1499", title:"Ordenamientos territoriales y unión de las coronas", change:"La unión dinástica de Castilla y Aragón en 1479 y la entrega de Granada en 1492 modificaron el poder político por vías diferentes.", branches:[
+    {space:"Corona de Aragón · reino de Valencia",evidence:[["1379","H-GB","Acuerdo con la aljama de Gaibiel"],["1488","H-OR","Capítulos de la corte de Orihuela"]]},
+    {space:"Reino de Navarra",evidence:[["1418","H-N4","Segundo amejoramiento"]]},
+    {space:"Corona de Castilla · aljamas judías",evidence:[["1432","H-TA","Taqqanot de Valladolid"]]},
+    {space:"Reino de Portugal",evidence:[["Siglo XV","H-AF","Ordenações Afonsinas"]]},
+    {space:"Castilla y Aragón · unión dinástica",note:"En 1479, la sucesión de Fernando en Aragón reunió ambas coronas bajo los Reyes Católicos. Cada una conservó sus leyes e instituciones.",source:["Estudios de Historia del Derecho","https://boe.es/biblioteca_juridica/pdf/PUB-DH-2016-35.pdf#page=24"],evidence:[]},
+    {space:"Granada y Castilla",note:"La capitulación para la entrega de Granada en 1491 y su confirmación regia se conservan como actos distintos. La datación de la confirmación se discute en el catálogo.",evidence:[["1491","H-GN","Capitulación de Granada"],["Datación discutida","H-GP","Privilegio de confirmación"]]}
+  ]},
+  { span:"1500–1516", title:"Ordenamientos vigentes bajo soberanías distintas o compartidas", change:"La incorporación de Navarra a la Corona de Castilla en 1515 preservó su ordenamiento. Portugal emprendió su propia recopilación regia.", branches:[
+    {space:"Corona de Castilla",evidence:[["1505","H-TO","Leyes de Toro"]]},
+    {space:"Reino de Portugal",evidence:[["1512–1514","H-M1","Ordenações Manuelinas, primera fase impresa"]]},
+    {space:"Navarra y la Corona de Castilla",note:"La conquista de 1512 y la incorporación acordada en las Cortes castellanas en 1515 fueron actos diferentes. Navarra conservó sus fueros e instituciones.",source:["Historia de Navarra · la incorporación","https://www.educacion.navarra.es/documents/713364/714655/histnav.pdf/924ba97d-b8b1-48cc-ba01-ce6b6002e793#page=116"],evidence:[]}
+  ]}
 ];
-const nodes = [
-  ["438","H-TH","Código Teodosiano"],["506","H-BR","Breviario de Alarico"],["654","H-LI","Liber Iudiciorum"],
-];
-function Sequence({ marks }: { marks: string[][] }) {
-  return <ol className="mm-sequence">{marks.map(([date,id,title])=><li key={id}><small>{date}</small><a href={"#"+id}>{title}</a></li>)}</ol>;
-}
+
 export default function LegalTrajectories() {
-  const [active,setActive]=useState(1);
-  const path=paths[active];
-  return <section id="trayectorias" className="mm-atlas" lang="es">
-    <h2>Trayectorias normativas</h2>
-    <p>Dos obras permiten seguir problemas distintos: cómo se traduce y transmite un libro de leyes y cómo se articula el derecho en una compilación regia.</p>
-    <div className="mm-focus">
-      <article><small>Transmisión y traducción</small><h3><a href="#H-JU">Fuero Juzgo</a></h3><p>Del <i>Liber Iudiciorum</i> a sus versiones romances. El mandato de traducción para Córdoba de 1241 ofrece un punto de comparación fechado.</p></article>
-      <article><small>Compilación alfonsí</small><h3><a href="#H-SP">Siete Partidas</a></h3><p>La obra de Alfonso X se consulta junto a sus testimonios manuscritos y al problema de su recepción en el ordenamiento castellano.</p></article>
-    </div>
-    <h3>Hispania romana y monarquía visigoda</h3><Sequence marks={nodes}/>
-    <div className="mm-reception"><strong>Dos testimonios de la transmisión del <i>Liber</i></strong><ul><li>Barcelona · <a href="#H-BO">Copia del juez Bonushomo, 1011</a></li><li>Córdoba · <a href="#H-CO">Mandato de traducción, 1241</a></li></ul></div>
-    <h3>Trayectorias medievales</h3>
-    <p>Elija una rama para recorrer sus hitos. Las ramas reúnen fuentes por ámbito de producción o aplicación. Las comunidades y los derechos de circulación supraterritorial atraviesan varios reinos.</p>
-    <div className="mm-branches"><div className="mm-paths" aria-label="Ámbitos de consulta">{paths.map((p,i)=><button type="button" key={p.name} aria-pressed={i===active} onClick={()=>setActive(i)}>{p.name}</button>)}</div>
-    <div className="mm-path" aria-live="polite"><h3>{path.name}</h3><Sequence marks={path.marks}/></div></div>
-    <h3>La unión de las coronas</h3>
-    <div className="mm-join"><div><span>Corona de Castilla</span><span>Corona de Aragón</span></div><p><strong>1479 · Unión dinástica</strong><br/>La sucesión de Fernando en Aragón enlazó ambas coronas bajo los Reyes Católicos. Cada corona conservó sus leyes e instituciones. Portugal siguió una trayectoria propia.</p></div>
-    <p><a href="https://boe.es/biblioteca_juridica/pdf/PUB-DH-2016-35.pdf#page=24">Estudio sobre la unión de las coronas</a></p>
-    <details><summary>Criterio de selección</summary><p>Se destacan obras que permiten seguir una compilación, su transmisión o un cambio de jurisdicción. La selección es editorial y revisable. La posición de una ficha en la pantalla es independiente de sus cinco controles documentales. Las líneas indican recorridos de lectura. Cada ficha identifica por separado sus relaciones y la evidencia que las sustenta.</p></details>
+  return <section id="trayectorias" className="mm-ages" lang="es">
+    <h2>Cronología de los ordenamientos</h2>
+    <p>Recorra los periodos de arriba abajo. Abra un ámbito para consultar sus textos y los documentos sobre los cambios de jurisdicción.</p>
+    <ol>{periods.map(period=><li key={period.span}>
+      <header><small>{period.span}</small><h3>{period.title}</h3><p>{period.change}</p></header>
+      <div className="mm-forks">{period.branches.map(branch=><details key={branch.space}>
+        <summary>{branch.space}</summary>
+        {branch.note && <p>{branch.note}</p>}
+        {branch.evidence.length>0 && <ul>{branch.evidence.map(([date,id,title])=><li key={id}><span>{date}</span> <a href={"#"+id}>{title}</a></li>)}</ul>}
+        {branch.source && <p><a href={branch.source[1]}>{branch.source[0]}</a></p>}
+      </details>)}</div>
+    </li>)}</ol>
   </section>;
 }

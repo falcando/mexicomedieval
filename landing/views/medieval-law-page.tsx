@@ -73,11 +73,11 @@ export default function MedievalLawPage() {
     subtitle={es ? "Atlas de los ordenamientos y las culturas jurídicas de las Hispanias, ca. 350–1516." : "An atlas of legal orders and cultures in the Hispanias, c. 350–1516. Entries in Spanish."}>
     <div className="mm-law">
       <nav className="mm-bar" aria-label={es ? "Secciones del recurso" : "Resource sections"}>
-        <a href="#trayectorias">{es ? "Trayectorias" : "Pathways"}</a><a href="#catalogo" onClick={()=>{const el=document.querySelector<HTMLDetailsElement>(".mm-index");if(el)el.open=true;}}>{es ? "Catálogo cronológico" : "Timeline"}</a><a href="#programa">{es ? "Programa" : "Research programme"}</a><a href="#debates">{es ? "Historiografía" : "Historiography"}</a>
+        <a href="#trayectorias">{es ? "Cronología" : "Timeline"}</a><a href="#catalogo" onClick={()=>{const el=document.querySelector<HTMLDetailsElement>(".mm-index");if(el)el.open=true;}}>{es ? "Catálogo completo" : "Full catalogue"}</a><a href="#programa">{es ? "Programa" : "Research programme"}</a><a href="#debates">{es ? "Historiografía" : "Historiography"}</a>
       </nav>
       <LegalTrajectories/>
       <details className="mm-index" id="catalogo"><summary>{es ? "Explorar el catálogo completo" : "Explore the full catalogue"} · {rows.length}</summary>
-        <h2>{es ? "Línea cronológica" : "Timeline"}</h2>
+        <h2>{es ? "Consultar las fichas" : "Browse entries"}</h2>
         <p lang="es">Cada fecha corresponde a la entidad descrita: acto, compilación, copia, edición u otro testimonio. Las horquillas se sitúan por su inicio. Las referencias posteriores a 1516 y las dataciones abiertas se consultan al final.</p>
         <div className="mm-filters">
           <label>{es ? "Buscar en el catálogo" : "Search the catalogue"}<input type="search" value={query} onChange={e=>setQuery(e.target.value)} /></label>
