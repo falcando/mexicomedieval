@@ -9,7 +9,7 @@ const periods: Period[] = [
     {space:"Derecho romano de Oriente",note:"La compilación justinianea constituye una línea contemporánea cuya recepción medieval puede seguirse por separado.",evidence:[["Siglo VI","H-D1","Digesto, fragmento de Ulpiano"],["Siglo VI","H-II2","Instituciones de Justiniano"]]}
   ]},
   { span:"711–999", title:"Al-Ándalus y los poderes cristianos del norte", change:"La conquista de 711 reconfiguró el mapa peninsular. El emirato omeya de Córdoba y el reino asturiano ofrecen dos escalas de autoridad documentadas de manera desigual.", branches:[
-    {space:"Al-Ándalus",note:"Tras la conquista de 711, el gobierno provincial dio paso al emirato omeya independiente en 756 y al califato en 929.",source:["Contexto político omeya","https://www.metmuseum.org/es/essays/the-art-of-the-umayyad-period-in-spain-711-1031"],evidence:[]},
+    {space:"Al-Ándalus",note:"El pacto atribuido a Teodomiro en 713 permite preguntar qué obligaciones fiscales y garantías se negociaron durante la conquista. La versión transmitida por al-Udri es posterior al acto.",source:["Pacto de Teodomiro · traducción adaptada en el material del MARQ","https://www.marqalicante.com/contenido/genericas/ORIHUELA.pdf#page=25"],evidence:[]},
     {space:"Reino asturiano",note:"El diploma de Silo ofrece una entrada a la práctica regia del siglo VIII. Su tradición diplomática sigue abierta en la ficha.",evidence:[["775","H-SI","Diploma de Silo"]]}
   ]},
   { span:"1000–1199", title:"Jurisdicciones locales y nuevas uniones dinásticas", change:"En 1137 se vincularon Aragón y la casa de Barcelona. En 1157 la sucesión de Alfonso VII separó León y Castilla.", branches:[
@@ -57,3 +57,4 @@ export default function LegalTrajectories() {
     </li>)}</ol>
   </section>;
 }
+

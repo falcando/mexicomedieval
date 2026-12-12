@@ -26,9 +26,16 @@ function Entry({ row }: { row: typeof rows[number] }) {
       <summary><span className="mm-date">{row.date}</span><strong>{row.title}</strong><small>{row.kind} · {row.area}</small></summary>
       <div className="mm-description">
         <p>{row.scope}</p><p>{row.check} · <a href={row.url}>{row.locator || "Consultar la fuente"}</a></p>
-        <details><summary>Cinco dimensiones de validación</summary><ul>{row.controls.map(c =>
-          <li key={c.dim}>{dimensions[c.dim]} · {[c.answer,c.state].filter(Boolean).join(" · ")}</li>
-        )}</ul></details>
+        <details><summary>Cinco dimensiones de validación</summary>
+          {Object.entries(dimensions).map(([dim,label]) => <details key={dim}>
+            <summary>{dim} · {label}</summary>
+            <ul>{row.controls.filter(c => c.dim === dim).map(c => <li key={c.id} id={c.id}>
+              <strong>{c.answer || "Sin adjudicación binaria"} · {c.state}</strong>
+              <p>{c.note}</p>
+              {c.url ? <a href={c.url}>{c.loc || "Fuente"}</a> : <span>{c.loc}</span>}
+            </li>)}</ul>
+          </details>)}
+        </details>
         {links.length > 0 && <details><summary>Relaciones ({links.length})</summary><ul>{links.map(link =>
           <li key={link.id}><a href={"#"+link.a}>{titles.get(link.a)}</a> · {link.verb} · <a href={"#"+link.b}>{titles.get(link.b)}</a><br/>{link.state}. {link.scope} {link.url && <a href={link.url}>{link.loc || "Referencia"}</a>}</li>
         )}</ul></details>}
@@ -98,8 +105,9 @@ export default function MedievalLawPage() {
         </div>
       </details>
       <section id="programa" className="mm-reading" lang="es" dangerouslySetInnerHTML={{__html:data.program}}/>
-      <section id="debates" className="mm-reading" lang="es" dangerouslySetInnerHTML={{__html:data.debates}}/>
-      <p className="mm-version">rc2 · 11 de diciembre de 2026</p>
+      {es ? <section id="debates" className="mm-reading" lang="es" dangerouslySetInnerHTML={{__html:data.debates}}/> : <section id="debates" className="mm-reading" lang="en"><h2>Historiographical debates</h2>{data.debatesEn.map(q=><details key={q.title}><summary>{q.title}</summary><p>{q.summary}</p></details>)}<details lang="es"><summary>Referencias y síntesis en español</summary><div dangerouslySetInnerHTML={{__html:data.debates}}/></details></section>}
+      <p className="mm-version">rc3 · {es ? "Candidata editorial · 12 de diciembre de 2026" : "Editorial candidate · 12 December 2026"} · <a href="/recursos/ley-fuero-rc3.zip" download>{es ? "Descargar catálogo, referencias y condiciones de uso" : "Download catalogue, references and terms of use"}</a></p>
     </div>
   </PageContainer>;
 }
+
