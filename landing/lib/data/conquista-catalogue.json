@@ -1,16 +1,16 @@
 {
   "records": [
     {
-      "fecha": "principios del siglo XVI; copia colonial temprana de información prehispánica",
-      "agente": "agentes nahuas; copia colonial temprana",
+      "fecha": "c. 1522–1530 (datación convencional del manuscrito); composición y estratos discutidos",
+      "agente": "Pintores y anotadores nahuas; elaboración y ensamblaje de datación discutida",
       "obra": "Matrícula de Tributos",
       "caracter": "registro pictográfico fiscal",
-      "descripcion": "Documento tributario y administrativo que registra provincias, cargas y circuitos de exacción del orden mexica previo a 1521. No narra la conquista, pero permite reconstruir el mundo político-económico que la invasión quebró, reutilizó y tradujo.",
-      "critica": "No es crónica, pero sí documento estructural. Ayuda a entender qué tipo de orden tributario existía antes de 1521 y qué mundo político fue reabsorbido por el régimen colonial. Debe usarse como contexto material de la conquista, no como relato del acontecimiento.",
+      "descripcion": "Registro pictográfico de las obligaciones tributarias del orden mexica anterior a la conquista. La información registrada no determina la fecha de elaboración material de los folios conservados.",
+      "critica": "Se ordena provisionalmente por la datación convencional colonial (1522–1530), no por el periodo histórico registrado. La posibilidad de folios anteriores y de intervenciones posteriores permanece abierta. Gómez Tejada (2022) propone una composición heterogénea con materiales que podrían extenderse desde las vísperas de la caída de Tenochtitlan hasta la década de 1560. No es una crónica de la conquista.",
       "id": "CC-001",
       "nombre": "Matrícula de Tributos",
       "tradicion": "Fiscal y pictográfica",
-      "orden_aproximado": 1500,
+      "orden_aproximado": 1522,
       "estado": "núcleo",
       "fuentes": [
         {
@@ -20,11 +20,28 @@
           "nota": "Abierto; la datación prehispánica se mantiene como posibilidad en la ficha.",
           "copia_local": false,
           "fecha_consulta": "2026-12-12"
+        },
+        {
+          "titulo": "Library of Congress: Tribute Roll",
+          "url": "https://www.loc.gov/item/2021667610/",
+          "estado": "ficha consultada",
+          "nota": "Datación catalográfica: 1522–1530.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        },
+        {
+          "titulo": "Gómez Tejada (2022): estudio de la datación y contexto material",
+          "url": "https://doi.org/10.1017/S0956536121000055",
+          "estado": "resumen consultado",
+          "nota": "Hipótesis de estratos heterogéneos; artículo íntegro pendiente de cotejo.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
         }
       ],
-      "nota_revision": "No fijar el soporte conservado como necesariamente colonial: el INAH contempla una elaboración prehispánica. Mantener el texto rector y abrir revisión de datación.",
+      "nota_revision": "Separar temporalidad del contenido, producción de los folios y ensamblaje del manuscrito. La posición de 1522 es una clave de orden convencional, no una fecha establecida.",
       "origen": "Cronicas Conquista.docx, fila 1",
-      "texto_local": false
+      "texto_local": false,
+      "fecha_contenido": "Orden tributario mexica anterior a 1521"
     },
     {
       "fecha": "1518, expedición de Grijalva; impreso en 1520",
@@ -53,16 +70,16 @@
       "texto_local": false
     },
     {
-      "fecha": "julio de 1519; texto cortesiano perdido; carta cabildal fechada el 10 de julio de 1519",
-      "agente": "Hernán Cortés; justicia y regimiento de la Rica Villa de la Veracruz",
-      "obra": "Primera relación perdida de Cortés / Carta de la justicia y regimiento de la Rica Villa de la Veracruz",
-      "caracter": "Expediente jurídico-político de legitimación; posible relación cortesiana perdida o inexistente como pieza autónoma",
-      "descripcion": "Documentación destinada a informar a la Corona sobre la fundación de la Villa Rica, el nombramiento de Cortés como justicia mayor y capitán, la ruptura con Diego Velázquez, los presentes enviados y la conveniencia de reconocer directamente la empresa bajo autoridad real. La carta del cabildo de Veracruz es la versión transmitida en copia y usada por las ediciones modernas. \n\nLas referencias que Cortés hace en la Segunda relación no corresponden plenamente con el contenido de la Carta de Veracruz, por lo que probablemente eran dos textos distintos.",
-      "critica": "La llamada Primera relación debe entenderse como parte del expediente documental de Veracruz. El documento conservado más cercano es la Carta de la justicia y regimiento de la Rica Villa de la Vera Cruz, fechada el 10 de julio de 1519, redactada desde la voz colectiva del cabildo y orientada a justificar ante Juana y Carlos la fundación de la villa, el nombramiento de Cortés como justicia mayor y capitán, la ruptura con Diego Velázquez y la petición de incorporación directa a la autoridad real. Cortés afirmó en la Segunda relación haber enviado en julio de 1519 una relación anterior; no obstante, sigue siendo discutible si se refería a una carta personal hoy perdida, al documento cabildal conservado, o al conjunto de cartas, memoriales e instrucciones remitidos por los procuradores\n\nEn la segunda relación, Cortés dice que el 16 de julio de 1519 despachó una nao desde Nueva España con una “muy larga y particular relación” de lo sucedido hasta entonces, llevada por Alonso Hernández Portocarrero y Francisco de Montejo. También vuelve a referirse a “la otra relación” y a “la primera relación”.",
+      "fecha": "10 de julio de 1519",
+      "agente": "Justicia y regimiento de la Rica Villa de la Veracruz (cabildo)",
+      "obra": "Carta de la justicia y regimiento de la Rica Villa de la Veracruz",
+      "caracter": "Carta corporativa del cabildo dirigida a la Corona; documento jurídico-político",
+      "descripcion": "Carta de la justicia y regimiento de la villa que justifica ante la Corona la fundación de Veracruz, el nombramiento de Cortés, la ruptura con Diego Velázquez y la petición de incorporación a la autoridad real.",
+      "critica": "Documento distinto por género y autoría de las cartas personales de Cortés. Ha ocupado convencionalmente el lugar de la «Primera relación» en ediciones modernas, sin que ello pruebe su identidad. Las referencias en la Segunda relación a contenidos de una comunicación anterior no coinciden plenamente con la carta cabildal; cabe plantear una pieza autónoma no conservada o una referencia al expediente de comunicaciones, sin resolver todavía el problema.",
       "id": "CC-003",
-      "nombre": "Veracruz, 1519",
+      "nombre": "Carta del cabildo de Veracruz",
       "tradicion": "Jurídico-política",
-      "orden_aproximado": 1519,
+      "orden_aproximado": 1519.071,
       "estado": "núcleo",
       "fuentes": [
         {
@@ -82,7 +99,7 @@
           "fecha_consulta": "2026-12-12"
         }
       ],
-      "nota_revision": "La carta de 10 de julio y el despacho de 16 de julio no son el mismo hecho. La Segunda relación no determina por sí sola si hubo carta personal autónoma.",
+      "nota_revision": "Ficha individual del documento conservado; el problema de la «Primera relación» se registra por separado como referente textual de identidad incierta, no como parte o título alternativo de esta carta.",
       "origen": "Cronicas Conquista.docx, fila 3",
       "texto_local": false
     },
@@ -92,7 +109,7 @@
       "obra": "Segunda a Quinta relaciones",
       "caracter": "cartas políticas y justificativas",
       "descripcion": "Núcleo narrativo temprano del corpus castellano. Presentan la marcha hacia el interior, Tenochtitlan, la crisis de 1520, el sitio, la caída de la ciudad y la expansión posterior. Son cartas al rey, no una historia neutral.",
-      "critica": "Fuente indispensable, pero interesada: informa y legitima. Conviene separar la Segunda a Quinta relaciones de la Primera perdida y recordar que los originales no están localizados; las copias y ediciones forman parte de su historia textual.",
+      "critica": "Fuente indispensable, pero interesada: informa y legitima. Conviene separar la Segunda a Quinta relaciones de la llamada “Primera relación”, de identidad documental discutida y recordar que los originales no están localizados; las copias y ediciones forman parte de su historia textual.",
       "id": "CC-004",
       "nombre": "Cortés: relaciones II–V",
       "tradicion": "Jurídico-política",
@@ -810,14 +827,14 @@
       "obra": "Poder a Juan Bautista, maestre de la nao Santa María de la Concepción",
       "caracter": "instrumento jurídico de representación",
       "descripcion": "Según la ficha archivística, Cortés faculta al maestre para entregar objetos de oro y plata a los procuradores Alonso Fernández Portocarrero y Francisco de Montejo en Sevilla.",
-      "critica": "Testimonio independiente que permite reconstruir la preparación jurídica y material de la procuración. No prueba por sí solo la identidad ni existencia autónoma de la Primera relación.",
+      "critica": "Instrumento de representación relativo a la entrega de bienes a los procuradores. Pertenece al contexto jurídico y material de las gestiones de 1519, no a la supuesta «Primera relación». No se ha identificado ninguna referencia a una carta de relación en la ficha archivística consultada. El traslado original queda pendiente de lectura.",
       "tradicion": "Jurídico-política",
-      "orden_aproximado": 1519,
+      "orden_aproximado": 1519.0706,
       "estado": "candidato",
       "fuentes": [
         {
-          "titulo": "Archivo Histórico Provincial de Huelva: ficha documental",
-          "url": "https://www.juntadeandalucia.es/cultura/archivos/web_es/contenido?id=7d663f75-2510-11ec-bec7-000ae4865a5f&idActivo=&idArchivo=127ac794-58a4-11dd-b44b-31450f5b9dd5&idContArch=82d41584-62db-11dd-92d8-31450f5b9dd5",
+          "titulo": "Archivo Histórico Provincial de Sevilla: ficha documental",
+          "url": "https://www.juntadeandalucia.es/cultura/archivos/web_es/contenido?id=7d663f75-2510-11ec-bec7-000ae4865a5f&idActivo=&idArchivo=d9f0f1ac-58a4-11dd-b44b-31450f5b9dd5&idContArch=82d41584-62db-11dd-92d8-31450f5b9dd5",
           "estado": "ficha consultada",
           "nota": "Referencia archivística: Protocolos notariales de Sevilla, 2230P; verificar folios y traslado.",
           "copia_local": false,
@@ -832,7 +849,7 @@
           "fecha_consulta": "2026-12-12"
         }
       ],
-      "nota_revision": "Candidato nuevo de la v0.2.0; verificar texto, signatura exacta y naturaleza del traslado antes de incorporar al núcleo.",
+      "nota_revision": "Candidato documental independiente. No establecer una filiación o identidad con la «Primera relación»; su inclusión en el expediente temático es contextual.",
       "origen": "Ficha institucional del archivo, consulta 2026-12-12",
       "texto_local": false
     },
@@ -1247,38 +1264,24 @@
     },
     {
       "id": "HX-002",
-      "nombre": "Primera relación",
-      "obra": "Supuesta relación personal autónoma",
-      "fecha": "1519 (hipótesis)",
+      "nombre": "“Primera relación”",
+      "obra": "“Primera relación” de Cortés (denominación convencional; identidad documental incierta)",
+      "fecha": "16 de julio de 1519 (fecha de envío según la Segunda relación, no de composición comprobada)",
       "tradicion": "Jurídico-política",
-      "orden_aproximado": 1519,
+      "orden_aproximado": 1519.0716,
       "estado": "hipotético",
-      "descripcion": "No conservada ni demostrada como pieza autónoma; distinguir carta del cabildo y expediente de procuradores.",
+      "descripcion": "Cortés alude en la Segunda relación a una comunicación anterior remitida el 16 de julio de 1519. La referencia es explícita; no se conserva un texto identificado inequívocamente como carta personal autónoma. La carta del cabildo, otra pieza no conservada o el expediente de comunicaciones son posibilidades que deben examinarse. El poder del 6 de julio no es parte de esta supuesta relación.",
       "fuentes": []
     }
   ],
   "rels": [
     {
-      "id": "R-001",
-      "origen": "CC-004",
-      "destino": "CC-003",
-      "tipo": "referencia a comunicación previa",
-      "certeza": "hipotética",
-      "evidencia": "La Segunda relación menciona una comunicación enviada en julio de 1519. No identifica inequívocamente la carta cabildal.",
-      "referencias": [
-        "B12"
-      ],
-      "localizador": "Segunda relación, proemio; carta de 10 de julio.",
-      "estado_cotejo": "pendiente de cotejo de variantes",
-      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca"
-    },
-    {
       "id": "R-002",
       "origen": "CC-004",
       "destino": "HX-002",
-      "tipo": "referencia explícita; identidad discutida",
+      "tipo": "referencia retrospectiva explícita (no filiación)",
       "certeza": "documentada",
-      "evidencia": "El proemio de la Segunda relación refiere una relación anterior remitida el 16 de julio. Lo constatado es la referencia, no la existencia autónoma del nodo.",
+      "evidencia": "Cortés afirma haber remitido una relación anterior el 16 de julio de 1519. La referencia está documentada, pero no acredita la existencia de una carta personal autónoma ni la identidad de su referente.",
       "referencias": [
         "B16"
       ],
@@ -1287,21 +1290,23 @@
       "evidencias": [
         "E-001"
       ],
-      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca"
+      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca",
+      "direccion_semantica": "direccional"
     },
     {
       "id": "R-003",
       "origen": "CC-003",
       "destino": "HX-002",
-      "tipo": "posible relación con expediente",
+      "tipo": "posible identificación del referente / sustitución editorial (no filiación)",
       "certeza": "hipotética",
-      "evidencia": "La tradición editorial usa la carta cabildal para suplir la relación perdida; su identidad no está resuelta.",
+      "evidencia": "La carta cabildal ocupa convencionalmente el lugar de la “Primera relación” en algunas ediciones. La identidad es una hipótesis, no una división del texto ni una dependencia documental.",
       "referencias": [
         "B12"
       ],
       "localizador": "Comentario editorial de García Icazbalceta; documento rector.",
       "estado_cotejo": "pendiente de cotejo de variantes",
-      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca"
+      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca",
+      "direccion_semantica": "no direccional"
     },
     {
       "id": "R-004",
@@ -1712,25 +1717,32 @@
       "referencia": "Martínez Baracs, Rodrigo (2021). La conquista de México. Historia Mexicana.",
       "url": "https://www.scielo.org.mx/scielo.php?pid=S2448-65312021000300079&script=sci_arttext",
       "nota": "Discusión historiográfica de Torquemada y de la tradición textual de Motolinía."
+    },
+    {
+      "id": "B27",
+      "referencia": "Gómez Tejada, Jorge (2022). The Matrícula de Tributos: Stylistic and Material Observations into Its Dating and Original Context. Ancient Mesoamerica 33(3), 459–473.",
+      "url": "https://doi.org/10.1017/S0956536121000055",
+      "nota": "Publicado en línea en 2021; consultado el resumen editorial. Datación y composición heterogéneas."
     }
   ],
   "compar": [
     {
       "id": "D01",
-      "titulo": "Veracruz y legitimación de la empresa",
+      "titulo": "Veracruz, 1519: documentos independientes y problema de la “Primera relación”",
       "documentos": [
+        "CC-026",
         "CC-003",
+        "HX-002",
         "CC-004",
         "CC-005",
-        "CC-026",
         "CC-008"
       ],
-      "pregunta": "¿Qué comunicación se remitió en 1519 y cómo se convirtió la pretensión en autoridad regia?",
+      "pregunta": "¿Qué comunicación menciona Cortés en la Segunda relación y qué instrumentos independientes documentan el expediente jurídico-político de 1519?",
       "pasajes": [
         {
           "id": "CC-003",
           "localizador": "Carta de 10 de julio de 1519, cierre y petición contra Velázquez",
-          "observacion": "Voz colectiva del cabildo y solicitud ante los monarcas; no asumir autoría personal de Cortés."
+          "observacion": "Carta corporativa del cabildo: distinguir autoría institucional y género. No identificar automáticamente con la comunicación anterior de Cortés."
         },
         {
           "id": "CC-004",
@@ -1748,7 +1760,7 @@
         {
           "id": "CC-026",
           "localizador": "Protocolos notariales de Sevilla, 2230P (según ficha)",
-          "observacion": "Identifica un poder anterior a la carta cabildal; falta lectura del traslado."
+          "observacion": "Poder notarial independiente, relativo a los bienes remitidos a los procuradores; no es un fragmento ni prueba de la llamada “Primera relación”."
         },
         {
           "id": "CC-008",
@@ -1947,12 +1959,12 @@
     "nucleo": 20,
     "candidatos": 18,
     "nodos_hipoteticos": 2,
-    "relaciones": 19,
+    "relaciones": 18,
     "documentadas": 3,
     "probables": 9,
-    "hipoteticas": 7,
-    "recursos": 67,
-    "bibliografia": 26,
+    "hipoteticas": 6,
+    "recursos": 69,
+    "bibliografia": 27,
     "expedientes": 5
   },
   "paragraphs": [

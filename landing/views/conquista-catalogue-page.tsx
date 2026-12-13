@@ -12,7 +12,7 @@ export function ConquistaCataloguePage() {
   useEffect(() => { if (root.current) mountCatalogue(root.current, data); }, []);
   return (
     <PageContainer
-      pretitle={locale === "es" ? "Catálogo de investigación · v0.3.0" : "Research catalogue · v0.3.0"}
+      pretitle={locale === "es" ? "Catálogo de investigación · v0.3.1" : "Research catalogue · v0.3.1"}
       title={locale === "es" ? "Crónicas y documentos de la conquista de México" : "Chronicles and documents of the conquest of Mexico"}
       subtitle={locale === "es" ? "Catálogo cronológico y relacional de fuentes históricas textuales." : "A chronological and relational catalogue of historical textual sources."}
     >
