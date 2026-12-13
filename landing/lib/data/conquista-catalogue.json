@@ -19,7 +19,8 @@
           "estado": "visor",
           "nota": "Abierto; la datación prehispánica se mantiene como posibilidad en la ficha.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "documento"
         },
         {
           "titulo": "Library of Congress: Tribute Roll",
@@ -27,7 +28,8 @@
           "estado": "ficha consultada",
           "nota": "Datación catalográfica: 1522–1530.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "documento"
         },
         {
           "titulo": "Gómez Tejada (2022): estudio de la datación y contexto material",
@@ -35,7 +37,8 @@
           "estado": "resumen consultado",
           "nota": "Hipótesis de estratos heterogéneos; artículo íntegro pendiente de cotejo.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "estudio"
         }
       ],
       "nota_revision": "Separar temporalidad del contenido, producción de los folios y ensamblaje del manuscrito. La posición de 1522 es una clave de orden convencional, no una fecha establecida.",
@@ -62,7 +65,8 @@
           "estado": "texto",
           "nota": "Abierto; inicio en p. 281; verificar final y lengua de la edición.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         }
       ],
       "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
@@ -88,7 +92,8 @@
           "estado": "digitalización indexada",
           "nota": "PDF identificado en buscador; no descargado.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         },
         {
           "titulo": "Carta: transcripción Amatl",
@@ -96,7 +101,8 @@
           "estado": "texto indexado",
           "nota": "Texto localizado; su título editorial no acredita identidad con relación personal.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         }
       ],
       "nota_revision": "Ficha individual del documento conservado; el problema de la «Primera relación» se registra por separado como referente textual de identidad incierta, no como parte o título alternativo de esta carta.",
@@ -122,7 +128,8 @@
           "estado": "digitalización indexada",
           "nota": "Edición y ejemplares digitalizados identificados.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         },
         {
           "titulo": "Segunda relación: King’s College London",
@@ -130,7 +137,8 @@
           "estado": "pasaje consultado",
           "nota": "Proemio leído; se verifica la referencia a una comunicación de julio de 1519, no su identidad.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         }
       ],
       "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
@@ -156,7 +164,8 @@
           "estado": "texto indexado",
           "nota": "Distinguir las varias cédulas de la misma fecha; cotejo archivístico pendiente.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         }
       ],
       "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
@@ -182,7 +191,8 @@
           "estado": "texto indexado",
           "nota": "Edición de 1526; verificar transcripción.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         },
         {
           "titulo": "Historia general: Biblioteca Digital de Madrid",
@@ -190,7 +200,8 @@
           "estado": "visor",
           "nota": "Abierto: cuatro volúmenes en PDF.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         }
       ],
       "nota_revision": "El Sumario es obra independiente de 1526, no un extracto mecánico de la Historia general; conservar conjunto con entidades de obra separables.",
@@ -216,7 +227,8 @@
           "estado": "visor indexado",
           "nota": "Signatura y manifiesto identificados.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "documento"
         },
         {
           "titulo": "Mexicain 22bis: Gallica",
@@ -224,7 +236,8 @@
           "estado": "visor referenciado",
           "nota": "ARK recuperado mediante Amatl; no comprobado directamente.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "documento"
         },
         {
           "titulo": "Rafael Tena, edición de 2004: BnF",
@@ -232,7 +245,8 @@
           "estado": "ficha consultada",
           "nota": "207 pp.; Mexicain 22 en náhuatl con traducción española y Mexicain 22 bis en náhuatl. No es el texto íntegro.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         }
       ],
       "nota_revision": "BnF Mexicain 22 y 22bis son testimonios distintos. No asignar 1528 a todo el conjunto. No confundir fecha inscrita, composición y copia. BnF confirma edición de Rafael Tena (2004, 207 pp., ISBN 970-35-0507-4) con ambos textos.",
@@ -258,7 +272,8 @@
           "estado": "visor",
           "nota": "Abierto; PDF anunciado. La ficha exige permiso para reutilizar esta reproducción.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         },
         {
           "titulo": "Noticonquista: envío de cartas",
@@ -266,7 +281,8 @@
           "estado": "extracto indexado",
           "nota": "Cita de Gómara sobre la comunicación colectiva; verificar contexto en edición histórica.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "estudio"
         }
       ],
       "nota_revision": "La reproducción de Grupo Salinas exige permiso de reutilización: enlazar sin republicar imágenes.",
@@ -292,7 +308,8 @@
           "estado": "texto",
           "nota": "Abierto, libro primero; navegación por la edición.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         }
       ],
       "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
@@ -318,7 +335,8 @@
           "estado": "visor",
           "nota": "Abierto; PDF de la edición de Remón anunciado; cotejar otros testimonios.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         },
         {
           "titulo": "Prólogo y capítulos: Artehistoria",
@@ -326,7 +344,8 @@
           "estado": "texto indexado",
           "nota": "Referencia a Gómara localizada; variante editorial por cotejar.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         },
         {
           "titulo": "Verdadera historia, tomo I: Project Gutenberg",
@@ -334,7 +353,8 @@
           "estado": "pasaje consultado",
           "nota": "Capítulo XVIII y cierre del XVII; transcripción digital de una edición antigua, no cotejada con autógrafo.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         }
       ],
       "nota_revision": "Distinguir manuscritos y edición de Alonso Remón (1632); confrontación con Gómara documentada, dependencia de cada pasaje por demostrar.",
@@ -360,7 +380,8 @@
           "estado": "visor",
           "nota": "Abierto; textos e imágenes consultables. Localizar folios y versión revisada por separado.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "documento"
         }
       ],
       "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
@@ -386,7 +407,8 @@
           "estado": "digitalización indexada",
           "nota": "Edición electrónica identificada; volumen I no equivale a todos los volúmenes ni a manuscrito completo.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         }
       ],
       "nota_revision": "El ms. 1628 bis es un volumen compuesto; separar unidades textuales y fechas.",
@@ -412,7 +434,8 @@
           "estado": "texto",
           "nota": "Abierto; edición HTML.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         },
         {
           "titulo": "Manuscrito de Glasgow: UNAM",
@@ -420,7 +443,8 @@
           "estado": "descripción indexada",
           "nota": "Hunter 242 [U.3.15]; reproduce materiales pictográficos, no se verifica aquí el texto completo.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "documento"
         },
         {
           "titulo": "Descripción: ficha del facsímil Acuña 1981",
@@ -428,7 +452,8 @@
           "estado": "ficha",
           "nota": "Edición identificada.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         }
       ],
       "nota_revision": "No equiparar la Descripción de Glasgow con Historia de Tlaxcala; versiones y títulos no intercambiables. Signatura Hunter 242 [U.3.15], confirmada por la ficha del proyecto UNAM.",
@@ -454,7 +479,8 @@
           "estado": "visor",
           "nota": "Abierto. Distingue los originales perdidos y copias posteriores.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "documento"
         }
       ],
       "nota_revision": "El proyecto UNAM sitúa el encargo en 1552; originales perdidos, copias posteriores. No trazar dependencia directa Glasgow–Lienzo sin cotejo.",
@@ -480,7 +506,8 @@
           "estado": "texto",
           "nota": "Abierto; edición 1867.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         },
         {
           "titulo": "Durán: tomo II, Biblioteca Cervantes",
@@ -488,7 +515,8 @@
           "estado": "referencia",
           "nota": "Enlace heredado; no comprobado en esta revisión.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         }
       ],
       "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
@@ -514,7 +542,8 @@
           "estado": "digitalización indexada",
           "nota": "Resultado identificado; acceso directo no confirmado.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "documento"
         },
         {
           "titulo": "BnF: edición facsimilar Barlow/Graulich",
@@ -522,7 +551,8 @@
           "estado": "ficha",
           "nota": "Mexicain 59–64; no implica resolver autenticidad.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         },
         {
           "titulo": "UNAM: Wiki Filología",
@@ -530,7 +560,8 @@
           "estado": "ficha",
           "nota": "Signatura y tradiciones de estudio.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "estudio"
         }
       ],
       "nota_revision": "Datación/autenticidad abiertas; evitar convertir la manufactura tardía en hecho establecido.",
@@ -556,7 +587,8 @@
           "estado": "digitalización indexada",
           "nota": "Edición digital localizada; episodio de conquista no conservado según discusión especializada.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         }
       ],
       "nota_revision": "La sección de conquista no está conservada en la Crónica mexicana según la reseña de Peperstraete; no utilizar como testimonio narrativo directo de 1521 sin verificar.",
@@ -582,7 +614,8 @@
           "estado": "digitalización indexada",
           "nota": "Registro de primera década.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         },
         {
           "titulo": "Década segunda: Biblioteca Cervantes",
@@ -590,7 +623,8 @@
           "estado": "digitalización indexada",
           "nota": "Registro de segunda década; localizar tercera y pasajes pertinentes.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         }
       ],
       "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
@@ -616,7 +650,8 @@
           "estado": "digitalización indexada",
           "nota": "Reconoce intervención de Chimalpáin y fragmentos de Alonso Franco.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         },
         {
           "titulo": "Kruell 2013: tradición textual y autoría",
@@ -624,7 +659,8 @@
           "estado": "extracto indexado",
           "nota": "Autoría disputada entre Chimalpáhin y Tezozómoc; inserción de Alonso Franco; no sustituye cotejo de la edición de 2021.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "estudio"
         }
       ],
       "nota_revision": "Incorporar composición por capas y agencia de Chimalpáin y Alonso Franco según la edición Kruell 2021. Kruell (2013) identifica problemas de atribución a Chimalpáhin y Tezozómoc y una inserción de Alonso Franco; conservar como problema explícito, sin modificar la columna original.",
@@ -650,7 +686,8 @@
           "estado": "texto indexado",
           "nota": "Tomo I localizado.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         },
         {
           "titulo": "Obras históricas, 1891–1892: BVPB",
@@ -658,7 +695,8 @@
           "estado": "digitalización indexada",
           "nota": "Copia digital indicada; acceso directo no confirmado.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         }
       ],
       "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
@@ -684,7 +722,8 @@
           "estado": "texto indexado",
           "nota": "Edición identificada.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         }
       ],
       "nota_revision": "Ampliación propuesta y documentada; no contabilizar como entrada consolidada.",
@@ -710,7 +749,8 @@
           "estado": "ficha",
           "nota": "Edición y cronología editorial localizadas.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         },
         {
           "titulo": "Library of Congress: ficha bibliográfica",
@@ -718,7 +758,8 @@
           "estado": "ficha",
           "nota": "Datación aproximada del relato en la ficha.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         }
       ],
       "nota_revision": "Ampliación propuesta y documentada; no contabilizar como entrada consolidada.",
@@ -744,7 +785,8 @@
           "estado": "visor indexado",
           "nota": "No es el original del siglo XVI.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "documento"
         }
       ],
       "nota_revision": "Ampliación propuesta y documentada; no contabilizar como entrada consolidada.",
@@ -770,7 +812,8 @@
           "estado": "referencia",
           "nota": "Fuente secundaria; localizar edición primaria.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "estudio"
         },
         {
           "titulo": "Acosta: índice por libros y capítulos",
@@ -778,7 +821,15 @@
           "estado": "índice indexado",
           "nota": "Identifica los capítulos XXIII-XXVIII del libro VII; edición y texto completo pendientes de verificación.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
+        },
+        {
+          "titulo": "Acosta: Historia natural y moral de las Indias, tomo segundo",
+          "url": "https://www.cervantesvirtual.com/obra/-historia-natural-y-moral-de-las-indias-tomo-segundo-1131464/",
+          "estado": "recurso localizado",
+          "nota": "Edición digital identificada en la Biblioteca Virtual Miguel de Cervantes; cotejo de los capítulos pendientes.",
+          "categoria": "edicion"
         }
       ],
       "nota_revision": "Ampliación propuesta y documentada; no contabilizar como entrada consolidada.",
@@ -804,7 +855,8 @@
           "estado": "digitalización indexada",
           "nota": "Registro identificado.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         },
         {
           "titulo": "UNAM: Tlaxcala II",
@@ -812,7 +864,8 @@
           "estado": "digitalización indexada",
           "nota": "Registro identificado.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         }
       ],
       "nota_revision": "Ampliación propuesta y documentada; no contabilizar como entrada consolidada.",
@@ -838,7 +891,8 @@
           "estado": "ficha consultada",
           "nota": "Referencia archivística: Protocolos notariales de Sevilla, 2230P; verificar folios y traslado.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "documento"
         },
         {
           "titulo": "Reproducción anunciada por la ficha",
@@ -846,7 +900,8 @@
           "estado": "acceso no comprobado",
           "nota": "La apertura del PDF falló; no se ha recuperado el documento.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "documento"
         }
       ],
       "nota_revision": "Candidato documental independiente. No establecer una filiación o identidad con la «Primera relación»; su inclusión en el expediente temático es contextual.",
@@ -871,7 +926,8 @@
           "estado": "recurso localizado",
           "nota": "Edición académica por volúmenes y capítulos.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         },
         {
           "titulo": "Rivas Castro (2000), referencia indirecta",
@@ -879,7 +935,8 @@
           "estado": "referencia secundaria",
           "nota": "pp. 19, 21, 24. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "procedencia"
         }
       ],
       "estado": "candidato",
@@ -906,7 +963,8 @@
           "estado": "recurso localizado",
           "nota": "Edición digital localizada.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         },
         {
           "titulo": "Rivas Castro (2000), referencia indirecta",
@@ -914,7 +972,8 @@
           "estado": "referencia secundaria",
           "nota": "pp. 19. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "procedencia"
         }
       ],
       "estado": "candidato",
@@ -941,7 +1000,8 @@
           "estado": "recurso localizado",
           "nota": "Edición digital de la obra.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         },
         {
           "titulo": "UNAM: tomo II",
@@ -949,7 +1009,8 @@
           "estado": "recurso localizado",
           "nota": "Segundo tomo.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         },
         {
           "titulo": "Rivas Castro (2000), referencia indirecta",
@@ -957,7 +1018,8 @@
           "estado": "referencia secundaria",
           "nota": "pp. 16. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "procedencia"
         }
       ],
       "estado": "candidato",
@@ -984,7 +1046,8 @@
           "estado": "recurso localizado",
           "nota": "Bibliothèque de l'Assemblée nationale; ficha de manuscrito.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "documento"
         },
         {
           "titulo": "Rivas Castro (2000), referencia indirecta",
@@ -992,7 +1055,8 @@
           "estado": "referencia secundaria",
           "nota": "pp. 14, 22. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "procedencia"
         }
       ],
       "estado": "candidato",
@@ -1019,7 +1083,22 @@
           "estado": "referencia secundaria",
           "nota": "pp. 30. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "procedencia"
+        },
+        {
+          "titulo": "BnF, Mexicain 385: Códice Telleriano-Remensis (IIIF)",
+          "url": "https://iiif.biblissima.fr/collections/manifest/8c1d12589b096f30a2c04fbd5646cd27eeea72d0",
+          "estado": "recurso localizado",
+          "nota": "Manifiesto del manuscrito identificado; cotejo de folios pendiente.",
+          "categoria": "documento"
+        },
+        {
+          "titulo": "Quiñones Keber (1995): facsímil y estudio",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb370947619",
+          "estado": "ficha consultada",
+          "nota": "Edición facsimilar y comentario en inglés; no se ha cotejado el volumen.",
+          "categoria": "edicion"
         }
       ],
       "estado": "candidato",
@@ -1046,7 +1125,8 @@
           "estado": "recurso localizado",
           "nota": "Ficha del documento.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "documento"
         },
         {
           "titulo": "Rivas Castro (2000), referencia indirecta",
@@ -1054,7 +1134,8 @@
           "estado": "referencia secundaria",
           "nota": "pp. 30. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "procedencia"
         }
       ],
       "estado": "candidato",
@@ -1081,7 +1162,15 @@
           "estado": "referencia secundaria",
           "nota": "pp. 19, nota 19. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "procedencia"
+        },
+        {
+          "titulo": "Uppsala University Library: mapa de México, ca. 1550 (Alvin)",
+          "url": "https://www.alvin-portal.org/alvin/view.jsf?pid=alvin-record:85478",
+          "estado": "referencia localizada",
+          "nota": "Registro identificado mediante Amatl y la descripción de la biblioteca de Uppsala; acceso directo bloqueado durante la comprobación.",
+          "categoria": "documento"
         }
       ],
       "estado": "candidato",
@@ -1108,7 +1197,8 @@
           "estado": "recurso localizado",
           "nota": "Ficha editorial localizada.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
         },
         {
           "titulo": "Rivas Castro (2000), referencia indirecta",
@@ -1116,7 +1206,8 @@
           "estado": "referencia secundaria",
           "nota": "pp. 16. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "procedencia"
         }
       ],
       "estado": "candidato",
@@ -1143,7 +1234,8 @@
           "estado": "recurso localizado",
           "nota": "Estudio secundario sobre origen y estilo del documento.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "estudio"
         },
         {
           "titulo": "Rivas Castro (2000), referencia indirecta",
@@ -1151,7 +1243,8 @@
           "estado": "referencia secundaria",
           "nota": "pp. 13–18, figura 1. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "procedencia"
         }
       ],
       "estado": "candidato",
@@ -1178,7 +1271,8 @@
           "estado": "referencia secundaria",
           "nota": "pp. 26, nota 40. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "procedencia"
         }
       ],
       "estado": "candidato",
@@ -1205,7 +1299,8 @@
           "estado": "referencia secundaria",
           "nota": "pp. 14–16, nota 7. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "procedencia"
         }
       ],
       "estado": "candidato",
@@ -1232,7 +1327,8 @@
           "estado": "recurso localizado",
           "nota": "Acceso al conjunto manuscrito.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "documento"
         },
         {
           "titulo": "Rivas Castro (2000), referencia indirecta",
@@ -1240,7 +1336,8 @@
           "estado": "referencia secundaria",
           "nota": "pp. 14–16, 22. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
           "copia_local": false,
-          "fecha_consulta": "2026-12-12"
+          "fecha_consulta": "2026-12-12",
+          "categoria": "procedencia"
         }
       ],
       "estado": "candidato",
@@ -1566,163 +1663,281 @@
       "id": "B01",
       "referencia": "Kruell, Gabriel Kenrick. 2013. La Crónica mexicáyotl: versiones coloniales de una tradición histórica mexica tenochca. Estudios de Cultura Náhuatl 45: 197-232.",
       "url": "https://www.scielo.org.mx/scielo.php?pid=S0071-16752013000100007&script=sci_arttext",
-      "nota": "Metadatos y extracto indexado; no se cotejó el PDF."
+      "nota": "Metadatos y extracto indexado; no se cotejó el PDF.",
+      "categoria": "especializada",
+      "consulta": "Extracto localizado"
     },
     {
       "id": "B02",
       "referencia": "Battcock, Clementina. 2018. La Crónica X: sus interpretaciones y propuestas. Orbis Tertius 23 (27): e067.",
       "url": "https://www.orbistertius.unlp.edu.ar/article/view/OTe067",
-      "nota": "Metadatos contrastados con repositorio UNLP; hipótesis, no testimonio conservado."
+      "nota": "Metadatos contrastados con repositorio UNLP; hipótesis, no testimonio conservado.",
+      "categoria": "general",
+      "consulta": "Referencia localizada"
     },
     {
       "id": "B03",
       "referencia": "El Manuscrito Tovar y sus misterios velados (2025).",
       "url": "https://www.scielo.org.mx/scielo.php?pid=S2594-178X2025000100051&script=sci_arttext",
-      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación."
+      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación.",
+      "categoria": "especializada",
+      "consulta": "Referencia localizada"
     },
     {
       "id": "B04",
       "referencia": "Colhuas y mexicas: dos historias de un mismo pasado. Estudios de Cultura Náhuatl.",
       "url": "https://www.scielo.org.mx/j/ecn/a/b6hsSP9dbpRj5TxvDfYrzdR/?lang=es",
-      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación."
+      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación.",
+      "categoria": "general",
+      "consulta": "Referencia localizada"
     },
     {
       "id": "B05",
       "referencia": "Reseña del estudio de Sylvie Peperstraete sobre la Crónica X. Estudios de Cultura Náhuatl 46 (2013).",
       "url": "https://www.scielo.org.mx/scielo.php?pid=S0071-16752013000200015&script=sci_arttext",
-      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación."
+      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación.",
+      "categoria": "especializada",
+      "consulta": "Referencia localizada"
     },
     {
       "id": "B06",
       "referencia": "Narrativas de Tlatelolco sobre la conquista de México. Estudios de Cultura Náhuatl (2014).",
       "url": "https://www.scielo.org.mx/scielo.php?pid=S0071-16752014000100006&script=sci_arttext",
-      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación."
+      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación.",
+      "categoria": "especializada",
+      "consulta": "Referencia localizada"
     },
     {
       "id": "B07",
       "referencia": "UNAM. Reconstrucción histórica digital del Lienzo de Tlaxcala: el lienzo y sus versiones.",
       "url": "https://lienzodetlaxcala.unam.mx/el-lienzo-y-sus-versiones/",
-      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación."
+      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación.",
+      "categoria": "documento",
+      "consulta": "Referencia localizada"
     },
     {
       "id": "B08",
       "referencia": "UNAM, Wiki Filología. Dibujos en la Descripción de la ciudad y provincia de Tlaxcala.",
       "url": "https://iifilologicas.unam.mx/wikfil/index.php/Descripci%C3%B3n_de_la_ciudad_y_provincia_de_Tlaxcala_de_Diego_Mu%C3%B1oz_Camargo%2C_Dibujos_en_la",
-      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación."
+      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación.",
+      "categoria": "especializada",
+      "consulta": "Referencia localizada"
     },
     {
       "id": "B09",
       "referencia": "Pastor Llaneza. En torno a la colectivización del relato de la Conquista de México. Cuicuilco.",
       "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/download/16205/19364?inline=1",
-      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación."
+      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación.",
+      "categoria": "general",
+      "consulta": "Referencia localizada"
     },
     {
       "id": "B10",
       "referencia": "Introducción al estudio de Bernal Díaz del Castillo y de su verdadera historia. Biblioteca Digital ILCE.",
       "url": "https://bibliotecadigital.ilce.edu.mx/sites/fondo2000/vol2/19/htm/sec_4.html",
-      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación."
+      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación.",
+      "categoria": "especializada",
+      "consulta": "Referencia localizada"
     },
     {
       "id": "B11",
       "referencia": "Oudijk, Michel R. The Conquest of Mexico. The Oxford Handbook of Mesoamerican Archaeology (2012), 459–468.",
       "url": "https://doi.org/10.1093/oxfordhb/9780195390933.013.0032",
-      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación."
+      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación.",
+      "categoria": "general",
+      "consulta": "Referencia localizada"
     },
     {
       "id": "B12",
       "referencia": "García Icazbalceta. Colección de documentos para la historia de México, tomo I: comentario editorial sobre las relaciones de Cortés.",
       "url": "https://cervantesvirtual.com/portales/constitucion_1812/obra-visor/coleccion-de-documentos-para-la-historia-de-mexicotomo-primero--0/html/02e07d52-8798-420d-8e9a-af2027d3c251_57.html",
-      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación."
+      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación.",
+      "categoria": "edicion",
+      "consulta": "Referencia localizada"
     },
     {
       "id": "B13",
       "referencia": "UNAM. Edición de la Crónica mexicáyotl, Gabriel Kenrick Kruell (2021).",
       "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/730/cronica_mexicayotl.html",
-      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación."
+      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación.",
+      "categoria": "edicion",
+      "consulta": "Referencia localizada"
     },
     {
       "id": "B14",
       "referencia": "INAH. Matrícula de Tributos. Catálogo de códices.",
       "url": "https://codices.inah.gob.mx/pc/contenido.php?id=54",
-      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación."
+      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación.",
+      "categoria": "documento",
+      "consulta": "Referencia localizada"
     },
     {
       "id": "B15",
       "referencia": "NYPL. Oviedo dela natural hystoria delas Indias (1526).",
       "url": "https://old-digitalcollections.nypl.org/items/8a68a1b6-2a7f-1e29-e040-e00a180664b0",
-      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación."
+      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación.",
+      "categoria": "documento",
+      "consulta": "Referencia localizada"
     },
     {
       "id": "B16",
       "referencia": "Cortés, Hernán. Segunda relación. Early Modern Spain, King’s College London.",
       "url": "https://ems.kcl.ac.uk/content/etext/e015.html",
-      "nota": "Proemio consultado."
+      "nota": "Proemio consultado.",
+      "categoria": "edicion",
+      "consulta": "Pasaje consultado"
     },
     {
       "id": "B17",
       "referencia": "Díaz del Castillo, Bernal. Verdadera historia de los sucesos de la conquista de la Nueva-España. Tomo I. Project Gutenberg, eBook 64945.",
       "url": "https://www.gutenberg.org/files/64945/64945-h/64945-h.htm",
-      "nota": "Cap. XVII-XVIII consultados; edición antigua digitalizada, sin colación manuscrita."
+      "nota": "Cap. XVII-XVIII consultados; edición antigua digitalizada, sin colación manuscrita.",
+      "categoria": "edicion",
+      "consulta": "Pasaje consultado"
     },
     {
       "id": "B18",
       "referencia": "Tena, Rafael (paleografía y traducción). 2004. Anales de Tlatelolco. Xoco: CONACULTA. 207 pp. ISBN 970-35-0507-4.",
       "url": "https://catalogue.bnf.fr/ark:/12148/cb410615114",
-      "nota": "Ficha BnF consultada, no texto."
+      "nota": "Ficha BnF consultada, no texto.",
+      "categoria": "edicion",
+      "consulta": "Ficha consultada"
     },
     {
       "id": "B19",
       "referencia": "Archivo Histórico Provincial de Huelva. Ficha sobre Hernán Cortés y su poder de 6 de julio de 1519.",
       "url": "https://www.juntadeandalucia.es/cultura/archivos/web_es/contenido?id=7d663f75-2510-11ec-bec7-000ae4865a5f&idActivo=&idArchivo=127ac794-58a4-11dd-b44b-31450f5b9dd5&idContArch=82d41584-62db-11dd-92d8-31450f5b9dd5",
-      "nota": "Descripción archivística consultada, PDF no recuperado."
+      "nota": "Descripción archivística consultada, PDF no recuperado.",
+      "categoria": "documento",
+      "consulta": "Ficha consultada"
     },
     {
       "id": "B20",
       "referencia": "UNAM. Noticonquista: Cortés envía cartas y el quinto real al Rey de España.",
       "url": "https://www.noticonquista.unam.mx/index.php/historica/925/1915",
-      "nota": "Extracto indexado de Gómara; edición Dastin 2000, cotejo pendiente."
+      "nota": "Extracto indexado de Gómara; edición Dastin 2000, cotejo pendiente.",
+      "categoria": "especializada",
+      "consulta": "Extracto localizado"
     },
     {
       "id": "B21",
       "referencia": "Rivas Castro, Francisco (2000). Nuevos datos arqueológicos del culto a deidades femeninas y masculinas en los cerros del Tepeyacac, Zacahuitzco y Yohualtecatl. Cuicuilco 7(20), 13–32.",
       "url": "https://www.revistas.inah.gob.mx/index.php/cuicuilco/article/view/20445",
-      "nota": "Artículo íntegro consultado en PDF aportado por el investigador; no se reproduce el PDF."
+      "nota": "Artículo íntegro consultado en PDF aportado por el investigador; no se reproduce el PDF.",
+      "categoria": "contexto",
+      "consulta": "Texto íntegro consultado"
     },
     {
       "id": "B22",
       "referencia": "Martínez Baracs, Rodrigo. Tepeyac en la conquista de México: problemas historiográficos. En Aguilera y Montero (coords.), Tepeyac. Estudios históricos (2000).",
       "url": "https://fliphtml5.com/oedap/zrpo/Tepeyac%252C_estudios_histo%25CC%2581ricos/",
-      "nota": "Rivas cita versión en prensa de 1999; publicación identificada, paginación definitiva por revisar."
+      "nota": "Rivas cita versión en prensa de 1999; publicación identificada, paginación definitiva por revisar.",
+      "categoria": "contexto",
+      "consulta": "Referencia localizada"
     },
     {
       "id": "B23",
       "referencia": "Noguez, Xavier (1993). Documentos guadalupanos. El Colegio Mexiquense / FCE.",
       "url": "https://books.google.com/books/about/Documentos_guadalupanos.html?id=ucFaAAAAMAAJ",
-      "nota": "Referencia bibliográfica localizada; no se ha recuperado el texto íntegro."
+      "nota": "Referencia bibliográfica localizada; no se ha recuperado el texto íntegro.",
+      "categoria": "contexto",
+      "consulta": "Referencia localizada"
     },
     {
       "id": "B24",
       "referencia": "Noguez, Xavier. De Tonantzin a la Virgen de Guadalupe. Arqueología Mexicana.",
       "url": "https://arqueologiamexicana.mx/node/1688",
-      "nota": "Discusión de la producción europea y tardía del llamado Códice de Teotenantzin."
+      "nota": "Discusión de la producción europea y tardía del llamado Códice de Teotenantzin.",
+      "categoria": "contexto",
+      "consulta": "Referencia localizada"
     },
     {
       "id": "B25",
       "referencia": "Broda, Johanna (1991). The Sacred Landscape of Aztec Calendar Festivals: Myth, Nature and Society. En David Carrasco (ed.), To Change Place, pp. 74–120.",
-      "url": "https://www.revistas.inah.gob.mx/index.php/cuicuilco/article/view/20445",
-      "nota": "Referencia indirecta: Rivas, pp. 20–21; localizar edición original."
+      "url": "https://www.jstor.org/stable/j.ctt46nvbg",
+      "nota": "Referencia indirecta: Rivas, pp. 20–21; localizar edición original. Enlace al volumen colectivo; capítulo pendiente de consulta.",
+      "categoria": "contexto",
+      "consulta": "Referencia localizada"
     },
     {
       "id": "B26",
       "referencia": "Martínez Baracs, Rodrigo (2021). La conquista de México. Historia Mexicana.",
       "url": "https://www.scielo.org.mx/scielo.php?pid=S2448-65312021000300079&script=sci_arttext",
-      "nota": "Discusión historiográfica de Torquemada y de la tradición textual de Motolinía."
+      "nota": "Discusión historiográfica de Torquemada y de la tradición textual de Motolinía.",
+      "categoria": "general",
+      "consulta": "Referencia localizada"
     },
     {
       "id": "B27",
       "referencia": "Gómez Tejada, Jorge (2022). The Matrícula de Tributos: Stylistic and Material Observations into Its Dating and Original Context. Ancient Mesoamerica 33(3), 459–473.",
       "url": "https://doi.org/10.1017/S0956536121000055",
-      "nota": "Publicado en línea en 2021; consultado el resumen editorial. Datación y composición heterogéneas."
+      "nota": "Publicado en línea en 2021; consultado el resumen editorial. Datación y composición heterogéneas.",
+      "categoria": "especializada",
+      "consulta": "Resumen consultado"
+    },
+    {
+      "id": "B28",
+      "referencia": "Pastrana Flores, Miguel. 2023. Historias de la Conquista. Aspectos de la historiografía de tradición náhuatl. 2.ª ed. México: UNAM, Instituto de Investigaciones Históricas.",
+      "url": "https://historicas.unam.mx/publicaciones/catalogo/ficha?id=438b",
+      "categoria": "general",
+      "consulta": "Referencia localizada",
+      "nota": "Registro bibliográfico identificado; lectura integral pendiente."
+    },
+    {
+      "id": "B29",
+      "referencia": "Levin Rojo, Danna, y Federico Navarrete Linares (coords.). 2007. Indios, mestizos y españoles. Interculturalidad e historiografía en la Nueva España. México: UAM-Azcapotzalco / UNAM.",
+      "url": "https://historicas.unam.mx/publicaciones/catalogo/ficha?id=480",
+      "categoria": "general",
+      "consulta": "Referencia localizada",
+      "nota": "Registro bibliográfico identificado; lectura integral pendiente."
+    },
+    {
+      "id": "B30",
+      "referencia": "Restall, Matthew. 2003. Seven Myths of the Spanish Conquest. Oxford University Press.",
+      "url": "https://doi.org/10.1093/oso/9780195160772.001.0001",
+      "categoria": "general",
+      "consulta": "Referencia localizada",
+      "nota": "Registro bibliográfico identificado; lectura integral pendiente."
+    },
+    {
+      "id": "B31",
+      "referencia": "Matthew, Laura E., y Michel R. Oudijk (eds.). 2012. Indian Conquistadors: Indigenous Allies in the Conquest of Mesoamerica. University of Oklahoma Press (edición en rústica).",
+      "url": "https://www.oupress.com/9780806143255/indian-conquistadors/",
+      "categoria": "general",
+      "consulta": "Referencia localizada",
+      "nota": "Registro bibliográfico identificado; lectura integral pendiente."
+    },
+    {
+      "id": "B32",
+      "referencia": "Townsend, Camilla. 2019. Fifth Sun: A New History of the Aztecs. Oxford University Press.",
+      "url": "https://history.rutgers.edu/people/faculty/publications/publication-details/1214-fifth-sun-a-new-history-of-the-aztecs",
+      "categoria": "general",
+      "consulta": "Referencia localizada",
+      "nota": "Registro bibliográfico identificado; lectura integral pendiente."
+    },
+    {
+      "id": "B33",
+      "referencia": "Navarrete Linares, Federico. 2011. Los orígenes de los pueblos indígenas del valle de México: los altépetl y sus historias. México: UNAM, Instituto de Investigaciones Históricas.",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/origenes/origenespueblos.html",
+      "categoria": "general",
+      "consulta": "Referencia localizada",
+      "nota": "Registro bibliográfico identificado; lectura integral pendiente."
+    },
+    {
+      "id": "B34",
+      "referencia": "Instituto de Investigaciones Bibliográficas, UNAM. La Conquista de México: 500 años. Bibliografía conmemorativa.",
+      "url": "https://bibliografia200y500.iib.unam.mx/index.php/la-conquista-de-mexico-500",
+      "categoria": "general",
+      "consulta": "Referencia localizada",
+      "nota": "Registro bibliográfico identificado; lectura integral pendiente."
+    },
+    {
+      "id": "B35",
+      "referencia": "UNAM, Instituto de Investigaciones Filológicas. Telleriano-Remensis, Códice. Wiki Filología.",
+      "url": "https://www.iifilologicas.unam.mx/wikfil/index.php/Telleriano-Remensis%2C_C%C3%B3dice",
+      "categoria": "especializada",
+      "consulta": "Referencia localizada",
+      "nota": "Registro bibliográfico identificado; lectura integral pendiente."
     }
   ],
   "compar": [
@@ -1963,8 +2178,8 @@
     "documentadas": 3,
     "probables": 9,
     "hipoteticas": 6,
-    "recursos": 69,
-    "bibliografia": 27,
+    "recursos": 73,
+    "bibliografia": 35,
     "expedientes": 5
   },
   "paragraphs": [
