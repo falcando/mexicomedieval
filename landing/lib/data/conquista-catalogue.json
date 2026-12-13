@@ -1876,6 +1876,13 @@
   ],
   "chron": [
     {
+      "fecha": "1473",
+      "evento": "Guerra entre Tenochtitlan y Tlatelolco: episodio ritual en Zacahuitzco narrado retrospectivamente por Torquemada (Rivas, pp. 21, 24).",
+      "documentos": [
+        "CC-027"
+      ]
+    },
+    {
       "fecha": "1518",
       "evento": "Expedición de Grijalva",
       "documentos": [
@@ -1926,13 +1933,6 @@
       "evento": "Encargo del Lienzo según reconstrucción UNAM",
       "documentos": [
         "CC-014"
-      ]
-    },
-    {
-      "fecha": "1473",
-      "evento": "Guerra entre Tenochtitlan y Tlatelolco: episodio ritual en Zacahuitzco narrado retrospectivamente por Torquemada (Rivas, pp. 21, 24).",
-      "documentos": [
-        "CC-027"
       ]
     },
     {
@@ -2024,6 +2024,13 @@
       ]
     },
     {
+      "fecha": "1615",
+      "evento": "Primera impresión de Monarquía indiana",
+      "documentos": [
+        "CC-027"
+      ]
+    },
+    {
       "fecha": "1632",
       "evento": "Impresión, según rector",
       "documentos": [
@@ -2035,6 +2042,13 @@
       "evento": "Edición completa, según rector",
       "documentos": [
         "CC-006"
+      ]
+    },
+    {
+      "fecha": "1892",
+      "evento": "Edición del Manual de ministros de indios citada por Rivas",
+      "documentos": [
+        "CC-034"
       ]
     },
     {
@@ -2056,20 +2070,6 @@
       "evento": "Edición Kruell, UNAM, identificada en v0.2.0",
       "documentos": [
         "CC-019"
-      ]
-    },
-    {
-      "fecha": "1615",
-      "evento": "Primera impresión de Monarquía indiana",
-      "documentos": [
-        "CC-027"
-      ]
-    },
-    {
-      "fecha": "1892",
-      "evento": "Edición del Manual de ministros de indios citada por Rivas",
-      "documentos": [
-        "CC-034"
       ]
     }
   ],
