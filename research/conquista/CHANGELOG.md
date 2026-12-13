@@ -5,3 +5,5 @@
 2026-12-13: segunda pasada, cuatro referencias, dos candidatos, tres volúmenes, dos afirmaciones catalográficas, matriz historiográfica y validador.
 
 2026-12-13: revisión documental selectiva, ampliación de evidencia, tablas normalizadas, registro íntegro de pares (no cotejo), derechos y control de enlaces; sin publicación.
+
+2026-12-13: corrección de clave primaria en revisiones; validación de unicidad repetida y superada.

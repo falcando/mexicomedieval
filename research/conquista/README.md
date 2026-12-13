@@ -107,3 +107,7 @@ Correcciones documentales: AHP Sevilla 2230P frente a portal Huelva; Azcatitlan 
 - OK: sin evidencia inexistente en expediente de interfaz
 
 El registro de todos los pares es un inventario de posibilidades, no una inferencia de relaciones. La consulta de descripciones no constituye colación. No se ha publicado en Zenodo ni desplegado la rama.
+
+## Corrección de integridad
+
+La primera ejecución de la tercera pasada detectó una colisión: el campo id repetía el identificador de la entidad revisada. Se renombró a entidad_afectada y se empleó el identificador persistente de revisión como clave primaria. La prueba volvió a ejecutarse y pasó. Resultado acumulado: 57 comprobaciones, 0 fallos estructurales registrados. La primera ejecución y el fallo siguen documentados en el historial Git.

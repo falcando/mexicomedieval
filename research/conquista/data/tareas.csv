@@ -7,7 +7,7 @@
 "M5","parcial","20 vínculos y 780 pares inventariados; dirección explícita. Registro de pares no significa cotejo."
 "M6","parcial","6 expedientes con resultados parciales; sexto expediente jurídico. Falta confrontación exhaustiva de los textos."
 "M7","parcial","30 tablas regeneradas; normalización de trabajo y exportación CSV/JSON, no esquema definitivo."
-"M8","parcial","57 comprobaciones estructurales en ejecución JS, 1 fallos. Cotejo histórico y URLs no agotados."
+"M8","parcial","57 comprobaciones estructurales ejecutadas mediante JavaScript; 0 fallos. Se corrigió la unicidad de revisiones. No equivale a cotejo histórico ni a revisión integral de enlaces."
 "M9","parcial","Metodología y diccionario extendidos; falta cierre científico y revisión del autor."
 "M10","bloqueado","Inventario de derechos y metadatos de borrador; no depositar mientras I004 e I011 permanezcan abiertas."
 "M11","bloqueado","No desplegar rama de investigación; no publicar versión o DOI inexistentes."

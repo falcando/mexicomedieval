@@ -182,7 +182,6 @@
 "enlaces","estado_heredado","string","Campo descriptivo estado_heredado; valor conservado de los registros de trabajo","según entidad; valores ausentes no inventados"
 "enlaces","prueba_esta_pasada","string","Campo descriptivo prueba_esta_pasada; valor conservado de los registros de trabajo","según entidad; valores ausentes no inventados"
 "enlaces","fecha_prueba","string","Campo descriptivo fecha_prueba; valor conservado de los registros de trabajo","según entidad; valores ausentes no inventados"
-"revisiones","revision_id","string","Campo descriptivo revision_id; valor conservado de los registros de trabajo","según entidad; valores ausentes no inventados"
 "revisiones","id","string","Identificador único de la entidad o registro","sí, cuando existe identificador de entidad"
 "revisiones","campo","string","Campo descriptivo campo; valor conservado de los registros de trabajo","según entidad; valores ausentes no inventados"
 "revisiones","anterior","string","Campo descriptivo anterior; valor conservado de los registros de trabajo","según entidad; valores ausentes no inventados"
@@ -192,3 +191,4 @@
 "validacion","name","string","Campo descriptivo name; valor conservado de los registros de trabajo","según entidad; valores ausentes no inventados"
 "validacion","ok","boolean","Campo descriptivo ok; valor conservado de los registros de trabajo","según entidad; valores ausentes no inventados"
 "validacion","detail","string","Campo descriptivo detail; valor conservado de los registros de trabajo","según entidad; valores ausentes no inventados"
+"revisiones","entidad_afectada","string","Identificador de la ficha, vínculo o referencia revisados; puede repetirse","según entidad"

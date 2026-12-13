@@ -20,7 +20,7 @@
 "unicidad acontecimientos","true","9 registros"
 "unicidad pares","true","780 registros"
 "unicidad enunciados_heredados","true","153 registros"
-"unicidad revisiones","false","16 registros"
+"unicidad revisiones","true","16 identificadores de revisión distintos; entidad afectada en campo separado"
 "relación origen","true",""
 "relación destino","true",""
 "bibliografía de relaciones","true",""

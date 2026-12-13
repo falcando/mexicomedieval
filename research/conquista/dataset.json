@@ -5479,7 +5479,7 @@
     {
       "modulo": "M8",
       "estado": "parcial",
-      "evidencia": "57 comprobaciones estructurales en ejecución JS, 1 fallos. Cotejo histórico y URLs no agotados."
+      "evidencia": "57 comprobaciones estructurales ejecutadas mediante JavaScript; 0 fallos. Se corrigió la unicidad de revisiones. No equivale a cotejo histórico ni a revisión integral de enlaces."
     },
     {
       "modulo": "M9",
@@ -5605,8 +5605,8 @@
     },
     {
       "name": "unicidad revisiones",
-      "ok": false,
-      "detail": "16 registros"
+      "ok": true,
+      "detail": "16 identificadores de revisión distintos; entidad afectada en campo separado"
     },
     {
       "name": "relación origen",
@@ -6124,8 +6124,8 @@
   ],
   "revisions": [
     {
-      "revision_id": "RV-20261213-001",
-      "id": "B19",
+      "id": "RV-20261213-001",
+      "entidad_afectada": "B19",
       "campo": "referencia",
       "anterior": "Archivo Histórico Provincial de Huelva. Ficha sobre Hernán Cortés y su poder de 6 de julio de 1519.",
       "nuevo": "Archivo Histórico Provincial de Sevilla. Documentos cortesianos: poder de 6 de julio de 1519, Protocolos notariales de Sevilla, 2230P.",
@@ -6133,8 +6133,8 @@
       "fecha": "2026-12-13"
     },
     {
-      "revision_id": "RV-20261213-002",
-      "id": "B19",
+      "id": "RV-20261213-002",
+      "entidad_afectada": "B19",
       "campo": "url",
       "anterior": "https://www.juntadeandalucia.es/cultura/archivos/web_es/contenido?id=7d663f75-2510-11ec-bec7-000ae4865a5f&idActivo=&idArchivo=127ac794-58a4-11dd-b44b-31450f5b9dd5&idContArch=82d41584-62db-11dd-92d8-31450f5b9dd5",
       "nuevo": "https://www.juntadeandalucia.es/cultura/archivos/web_es/contenido?id=7d663f75-2510-11ec-bec7-000ae4865a5f&idActivo=&idArchivo=d9f0f1ac-58a4-11dd-b44b-31450f5b9dd5&idContArch=9fa14e6d-3893-11de-8026-000ae4865a5f",
@@ -6142,8 +6142,8 @@
       "fecha": "2026-12-13"
     },
     {
-      "revision_id": "RV-20261213-003",
-      "id": "B38",
+      "id": "RV-20261213-003",
+      "entidad_afectada": "B38",
       "campo": "url",
       "anterior": "https://www.academia.edu/80078108/La_Conquista_y_la_Colonia_en_el_C%C3%B3dice_Azcatitlan",
       "nuevo": "https://doi.org/10.4000/jsa.12322",
@@ -6151,8 +6151,8 @@
       "fecha": "2026-12-13"
     },
     {
-      "revision_id": "RV-20261213-004",
-      "id": "B03",
+      "id": "RV-20261213-004",
+      "entidad_afectada": "B03",
       "campo": "referencia",
       "anterior": "El Manuscrito Tovar y sus misterios velados (2025).",
       "nuevo": "Battcock, Clementina. 2025. El Manuscrito Tovar y sus misterios velados. Bibliographica 8(1). DOI: 10.22201/iib.2594178xe.2025.1.532.",
@@ -6160,8 +6160,8 @@
       "fecha": "2026-12-13"
     },
     {
-      "revision_id": "RV-20261213-005",
-      "id": "B03",
+      "id": "RV-20261213-005",
+      "entidad_afectada": "B03",
       "campo": "url",
       "anterior": "https://www.scielo.org.mx/scielo.php?pid=S2594-178X2025000100051&script=sci_arttext",
       "nuevo": "https://doi.org/10.22201/iib.2594178xe.2025.1.532",
@@ -6169,8 +6169,8 @@
       "fecha": "2026-12-13"
     },
     {
-      "revision_id": "RV-20261213-006",
-      "id": "B28",
+      "id": "RV-20261213-006",
+      "entidad_afectada": "B28",
       "campo": "url",
       "anterior": "https://historicas.unam.mx/publicaciones/catalogo/ficha?id=438b",
       "nuevo": "https://historicas.unam.mx/publicaciones/publicadigital/libros/438b/historias_conquista.html",
@@ -6178,8 +6178,8 @@
       "fecha": "2026-12-13"
     },
     {
-      "revision_id": "RV-20261213-007",
-      "id": "R-009",
+      "id": "RV-20261213-007",
+      "entidad_afectada": "R-009",
       "campo": "tipo",
       "anterior": "utilización de materiales",
       "nuevo": "reconocimiento explícito de fuente informativa; alcance del libro VII por cotejar",
@@ -6187,8 +6187,8 @@
       "fecha": "2026-12-13"
     },
     {
-      "revision_id": "RV-20261213-008",
-      "id": "R-009",
+      "id": "RV-20261213-008",
+      "entidad_afectada": "R-009",
       "campo": "certeza",
       "anterior": "probable",
       "nuevo": "documentada",
@@ -6196,8 +6196,8 @@
       "fecha": "2026-12-13"
     },
     {
-      "revision_id": "RV-20261213-009",
-      "id": "R-004",
+      "id": "RV-20261213-009",
+      "entidad_afectada": "R-004",
       "campo": "direccion_semantica",
       "anterior": null,
       "nuevo": "direccional",
@@ -6205,8 +6205,8 @@
       "fecha": "2026-12-13"
     },
     {
-      "revision_id": "RV-20261213-010",
-      "id": "R-005",
+      "id": "RV-20261213-010",
+      "entidad_afectada": "R-005",
       "campo": "direccion_semantica",
       "anterior": null,
       "nuevo": "direccional",
@@ -6214,8 +6214,8 @@
       "fecha": "2026-12-13"
     },
     {
-      "revision_id": "RV-20261213-011",
-      "id": "R-006",
+      "id": "RV-20261213-011",
+      "entidad_afectada": "R-006",
       "campo": "direccion_semantica",
       "anterior": null,
       "nuevo": "direccional",
@@ -6223,8 +6223,8 @@
       "fecha": "2026-12-13"
     },
     {
-      "revision_id": "RV-20261213-012",
-      "id": "R-007",
+      "id": "RV-20261213-012",
+      "entidad_afectada": "R-007",
       "campo": "direccion_semantica",
       "anterior": null,
       "nuevo": "direccional",
@@ -6232,8 +6232,8 @@
       "fecha": "2026-12-13"
     },
     {
-      "revision_id": "RV-20261213-013",
-      "id": "R-008",
+      "id": "RV-20261213-013",
+      "entidad_afectada": "R-008",
       "campo": "direccion_semantica",
       "anterior": null,
       "nuevo": "direccional",
@@ -6241,8 +6241,8 @@
       "fecha": "2026-12-13"
     },
     {
-      "revision_id": "RV-20261213-014",
-      "id": "R-009",
+      "id": "RV-20261213-014",
+      "entidad_afectada": "R-009",
       "campo": "direccion_semantica",
       "anterior": "direccional",
       "nuevo": "direccional",
@@ -6250,8 +6250,8 @@
       "fecha": "2026-12-13"
     },
     {
-      "revision_id": "RV-20261213-015",
-      "id": "R-010",
+      "id": "RV-20261213-015",
+      "entidad_afectada": "R-010",
       "campo": "direccion_semantica",
       "anterior": null,
       "nuevo": "no direccional",
@@ -6259,8 +6259,8 @@
       "fecha": "2026-12-13"
     },
     {
-      "revision_id": "RV-20261213-016",
-      "id": "R-012",
+      "id": "RV-20261213-016",
+      "entidad_afectada": "R-012",
       "campo": "direccion_semantica",
       "anterior": null,
       "nuevo": "direccional",
