@@ -1,0 +1,3 @@
+# Registro de modificaciones de trabajo
+
+2026-12-13: captura del JSON de 66c8ef90ea965b61b86e33017fe9d70e6af8c4ce; evaluación individual de alcance, seis pasajes (dos nuevos), revisión selectiva de relaciones, ocho entradas bibliográficas, cinco recursos adicionales, normalización inicial y exportaciones. Sin publicación ni versión académica asignada.

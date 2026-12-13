@@ -44,7 +44,13 @@
       "nota_revision": "Separar temporalidad del contenido, producción de los folios y ensamblaje del manuscrito. La posición de 1522 es una clave de orden convencional, no una fecha establecida.",
       "origen": "Cronicas Conquista.docx, fila 1",
       "texto_local": false,
-      "fecha_contenido": "Orden tributario mexica anterior a 1521"
+      "fecha_contenido": "Orden tributario mexica anterior a 1521",
+      "evaluacion_corpus": {
+        "propuesta": "complementario",
+        "justificacion": "Orden fiscal y tributario anterior a 1521; no relato de conquista.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "fecha": "1518, expedición de Grijalva; impreso en 1520",
@@ -71,7 +77,13 @@
       ],
       "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
       "origen": "Cronicas Conquista.docx, fila 2",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal",
+        "justificacion": "Reconocimiento expedicionario de 1518 que precede a la empresa cortesiana.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "fecha": "10 de julio de 1519",
@@ -97,9 +109,9 @@
         },
         {
           "titulo": "Carta: transcripción Amatl",
-          "url": "https://amatl.com.mx/mestizaje/primera-carta-de-relacion-veracruz-1519",
-          "estado": "texto indexado",
-          "nota": "Texto localizado; su título editorial no acredita identidad con relación personal.",
+          "url": "https://amatl.com.mx/cronista/primera-carta-de-relacion-veracruz-1519",
+          "estado": "pasaje consultado",
+          "nota": "Proemio consultado en transcripción de Calpe 1922; voz colectiva y reivindicación de veracidad. No cotejo con manuscrito.",
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "edicion"
@@ -107,7 +119,13 @@
       ],
       "nota_revision": "Ficha individual del documento conservado; el problema de la «Primera relación» se registra por separado como referente textual de identidad incierta, no como parte o título alternativo de esta carta.",
       "origen": "Cronicas Conquista.docx, fila 3",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal",
+        "justificacion": "Testimonio jurídico y narrativo de legitimación de 1519.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "fecha": "1520-1526; impresas desde 1522; originales no localizados",
@@ -143,7 +161,13 @@
       ],
       "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
       "origen": "Cronicas Conquista.docx, fila 4",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal",
+        "justificacion": "Relaciones II–V: narración y legitimación; separar cuatro obras.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "fecha": "15 de octubre de 1522",
@@ -170,7 +194,13 @@
       ],
       "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
       "origen": "Cronicas Conquista.docx, fila 5",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "complementario",
+        "justificacion": "Reorganización jurisdiccional de 1522; no crónica.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "fecha": "1526; primera parte en 1535; edición completa de la Historia general, 1851-1855",
@@ -202,11 +232,24 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "edicion"
+        },
+        {
+          "titulo": "Baraibar Echeverría (2014): Hernán Cortés en Oviedo",
+          "url": "https://revistas.ucm.es/index.php/RCHA/es/article/view/46346",
+          "estado": "referencia localizada",
+          "nota": "Recuperación de bibliografía del documento rector; lectura integral pendiente.",
+          "categoria": "estudio"
         }
       ],
       "nota_revision": "El Sumario es obra independiente de 1526, no un extracto mecánico de la Historia general; conservar conjunto con entidades de obra separables.",
       "origen": "Cronicas Conquista.docx, fila 6",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "complementario",
+        "justificacion": "Historia general indiana; distinguir Sumario e Historia general.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "fecha": "mediados del siglo XVI; compilación heterogénea",
@@ -251,7 +294,13 @@
       ],
       "nota_revision": "BnF Mexicain 22 y 22bis son testimonios distintos. No asignar 1528 a todo el conjunto. No confundir fecha inscrita, composición y copia. BnF confirma edición de Rafael Tena (2004, 207 pp., ISBN 970-35-0507-4) con ambos textos.",
       "origen": "Cronicas Conquista.docx, fila 7",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal",
+        "justificacion": "Memoria tlatelolca; distinguir manuscritos y unidades.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "fecha": "1552; reimpresiones de 1553 y 1554",
@@ -278,8 +327,8 @@
         {
           "titulo": "Noticonquista: envío de cartas",
           "url": "https://www.noticonquista.unam.mx/index.php/historica/925/1915",
-          "estado": "extracto indexado",
-          "nota": "Cita de Gómara sobre la comunicación colectiva; verificar contexto en edición histórica.",
+          "estado": "extracto consultado",
+          "nota": "Extracto de Gómara, edición Dastin 2000, pp. 119–121; afirma dos cartas cabildales, no una carta personal de Cortés.",
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "estudio"
@@ -287,7 +336,13 @@
       ],
       "nota_revision": "La reproducción de Grupo Salinas exige permiso de reutilización: enlazar sin republicar imágenes.",
       "origen": "Cronicas Conquista.docx, fila 8",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal",
+        "justificacion": "Recepción y difusión impresa de la narrativa de conquista.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "fecha": "c. 1560-1575; impresa en el siglo XX",
@@ -314,7 +369,13 @@
       ],
       "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
       "origen": "Cronicas Conquista.docx, fila 9",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal",
+        "justificacion": "Reelaboración humanista del relato.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "fecha": "1568; impresa en 1632",
@@ -351,7 +412,7 @@
           "titulo": "Verdadera historia, tomo I: Project Gutenberg",
           "url": "https://www.gutenberg.org/files/64945/64945-h/64945-h.htm",
           "estado": "pasaje consultado",
-          "nota": "Capítulo XVIII y cierre del XVII; transcripción digital de una edición antigua, no cotejada con autógrafo.",
+          "nota": "Edición Madrid, Imprenta de Tejado, 1862, tomo I, caps. XVII–XVIII; transcripción digital con normalizaciones declaradas. No colación manuscrita.",
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "edicion"
@@ -359,7 +420,13 @@
       ],
       "nota_revision": "Distinguir manuscritos y edición de Alonso Remón (1632); confrontación con Gómara documentada, dependencia de cada pasaje por demostrar.",
       "origen": "Cronicas Conquista.docx, fila 10",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal",
+        "justificacion": "Memoria testimonial retrospectiva y recepción crítica de Gómara.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "fecha": "1555-1577, con reelaboraciones sucesivas",
@@ -377,8 +444,8 @@
         {
           "titulo": "Códice Florentino Digital: Getty",
           "url": "https://florentinecodex.getty.edu/es",
-          "estado": "visor",
-          "nota": "Abierto; textos e imágenes consultables. Localizar folios y versión revisada por separado.",
+          "estado": "índice institucional consultado",
+          "nota": "Getty identifica los doce libros de un mismo manuscrito, completado en 1577. No se han cotejado los pasajes concretos.",
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "documento"
@@ -386,7 +453,13 @@
       ],
       "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
       "origen": "Cronicas Conquista.docx, fila 11",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal",
+        "justificacion": "Relato colaborativo nahua-franciscano; libro XII.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "fecha": "fines del siglo XVI",
@@ -413,7 +486,13 @@
       ],
       "nota_revision": "El ms. 1628 bis es un volumen compuesto; separar unidades textuales y fechas.",
       "origen": "Cronicas Conquista.docx, fila 12",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "complementario",
+        "justificacion": "Memoria poética; localizar y justificar cantos concretos.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "fecha": "c. 1576-1585",
@@ -458,7 +537,13 @@
       ],
       "nota_revision": "No equiparar la Descripción de Glasgow con Historia de Tlaxcala; versiones y títulos no intercambiables. Signatura Hunter 242 [U.3.15], confirmada por la ficha del proyecto UNAM.",
       "origen": "Cronicas Conquista.docx, fila 13",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal",
+        "justificacion": "Memoria tlaxcalteca; separar Descripción e Historia.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "fecha": "segunda mitad del siglo XVI; datación interna compleja",
@@ -485,7 +570,13 @@
       ],
       "nota_revision": "El proyecto UNAM sitúa el encargo en 1552; originales perdidos, copias posteriores. No trazar dependencia directa Glasgow–Lienzo sin cotejo.",
       "origen": "Cronicas Conquista.docx, fila 14",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal",
+        "justificacion": "Narrativa pictográfica de la alianza y los méritos tlaxcaltecas.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "fecha": "c. 1579-1581",
@@ -521,7 +612,13 @@
       ],
       "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
       "origen": "Cronicas Conquista.docx, fila 15",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal",
+        "justificacion": "Narrativa dominica; tradición Crónica X en evaluación.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "fecha": "segundo tercio del siglo XVII según una línea de estudio; BnF lo cataloga como 1601-1700; debate abierto",
@@ -562,11 +659,24 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "estudio"
+        },
+        {
+          "titulo": "Castañeda de la Paz y Oudijk (2012): conquista y colonia",
+          "url": "https://www.academia.edu/80078108/La_Conquista_y_la_Colonia_en_el_C%C3%B3dice_Azcatitlan",
+          "estado": "referencia localizada",
+          "nota": "Estudio especializado; no prueba por sí solo una datación definitiva.",
+          "categoria": "estudio"
         }
       ],
       "nota_revision": "Datación/autenticidad abiertas; evitar convertir la manufactura tardía en hecho establecido.",
       "origen": "Cronicas Conquista.docx, fila 16",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal",
+        "justificacion": "Historia pictográfica de conquista y colonia; datación abierta.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "fecha": "1598",
@@ -593,7 +703,13 @@
       ],
       "nota_revision": "La sección de conquista no está conservada en la Crónica mexicana según la reseña de Peperstraete; no utilizar como testimonio narrativo directo de 1521 sin verificar.",
       "origen": "Cronicas Conquista.docx, fila 17",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "complementario",
+        "justificacion": "Tradición tenochca; sección de conquista no conservada según bibliografía.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "fecha": "1601-1615",
@@ -629,7 +745,13 @@
       ],
       "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
       "origen": "Cronicas Conquista.docx, fila 18",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal",
+        "justificacion": "Canonización historiográfica imperial.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "fecha": "c. 1609",
@@ -665,7 +787,13 @@
       ],
       "nota_revision": "Incorporar composición por capas y agencia de Chimalpáin y Alonso Franco según la edición Kruell 2021. Kruell (2013) identifica problemas de atribución a Chimalpáhin y Tezozómoc y una inserción de Alonso Franco; conservar como problema explícito, sin modificar la columna original.",
       "origen": "Cronicas Conquista.docx, fila 19",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "complementario",
+        "justificacion": "Memoria genealógica, autoría y relaciones de tradición.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "fecha": "primeras décadas del siglo XVII",
@@ -701,7 +829,13 @@
       ],
       "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
       "origen": "Cronicas Conquista.docx, fila 20",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal",
+        "justificacion": "Memorias acolhuas; distinguir obras y secciones pertinentes.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "id": "CC-021",
@@ -728,7 +862,13 @@
       ],
       "nota_revision": "Ampliación propuesta y documentada; no contabilizar como entrada consolidada.",
       "origen": "Investigación del 2026-12-12",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal",
+        "justificacion": "Relato de participante; verificar edición, fecha y pasajes.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "id": "CC-022",
@@ -764,7 +904,13 @@
       ],
       "nota_revision": "Ampliación propuesta y documentada; no contabilizar como entrada consolidada.",
       "origen": "Investigación del 2026-12-12",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal",
+        "justificacion": "Relato retrospectivo de participante; verificar edición y fecha.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "id": "CC-023",
@@ -791,7 +937,13 @@
       ],
       "nota_revision": "Ampliación propuesta y documentada; no contabilizar como entrada consolidada.",
       "origen": "Investigación del 2026-12-12",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal",
+        "justificacion": "Tradición textual vinculada a Durán y Acosta; separar redacciones.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "id": "CC-024",
@@ -834,7 +986,13 @@
       ],
       "nota_revision": "Ampliación propuesta y documentada; no contabilizar como entrada consolidada.",
       "origen": "Investigación del 2026-12-12",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal",
+        "justificacion": "Libro VII y recepción historiográfica; cotejar capítulos pertinentes.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "id": "CC-025",
@@ -870,7 +1028,13 @@
       ],
       "nota_revision": "Ampliación propuesta y documentada; no contabilizar como entrada consolidada.",
       "origen": "Investigación del 2026-12-12",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "complementario",
+        "justificacion": "Conjunto administrativo; seleccionar relaciones individuales con evidencia de conquista.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "id": "CC-026",
@@ -906,7 +1070,13 @@
       ],
       "nota_revision": "Candidato documental independiente. No establecer una filiación o identidad con la «Primera relación»; su inclusión en el expediente temático es contextual.",
       "origen": "Ficha institucional del archivo, consulta 2026-12-12",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "complementario",
+        "justificacion": "Instrumento jurídico de 1519; no identificar con la primera relación.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "id": "CC-027",
@@ -937,13 +1107,26 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "procedencia"
+        },
+        {
+          "titulo": "Miguel León-Portilla: Fuentes de la Monarquía indiana",
+          "url": "https://historicas.unam.mx/publicaciones/publicadigital/monarquia/mi_vol07.html",
+          "estado": "referencia localizada",
+          "nota": "Volumen VII, pp. 93–128; estudio especializado independiente de Rivas.",
+          "categoria": "estudio"
         }
       ],
       "estado": "candidato",
       "alcance": "principal",
       "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal",
+        "justificacion": "Recepción y compilación historiográfica de comienzos del XVII; seleccionar libros pertinentes.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "id": "CC-028",
@@ -974,13 +1157,26 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "procedencia"
+        },
+        {
+          "titulo": "UNAM: Memoriales, edición de Edmundo O’Gorman (1971)",
+          "url": "https://historicas.unam.mx/publicaciones/catalogo/ficha?id=128",
+          "estado": "ficha editorial localizada",
+          "nota": "Edición identificada; no asumir identidad con Historia de los indios.",
+          "categoria": "edicion"
         }
       ],
       "estado": "candidato",
       "alcance": "principal",
       "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "complementario",
+        "justificacion": "Contexto franciscano y transmisión; ascenso a principal solo si se justifican unidades narrativas.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "id": "CC-029",
@@ -1026,7 +1222,13 @@
       "alcance": "principal",
       "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "complementario",
+        "justificacion": "Viaje y memoria tardía del paisaje religioso; no relato directo del acontecimiento.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "id": "CC-030",
@@ -1063,7 +1265,13 @@
       "alcance": "complementario",
       "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "complementario",
+        "justificacion": "Calendario y cultura pictográfica; pertinencia contextual, no narrativa.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "id": "CC-031",
@@ -1105,7 +1313,13 @@
       "alcance": "complementario",
       "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal condicionado",
+        "justificacion": "Unidad histórica y anales potencialmente pertinentes; identificar folios, no todo el códice.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "id": "CC-032",
@@ -1142,7 +1356,13 @@
       "alcance": "complementario",
       "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "principal condicionado",
+        "justificacion": "Contenido histórico-pictográfico potencialmente pertinente; cotejar secciones y contexto.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "id": "CC-033",
@@ -1177,7 +1397,13 @@
       "alcance": "complementario",
       "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "complementario",
+        "justificacion": "Topografía de la ciudad colonial; no inferir filiación textual.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "id": "CC-034",
@@ -1214,7 +1440,13 @@
       "alcance": "complementario",
       "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "contextual tardío",
+        "justificacion": "Discurso normativo y religioso; pertinencia limitada a recepción de prácticas, no al corpus narrativo.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "id": "CC-035",
@@ -1251,7 +1483,13 @@
       "alcance": "complementario",
       "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "contextual tardío",
+        "justificacion": "Memoria colonial del paisaje ritual; excluir del núcleo narrativo; mantener expediente contextual.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "id": "CC-036",
@@ -1279,7 +1517,13 @@
       "alcance": "complementario",
       "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "contextual tardío",
+        "justificacion": "Plano de 1795; no proyectar información retrospectivamente a 1521.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "id": "CC-037",
@@ -1301,13 +1545,26 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "procedencia"
+        },
+        {
+          "titulo": "UNAM: Cantares mexicanos, volumen III (Kalendario mexicano)",
+          "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/550t4/cantares_mexicanos.html",
+          "estado": "índice editorial localizado",
+          "nota": "Unidad textual identificada en el índice; texto y folios pendientes de consulta directa.",
+          "categoria": "edicion"
         }
       ],
       "estado": "candidato",
       "alcance": "complementario",
       "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "complementario",
+        "justificacion": "Unidad calendárica diferenciada; contexto textual y compilación manuscrita.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     },
     {
       "id": "CC-038",
@@ -1324,8 +1581,8 @@
         {
           "titulo": "Getty: Códice Florentino digital",
           "url": "https://florentinecodex.getty.edu/es",
-          "estado": "recurso localizado",
-          "nota": "Acceso al conjunto manuscrito.",
+          "estado": "índice institucional consultado",
+          "nota": "Getty identifica los doce libros de un mismo manuscrito, completado en 1577. No se han cotejado los pasajes concretos.",
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "documento"
@@ -1344,7 +1601,13 @@
       "alcance": "principal",
       "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
-      "texto_local": false
+      "texto_local": false,
+      "evaluacion_corpus": {
+        "propuesta": "complementario",
+        "justificacion": "Unidades de la misma empresa sahaguntina; no testimonios independientes de conquista.",
+        "estado": "revisión argumentada; validación académica pendiente",
+        "fecha": "2026-12-13"
+      }
     }
   ],
   "hyp": [
@@ -1380,12 +1643,14 @@
       "certeza": "documentada",
       "evidencia": "Cortés afirma haber remitido una relación anterior el 16 de julio de 1519. La referencia está documentada, pero no acredita la existencia de una carta personal autónoma ni la identidad de su referente.",
       "referencias": [
-        "B16"
+        "B16",
+        "B36"
       ],
       "localizador": "Segunda relación, inicio; fuente KCL en CC-004.",
       "estado_cotejo": "Pasaje consultado en transcripción digital; identidad del referente pendiente.",
       "evidencias": [
-        "E-001"
+        "E-001",
+        "E-006"
       ],
       "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca",
       "direccion_semantica": "direccional"
@@ -1398,12 +1663,19 @@
       "certeza": "hipotética",
       "evidencia": "La carta cabildal ocupa convencionalmente el lugar de la “Primera relación” en algunas ediciones. La identidad es una hipótesis, no una división del texto ni una dependencia documental.",
       "referencias": [
-        "B12"
+        "B12",
+        "B43",
+        "B36"
       ],
       "localizador": "Comentario editorial de García Icazbalceta; documento rector.",
-      "estado_cotejo": "pendiente de cotejo de variantes",
+      "estado_cotejo": "Proemios comparados en transcripciones; falta cotejo exhaustivo e identificación del referente.",
       "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca",
-      "direccion_semantica": "no direccional"
+      "direccion_semantica": "no direccional",
+      "evidencias": [
+        "E-001",
+        "E-005",
+        "E-006"
+      ]
     },
     {
       "id": "R-004",
@@ -1431,7 +1703,7 @@
         "B17"
       ],
       "localizador": "Historia verdadera, capítulos XVII (cierre) y XVIII.",
-      "estado_cotejo": "Pasajes consultados en edición digital; no cotejo con todos los testimonios.",
+      "estado_cotejo": "Capítulos XVII y XVIII revisados en transcripción de la edición de 1862; no colación manuscrita ni comparación exhaustiva con Gómara.",
       "evidencias": [
         "E-002",
         "E-003"
@@ -1557,7 +1829,9 @@
       "evidencia": "Rivas atribuye a Motolinía, Sahagún y Muñoz Camargo materiales empleados por Torquemada en su exposición de cultos de los cerros. No identifica cada préstamo ni la unidad textual exacta.",
       "referencias": [
         "B21",
-        "B26"
+        "B26",
+        "B41",
+        "B42"
       ],
       "localizador": "Rivas, p. 19; Torquemada, libros VI, cap. XXIII, y X, cap. VII.",
       "estado_cotejo": "referencia secundaria; cotejo independiente de los originales pendiente",
@@ -1604,10 +1878,11 @@
       "certeza": "probable",
       "evidencia": "Rivas cita el Calendario en el manuscrito 1628 bis de la BNM, que contiene los Cantares mexicanos. Compartir soporte no demuestra autoría ni filiación.",
       "referencias": [
-        "B21"
+        "B21",
+        "B40"
       ],
       "localizador": "Rivas, pp. 14–16, nota 7, f. 94.",
-      "estado_cotejo": "referencia secundaria; cotejo independiente de los originales pendiente",
+      "estado_cotejo": "Índice editorial del volumen III localizado; folio 94 y unidad material pendientes de comprobación.",
       "direccion_semantica": "no direccional",
       "convencion_direccion": "La conexión expresa únicamente el tipo registrado; no implica filiación salvo cuando se establece explícitamente."
     },
@@ -1633,12 +1908,12 @@
       "destino": "CC-038",
       "tipo": "unidades de un proyecto historiográfico común",
       "certeza": "documentada",
-      "evidencia": "Son libros diferentes de la Historia general de las cosas de Nueva España; no se cuentan como testimonios independientes por defecto.",
+      "evidencia": "El índice institucional del Códice Florentino Digital enumera los libros I, VIII, XI y XII dentro del mismo manuscrito. Son unidades diferenciadas de un proyecto común, no cuatro testimonios independientes.",
       "referencias": [
-        "B21"
+        "B39"
       ],
-      "localizador": "Rivas, pp. 14–16; Códice Florentino, libros I, VIII, XI y XII.",
-      "estado_cotejo": "referencia secundaria; cotejo independiente de los originales pendiente",
+      "localizador": "Getty, Códice Florentino Digital, índice de libros",
+      "estado_cotejo": "Índice institucional consultado; pasajes específicos no cotejados.",
       "direccion_semantica": "no direccional",
       "convencion_direccion": "La conexión expresa únicamente el tipo registrado; no implica filiación salvo cuando se establece explícitamente."
     },
@@ -1938,6 +2213,70 @@
       "categoria": "especializada",
       "consulta": "Referencia localizada",
       "nota": "Registro bibliográfico identificado; lectura integral pendiente."
+    },
+    {
+      "id": "B36",
+      "referencia": "Martínez Martínez, María del Carmen. Las Cartas de relación de Hernán Cortés. Noticonquista, UNAM.",
+      "url": "https://www.noticonquista.unam.mx/amoxtli/1321/1318",
+      "categoria": "especializada",
+      "nota": "Registro indexado; apertura directa no disponible; identifica tradición de Viena.",
+      "consulta": "Referencia localizada"
+    },
+    {
+      "id": "B37",
+      "referencia": "Baraibar Echeverría, Álvaro. 2014. Hernán Cortés en la Historia general y natural de las Indias de Gonzalo Fernández de Oviedo. Revista Complutense de Historia de América, 40.",
+      "url": "https://revistas.ucm.es/index.php/RCHA/es/article/view/46346",
+      "categoria": "especializada",
+      "nota": "Referencia del documento rector corroborada mediante índice editorial; lectura integral pendiente.",
+      "consulta": "Referencia localizada"
+    },
+    {
+      "id": "B38",
+      "referencia": "Castañeda de la Paz, María, y Michel R. Oudijk. 2012. La conquista y la colonia en el Códice Azcatitlan. Journal de la Société des Américanistes 98(2): 59–95.",
+      "url": "https://www.academia.edu/80078108/La_Conquista_y_la_Colonia_en_el_C%C3%B3dice_Azcatitlan",
+      "categoria": "especializada",
+      "nota": "Año del volumen 2012; documento rector decía 2013. Registro consultado; cotejo íntegro pendiente.",
+      "consulta": "Referencia localizada"
+    },
+    {
+      "id": "B39",
+      "referencia": "Getty Research Institute. 2023. Códice Florentino Digital.",
+      "url": "https://florentinecodex.getty.edu/es",
+      "categoria": "documento",
+      "nota": "Índice institucional de los doce libros consultado; manuscrito completado en 1577 según Getty.",
+      "consulta": "Índice institucional consultado"
+    },
+    {
+      "id": "B40",
+      "referencia": "León-Portilla, Miguel (introducción y edición). 2019. Cantares mexicanos, volumen III. UNAM, Instituto de Investigaciones Históricas.",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/550t4/cantares_mexicanos.html",
+      "categoria": "edicion",
+      "nota": "Índice editorial indexado: Kalendario mexicano, latino y castellano. Apertura directa no disponible.",
+      "consulta": "Referencia localizada"
+    },
+    {
+      "id": "B41",
+      "referencia": "León-Portilla, Miguel. Fuentes de la Monarquía indiana. En Monarquía indiana, vol. VII, pp. 93–128. UNAM.",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/monarquia/mi_vol07.html",
+      "categoria": "especializada",
+      "nota": "Índice editorial identificado; lectura y cotejo de préstamos pendientes.",
+      "consulta": "Referencia localizada"
+    },
+    {
+      "id": "B42",
+      "referencia": "Motolinía, Toribio de Benavente. Memoriales o Libro de las cosas de la Nueva España y de los naturales de ella. Edición de Edmundo O’Gorman. México: UNAM, 1971.",
+      "url": "https://historicas.unam.mx/publicaciones/catalogo/ficha?id=128",
+      "categoria": "edicion",
+      "nota": "Ficha editorial indexada; distingue Memoriales e Historia; edición no cotejada.",
+      "consulta": "Referencia localizada"
+    },
+    {
+      "id": "B43",
+      "referencia": "Cabildo de la Villa Rica de la Vera Cruz. Carta de 10 de julio de 1519. Transcripción digital basada en Cartas de relación de la conquista de Méjico, tomo I, Calpe, 1922 (Amatl).",
+      "url": "https://amatl.com.mx/cronista/primera-carta-de-relacion-veracruz-1519",
+      "categoria": "edicion",
+      "nota": "Proemio leído en transcripción digital; no colación con copia manuscrita.",
+      "consulta": "Pasaje consultado"
     }
   ],
   "compar": [
@@ -1957,14 +2296,18 @@
         {
           "id": "CC-003",
           "localizador": "Carta de 10 de julio de 1519, cierre y petición contra Velázquez",
-          "observacion": "Carta corporativa del cabildo: distinguir autoría institucional y género. No identificar automáticamente con la comunicación anterior de Cortés."
+          "observacion": "Carta corporativa del cabildo: distinguir autoría institucional y género. No identificar automáticamente con la comunicación anterior de Cortés.",
+          "evidencias": [
+            "E-005"
+          ]
         },
         {
           "id": "CC-004",
           "localizador": "Segunda relación, proemio",
           "observacion": "Menciona el envío de una relación el 16 de julio de 1519 por los procuradores.",
           "evidencias": [
-            "E-001"
+            "E-001",
+            "E-006"
           ]
         },
         {
@@ -1986,7 +2329,7 @@
           ]
         }
       ],
-      "estado": "Un pasaje primario consultado y un extracto indexado; resto de cotejo pendiente."
+      "estado": "Proemios de Cortés y del cabildo consultados; extracto de Gómara leído. La pluralidad de comunicaciones está atestiguada retrospectivamente, pero la identidad del referente cortesiano sigue abierta."
     },
     {
       "id": "D02",
@@ -2014,7 +2357,7 @@
           "observacion": "Contrastar protagonismo cortesiano y recepción; no atribuir una dependencia concreta aún."
         }
       ],
-      "estado": "Recepción expresa comprobada en dos pasajes; falta cotejo con Gómara y variantes."
+      "estado": "Recepción expresa comprobada en caps. XVII–XVIII de la edición de 1862; falta confrontar los episodios correspondientes en Gómara y las variantes manuscritas."
     },
     {
       "id": "D03",
@@ -2178,8 +2521,8 @@
     "documentadas": 3,
     "probables": 9,
     "hipoteticas": 6,
-    "recursos": 73,
-    "bibliografia": 35,
+    "recursos": 78,
+    "bibliografia": 43,
     "expedientes": 5
   },
   "paragraphs": [
@@ -2309,7 +2652,9 @@
       "url": "https://ems.kcl.ac.uk/content/etext/e015.html",
       "acceso": "pasaje consultado",
       "alcance": "Referencia expresa a comunicación previa. No prueba identidad con la carta cabildal ni pieza autónoma.",
-      "fecha_consulta": "2026-12-12"
+      "fecha_consulta": "2026-12-12",
+      "verificacion": "V3",
+      "fecha_reconsulta": "2026-12-13"
     },
     {
       "id": "E-002",
@@ -2319,7 +2664,9 @@
       "url": "https://www.gutenberg.org/files/64945/64945-h/64945-h.htm",
       "acceso": "pasaje consultado",
       "alcance": "Recepción expresa de Gómara, nombrado a continuación. No implica dependencia integral ni verdad automática.",
-      "fecha_consulta": "2026-12-12"
+      "fecha_consulta": "2026-12-12",
+      "verificacion": "V3",
+      "fecha_reconsulta": "2026-12-13"
     },
     {
       "id": "E-003",
@@ -2329,17 +2676,43 @@
       "url": "https://www.gutenberg.org/files/64945/64945-h/64945-h.htm",
       "acceso": "pasaje consultado",
       "alcance": "Bernal declara conocimiento de la obra durante la redacción.",
-      "fecha_consulta": "2026-12-12"
+      "fecha_consulta": "2026-12-12",
+      "verificacion": "V3",
+      "fecha_reconsulta": "2026-12-13"
     },
     {
       "id": "E-004",
       "documento": "CC-008",
-      "localizador": "Gómara, envío de cartas; extracto en Noticonquista",
+      "localizador": "López de Gómara, La Conquista de México, Dastin, 2000, pp. 119–121, extracto Noticonquista.",
       "cita": "La otra fue acordada y firmada por el cabildo",
       "url": "https://www.noticonquista.unam.mx/index.php/historica/925/1915",
-      "acceso": "extracto indexado",
-      "alcance": "Testimonio narrativo retrospectivo de una pluralidad de comunicaciones; no sustituye expediente original.",
-      "fecha_consulta": "2026-12-12"
+      "acceso": "extracto primario consultado",
+      "alcance": "Gómara atribuye dos cartas al cabildo; su noticia retrospectiva no prueba la supervivencia ni identidad de una carta personal cortesiana.",
+      "fecha_consulta": "2026-12-12",
+      "verificacion": "V3 (extracto)",
+      "fecha_reconsulta": "2026-12-13"
+    },
+    {
+      "id": "E-005",
+      "documento": "CC-003",
+      "localizador": "Carta de Veracruz, proemio; Calpe 1922, tomo I, transcripción Amatl.",
+      "cita": "esta que nosotros a vuestras reales altezas enviamos",
+      "url": "https://amatl.com.mx/cronista/primera-carta-de-relacion-veracruz-1519",
+      "acceso": "pasaje consultado",
+      "verificacion": "V3",
+      "alcance": "Enunciación colectiva; la carta disputa la veracidad de comunicaciones anteriores. No identifica de manera inequívoca el referente de la Segunda relación.",
+      "fecha_consulta": "2026-12-13"
+    },
+    {
+      "id": "E-006",
+      "documento": "CC-004",
+      "localizador": "Segunda relación, proemio y párrafos iniciales, edición digital KCL.",
+      "cita": "En la otra relación, Muy Excellentísimo Príncipe, dije a Vuestra Majestad",
+      "url": "https://ems.kcl.ac.uk/content/etext/e015.html",
+      "acceso": "pasaje consultado",
+      "verificacion": "V3",
+      "alcance": "Cortés atribuye a la comunicación anterior información sobre villas y noticia de Moctezuma; comparar contenido cabildal, sin identificar automáticamente las piezas.",
+      "fecha_consulta": "2026-12-13"
     }
   ],
   "acquisition": [
