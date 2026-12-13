@@ -835,6 +835,402 @@
       "nota_revision": "Candidato nuevo de la v0.2.0; verificar texto, signatura exacta y naturaleza del traslado antes de incorporar al núcleo.",
       "origen": "Ficha institucional del archivo, consulta 2026-12-12",
       "texto_local": false
+    },
+    {
+      "id": "CC-027",
+      "nombre": "Torquemada",
+      "obra": "Monarquía indiana",
+      "fecha": "1615; edición UNAM 1975",
+      "orden_aproximado": 1615,
+      "agente": "Juan de Torquemada",
+      "caracter": "Compilación historiográfica franciscana",
+      "tradicion": "Historiografía mendicante",
+      "descripcion": "Reconstruye la historia indígena, conquista y evangelización mediante materiales anteriores.",
+      "critica": "Distinguir las tradiciones compiladas y las intervenciones del autor. Rivas, pp. 19, 21 y 24, remite a los libros VI, X y II (cap. LVIII); su atribución de fuentes concretas requiere cotejo.",
+      "fuentes": [
+        {
+          "titulo": "UNAM: edición de Monarquía indiana",
+          "url": "https://historicas.unam.mx/publicaciones/publicadigital/monarquia/index.html",
+          "estado": "recurso localizado",
+          "nota": "Edición académica por volúmenes y capítulos.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        },
+        {
+          "titulo": "Rivas Castro (2000), referencia indirecta",
+          "url": "https://www.revistas.inah.gob.mx/index.php/cuicuilco/article/view/20445",
+          "estado": "referencia secundaria",
+          "nota": "pp. 19, 21, 24. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        }
+      ],
+      "estado": "candidato",
+      "alcance": "principal",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
+      "texto_local": false
+    },
+    {
+      "id": "CC-028",
+      "nombre": "Motolinía",
+      "obra": "Historia de los indios de la Nueva España",
+      "fecha": "Siglo XVI, c. década de 1540; datación y redacción por revisar",
+      "orden_aproximado": 1541,
+      "agente": "Toribio de Benavente Motolinía",
+      "caracter": "Historia franciscana",
+      "tradicion": "Historiografía mendicante",
+      "descripcion": "Testimonio de la evangelización y reorganización social posterior a la conquista.",
+      "critica": "Diferenciar Historia y Memoriales: su relación textual es controvertida; no suponer una obra única o independencia sin cotejo. Rivas, p. 19, lo identifica entre las fuentes de Torquemada.",
+      "fuentes": [
+        {
+          "titulo": "Biblioteca Virtual Miguel de Cervantes: edición García Icazbalceta",
+          "url": "https://www.cervantesvirtual.com/obra/historia-de-los-indios-de-la-nueva-espana/",
+          "estado": "recurso localizado",
+          "nota": "Edición digital localizada.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        },
+        {
+          "titulo": "Rivas Castro (2000), referencia indirecta",
+          "url": "https://www.revistas.inah.gob.mx/index.php/cuicuilco/article/view/20445",
+          "estado": "referencia secundaria",
+          "nota": "pp. 19. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        }
+      ],
+      "estado": "candidato",
+      "alcance": "principal",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
+      "texto_local": false
+    },
+    {
+      "id": "CC-029",
+      "nombre": "Antonio de Ciudad Real",
+      "obra": "Tratado curioso y docto de las grandezas de la Nueva España",
+      "fecha": "1584–1589 (viaje y relación; composición precisa por revisar)",
+      "orden_aproximado": 1586,
+      "agente": "Antonio de Ciudad Real, secretario de Alonso Ponce",
+      "caracter": "Relación de viaje y visita franciscana",
+      "tradicion": "Historiografía mendicante",
+      "descripcion": "Recoge noticias de la visita de Alonso Ponce y de cultos indígenas.",
+      "critica": "Rivas, p. 16, remite al tomo I, cap. X, p. 68 de la edición de 1976 para Ichpochtli. La atribución de la observación a Ponce no equivale a atribuirle la redacción. No prueba continuidad directa con el culto mariano.",
+      "fuentes": [
+        {
+          "titulo": "UNAM: tomo I",
+          "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/156_01/tratado_curioso.html",
+          "estado": "recurso localizado",
+          "nota": "Edición digital de la obra.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        },
+        {
+          "titulo": "UNAM: tomo II",
+          "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/156_02/tratado_curioso.html",
+          "estado": "recurso localizado",
+          "nota": "Segundo tomo.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        },
+        {
+          "titulo": "Rivas Castro (2000), referencia indirecta",
+          "url": "https://www.revistas.inah.gob.mx/index.php/cuicuilco/article/view/20445",
+          "estado": "referencia secundaria",
+          "nota": "pp. 16. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        }
+      ],
+      "estado": "candidato",
+      "alcance": "principal",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
+      "texto_local": false
+    },
+    {
+      "id": "CC-030",
+      "nombre": "Códice Borbónico",
+      "obra": "Códice Borbónico",
+      "fecha": "En torno al periodo de contacto; datación discutida",
+      "orden_aproximado": 1520,
+      "agente": "Productores indígenas; atribución por precisar",
+      "caracter": "Manuscrito pictográfico ritual y calendárico",
+      "tradicion": "Pictográfica ritual",
+      "descripcion": "Registra ciclos rituales; Rivas compara la lámina 30, Ochpaniztli, con esculturas y arquitectura ceremonial.",
+      "critica": "La semejanza iconográfica no prueba identidad de deidades, procedencia ni filiación textual.",
+      "fuentes": [
+        {
+          "titulo": "IRHT: ficha y reproducción del Codex Borbonicus",
+          "url": "https://arca.irht.cnrs.fr/ark%3A/63955/md39x059fx6j",
+          "estado": "recurso localizado",
+          "nota": "Bibliothèque de l'Assemblée nationale; ficha de manuscrito.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        },
+        {
+          "titulo": "Rivas Castro (2000), referencia indirecta",
+          "url": "https://www.revistas.inah.gob.mx/index.php/cuicuilco/article/view/20445",
+          "estado": "referencia secundaria",
+          "nota": "pp. 14, 22. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        }
+      ],
+      "estado": "candidato",
+      "alcance": "complementario",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
+      "texto_local": false
+    },
+    {
+      "id": "CC-031",
+      "nombre": "Telleriano-Remensis",
+      "obra": "Códice Telleriano-Remensis",
+      "fecha": "Siglo XVI",
+      "orden_aproximado": 1555,
+      "agente": "Productores y anotadores indígenas y coloniales; por individualizar",
+      "caracter": "Manuscrito pictográfico y anotado",
+      "tradicion": "Pictográfica ritual",
+      "descripcion": "Conjunto calendárico e histórico citado en la discusión iconográfica de Carmen Aguilera, según Rivas.",
+      "critica": "No se ha identificado el folio pertinente. Separar historia, calendario, glosas y estratos de elaboración.",
+      "fuentes": [
+        {
+          "titulo": "Rivas Castro (2000), referencia indirecta",
+          "url": "https://www.revistas.inah.gob.mx/index.php/cuicuilco/article/view/20445",
+          "estado": "referencia secundaria",
+          "nota": "pp. 30. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        }
+      ],
+      "estado": "candidato",
+      "alcance": "complementario",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
+      "texto_local": false
+    },
+    {
+      "id": "CC-032",
+      "nombre": "Códice de Huamantla",
+      "obra": "Códice de Huamantla",
+      "fecha": "Siglo XVI",
+      "orden_aproximado": 1580,
+      "agente": "Tradición otomí",
+      "caracter": "Manuscrito pictográfico",
+      "tradicion": "Pictográfica otomí",
+      "descripcion": "Permite investigar memorias históricas otomíes y comparaciones iconográficas.",
+      "critica": "Rivas, p. 30, refiere el uso que hace Aguilera del documento; no se ha cotejado el pasaje ni demostrado una relación con el culto del Tepeyac.",
+      "fuentes": [
+        {
+          "titulo": "INAH: Códice de Huamantla",
+          "url": "https://codices.inah.gob.mx/pc/contenido.php?id=25",
+          "estado": "recurso localizado",
+          "nota": "Ficha del documento.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        },
+        {
+          "titulo": "Rivas Castro (2000), referencia indirecta",
+          "url": "https://www.revistas.inah.gob.mx/index.php/cuicuilco/article/view/20445",
+          "estado": "referencia secundaria",
+          "nota": "pp. 30. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        }
+      ],
+      "estado": "candidato",
+      "alcance": "complementario",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
+      "texto_local": false
+    },
+    {
+      "id": "CC-033",
+      "nombre": "Plano de Uppsala",
+      "obra": "Plano de México conocido como Plano de Uppsala",
+      "fecha": "Mediados del siglo XVI",
+      "orden_aproximado": 1550,
+      "agente": "Autoría y colaboración por revisar",
+      "caracter": "Documento cartográfico",
+      "tradicion": "Cartográfica",
+      "descripcion": "Representación de la ciudad y su entorno útil para estudiar comunicaciones, paisaje e infraestructura.",
+      "critica": "Citado indirectamente en Rivas, p. 19, nota 19, a propósito de la interpretación de Aguilera; no tratar los signos cartográficos como prueba directa de una pareja divina.",
+      "fuentes": [
+        {
+          "titulo": "Rivas Castro (2000), referencia indirecta",
+          "url": "https://www.revistas.inah.gob.mx/index.php/cuicuilco/article/view/20445",
+          "estado": "referencia secundaria",
+          "nota": "pp. 19, nota 19. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        }
+      ],
+      "estado": "candidato",
+      "alcance": "complementario",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
+      "texto_local": false
+    },
+    {
+      "id": "CC-034",
+      "nombre": "Jacinto de la Serna",
+      "obra": "Manual de ministros de indios para el conocimiento de sus idolatrías y extirpación de ellas",
+      "fecha": "c. 1656 según la nota de Rivas; 1661 en su exposición",
+      "orden_aproximado": 1656,
+      "agente": "Jacinto de la Serna",
+      "caracter": "Manual eclesiástico de extirpación de idolatrías",
+      "tradicion": "Historiografía eclesiástica",
+      "descripcion": "Testimonio tardío de la interpretación eclesiástica de cultos y peregrinaciones.",
+      "critica": "Rivas, p. 16, remite a pp. 321 y 326–327 de la edición de 1892. La discrepancia de fechas debe comprobarse; distinguir observación, compilación y discurso normativo.",
+      "fuentes": [
+        {
+          "titulo": "INAH: edición en Anales",
+          "url": "https://revistas.inah.gob.mx/index.php/anales/article/view/6632",
+          "estado": "recurso localizado",
+          "nota": "Ficha editorial localizada.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        },
+        {
+          "titulo": "Rivas Castro (2000), referencia indirecta",
+          "url": "https://www.revistas.inah.gob.mx/index.php/cuicuilco/article/view/20445",
+          "estado": "referencia secundaria",
+          "nota": "pp. 16. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        }
+      ],
+      "estado": "candidato",
+      "alcance": "complementario",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
+      "texto_local": false
+    },
+    {
+      "id": "CC-035",
+      "nombre": "Códice Teotenantzin",
+      "obra": "Códice de Teotenantzin (denominación convencional)",
+      "fecha": "Primera mitad del siglo XVIII; c. 1743 según Rivas",
+      "orden_aproximado": 1743,
+      "agente": "Dibujante de formación europea; vinculación con Boturini propuesta",
+      "caracter": "Dibujo retrospectivo con leyenda castellana",
+      "tradicion": "Pictográfica retrospectiva",
+      "descripcion": "Representa dos esculturas atribuidas a cultos prehispánicos del Tepeyac; la leyenda establece una relación con el santuario guadalupano.",
+      "critica": "No es una pictografía indígena coetánea a la conquista. La identificación de las deidades, la localización y su relación con restos arqueológicos son discutidas. Su valor primario es también la memoria colonial tardía.",
+      "fuentes": [
+        {
+          "titulo": "Xavier Noguez: De Tonantzin a la Virgen de Guadalupe",
+          "url": "https://arqueologiamexicana.mx/node/1688",
+          "estado": "recurso localizado",
+          "nota": "Estudio secundario sobre origen y estilo del documento.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        },
+        {
+          "titulo": "Rivas Castro (2000), referencia indirecta",
+          "url": "https://www.revistas.inah.gob.mx/index.php/cuicuilco/article/view/20445",
+          "estado": "referencia secundaria",
+          "nota": "pp. 13–18, figura 1. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        }
+      ],
+      "estado": "candidato",
+      "alcance": "complementario",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
+      "texto_local": false
+    },
+    {
+      "id": "CC-036",
+      "nombre": "Plan de Santa Isabel Tola",
+      "obra": "Plan que pertenece a los naturales de Santa Isabel Tola año de 1795",
+      "fecha": "1795",
+      "orden_aproximado": 1795,
+      "agente": "Autoría por comprobar",
+      "caracter": "Plano territorial",
+      "tradicion": "Cartográfica retrospectiva",
+      "descripcion": "Testimonio tardío de toponimia territorial de la sierra.",
+      "critica": "Rivas, p. 26, cita la denominación Yohualtepetl a partir del plano. No extrapolar la organización del espacio de 1795 a 1521. Signatura y facsímil pendientes.",
+      "fuentes": [
+        {
+          "titulo": "Rivas Castro (2000), referencia indirecta",
+          "url": "https://www.revistas.inah.gob.mx/index.php/cuicuilco/article/view/20445",
+          "estado": "referencia secundaria",
+          "nota": "pp. 26, nota 40. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        }
+      ],
+      "estado": "candidato",
+      "alcance": "complementario",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
+      "texto_local": false
+    },
+    {
+      "id": "CC-037",
+      "nombre": "Calendario mexicano",
+      "obra": "Calendario mexicano, latino y castellano",
+      "fecha": "Siglo XVI; fecha de la unidad y de la copia por precisar",
+      "orden_aproximado": 1580,
+      "agente": "Atribuido a Bernardino de Sahagún",
+      "caracter": "Unidad textual calendárica",
+      "tradicion": "Sahaguntina",
+      "descripcion": "Texto citado por Rivas en el manuscrito 1628 bis de la Biblioteca Nacional de México, f. 94.",
+      "critica": "No identificar con los Cantares mexicanos por compartir manuscrito. Verificar atribución, folio, límites de la unidad textual y relación con otros calendarios.",
+      "fuentes": [
+        {
+          "titulo": "Rivas Castro (2000), referencia indirecta",
+          "url": "https://www.revistas.inah.gob.mx/index.php/cuicuilco/article/view/20445",
+          "estado": "referencia secundaria",
+          "nota": "pp. 14–16, nota 7. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        }
+      ],
+      "estado": "candidato",
+      "alcance": "complementario",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
+      "texto_local": false
+    },
+    {
+      "id": "CC-038",
+      "nombre": "Sahagún, libros I, VIII y XI",
+      "obra": "Historia general de las cosas de Nueva España: libros I, VIII y XI",
+      "fecha": "Siglo XVI; Códice Florentino concluido hacia 1577",
+      "orden_aproximado": 1577,
+      "agente": "Bernardino de Sahagún y colaboradores nahuas",
+      "caracter": "Unidades de compilación colaborativa",
+      "tradicion": "Sahaguntina",
+      "descripcion": "Fuentes para cultos, organización política y paisaje religioso; Rivas remite en particular al libro XI, nota, y a los libros I y VIII.",
+      "critica": "Se registra como grupo de unidades distinto del libro XII, no como un testimonio independiente de toda la empresa sahaguntina. Revisar localizadores y versiones nahua y castellana.",
+      "fuentes": [
+        {
+          "titulo": "Getty: Códice Florentino digital",
+          "url": "https://florentinecodex.getty.edu/es",
+          "estado": "recurso localizado",
+          "nota": "Acceso al conjunto manuscrito.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        },
+        {
+          "titulo": "Rivas Castro (2000), referencia indirecta",
+          "url": "https://www.revistas.inah.gob.mx/index.php/cuicuilco/article/view/20445",
+          "estado": "referencia secundaria",
+          "nota": "pp. 14–16, 22. Artículo consultado íntegro; no se ha cotejado el testimonio primario.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-12"
+        }
+      ],
+      "estado": "candidato",
+      "alcance": "principal",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
+      "texto_local": false
     }
   ],
   "hyp": [
@@ -1049,6 +1445,115 @@
       "localizador": "Sección de conquista de Durán, pendiente de localización exacta.",
       "estado_cotejo": "pendiente de cotejo de variantes",
       "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca"
+    },
+    {
+      "id": "R-013",
+      "origen": "CC-028",
+      "destino": "CC-027",
+      "tipo": "filiación textual propuesta",
+      "certeza": "probable",
+      "evidencia": "Rivas atribuye a Motolinía, Sahagún y Muñoz Camargo materiales empleados por Torquemada en su exposición de cultos de los cerros. No identifica cada préstamo ni la unidad textual exacta.",
+      "referencias": [
+        "B21",
+        "B26"
+      ],
+      "localizador": "Rivas, p. 19; Torquemada, libros VI, cap. XXIII, y X, cap. VII.",
+      "estado_cotejo": "referencia secundaria; cotejo independiente de los originales pendiente",
+      "direccion_semantica": "direccional",
+      "convencion_direccion": "La conexión expresa únicamente el tipo registrado; no implica filiación salvo cuando se establece explícitamente."
+    },
+    {
+      "id": "R-014",
+      "origen": "CC-038",
+      "destino": "CC-027",
+      "tipo": "filiación textual propuesta",
+      "certeza": "probable",
+      "evidencia": "Rivas atribuye a Motolinía, Sahagún y Muñoz Camargo materiales empleados por Torquemada en su exposición de cultos de los cerros. No identifica cada préstamo ni la unidad textual exacta.",
+      "referencias": [
+        "B21",
+        "B26"
+      ],
+      "localizador": "Rivas, p. 19; Torquemada, libros VI, cap. XXIII, y X, cap. VII.",
+      "estado_cotejo": "referencia secundaria; cotejo independiente de los originales pendiente",
+      "direccion_semantica": "direccional",
+      "convencion_direccion": "La conexión expresa únicamente el tipo registrado; no implica filiación salvo cuando se establece explícitamente."
+    },
+    {
+      "id": "R-015",
+      "origen": "CC-013",
+      "destino": "CC-027",
+      "tipo": "filiación textual propuesta",
+      "certeza": "probable",
+      "evidencia": "Rivas atribuye a Motolinía, Sahagún y Muñoz Camargo materiales empleados por Torquemada en su exposición de cultos de los cerros. No identifica cada préstamo ni la unidad textual exacta.",
+      "referencias": [
+        "B21",
+        "B26"
+      ],
+      "localizador": "Rivas, p. 19; Torquemada, libros VI, cap. XXIII, y X, cap. VII.",
+      "estado_cotejo": "referencia secundaria; cotejo independiente de los originales pendiente",
+      "direccion_semantica": "direccional",
+      "convencion_direccion": "La conexión expresa únicamente el tipo registrado; no implica filiación salvo cuando se establece explícitamente."
+    },
+    {
+      "id": "R-016",
+      "origen": "CC-012",
+      "destino": "CC-037",
+      "tipo": "coincidencia de soporte manuscrito",
+      "certeza": "probable",
+      "evidencia": "Rivas cita el Calendario en el manuscrito 1628 bis de la BNM, que contiene los Cantares mexicanos. Compartir soporte no demuestra autoría ni filiación.",
+      "referencias": [
+        "B21"
+      ],
+      "localizador": "Rivas, pp. 14–16, nota 7, f. 94.",
+      "estado_cotejo": "referencia secundaria; cotejo independiente de los originales pendiente",
+      "direccion_semantica": "no direccional",
+      "convencion_direccion": "La conexión expresa únicamente el tipo registrado; no implica filiación salvo cuando se establece explícitamente."
+    },
+    {
+      "id": "R-017",
+      "origen": "CC-030",
+      "destino": "CC-035",
+      "tipo": "comparación iconográfica",
+      "certeza": "hipotética",
+      "evidencia": "Rivas compara los atributos de las esculturas dibujadas en Teotenantzin con las personificaciones rituales del Borbónico. La semejanza no identifica las esculturas ni demuestra dependencia.",
+      "referencias": [
+        "B21",
+        "B24"
+      ],
+      "localizador": "Rivas, pp. 14, 17–18; Borbónico, lámina 30.",
+      "estado_cotejo": "referencia secundaria; cotejo independiente de los originales pendiente",
+      "direccion_semantica": "no direccional",
+      "convencion_direccion": "La conexión expresa únicamente el tipo registrado; no implica filiación salvo cuando se establece explícitamente."
+    },
+    {
+      "id": "R-018",
+      "origen": "CC-011",
+      "destino": "CC-038",
+      "tipo": "unidades de un proyecto historiográfico común",
+      "certeza": "documentada",
+      "evidencia": "Son libros diferentes de la Historia general de las cosas de Nueva España; no se cuentan como testimonios independientes por defecto.",
+      "referencias": [
+        "B21"
+      ],
+      "localizador": "Rivas, pp. 14–16; Códice Florentino, libros I, VIII, XI y XII.",
+      "estado_cotejo": "referencia secundaria; cotejo independiente de los originales pendiente",
+      "direccion_semantica": "no direccional",
+      "convencion_direccion": "La conexión expresa únicamente el tipo registrado; no implica filiación salvo cuando se establece explícitamente."
+    },
+    {
+      "id": "R-019",
+      "origen": "CC-033",
+      "destino": "CC-035",
+      "tipo": "correspondencia iconográfica propuesta",
+      "certeza": "hipotética",
+      "evidencia": "Rivas refiere que Aguilera combina el Plano de Uppsala y Teotenantzin para interpretar los cultos del Tepeyac. No se ha comprobado la lectura de los signos.",
+      "referencias": [
+        "B21"
+      ],
+      "localizador": "Rivas, p. 19, nota 19.",
+      "estado_cotejo": "referencia secundaria; cotejo independiente de los originales pendiente",
+      "direccion_semantica": "no direccional",
+      "convencion_direccion": "La conexión expresa únicamente el tipo registrado; no implica filiación salvo cuando se establece explícitamente."
     }
   ],
   "bib": [
@@ -1171,6 +1676,42 @@
       "referencia": "UNAM. Noticonquista: Cortés envía cartas y el quinto real al Rey de España.",
       "url": "https://www.noticonquista.unam.mx/index.php/historica/925/1915",
       "nota": "Extracto indexado de Gómara; edición Dastin 2000, cotejo pendiente."
+    },
+    {
+      "id": "B21",
+      "referencia": "Rivas Castro, Francisco (2000). Nuevos datos arqueológicos del culto a deidades femeninas y masculinas en los cerros del Tepeyacac, Zacahuitzco y Yohualtecatl. Cuicuilco 7(20), 13–32.",
+      "url": "https://www.revistas.inah.gob.mx/index.php/cuicuilco/article/view/20445",
+      "nota": "Artículo íntegro consultado en PDF aportado por el investigador; no se reproduce el PDF."
+    },
+    {
+      "id": "B22",
+      "referencia": "Martínez Baracs, Rodrigo. Tepeyac en la conquista de México: problemas historiográficos. En Aguilera y Montero (coords.), Tepeyac. Estudios históricos (2000).",
+      "url": "https://fliphtml5.com/oedap/zrpo/Tepeyac%252C_estudios_histo%25CC%2581ricos/",
+      "nota": "Rivas cita versión en prensa de 1999; publicación identificada, paginación definitiva por revisar."
+    },
+    {
+      "id": "B23",
+      "referencia": "Noguez, Xavier (1993). Documentos guadalupanos. El Colegio Mexiquense / FCE.",
+      "url": "https://books.google.com/books/about/Documentos_guadalupanos.html?id=ucFaAAAAMAAJ",
+      "nota": "Referencia bibliográfica localizada; no se ha recuperado el texto íntegro."
+    },
+    {
+      "id": "B24",
+      "referencia": "Noguez, Xavier. De Tonantzin a la Virgen de Guadalupe. Arqueología Mexicana.",
+      "url": "https://arqueologiamexicana.mx/node/1688",
+      "nota": "Discusión de la producción europea y tardía del llamado Códice de Teotenantzin."
+    },
+    {
+      "id": "B25",
+      "referencia": "Broda, Johanna (1991). The Sacred Landscape of Aztec Calendar Festivals: Myth, Nature and Society. En David Carrasco (ed.), To Change Place, pp. 74–120.",
+      "url": "https://www.revistas.inah.gob.mx/index.php/cuicuilco/article/view/20445",
+      "nota": "Referencia indirecta: Rivas, pp. 20–21; localizar edición original."
+    },
+    {
+      "id": "B26",
+      "referencia": "Martínez Baracs, Rodrigo (2021). La conquista de México. Historia Mexicana.",
+      "url": "https://www.scielo.org.mx/scielo.php?pid=S2448-65312021000300079&script=sci_arttext",
+      "nota": "Discusión historiográfica de Torquemada y de la tradición textual de Motolinía."
     }
   ],
   "compar": [
@@ -1285,6 +1826,52 @@
       "pregunta": "¿Qué coincidencias y diferencias permiten proponer una fuente común?",
       "pasajes": [],
       "estado": "Hipótesis historiográfica; no se han alineado pasajes. Separar cronología prehispánica de relato de conquista."
+    },
+    {
+      "id": "D05",
+      "titulo": "Tepeyacac y la transformación del paisaje ritual",
+      "documentos": [
+        "CC-027",
+        "CC-028",
+        "CC-029",
+        "CC-030",
+        "CC-031",
+        "CC-032",
+        "CC-033",
+        "CC-034",
+        "CC-035",
+        "CC-036",
+        "CC-037",
+        "CC-038"
+      ],
+      "pregunta": "¿Cómo se transformó el paisaje ceremonial y cómo se transmitieron las noticias de los cultos, sin confundir testimonios de distinta fecha y naturaleza?",
+      "pasajes": [
+        {
+          "id": "CC-027",
+          "localizador": "Rivas, pp. 19, 21, 24; Monarquía indiana, II, LVIII; VI, XXIII; X, VII",
+          "observacion": "La referencia a Zacahuitzco y a la guerra entre Tenochtitlan y Tlatelolco de 1473 permite examinar la dimensión política del espacio ceremonial. La procedencia tlatelolca propuesta no está demostrada.",
+          "evidencias": []
+        },
+        {
+          "id": "CC-029",
+          "localizador": "Rivas, p. 16; Ciudad Real, I, cap. X, p. 68 (ed. 1976)",
+          "observacion": "Ichpochtli como denominación de un culto: no confundir traducción cristiana, advocación e identidad de una deidad.",
+          "evidencias": []
+        },
+        {
+          "id": "CC-035",
+          "localizador": "Rivas, pp. 13–18, figura 1, y 22–24, fotografías III–IV",
+          "observacion": "Dibujo del XVIII y restos escultóricos observados en 1999. La identificación entre ambos y su destrucción por Zumárraga son hipótesis, no resultados demostrados.",
+          "evidencias": []
+        },
+        {
+          "id": "CC-038",
+          "localizador": "Rivas, pp. 14–16, 22, 26; libro XI, nota; libros I y VIII",
+          "observacion": "Cotejar tradiciones, denominaciones y lugares con las unidades textuales pertinentes; separar observación y reelaboración editorial.",
+          "evidencias": []
+        }
+      ],
+      "estado": "Expediente contextual. Rivas, pp. 20–32: paisaje ritual de Tepeyacac, Zacahuitzco, Yohualtecatl, Yohualtepetl y Atzacoalco; restos escultóricos, plataforma bajo la Capilla de Indios, cerámica, petrograbados y escultura asociada a Tláloc. Los informes de 1999–2000 y Urdapilleta (1991) son pistas archivísticas, no testimonios recuperados. No se demuestra continuidad directa entre los cultos prehispánicos y guadalupano. Hipótesis astronómicas y etimológicas requieren verificación independiente. La arqueología se registra como evidencia contextual en este expediente, no como filiación textual ni como fuente textual autónoma."
     }
   ],
   "chron": [
@@ -1340,19 +1927,33 @@
       "documentos": [
         "CC-014"
       ]
+    },
+    {
+      "fecha": "1473",
+      "evento": "Guerra entre Tenochtitlan y Tlatelolco: episodio ritual en Zacahuitzco narrado retrospectivamente por Torquemada (Rivas, pp. 21, 24).",
+      "documentos": [
+        "CC-027"
+      ]
+    },
+    {
+      "fecha": "1585",
+      "evento": "Paso de Alonso Ponce por Tepeaquilla, según Ciudad Real citado por Rivas.",
+      "documentos": [
+        "CC-029"
+      ]
     }
   ],
   "stats": {
     "nucleo": 20,
-    "candidatos": 6,
+    "candidatos": 18,
     "nodos_hipoteticos": 2,
-    "relaciones": 12,
-    "documentadas": 2,
-    "probables": 5,
-    "hipoteticas": 5,
-    "recursos": 46,
-    "bibliografia": 20,
-    "expedientes": 4
+    "relaciones": 19,
+    "documentadas": 3,
+    "probables": 9,
+    "hipoteticas": 7,
+    "recursos": 67,
+    "bibliografia": 26,
+    "expedientes": 5
   },
   "paragraphs": [
     "Crónicas y documentos de la conquista de México",
@@ -1455,6 +2056,20 @@
       "evento": "Edición Kruell, UNAM, identificada en v0.2.0",
       "documentos": [
         "CC-019"
+      ]
+    },
+    {
+      "fecha": "1615",
+      "evento": "Primera impresión de Monarquía indiana",
+      "documentos": [
+        "CC-027"
+      ]
+    },
+    {
+      "fecha": "1892",
+      "evento": "Edición del Manual de ministros de indios citada por Rivas",
+      "documentos": [
+        "CC-034"
       ]
     }
   ],
@@ -1707,6 +2322,102 @@
       "copia_primaria_local": false,
       "estado": "localización parcial",
       "siguiente": "Recuperar edición/testimonio íntegro e identificar paginación, licencia y procedencia",
+      "derechos": "sin autorización de reproducción establecida"
+    },
+    {
+      "id": "CC-027",
+      "obra": "Monarquía indiana",
+      "copia_primaria_local": false,
+      "estado": "localización parcial",
+      "siguiente": "Verificar testimonio, edición, pasaje, localizador y derechos de reproducción.",
+      "derechos": "sin autorización de reproducción establecida"
+    },
+    {
+      "id": "CC-028",
+      "obra": "Historia de los indios de la Nueva España",
+      "copia_primaria_local": false,
+      "estado": "localización parcial",
+      "siguiente": "Verificar testimonio, edición, pasaje, localizador y derechos de reproducción.",
+      "derechos": "sin autorización de reproducción establecida"
+    },
+    {
+      "id": "CC-029",
+      "obra": "Tratado curioso y docto de las grandezas de la Nueva España",
+      "copia_primaria_local": false,
+      "estado": "localización parcial",
+      "siguiente": "Verificar testimonio, edición, pasaje, localizador y derechos de reproducción.",
+      "derechos": "sin autorización de reproducción establecida"
+    },
+    {
+      "id": "CC-030",
+      "obra": "Códice Borbónico",
+      "copia_primaria_local": false,
+      "estado": "localización parcial",
+      "siguiente": "Verificar testimonio, edición, pasaje, localizador y derechos de reproducción.",
+      "derechos": "sin autorización de reproducción establecida"
+    },
+    {
+      "id": "CC-031",
+      "obra": "Códice Telleriano-Remensis",
+      "copia_primaria_local": false,
+      "estado": "localización parcial",
+      "siguiente": "Verificar testimonio, edición, pasaje, localizador y derechos de reproducción.",
+      "derechos": "sin autorización de reproducción establecida"
+    },
+    {
+      "id": "CC-032",
+      "obra": "Códice de Huamantla",
+      "copia_primaria_local": false,
+      "estado": "localización parcial",
+      "siguiente": "Verificar testimonio, edición, pasaje, localizador y derechos de reproducción.",
+      "derechos": "sin autorización de reproducción establecida"
+    },
+    {
+      "id": "CC-033",
+      "obra": "Plano de México conocido como Plano de Uppsala",
+      "copia_primaria_local": false,
+      "estado": "localización parcial",
+      "siguiente": "Verificar testimonio, edición, pasaje, localizador y derechos de reproducción.",
+      "derechos": "sin autorización de reproducción establecida"
+    },
+    {
+      "id": "CC-034",
+      "obra": "Manual de ministros de indios para el conocimiento de sus idolatrías y extirpación de ellas",
+      "copia_primaria_local": false,
+      "estado": "localización parcial",
+      "siguiente": "Verificar testimonio, edición, pasaje, localizador y derechos de reproducción.",
+      "derechos": "sin autorización de reproducción establecida"
+    },
+    {
+      "id": "CC-035",
+      "obra": "Códice de Teotenantzin (denominación convencional)",
+      "copia_primaria_local": false,
+      "estado": "localización parcial",
+      "siguiente": "Verificar testimonio, edición, pasaje, localizador y derechos de reproducción.",
+      "derechos": "sin autorización de reproducción establecida"
+    },
+    {
+      "id": "CC-036",
+      "obra": "Plan que pertenece a los naturales de Santa Isabel Tola año de 1795",
+      "copia_primaria_local": false,
+      "estado": "localización parcial",
+      "siguiente": "Verificar testimonio, edición, pasaje, localizador y derechos de reproducción.",
+      "derechos": "sin autorización de reproducción establecida"
+    },
+    {
+      "id": "CC-037",
+      "obra": "Calendario mexicano, latino y castellano",
+      "copia_primaria_local": false,
+      "estado": "localización parcial",
+      "siguiente": "Verificar testimonio, edición, pasaje, localizador y derechos de reproducción.",
+      "derechos": "sin autorización de reproducción establecida"
+    },
+    {
+      "id": "CC-038",
+      "obra": "Historia general de las cosas de Nueva España: libros I, VIII y XI",
+      "copia_primaria_local": false,
+      "estado": "localización parcial",
+      "siguiente": "Verificar testimonio, edición, pasaje, localizador y derechos de reproducción.",
       "derechos": "sin autorización de reproducción establecida"
     }
   ]

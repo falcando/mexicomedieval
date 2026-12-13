@@ -21,8 +21,8 @@ export const RESEARCH_RESOURCES: ResearchResource[] = [
     kicker: { es: "Catálogo de investigación", en: "Research catalogue" },
     title: { es: "Crónicas y documentos de la conquista de México", en: "Chronicles and documents of the conquest of Mexico" },
     description: {
-      es: "Catálogo crítico, cronológico y relacional de fuentes históricas, con fichas documentales, cronologías, grafos de filiación, confrontación de testimonios y bibliografía. Versión preliminar 0.2.0.",
-      en: "A critical, chronological and relational catalogue of historical sources, with documentary entries, timelines, textual relationship graphs, comparative readings and bibliography. Preliminary version 0.2.0; research content currently in Spanish.",
+      es: "Catálogo cronológico y relacional de fuentes históricas textuales de la conquista de México, con fichas documentales, cronologías, grafos de relaciones, confrontación de testimonios y bibliografía. Versión preliminar 0.3.0.",
+      en: "A chronological and relational catalogue of historical textual sources for the conquest of Mexico, with documentary entries, timelines, relationship graphs, comparative readings and bibliography. Preliminary version 0.3.0; research content currently in Spanish.",
     },
   },
   {
