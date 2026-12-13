@@ -12,7 +12,7 @@ export function ConquistaCataloguePage() {
   useEffect(() => { if (root.current) mountCatalogue(root.current, data); }, []);
   return (
     <PageContainer
-      pretitle={locale === "es" ? "Catálogo de investigación · v0.3.1" : "Research catalogue · v0.3.1"}
+      pretitle={locale === "es" ? "Catálogo de investigación" : "Research catalogue"}
       title={locale === "es" ? "Crónicas y documentos de la conquista de México" : "Chronicles and documents of the conquest of Mexico"}
       subtitle={locale === "es" ? "Catálogo cronológico y relacional de fuentes históricas textuales." : "A chronological and relational catalogue of historical textual sources."}
     >
@@ -21,7 +21,7 @@ export function ConquistaCataloguePage() {
         <div className="stats" id="stats" />
         <nav className="cc-tabs" id="nav" aria-label="Secciones del catálogo" />
         <div id="main" />
-        <p className="cc-footer">Versión preliminar de investigación · 12 de diciembre de 2026 · Los enlaces externos no son copias locales.</p>
+        <p className="cc-footer">Los enlaces externos no son copias locales.</p>
       </div>
     </PageContainer>
   );
