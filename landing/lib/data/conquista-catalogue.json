@@ -68,11 +68,12 @@
         {
           "titulo": "García Icazbalceta: Itinerario",
           "url": "https://www.letrasmexicanas.mx/portales/academia_mexicana_de_la_lengua/obra-visor/coleccion-de-documentos-para-la-historia-de-mexicotomo-primero--0/html/02e07d52-8798-420d-8e9a-af2027d3c251_63.html",
-          "estado": "texto",
-          "nota": "Abierto; inicio en p. 281; verificar final y lengua de la edición.",
+          "estado": "pasaje consultado",
+          "nota": "Colección, tomo I, p. 281: inicio de traducción castellana; salida de Cuba el 1 mayo 1518 según relato.",
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
-          "categoria": "edicion"
+          "categoria": "edicion",
+          "fecha_reconsulta": "2026-12-13"
         }
       ],
       "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
@@ -185,14 +186,15 @@
         {
           "titulo": "Memoria Política de México: transcripción",
           "url": "https://memoriapoliticademexico.org/Textos/1Independencia/1522CRC.html",
-          "estado": "texto indexado",
-          "nota": "Distinguir las varias cédulas de la misma fecha; cotejo archivístico pendiente.",
+          "estado": "pasaje consultado",
+          "nota": "Nombramiento de 15 octubre 1522: cláusula de reserva de derechos y ejercicio de justicia civil y criminal. No original archivístico.",
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
-          "categoria": "edicion"
+          "categoria": "edicion",
+          "fecha_reconsulta": "2026-12-13"
         }
       ],
-      "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
+      "nota_revision": "Cotejada transcripción de nombramiento: reserva derechos de Velázquez y Cortés; verificar localizador archivístico e instrucciones separadas.",
       "origen": "Cronicas Conquista.docx, fila 5",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -360,11 +362,12 @@
         {
           "titulo": "Biblioteca Cervantes: edición HTML",
           "url": "https://www.lluisvives.com/obra-visor/cronica-de-la-nueva-espana--0/html/29922ac8-e981-4372-adcc-8c3c6643fdaa_1.htm",
-          "estado": "texto",
-          "nota": "Abierto, libro primero; navegación por la edición.",
+          "estado": "pasaje consultado",
+          "nota": "Argumento y sumario del libro primero: exposición natural, social y política previa a relato de conquista; cotejo del texto completo pendiente.",
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
-          "categoria": "edicion"
+          "categoria": "edicion",
+          "fecha_reconsulta": "2026-12-13"
         }
       ],
       "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
@@ -449,9 +452,18 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "documento"
+        },
+        {
+          "titulo": "Relación de 1585, edición de Pastrana (2026)",
+          "url": "https://isbnmexico.indautor.cerlalc.org/catalogo.php?mode=detalle&nt=496149",
+          "estado": "ficha ISBN localizada",
+          "nota": "Redacción separada; Ms. 811, Montserrat. No sustituye el Florentino.",
+          "categoria": "edicion",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
         }
       ],
-      "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
+      "nota_revision": "Distinguir columnas castellana y nahua del Florentino, y redacción castellana de 1585, Ms. 811 de Montserrat; edición crítica 2026 localizada.",
       "origen": "Cronicas Conquista.docx, fila 11",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -510,11 +522,12 @@
         {
           "titulo": "Historia de Tlaxcala: Chavero 1892",
           "url": "https://www.cervantesvirtual.com/obra/historia-de-tlaxcala--0/",
-          "estado": "texto",
-          "nota": "Abierto; edición HTML.",
+          "estado": "ficha editorial consultada",
+          "nota": "Edición de México, 1892, digital 2007, URI persistente bmcd7977. Distinta de Descripción.",
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
-          "categoria": "edicion"
+          "categoria": "edicion",
+          "fecha_reconsulta": "2026-12-13"
         },
         {
           "titulo": "Manuscrito de Glasgow: UNAM",
@@ -561,11 +574,12 @@
         {
           "titulo": "Reconstrucción digital UNAM: versiones",
           "url": "https://lienzodetlaxcala.unam.mx/el-lienzo-y-sus-versiones/",
-          "estado": "visor",
-          "nota": "Abierto. Distingue los originales perdidos y copias posteriores.",
+          "estado": "descripción institucional consultada",
+          "nota": "Encargo 1552; ejemplares destinados al rey, sede virreinal y Tlaxcala perdidos. Dos copias del ejemplar de Tlaxcala. Relación de murales y Glasgow no prueba copia directa.",
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
-          "categoria": "documento"
+          "categoria": "documento",
+          "fecha_reconsulta": "2026-12-13"
         }
       ],
       "nota_revision": "El proyecto UNAM sitúa el encargo en 1552; originales perdidos, copias posteriores. No trazar dependencia directa Glasgow–Lienzo sin cotejo.",
@@ -662,10 +676,20 @@
         },
         {
           "titulo": "Castañeda de la Paz y Oudijk (2012): conquista y colonia",
-          "url": "https://www.academia.edu/80078108/La_Conquista_y_la_Colonia_en_el_C%C3%B3dice_Azcatitlan",
+          "url": "https://doi.org/10.4000/jsa.12322",
           "estado": "referencia localizada",
-          "nota": "Estudio especializado; no prueba por sí solo una datación definitiva.",
-          "categoria": "estudio"
+          "nota": "Volumen 98(2), 2012, publicación electrónica 2015; ficha editorial reproducida en copia.",
+          "categoria": "estudio",
+          "fecha_reconsulta": "2026-12-13"
+        },
+        {
+          "titulo": "Rajagopalan (2019): folios desaparecidos",
+          "url": "https://doi.org/10.18441/ibam.19.2019.71.51-76",
+          "estado": "resumen consultado",
+          "nota": "Reconstrucción hipotética; no convierte folios perdidos en fuentes conservadas.",
+          "categoria": "estudio",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
         }
       ],
       "nota_revision": "Datación/autenticidad abiertas; evitar convertir la manufactura tardía en hecho establecido.",
@@ -825,9 +849,27 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "edicion"
+        },
+        {
+          "titulo": "Edición crítica de O’Gorman",
+          "url": "https://historicas.unam.mx/publicaciones/catalogo/ficha?id=152a",
+          "estado": "ficha localizada",
+          "nota": "Identificación de edición crítica, no texto leído.",
+          "categoria": "edicion",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Inoue Okubo: fuentes de Historia de la nación chichimeca",
+          "url": "https://www.noticonquista.unam.mx/amoxtli/2829/2822",
+          "estado": "estudio consultado",
+          "nota": "Identifica fuentes no exclusivamente acolhuas; pasajes originales pendientes.",
+          "categoria": "estudio",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
         }
       ],
-      "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
+      "nota_revision": "No reducir memoria a una voz únicamente acolhua: Inoue Okubo identifica fuentes castellanas y otras indígenas, entre ellas Tlaxcala, Chalco y Michoacán. Cotejo primario pendiente.",
       "origen": "Cronicas Conquista.docx, fila 20",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -853,11 +895,12 @@
         {
           "titulo": "Amatl: edición García Icazbalceta 1866",
           "url": "https://amatl.com.mx/cronista/tapia-relacion-conquista-de-mexico",
-          "estado": "texto indexado",
-          "nota": "Edición identificada.",
+          "estado": "introducción editorial consultada",
+          "nota": "Transcripción de García Icazbalceta 1866, tomo II, pp. 554–594, copia de la RAH. Fecha de composición y signatura pendientes.",
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
-          "categoria": "edicion"
+          "categoria": "edicion",
+          "fecha_reconsulta": "2026-12-13"
         }
       ],
       "nota_revision": "Ampliación propuesta y documentada; no contabilizar como entrada consolidada.",
@@ -933,9 +976,27 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "documento"
+        },
+        {
+          "titulo": "Tovar Codex, John Carter Brown Library, Codex Ind 2",
+          "url": "https://archive.org/details/tovarcodex00tova",
+          "estado": "localización corroborada; acceso no comprobado",
+          "nota": "Original material diferenciado de transcripción Phillipps; no imágenes consultadas.",
+          "categoria": "documento",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Battcock (2025): historia y transmisión de Manuscrito Tovar",
+          "url": "https://doi.org/10.22201/iib.2594178xe.2025.1.532",
+          "estado": "artículo consultado selectivamente",
+          "nota": "Correspondencia Acosta/Tovar y tratados encuadernados; no sustituye cotejo primario.",
+          "categoria": "estudio",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
         }
       ],
-      "nota_revision": "Ampliación propuesta y documentada; no contabilizar como entrada consolidada.",
+      "nota_revision": "Original JCB Codex Ind 2 y copia Phillipps ca. 1862 en LoC; distinguir correspondencia, historia, ritos, calendario y Códice Ramírez.",
       "origen": "Investigación del 2026-12-12",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -982,6 +1043,15 @@
           "estado": "recurso localizado",
           "nota": "Edición digital identificada en la Biblioteca Virtual Miguel de Cervantes; cotejo de los capítulos pendientes.",
           "categoria": "edicion"
+        },
+        {
+          "titulo": "Acosta, tomo II, Project Gutenberg",
+          "url": "https://www.gutenberg.org/cache/epub/50430/pg50430-images.html",
+          "estado": "pasaje consultado",
+          "nota": "Libro VI, cap. I: autor declara utilización de Tovar; no prueba dependencia de todo libro VII.",
+          "categoria": "edicion",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
         }
       ],
       "nota_revision": "Ampliación propuesta y documentada; no contabilizar como entrada consolidada.",
@@ -1051,12 +1121,13 @@
       "fuentes": [
         {
           "titulo": "Archivo Histórico Provincial de Sevilla: ficha documental",
-          "url": "https://www.juntadeandalucia.es/cultura/archivos/web_es/contenido?id=7d663f75-2510-11ec-bec7-000ae4865a5f&idActivo=&idArchivo=d9f0f1ac-58a4-11dd-b44b-31450f5b9dd5&idContArch=82d41584-62db-11dd-92d8-31450f5b9dd5",
-          "estado": "ficha consultada",
-          "nota": "Referencia archivística: Protocolos notariales de Sevilla, 2230P; verificar folios y traslado.",
+          "url": "https://www.juntadeandalucia.es/cultura/archivos/web_es/contenido?id=7d663f75-2510-11ec-bec7-000ae4865a5f&idActivo=&idArchivo=d9f0f1ac-58a4-11dd-b44b-31450f5b9dd5&idContArch=9fa14e6d-3893-11de-8026-000ae4865a5f",
+          "estado": "descripción archivística consultada",
+          "nota": "Custodia AHP Sevilla, Protocolos notariales 2230P; traslado de poder de 6 julio 1519 en carta de obligación 9 diciembre 1519. Folios pendientes.",
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
-          "categoria": "documento"
+          "categoria": "documento",
+          "fecha_reconsulta": "2026-12-13"
         },
         {
           "titulo": "Reproducción anunciada por la ficha",
@@ -1068,7 +1139,7 @@
           "categoria": "documento"
         }
       ],
-      "nota_revision": "Candidato documental independiente. No establecer una filiación o identidad con la «Primera relación»; su inclusión en el expediente temático es contextual.",
+      "nota_revision": "Custodio confirmado en descripción AHP Sevilla, 2230P, no Huelva. No equivale a comunicación cortesiana perdida; falta folio y lectura de traslado.",
       "origen": "Ficha institucional del archivo, consulta 2026-12-12",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1477,6 +1548,15 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "procedencia"
+        },
+        {
+          "titulo": "Noguez: naturaleza y origen del documento",
+          "url": "https://arqueologiamexicana.mx/mexico-antiguo/codice-de-teotenantzin-ni-codice-ni-prehispanico",
+          "estado": "estudio consultado",
+          "nota": "Producción europea del siglo XVIII y procedencia Boturini; no reproducción primaria.",
+          "categoria": "estudio",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
         }
       ],
       "estado": "candidato",
@@ -1511,6 +1591,15 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "procedencia"
+        },
+        {
+          "titulo": "Amoxcalli: títulos de tierras de Santa Isabel Tola",
+          "url": "https://www.amoxcalli.org.mx/fichaTecnica.php?id=094",
+          "estado": "descripción de documento relacionado consultada",
+          "nota": "Títulos 94 y 222, y copia del plano en 1794. No corresponde necesariamente al plan de 1795.",
+          "categoria": "estudio",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
         }
       ],
       "estado": "candidato",
@@ -1689,7 +1778,8 @@
       ],
       "localizador": "Discusión sobre fuentes de Gómara; localizar loci específicos.",
       "estado_cotejo": "pendiente de cotejo de variantes",
-      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca"
+      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca",
+      "direccion_semantica": "direccional"
     },
     {
       "id": "R-005",
@@ -1708,7 +1798,8 @@
         "E-002",
         "E-003"
       ],
-      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca"
+      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca",
+      "direccion_semantica": "direccional"
     },
     {
       "id": "R-006",
@@ -1725,7 +1816,8 @@
       ],
       "localizador": "Cotejos Durán–Tezozómoc; no se conserva el arquetipo.",
       "estado_cotejo": "pendiente de cotejo de variantes",
-      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca"
+      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca",
+      "direccion_semantica": "direccional"
     },
     {
       "id": "R-007",
@@ -1742,7 +1834,8 @@
       ],
       "localizador": "Cotejos de pasajes prehispánicos; sección de conquista no conservada según B05.",
       "estado_cotejo": "pendiente de cotejo de variantes",
-      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca"
+      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca",
+      "direccion_semantica": "direccional"
     },
     {
       "id": "R-008",
@@ -1750,30 +1843,34 @@
       "destino": "CC-023",
       "tipo": "reelaboración propuesta",
       "certeza": "probable",
-      "evidencia": "La bibliografía propone utilización de Durán por Tovar, con debate sobre las fuentes y redacciones.",
+      "evidencia": "Battcock reproduce la carta de Tovar en la que declara haberse auxiliado de un libro de un dominico. Identificación con Durán es argumento historiográfico; no equivale a dependencia total.",
       "referencias": [
-        "B01",
         "B03",
-        "B04"
+        "B02"
       ],
-      "localizador": "Relación del origen de los indios; cotejar capítulos.",
-      "estado_cotejo": "pendiente de cotejo de variantes",
-      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca"
+      "localizador": "Tovar, Respuesta al padre Acosta, ed. Lafaye 1972, pp. 3–5, citada por Battcock 2025",
+      "estado_cotejo": "Cita primaria mediada por estudio; verificar carta directamente.",
+      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca",
+      "direccion_semantica": "direccional"
     },
     {
       "id": "R-009",
       "origen": "CC-023",
       "destino": "CC-024",
-      "tipo": "utilización de materiales",
-      "certeza": "probable",
-      "evidencia": "La historiografía vincula Tovar con Acosta, especialmente libro VII; localizar pasajes y correspondencia.",
+      "tipo": "reconocimiento explícito de fuente informativa; alcance del libro VII por cotejar",
+      "certeza": "documentada",
+      "evidencia": "Acosta menciona a Juan de Tovar como informante sobre México en el libro VI, cap. I. El alcance de la utilización de la segunda relación en el libro VII requiere colación.",
       "referencias": [
-        "B01",
-        "B03"
+        "B03",
+        "B48"
       ],
-      "localizador": "Acosta, libro VII; correspondencia de Tovar.",
-      "estado_cotejo": "pendiente de cotejo de variantes",
-      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca"
+      "localizador": "Libro VI, cap. I",
+      "estado_cotejo": "Pasaje consultado; identidad exacta de préstamos pendientes",
+      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca",
+      "evidencias": [
+        "E-007"
+      ],
+      "direccion_semantica": "direccional"
     },
     {
       "id": "R-010",
@@ -1788,7 +1885,8 @@
       ],
       "localizador": "Comparación de pasajes; evitar extender a toda la obra.",
       "estado_cotejo": "pendiente de cotejo de variantes",
-      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca"
+      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca",
+      "direccion_semantica": "no direccional"
     },
     {
       "id": "R-011",
@@ -1819,7 +1917,8 @@
       ],
       "localizador": "Sección de conquista de Durán, pendiente de localización exacta.",
       "estado_cotejo": "pendiente de cotejo de variantes",
-      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca"
+      "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca",
+      "direccion_semantica": "direccional"
     },
     {
       "id": "R-013",
@@ -1932,6 +2031,38 @@
       "estado_cotejo": "referencia secundaria; cotejo independiente de los originales pendiente",
       "direccion_semantica": "no direccional",
       "convencion_direccion": "La conexión expresa únicamente el tipo registrado; no implica filiación salvo cuando se establece explícitamente."
+    },
+    {
+      "id": "R-020",
+      "origen": "CC-008",
+      "destino": "CC-020",
+      "tipo": "utilización de materiales propuesta",
+      "certeza": "probable",
+      "evidencia": "Inoue Okubo identifica coincidencia de descripción de bandera de Cortés y otros pasajes; no se ha leído la edición crítica de Ixtlilxóchitl para verificar.",
+      "referencias": [
+        "B53",
+        "B52"
+      ],
+      "localizador": "Historia de la nación chichimeca, descripción de navíos; localizador exacto pendiente",
+      "estado_cotejo": "Estudio consultado, cotejo primario pendiente",
+      "direccion_semantica": "direccional",
+      "convencion_direccion": "Fuente o antecedente hacia recepción, excepto referencia retrospectiva o relación no direccional; no implica filiación global."
+    },
+    {
+      "id": "R-021",
+      "origen": "CC-023",
+      "destino": "CC-037",
+      "tipo": "transferencia pictográfica propuesta entre unidades calendáricas",
+      "certeza": "hipotética",
+      "evidencia": "Ficha de Glass recoge hipótesis de Kubler y Gibson sobre copia de pictografía del calendario de Tovar por Kalendario mexicano; no implica dependencia del relato de conquista.",
+      "referencias": [
+        "B66",
+        "B40"
+      ],
+      "localizador": "Calendario Tovar; localizar láminas y folios",
+      "estado_cotejo": "Referencia secundaria; colación pendiente",
+      "direccion_semantica": "direccional",
+      "convencion_direccion": "Fuente o antecedente hacia recepción, excepto referencia retrospectiva o relación no direccional; no implica filiación global."
     }
   ],
   "bib": [
@@ -1953,11 +2084,11 @@
     },
     {
       "id": "B03",
-      "referencia": "El Manuscrito Tovar y sus misterios velados (2025).",
-      "url": "https://www.scielo.org.mx/scielo.php?pid=S2594-178X2025000100051&script=sci_arttext",
-      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación.",
+      "referencia": "Battcock, Clementina. 2025. El Manuscrito Tovar y sus misterios velados. Bibliographica 8(1). DOI: 10.22201/iib.2594178xe.2025.1.532.",
+      "url": "https://doi.org/10.22201/iib.2594178xe.2025.1.532",
+      "nota": "Consultadas secciones sobre composición del manuscrito, cartas entre Tovar y Acosta, historiografía de Crónica X; la autora distingue reconstrucción historiográfica de filiación comprobada.",
       "categoria": "especializada",
-      "consulta": "Referencia localizada"
+      "consulta": "Artículo consultado selectivamente"
     },
     {
       "id": "B04",
@@ -2081,9 +2212,9 @@
     },
     {
       "id": "B19",
-      "referencia": "Archivo Histórico Provincial de Huelva. Ficha sobre Hernán Cortés y su poder de 6 de julio de 1519.",
-      "url": "https://www.juntadeandalucia.es/cultura/archivos/web_es/contenido?id=7d663f75-2510-11ec-bec7-000ae4865a5f&idActivo=&idArchivo=127ac794-58a4-11dd-b44b-31450f5b9dd5&idContArch=82d41584-62db-11dd-92d8-31450f5b9dd5",
-      "nota": "Descripción archivística consultada, PDF no recuperado.",
+      "referencia": "Archivo Histórico Provincial de Sevilla. Documentos cortesianos: poder de 6 de julio de 1519, Protocolos notariales de Sevilla, 2230P.",
+      "url": "https://www.juntadeandalucia.es/cultura/archivos/web_es/contenido?id=7d663f75-2510-11ec-bec7-000ae4865a5f&idActivo=&idArchivo=d9f0f1ac-58a4-11dd-b44b-31450f5b9dd5&idContArch=9fa14e6d-3893-11de-8026-000ae4865a5f",
+      "nota": "Descripción consultada también en el portal AHP Huelva, que reproduce la misma noticia. Custodia indicada expresamente: Sevilla. Traslado en carta de obligación de 9 diciembre 1519; original del poder y folios pendientes de colación.",
       "categoria": "documento",
       "consulta": "Ficha consultada"
     },
@@ -2154,10 +2285,10 @@
     {
       "id": "B28",
       "referencia": "Pastrana Flores, Miguel. 2023. Historias de la Conquista. Aspectos de la historiografía de tradición náhuatl. 2.ª ed. México: UNAM, Instituto de Investigaciones Históricas.",
-      "url": "https://historicas.unam.mx/publicaciones/catalogo/ficha?id=438b",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/438b/historias_conquista.html",
       "categoria": "general",
       "consulta": "Referencia localizada",
-      "nota": "Registro bibliográfico identificado; lectura integral pendiente."
+      "nota": "Edición digital segunda, UNAM 2023. Índice y ficha editorial localizados; cuatro problemas comparativos: presagios, naturaleza atribuida a españoles, Moctezuma, sentido de conquista."
     },
     {
       "id": "B29",
@@ -2234,9 +2365,9 @@
     {
       "id": "B38",
       "referencia": "Castañeda de la Paz, María, y Michel R. Oudijk. 2012. La conquista y la colonia en el Códice Azcatitlan. Journal de la Société des Américanistes 98(2): 59–95.",
-      "url": "https://www.academia.edu/80078108/La_Conquista_y_la_Colonia_en_el_C%C3%B3dice_Azcatitlan",
+      "url": "https://doi.org/10.4000/jsa.12322",
       "categoria": "especializada",
-      "nota": "Año del volumen 2012; documento rector decía 2013. Registro consultado; cotejo íntegro pendiente.",
+      "nota": "Datos editoriales reproducidos en copia del artículo: volumen 98(2), 31 diciembre 2012, pp. 59–95; edición electrónica 10 diciembre 2015. Humanindex consigna 2013; se prefiere año del volumen. OpenEdition bloqueó acceso automatizado; no cotejo de texto íntegro.",
       "consulta": "Referencia localizada"
     },
     {
@@ -2310,6 +2441,158 @@
       "categoria": "documento",
       "consulta": "Referencia indexada",
       "nota": "El índice de búsqueda identifica los tres volúmenes; apertura devolvió aviso de cookies. No se verificaron permisos."
+    },
+    {
+      "id": "B48",
+      "referencia": "Acosta, José de. Historia natural y moral de las Indias, tomo II. Madrid, 1894. Project Gutenberg, eBook 50430.",
+      "url": "https://www.gutenberg.org/cache/epub/50430/pg50430-images.html",
+      "categoria": "edicion",
+      "consulta": "Pasaje consultado",
+      "nota": "Libro VI, cap. I: reconoce expresamente a Juan de Tovar para materias de México."
+    },
+    {
+      "id": "B49",
+      "referencia": "Sahagún, Bernardino de. Relación de la conquista de esta Nueva España como la contaron los soldados indios que se hallaron presentes, 1585. Edición de Miguel Pastrana Flores. UNAM, 2026, 304 pp. ISBN 978-607-647-265-1.",
+      "url": "https://isbnmexico.indautor.cerlalc.org/catalogo.php?mode=detalle&nt=496149",
+      "categoria": "edicion",
+      "consulta": "Ficha ISBN localizada",
+      "nota": "Edición registrada el 14 septiembre 2026; basada en manuscrito 811 de Montserrat. Texto no consultado."
+    },
+    {
+      "id": "B50",
+      "referencia": "Pastrana Flores, Miguel. Las cosas mal dichas y mal calladas: las diferencias entre la primera y la segunda versión de la Relación de la conquista de Nueva España de fray Bernardino de Sahagún. UNAM.",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/mundo/663_04_05_Miguel_Pastrana.pdf",
+      "categoria": "especializada",
+      "consulta": "Referencia localizada",
+      "nota": "Estudio comparativo identificado; lectura integral pendiente."
+    },
+    {
+      "id": "B51",
+      "referencia": "Rajagopalan, Angela Herren. 2019. Leyendo entre líneas: Un relato indígena de la conquista en los folios desaparecidos del Códice Azcatitlan. Iberoamericana 19(71): 51–76.",
+      "url": "https://doi.org/10.18441/ibam.19.2019.71.51-76",
+      "categoria": "especializada",
+      "consulta": "Resumen consultado",
+      "nota": "Reconstruye folios faltantes y propone censura posterior; hipótesis no equivale a recuperación material."
+    },
+    {
+      "id": "B52",
+      "referencia": "Alva Ixtlilxóchitl, Fernando de. Obras históricas. Edición, estudio introductorio y apéndice documental de Edmundo O’Gorman. 2 vols. UNAM.",
+      "url": "https://historicas.unam.mx/publicaciones/catalogo/ficha?id=152a",
+      "categoria": "edicion",
+      "consulta": "Ficha editorial localizada",
+      "nota": "Edición crítica; distinguir cada obra y sus testimonios."
+    },
+    {
+      "id": "B53",
+      "referencia": "Inoue Okubo, Yukitaka. ¿Cómo narrar la conquista en la posterioridad? La Historia de la nación chichimeca de Fernando de Alva Ixtlilxóchitl. Noticonquista, UNAM.",
+      "url": "https://www.noticonquista.unam.mx/amoxtli/2829/2822",
+      "categoria": "especializada",
+      "consulta": "Texto consultado",
+      "nota": "Identifica préstamos de Gómara y citas expresas de relaciones/pinturas tlaxcaltecas, texcocanas, chalcas y purépechas. Verificar en edición crítica."
+    },
+    {
+      "id": "B54",
+      "referencia": "The Last Acolhua: Alva Ixtlilxochitl and Elite Native Historiography in Early New Spain. Peter Villella. Colonial Latin American Review 23(1), 2014, 18–36.",
+      "url": "https://doi.org/10.1080/10609164.2013.877249",
+      "categoria": "especializada",
+      "consulta": "Referencia localizada",
+      "nota": "Citada en estudio sobre protagonismo de Tetzcoco; texto pendiente."
+    },
+    {
+      "id": "B55",
+      "referencia": "Battcock, Clementina, y Paloma Vargas. 2024. El Códice Ramírez: hallado, casi perdido, publicado. FCE / Conahcyt, 269 pp.",
+      "url": "https://nahuatl.historicas.unam.mx/index.php/ecn/article/view/78841",
+      "categoria": "edicion",
+      "consulta": "Referencia localizada mediante reseña",
+      "nota": "Edición y estudio; cotejar texto y ejemplares. Enlace a reseña académica, no a la edición."
+    },
+    {
+      "id": "B56",
+      "referencia": "Library of Congress. Historia de Mexico [with] the Tovar calendar. Copia de Elizabeth, Lady Phillipps, ca. 1862.",
+      "url": "https://www.loc.gov/item/2007581897",
+      "categoria": "documento",
+      "consulta": "Registro indexado",
+      "nota": "Copia decimonónica; original en John Carter Brown Library."
+    },
+    {
+      "id": "B57",
+      "referencia": "Tovar, Juan de. Tovar Codex, John Carter Brown Library, Codex Ind 2.",
+      "url": "https://archive.org/details/tovarcodex00tova",
+      "categoria": "documento",
+      "consulta": "Localización corroborada; visor no abierto",
+      "nota": "Digitalización citada por Battcock 2025 y catálogo relacionado; inspección de imágenes pendiente."
+    },
+    {
+      "id": "B58",
+      "referencia": "Noguez, Xavier. Códice de Teotenantzin. Ni códice ni prehispánico. Arqueología Mexicana.",
+      "url": "https://arqueologiamexicana.mx/mexico-antiguo/codice-de-teotenantzin-ni-codice-ni-prehispanico",
+      "categoria": "especializada",
+      "consulta": "Texto consultado",
+      "nota": "Documento del XVIII, papel y estilo europeos, colección Boturini; hipótesis de finalidad guadalupana."
+    },
+    {
+      "id": "B59",
+      "referencia": "Noguez, Xavier. Códice de Teotenantzin. Breve historia. Arqueología Mexicana.",
+      "url": "https://arqueologiamexicana.mx/mexico-antiguo/codice-de-teotenantzin-breve-historia",
+      "categoria": "especializada",
+      "consulta": "Texto consultado",
+      "nota": "Reconsidera localización de esculturas en Zacahuitzco."
+    },
+    {
+      "id": "B60",
+      "referencia": "Valero de García Lascuráin, Ana Rita. Títulos de tierras del pueblo de Santa Isabel Tola. Amoxcalli: Fondo Mexicano de la Bibliothèque nationale de France, 094 y 222.",
+      "url": "https://www.amoxcalli.org.mx/fichaTecnica.php?id=094",
+      "categoria": "especializada",
+      "consulta": "Descripción consultada",
+      "nota": "Distingue secciones y copias de títulos; menciona una copia del plano en 1794. No identificar automáticamente con plan fechado 1795."
+    },
+    {
+      "id": "B61",
+      "referencia": "Instituto de Investigaciones Históricas, UNAM. El Lienzo y sus versiones. Reconstrucción histórica digital del Lienzo de Tlaxcala.",
+      "url": "https://lienzodetlaxcala.unam.mx/el-lienzo-y-sus-versiones/",
+      "categoria": "documento",
+      "consulta": "Descripción consultada",
+      "nota": "Tres ejemplares perdidos; dos copias de ejemplar de Tlaxcala; murales como fuente de otras piezas."
+    },
+    {
+      "id": "B62",
+      "referencia": "Díaz, Juan (atribuido). Itinerario de la armada del rey católico a la isla de Yucatán, en la India, el año 1518. En Colección de documentos para la historia de México, tomo I, p. 281 y ss.",
+      "url": "https://www.letrasmexicanas.mx/portales/academia_mexicana_de_la_lengua/obra-visor/coleccion-de-documentos-para-la-historia-de-mexicotomo-primero--0/html/02e07d52-8798-420d-8e9a-af2027d3c251_63.html",
+      "categoria": "edicion",
+      "consulta": "Pasaje consultado",
+      "nota": "Comienzo de traducción castellana; no confundir con original impreso italiano."
+    },
+    {
+      "id": "B63",
+      "referencia": "Real cédula de nombramiento de Hernán Cortés como gobernador y capitán general. Valladolid, 15 octubre 1522. Transcripción en Memoria Política de México.",
+      "url": "https://memoriapoliticademexico.org/Textos/1Independencia/1522CRC.html",
+      "categoria": "edicion",
+      "consulta": "Pasaje consultado",
+      "nota": "Reserva derechos de Velázquez y Cortés; cotejo de signatura y original pendiente."
+    },
+    {
+      "id": "B64",
+      "referencia": "Tapia, Andrés de. Relación sobre la conquista de México. García Icazbalceta, Colección de documentos para la historia de México, tomo II, México, 1866, pp. 554–594. Transcripción en Amatl.",
+      "url": "https://amatl.com.mx/cronista/tapia-relacion-conquista-de-mexico",
+      "categoria": "edicion",
+      "consulta": "Introducción editorial consultada",
+      "nota": "Identifica copia RAH; sin colación y sin atribuir datación exacta."
+    },
+    {
+      "id": "B65",
+      "referencia": "Muñoz Camargo, Diego. Historia de Tlaxcala. Edición de Alfredo Chavero, México, 1892; edición digital Alicante, 2007.",
+      "url": "https://www.cervantesvirtual.com/nd/ark:/59851/bmcd7977",
+      "categoria": "edicion",
+      "consulta": "Ficha editorial consultada",
+      "nota": "No identificar con la Descripción de Glasgow."
+    },
+    {
+      "id": "B66",
+      "referencia": "John B. Glass. Tovar Calendar. Wiki Filología, UNAM.",
+      "url": "https://iifilologicas.unam.mx/wikfil/index.php/Tovar_Calendar",
+      "categoria": "especializada",
+      "consulta": "Ficha consultada",
+      "nota": "Diferencia calendario y relato histórico; recoge hipótesis de Kubler y Gibson sobre relación pictográfica con Kalendario mexicano."
     }
   ],
   "compar": [
@@ -2413,7 +2696,7 @@
           "observacion": "Buscar correspondencias imagen–imagen y texto–imagen; origen mural alternativo."
         }
       ],
-      "estado": "Descripción de Glasgow consultada; falta cotejo iconográfico con otras versiones."
+      "estado": "UNAM identifica tres ejemplares perdidos, dos copias del tlaxcalteca y murales relacionados. El cotejo lámina por lámina no se ha realizado."
     },
     {
       "id": "D04",
@@ -2427,8 +2710,17 @@
         "CC-024"
       ],
       "pregunta": "¿Qué coincidencias y diferencias permiten proponer una fuente común?",
-      "pasajes": [],
-      "estado": "Hipótesis historiográfica; no se han alineado pasajes. Separar cronología prehispánica de relato de conquista."
+      "pasajes": [
+        {
+          "id": "CC-024",
+          "localizador": "Libro VI, capítulo I",
+          "observacion": "Acosta reconoce a Tovar; cotejar libro VII con las unidades exactas del manuscrito.",
+          "evidencias": [
+            "E-007"
+          ]
+        }
+      ],
+      "estado": "Acosta declara utilización de Tovar (libro VI, cap. I); Battcock examina cartas y genealogías historiográficas. Se acredita recepción informativa, no arquetipo ni dependencia textual íntegra."
     },
     {
       "id": "D05",
@@ -2474,7 +2766,42 @@
           "evidencias": []
         }
       ],
-      "estado": "Expediente contextual. Rivas, pp. 20–32: paisaje ritual de Tepeyacac, Zacahuitzco, Yohualtecatl, Yohualtepetl y Atzacoalco; restos escultóricos, plataforma bajo la Capilla de Indios, cerámica, petrograbados y escultura asociada a Tláloc. Los informes de 1999–2000 y Urdapilleta (1991) son pistas archivísticas, no testimonios recuperados. No se demuestra continuidad directa entre los cultos prehispánicos y guadalupano. Hipótesis astronómicas y etimológicas requieren verificación independiente. La arqueología se registra como evidencia contextual en este expediente, no como filiación textual ni como fuente textual autónoma."
+      "estado": "Contrastadas interpretaciones de Noguez sobre materialidad y localización de esculturas, y descripción de Títulos de Santa Isabel Tola por Valero. No hay prueba de identidad con plano de 1795 ni continuidad cultual directa."
+    },
+    {
+      "id": "D06",
+      "titulo": "Legitimación municipal y jurisdicción regia",
+      "documentos": [
+        "CC-003",
+        "CC-005",
+        "CC-026"
+      ],
+      "pregunta": "¿Qué diferencia hay entre representación del cabildo, mandato de procuradores y jurisdicción otorgada por la Corona?",
+      "pasajes": [
+        {
+          "id": "CC-003",
+          "localizador": "Proemio",
+          "observacion": "Voz corporativa.",
+          "evidencias": [
+            "E-005"
+          ]
+        },
+        {
+          "id": "CC-005",
+          "localizador": "Cláusula de nombramiento",
+          "observacion": "Reserva derechos de las partes.",
+          "evidencias": [
+            "E-008"
+          ]
+        },
+        {
+          "id": "CC-026",
+          "localizador": "Protocolos 2230P",
+          "observacion": "Instrumento de representación, descripción institucional; traslado no cotejado.",
+          "evidencias": []
+        }
+      ],
+      "estado": "Cotejo parcial de transcripciones y ficha archivística."
     }
   ],
   "chron": [
@@ -2550,13 +2877,13 @@
     "nucleo": 20,
     "candidatos": 18,
     "nodos_hipoteticos": 2,
-    "relaciones": 18,
-    "documentadas": 3,
+    "relaciones": 20,
+    "documentadas": 4,
     "probables": 9,
-    "hipoteticas": 6,
-    "recursos": 78,
-    "bibliografia": 47,
-    "expedientes": 5
+    "hipoteticas": 7,
+    "recursos": 87,
+    "bibliografia": 66,
+    "expedientes": 6
   },
   "paragraphs": [
     "Crónicas y documentos de la conquista de México",
@@ -2745,6 +3072,50 @@
       "acceso": "pasaje consultado",
       "verificacion": "V3",
       "alcance": "Cortés atribuye a la comunicación anterior información sobre villas y noticia de Moctezuma; comparar contenido cabildal, sin identificar automáticamente las piezas.",
+      "fecha_consulta": "2026-12-13"
+    },
+    {
+      "id": "E-007",
+      "documento": "CC-024",
+      "localizador": "Historia natural y moral, libro VI, cap. I, tomo II, transcripción Project Gutenberg",
+      "cita": "y en las materias de Méjico Juan de Tovar",
+      "url": "https://www.gutenberg.org/cache/epub/50430/pg50430-images.html",
+      "acceso": "pasaje consultado en edición digital",
+      "verificacion": "V3",
+      "alcance": "Acosta reconoce fuente de información; no atribuir automáticamente todos los capítulos de libro VII a Tovar.",
+      "fecha_consulta": "2026-12-13"
+    },
+    {
+      "id": "E-008",
+      "documento": "CC-005",
+      "localizador": "Cédula de 15 octubre 1522, cláusula de nombramiento",
+      "cita": "sin perjuicio de cualesquier derecho",
+      "url": "https://memoriapoliticademexico.org/Textos/1Independencia/1522CRC.html",
+      "acceso": "pasaje consultado en edición digital",
+      "verificacion": "V3",
+      "alcance": "Reserva derechos pretendidos por Velázquez y Cortés; nombramiento no equivale a resolver litigios. Texto transcrito; falta cotejo archivístico.",
+      "fecha_consulta": "2026-12-13"
+    },
+    {
+      "id": "E-009",
+      "documento": "CC-002",
+      "localizador": "Itinerario, Colección tomo I, p. 281, inicio",
+      "cita": "Sábado, primer día del mes de Mayo",
+      "url": "https://www.letrasmexicanas.mx/portales/academia_mexicana_de_la_lengua/obra-visor/coleccion-de-documentos-para-la-historia-de-mexicotomo-primero--0/html/02e07d52-8798-420d-8e9a-af2027d3c251_63.html",
+      "acceso": "pasaje consultado en edición digital",
+      "verificacion": "V3",
+      "alcance": "Relato sitúa salida de Cuba el 1 de mayo de 1518. Traducción castellana, no impresión italiana cotejada.",
+      "fecha_consulta": "2026-12-13"
+    },
+    {
+      "id": "E-010",
+      "documento": "CC-009",
+      "localizador": "Crónica de la Nueva España, libro I, argumento",
+      "cita": "la noticia confusa que Platón tuvo deste Nuevo Mundo",
+      "url": "https://www.lluisvives.com/obra-visor/cronica-de-la-nueva-espana--0/html/29922ac8-e981-4372-adcc-8c3c6643fdaa_1.htm",
+      "acceso": "pasaje consultado en edición digital",
+      "verificacion": "V3",
+      "alcance": "Alusión clásica explícita; argumento del libro I muestra combinación de erudición y descripción de Nueva España.",
       "fecha_consulta": "2026-12-13"
     }
   ],

@@ -1,0 +1,8 @@
+"id","legacy_id","titulo","testimonio","lengua","fecha","estado","bibliografia"
+"RD-001","CC-011","Libro XII, columna náhuatl","TS-009","náhuatl","c. 1555–1577","Unidad textual identificada; cotejo pendiente",""
+"RD-002","CC-011","Libro XII, columna castellana","TS-009","castellano","c. 1555–1577","Unidad textual identificada; no traducción literal presumida",""
+"RD-003","CC-011","Relación de la conquista, redacción de 1585","TS-013","castellano","1585","Redacción diferenciada; cotejo pendiente","[""B49"",""B50""]"
+"RD-004","CC-023","Relación del origen de los indios, sección histórica","TS-011","castellano","c. 1582–1587","Unidad identificada, cronología por revisar","[""B03"",""B57""]"
+"RD-005","CC-023","Tratado de los ritos y ceremonias y dioses","TS-011","castellano","c. 1582–1587","Unidad identificada","[""B03""]"
+"RD-006","CC-023","Calendario Tovar","TS-011","castellano con términos nahuas","c. 1585","Unidad diferenciada","[""B66""]"
+"RD-007","CC-023","Correspondencia Acosta–Tovar","TS-011","castellano","década de 1580","Unidad identificada; cotejo de cartas pendiente","[""B03""]"

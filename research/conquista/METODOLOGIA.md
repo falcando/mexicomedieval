@@ -19,3 +19,7 @@ D01: distinguir carta cabildal, comunicación cortesiana anterior y expediente d
 ## Integridad y limitaciones
 
 Las tablas de trabajo contienen una primera extracción de entidades y afirmaciones; no representan una desambiguación completa ni una edición crítica. Las fuentes externas se enlazan y se registra el acceso limitado. No se han comprobado todos los enlaces heredados ni colacionado manuscritos. La IA asistió en recuperación, clasificación, extracción y generación de datos; los resultados requieren validación histórica, no sustituyen el juicio del investigador.
+
+## Control de pares y unidades
+
+Se enumeran todos los pares del universo actual para garantizar trazabilidad de la búsqueda; los pares sin vínculo no se consideran históricamente descartados. Las afirmaciones heredadas se conservan como enunciados de dossier, distintos de factoids verificados. Los registros de ediciones son recursos editoriales inicialmente identificados, no una autoridad bibliográfica definitiva. Derechos por recurso y consultas con resultado de acceso se separan del nivel de evidencia histórica.
