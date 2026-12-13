@@ -22,3 +22,7 @@ Datos de trabajo: dataset.json y data/*.csv (UTF-8; campos complejos serializado
 ## Acceso
 
 La base de datos de la interfaz se conserva en landing/lib/data/conquista-catalogue.json dentro de esta rama. El historial Git conserva el estado anterior. Para continuar, consultar data/incidencias.csv y data/tareas.csv. La producción y Zenodo quedan sin cambios hasta el cierre crítico.
+
+## Segunda pasada
+
+Dos candidatos documentados, doce ejes historiográficos mapeados, Terraciano normalizado, tres volúmenes del Florentino y descripción de Glasgow. validate.mjs incluido (no ejecutado en Node; comprobaciones equivalentes registradas en CSV). No publicar todavía.

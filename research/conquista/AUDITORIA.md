@@ -35,3 +35,7 @@ Captura original: 66c8ef90ea965b61b86e33017fe9d70e6af8c4ce. Recuperados de la bi
 - OK: estadísticas
 
 Las comprobaciones estructurales no cierran el cotejo documental. Ver incidencias.csv.
+
+## Segunda pasada
+
+Chimalpáhin, Mendieta, Glasgow, Florentino y Terraciano: identificación y consulta selectiva. Derechos de Getty no verificados. Ver data/validacion.csv.

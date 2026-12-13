@@ -519,8 +519,8 @@
         {
           "titulo": "Manuscrito de Glasgow: UNAM",
           "url": "https://lienzodetlaxcala.unam.mx/manuscrito-de-glasgow/",
-          "estado": "descripción indexada",
-          "nota": "Hunter 242 [U.3.15]; reproduce materiales pictográficos, no se verifica aquí el texto completo.",
+          "estado": "descripción institucional consultada",
+          "nota": "Reyes García (1993): 156 láminas, ff. 263r–317r, anexas a la Descripción; facsímil UNAM 1981 y paleografía 1984. Filiación concreta pendiente.",
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "documento"
@@ -1796,13 +1796,14 @@
       "destino": "CC-013",
       "tipo": "tradición pictográfica compartida (no direccional)",
       "certeza": "probable",
-      "evidencia": "Las pinturas de Glasgow y el Lienzo comparten tradición tlaxcalteca; una fuente común mural es alternativa a copia directa.",
+      "evidencia": "Reyes García describe la sección pictográfica de Glasgow como versión del Lienzo anexa a la Descripción; filiación concreta con el original perdido y otras versiones no demostrada.",
       "referencias": [
         "B07",
-        "B08"
+        "B08",
+        "B46"
       ],
-      "localizador": "Versiones del Lienzo y dibujos de la Descripción.",
-      "estado_cotejo": "pendiente de cotejo de variantes",
+      "localizador": "Ms. 242 [U.3.15], ff. 263r–317r; descripción Reyes García (1993)",
+      "estado_cotejo": "Descripción consultada; cotejo de láminas pendiente.",
       "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca",
       "direccion_semantica": "no direccional"
     },
@@ -1976,11 +1977,11 @@
     },
     {
       "id": "B06",
-      "referencia": "Narrativas de Tlatelolco sobre la conquista de México. Estudios de Cultura Náhuatl (2014).",
-      "url": "https://www.scielo.org.mx/scielo.php?pid=S0071-16752014000100006&script=sci_arttext",
-      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación.",
+      "referencia": "Terraciano, Kevin. 2014. Narrativas de Tlatelolco sobre la Conquista de México. Estudios de Cultura Náhuatl 47: 211–235.",
+      "url": "https://nahuatl.historicas.unam.mx/index.php/ecn/article/view/77742",
+      "nota": "Autoría, número y paginación comprobados en registros editoriales; lectura integral pendiente.",
       "categoria": "especializada",
-      "consulta": "Referencia localizada"
+      "consulta": "Referencia y resumen localizados"
     },
     {
       "id": "B07",
@@ -2277,6 +2278,38 @@
       "categoria": "edicion",
       "nota": "Proemio leído en transcripción digital; no colación con copia manuscrita.",
       "consulta": "Pasaje consultado"
+    },
+    {
+      "id": "B44",
+      "referencia": "Schroeder, Susan, David Tavárez Bermúdez y Cristián Roa-de-la-Carrera (eds.). 2012. Chimalpáhin y La conquista de México. La crónica de Francisco López de Gómara comentada por el historiador nahua. México: UNAM, 554 pp.",
+      "url": "https://historicas.unam.mx/publicaciones/catalogo/ficha?id=568",
+      "categoria": "edicion",
+      "consulta": "Ficha editorial localizada",
+      "nota": "Cotejar variantes de la reelaboración de Gómara."
+    },
+    {
+      "id": "B45",
+      "referencia": "Mendieta, Jerónimo de. Historia eclesiástica indiana. Edición de Joaquín García Icazbalceta. Biblioteca Virtual Miguel de Cervantes.",
+      "url": "https://www.cervantesvirtual.com/obra-visor/historia-eclesiastica-indiana--0/html/",
+      "categoria": "edicion",
+      "consulta": "Índice y pasaje consultados",
+      "nota": "Libro III, cap. I: representación providencial de Cortés."
+    },
+    {
+      "id": "B46",
+      "referencia": "Reyes García, Luis. 1993. Presentación del manuscrito de Glasgow. Reconstrucción histórica digital del Lienzo de Tlaxcala, UNAM.",
+      "url": "https://lienzodetlaxcala.unam.mx/manuscrito-de-glasgow/",
+      "categoria": "especializada",
+      "consulta": "Descripción consultada",
+      "nota": "Ms. 242 [U.3.15], ff. 263r–317r, 156 láminas; facsímil 1981 y paleografía 1984."
+    },
+    {
+      "id": "B47",
+      "referencia": "Getty Research Institute. Digital Florentine Codex: Citations and Permissions.",
+      "url": "https://florentinecodex.getty.edu/about/3_Citations_and_Permissions",
+      "categoria": "documento",
+      "consulta": "Referencia indexada",
+      "nota": "El índice de búsqueda identifica los tres volúmenes; apertura devolvió aviso de cookies. No se verificaron permisos."
     }
   ],
   "compar": [
@@ -2380,7 +2413,7 @@
           "observacion": "Buscar correspondencias imagen–imagen y texto–imagen; origen mural alternativo."
         }
       ],
-      "estado": "Expediente inicial; no cotejo completo."
+      "estado": "Descripción de Glasgow consultada; falta cotejo iconográfico con otras versiones."
     },
     {
       "id": "D04",
@@ -2522,7 +2555,7 @@
     "probables": 9,
     "hipoteticas": 6,
     "recursos": 78,
-    "bibliografia": 43,
+    "bibliografia": 47,
     "expedientes": 5
   },
   "paragraphs": [

@@ -525,8 +525,8 @@
         {
           "titulo": "Manuscrito de Glasgow: UNAM",
           "url": "https://lienzodetlaxcala.unam.mx/manuscrito-de-glasgow/",
-          "estado": "descripción indexada",
-          "nota": "Hunter 242 [U.3.15]; reproduce materiales pictográficos, no se verifica aquí el texto completo.",
+          "estado": "descripción institucional consultada",
+          "nota": "Reyes García (1993): 156 láminas, ff. 263r–317r, anexas a la Descripción; facsímil UNAM 1981 y paleografía 1984. Filiación concreta pendiente.",
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "documento"
@@ -2380,13 +2380,13 @@
     {
       "id": "TS-001",
       "titulo": "Códice Florentino",
-      "signatura": "Mediceo Palatino 218–220 (verificación de signatura pendiente)",
+      "signatura": "Mediceo Palatino 218–220",
       "custodia": "Biblioteca Medicea Laurenziana",
       "legacy_ids": [
         "CC-011",
         "CC-038"
       ],
-      "estado": "índice Getty consultado; identificación de volúmenes y folios pendiente",
+      "estado": "Signatura de conjunto corroborada mediante fichas Getty; no colación",
       "url": "https://florentinecodex.getty.edu/es"
     },
     {
@@ -2431,8 +2431,9 @@
       "legacy_ids": [
         "CC-013"
       ],
-      "estado": "referencia de ficha previa; cotejo pendiente",
-      "url": "https://lienzodetlaxcala.unam.mx/manuscrito-de-glasgow/"
+      "estado": "Descripción UNAM consultada: 156 láminas anexas a la Descripción, ff. 263r–317r; no cotejo iconográfico",
+      "url": "https://lienzodetlaxcala.unam.mx/manuscrito-de-glasgow/",
+      "localizador": "ff. 263r–317r"
     },
     {
       "id": "TS-006",
@@ -2444,6 +2445,46 @@
       ],
       "estado": "referencia de ficha previa; datación y materialidad pendientes",
       "url": "https://catalogue.bnf.fr/ark:/12148/cb36687283n"
+    },
+    {
+      "id": "TS-007",
+      "titulo": "Códice Florentino, volumen I",
+      "signatura": "Mediceo Palatino 218",
+      "custodia": "Biblioteca Medicea Laurenziana",
+      "legacy_ids": [
+        "CC-038"
+      ],
+      "estado": "Distribución indexada por Getty; no colación",
+      "url": "https://florentinecodex.getty.edu/about/3_Citations_and_Permissions",
+      "nota": "Libros I–V",
+      "parent_id": "TS-001"
+    },
+    {
+      "id": "TS-008",
+      "titulo": "Códice Florentino, volumen II",
+      "signatura": "Mediceo Palatino 219",
+      "custodia": "Biblioteca Medicea Laurenziana",
+      "legacy_ids": [
+        "CC-038"
+      ],
+      "estado": "Distribución indexada por Getty; no colación",
+      "url": "https://florentinecodex.getty.edu/about/3_Citations_and_Permissions",
+      "nota": "Libros VI–IX",
+      "parent_id": "TS-001"
+    },
+    {
+      "id": "TS-009",
+      "titulo": "Códice Florentino, volumen III",
+      "signatura": "Mediceo Palatino 220",
+      "custodia": "Biblioteca Medicea Laurenziana",
+      "legacy_ids": [
+        "CC-011",
+        "CC-038"
+      ],
+      "estado": "Distribución indexada por Getty; no colación",
+      "url": "https://florentinecodex.getty.edu/about/3_Citations_and_Permissions",
+      "nota": "Libros X–XII",
+      "parent_id": "TS-001"
     }
   ],
   "resources": [
@@ -2762,13 +2803,13 @@
       "legacy_id": "CC-013",
       "titulo": "Manuscrito de Glasgow: UNAM",
       "url": "https://lienzodetlaxcala.unam.mx/manuscrito-de-glasgow/",
-      "estado": "descripción indexada",
-      "nota": "Hunter 242 [U.3.15]; reproduce materiales pictográficos, no se verifica aquí el texto completo.",
+      "estado": "descripción institucional consultada",
+      "nota": "Reyes García (1993): 156 láminas, ff. 263r–317r, anexas a la Descripción; facsímil UNAM 1981 y paleografía 1984. Filiación concreta pendiente.",
       "copia_local": false,
       "fecha_consulta": "2026-12-12",
       "categoria": "documento",
       "estado_derechos": "Enlace; no autorización implícita de reproducción",
-      "estado_verificacion": "V1 o acceso por comprobar"
+      "estado_verificacion": "Descripción consultada; no colación"
     },
     {
       "id": "RC-013-03",
@@ -3530,6 +3571,29 @@
         "E-006"
       ],
       "estado": "conclusión provisional; no es prueba de inexistencia"
+    },
+    {
+      "id": "AF-009",
+      "legacy_id": "CC-013",
+      "tipo": "observación catalográfica",
+      "texto": "La descripción de Glasgow identifica 156 láminas en ff. 263r–317r anexas a la Descripción de Muñoz Camargo.",
+      "bibliografia": [
+        "B46"
+      ],
+      "evidencias": [],
+      "estado": "descripción consultada; no colación"
+    },
+    {
+      "id": "AF-010",
+      "legacy_id": "CC-038",
+      "tipo": "observación catalográfica",
+      "texto": "Los libros I, VIII y XI corresponden a los volúmenes I, II y III; el XII comparte el tercero.",
+      "bibliografia": [
+        "B39",
+        "B47"
+      ],
+      "evidencias": [],
+      "estado": "distribución indexada; verificar fichas de custodia"
     }
   ],
   "passages": [
@@ -3766,13 +3830,14 @@
       "destino": "CC-013",
       "tipo": "tradición pictográfica compartida (no direccional)",
       "certeza": "probable",
-      "evidencia": "Las pinturas de Glasgow y el Lienzo comparten tradición tlaxcalteca; una fuente común mural es alternativa a copia directa.",
+      "evidencia": "Reyes García describe la sección pictográfica de Glasgow como versión del Lienzo anexa a la Descripción; filiación concreta con el original perdido y otras versiones no demostrada.",
       "referencias": [
         "B07",
-        "B08"
+        "B08",
+        "B46"
       ],
-      "localizador": "Versiones del Lienzo y dibujos de la Descripción.",
-      "estado_cotejo": "pendiente de cotejo de variantes",
+      "localizador": "Ms. 242 [U.3.15], ff. 263r–317r; descripción Reyes García (1993)",
+      "estado_cotejo": "Descripción consultada; cotejo de láminas pendiente.",
       "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca",
       "direccion_semantica": "no direccional"
     },
@@ -3946,11 +4011,11 @@
     },
     {
       "id": "B06",
-      "referencia": "Narrativas de Tlatelolco sobre la conquista de México. Estudios de Cultura Náhuatl (2014).",
-      "url": "https://www.scielo.org.mx/scielo.php?pid=S0071-16752014000100006&script=sci_arttext",
-      "nota": "Referencia de control; los datos incompletos deben normalizarse antes de publicación.",
+      "referencia": "Terraciano, Kevin. 2014. Narrativas de Tlatelolco sobre la Conquista de México. Estudios de Cultura Náhuatl 47: 211–235.",
+      "url": "https://nahuatl.historicas.unam.mx/index.php/ecn/article/view/77742",
+      "nota": "Autoría, número y paginación comprobados en registros editoriales; lectura integral pendiente.",
       "categoria": "especializada",
-      "consulta": "Referencia localizada"
+      "consulta": "Referencia y resumen localizados"
     },
     {
       "id": "B07",
@@ -4247,6 +4312,38 @@
       "categoria": "edicion",
       "nota": "Proemio leído en transcripción digital; no colación con copia manuscrita.",
       "consulta": "Pasaje consultado"
+    },
+    {
+      "id": "B44",
+      "referencia": "Schroeder, Susan, David Tavárez Bermúdez y Cristián Roa-de-la-Carrera (eds.). 2012. Chimalpáhin y La conquista de México. La crónica de Francisco López de Gómara comentada por el historiador nahua. México: UNAM, 554 pp.",
+      "url": "https://historicas.unam.mx/publicaciones/catalogo/ficha?id=568",
+      "categoria": "edicion",
+      "consulta": "Ficha editorial localizada",
+      "nota": "Cotejar variantes de la reelaboración de Gómara."
+    },
+    {
+      "id": "B45",
+      "referencia": "Mendieta, Jerónimo de. Historia eclesiástica indiana. Edición de Joaquín García Icazbalceta. Biblioteca Virtual Miguel de Cervantes.",
+      "url": "https://www.cervantesvirtual.com/obra-visor/historia-eclesiastica-indiana--0/html/",
+      "categoria": "edicion",
+      "consulta": "Índice y pasaje consultados",
+      "nota": "Libro III, cap. I: representación providencial de Cortés."
+    },
+    {
+      "id": "B46",
+      "referencia": "Reyes García, Luis. 1993. Presentación del manuscrito de Glasgow. Reconstrucción histórica digital del Lienzo de Tlaxcala, UNAM.",
+      "url": "https://lienzodetlaxcala.unam.mx/manuscrito-de-glasgow/",
+      "categoria": "especializada",
+      "consulta": "Descripción consultada",
+      "nota": "Ms. 242 [U.3.15], ff. 263r–317r, 156 láminas; facsímil 1981 y paleografía 1984."
+    },
+    {
+      "id": "B47",
+      "referencia": "Getty Research Institute. Digital Florentine Codex: Citations and Permissions.",
+      "url": "https://florentinecodex.getty.edu/about/3_Citations_and_Permissions",
+      "categoria": "documento",
+      "consulta": "Referencia indexada",
+      "nota": "El índice de búsqueda identifica los tres volúmenes; apertura devolvió aviso de cookies. No se verificaron permisos."
     }
   ],
   "comparisons": [
@@ -4272,9 +4369,12 @@
     },
     {
       "id": "D03",
-      "resultado": "Tradición pictográfica tlaxcalteca compartida; no hay cotejo de láminas.",
+      "resultado": "Descripción de Reyes García localiza 156 láminas anexas a la Descripción en ff. 263r–317r. Filiación directa no demostrada.",
       "evidencias": [],
-      "estado": "pendiente"
+      "estado": "avance de identificación material",
+      "bibliografia": [
+        "B46"
+      ]
     },
     {
       "id": "D04",
@@ -4577,7 +4677,7 @@
       "id": "I006",
       "prioridad": "alta",
       "modulo": "M4",
-      "problema": "35 referencias heredadas más 8 nuevas; normalización y lectura integral de los 12 ejes pendientes.",
+      "problema": "47 referencias y 12 ejes mapeados; normalización y lectura integral pendientes.",
       "estado": "abierta"
     },
     {
@@ -4591,7 +4691,7 @@
       "id": "I008",
       "prioridad": "alta",
       "modulo": "M6",
-      "problema": "Solo dos expedientes recibieron nuevos cotejos; completar los restantes y evaluar nuevos temas.",
+      "problema": "D01 y D02 avanzados; D03 identificación material mejorada; D04–D05 pendientes.",
       "estado": "abierta"
     },
     {
@@ -4653,12 +4753,12 @@
     {
       "modulo": "M1",
       "estado": "parcial",
-      "evidencia": "38 decisiones de alcance argumentadas; pendientes aprobación y búsqueda sistemática de ausencias."
+      "evidencia": "38 fichas evaluadas y 2 candidatos separados; aprobación pendiente."
     },
     {
       "modulo": "M2",
       "estado": "parcial",
-      "evidencia": "Desglose inicial de obras y unidades, seis testimonios identificados; falta normalización exhaustiva."
+      "evidencia": "48 unidades provisionales y 9 registros materiales, incluidos conjunto y volúmenes."
     },
     {
       "modulo": "M3",
@@ -4668,7 +4768,7 @@
     {
       "modulo": "M4",
       "estado": "parcial",
-      "evidencia": "Ocho referencias adicionales y recuperación selectiva de bibliografía del rector."
+      "evidencia": "47 referencias, 12 ejes mapeados; lectura integral pendiente."
     },
     {
       "modulo": "M5",
@@ -4678,7 +4778,7 @@
     {
       "modulo": "M6",
       "estado": "parcial",
-      "evidencia": "D01 y D02 avanzados; D03–D05 pendientes."
+      "evidencia": "D01–D02 avanzados; D03 identificación material, cotejo iconográfico pendiente; D04–D05 pendientes."
     },
     {
       "modulo": "M7",
@@ -4688,7 +4788,7 @@
     {
       "modulo": "M8",
       "estado": "parcial",
-      "evidencia": "20 comprobaciones programáticas; 0 fallos. Revisión histórica y URL exhaustiva pendiente."
+      "evidencia": "23 comprobaciones registradas; 0 fallos. No equivalen a verificación histórica."
     },
     {
       "modulo": "M9",
@@ -4720,7 +4820,7 @@
     {
       "name": "bib identificadores únicos",
       "ok": true,
-      "detail": "43 registros"
+      "detail": "47 registros"
     },
     {
       "name": "passages identificadores únicos",
@@ -4735,7 +4835,7 @@
     {
       "name": "witnesses identificadores únicos",
       "ok": true,
-      "detail": "6 registros"
+      "detail": "9 registros"
     },
     {
       "name": "resources identificadores únicos",
@@ -4745,7 +4845,7 @@
     {
       "name": "claims identificadores únicos",
       "ok": true,
-      "detail": "8 registros"
+      "detail": "10 registros"
     },
     {
       "name": "provenance identificadores únicos",
@@ -4806,6 +4906,214 @@
       "name": "estadísticas",
       "ok": true,
       "detail": ""
+    },
+    {
+      "name": "bibliografía de ejes",
+      "ok": true,
+      "detail": "12 ejes"
+    },
+    {
+      "name": "referencias de candidatos nuevos",
+      "ok": true,
+      "detail": "2 propuestas"
+    },
+    {
+      "name": "testimonios: referencias y padre",
+      "ok": true,
+      "detail": "9 registros"
+    }
+  ],
+  "prospects": [
+    {
+      "id": "CP-001",
+      "titulo": "Chimalpáhin y La conquista de México: reelaboración de Gómara",
+      "agente": "Domingo Francisco de San Antón Muñón Chimalpáhin",
+      "categoria": "principal propuesto",
+      "referencias": [
+        "B44"
+      ],
+      "justificacion": "Recepción y reelaboración de una obra castellana impresa por historiador nahua; identificar testimonio y variantes.",
+      "estado": "edición identificada; cotejo pendiente",
+      "url": "https://historicas.unam.mx/publicaciones/catalogo/ficha?id=568"
+    },
+    {
+      "id": "CP-002",
+      "titulo": "Historia eclesiástica indiana, libro III",
+      "agente": "Jerónimo de Mendieta",
+      "categoria": "principal propuesto para recepción",
+      "referencias": [
+        "B45"
+      ],
+      "justificacion": "Reelaboración providencial de la conquista y mediación indígena; libro III, cap. I, leído en transcripción digital.",
+      "estado": "pasaje consultado; integración pendiente",
+      "url": "https://www.cervantesvirtual.com/obra-visor/historia-eclesiastica-indiana--0/html/25fcbc58-feda-4cef-9d88-0cbbea9c279d_36.html",
+      "localizador": "Libro III, capítulo I",
+      "observacion": "Representación de Cortés como figura mosaica; reconoce a Marina y aliados tlaxcaltecas. No es testimonio presencial."
+    }
+  ],
+  "historiography": [
+    {
+      "id": "H01",
+      "eje": "Cortesiana",
+      "referencias": [
+        "B12",
+        "B16",
+        "B20",
+        "B36",
+        "B43"
+      ],
+      "estado": "Cobertura inicial: lectura y normalización no agotadas",
+      "pendiente": "Revisión y cotejo sistemáticos"
+    },
+    {
+      "id": "H02",
+      "eje": "Cronistas castellanos",
+      "referencias": [
+        "B09",
+        "B10",
+        "B17",
+        "B37",
+        "B44"
+      ],
+      "estado": "Cobertura inicial: lectura y normalización no agotadas",
+      "pendiente": "Revisión y cotejo sistemáticos"
+    },
+    {
+      "id": "H03",
+      "eje": "Memorias nahuas",
+      "referencias": [
+        "B01",
+        "B04",
+        "B06",
+        "B28",
+        "B32",
+        "B44"
+      ],
+      "estado": "Cobertura inicial: lectura y normalización no agotadas",
+      "pendiente": "Revisión y cotejo sistemáticos"
+    },
+    {
+      "id": "H04",
+      "eje": "Tenochca y tlatelolca",
+      "referencias": [
+        "B01",
+        "B04",
+        "B06",
+        "B18",
+        "B33"
+      ],
+      "estado": "Cobertura inicial: lectura y normalización no agotadas",
+      "pendiente": "Revisión y cotejo sistemáticos"
+    },
+    {
+      "id": "H05",
+      "eje": "Tlaxcalteca y acolhua",
+      "referencias": [
+        "B07",
+        "B08",
+        "B31",
+        "B46"
+      ],
+      "estado": "Cobertura inicial: lectura y normalización no agotadas",
+      "pendiente": "Reforzar historiografía acolhua"
+    },
+    {
+      "id": "H06",
+      "eje": "Mendicantes",
+      "referencias": [
+        "B39",
+        "B41",
+        "B42",
+        "B45"
+      ],
+      "estado": "Cobertura inicial: lectura y normalización no agotadas",
+      "pendiente": "Revisión y cotejo sistemáticos"
+    },
+    {
+      "id": "H07",
+      "eje": "Crónica X",
+      "referencias": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05"
+      ],
+      "estado": "Cobertura inicial: lectura y normalización no agotadas",
+      "pendiente": "Revisión y cotejo sistemáticos"
+    },
+    {
+      "id": "H08",
+      "eje": "Pictografía y códices",
+      "referencias": [
+        "B14",
+        "B27",
+        "B35",
+        "B38",
+        "B46"
+      ],
+      "estado": "Cobertura inicial: lectura y normalización no agotadas",
+      "pendiente": "Revisión y cotejo sistemáticos"
+    },
+    {
+      "id": "H09",
+      "eje": "Traducción y mediaciones",
+      "referencias": [
+        "B18",
+        "B29",
+        "B39",
+        "B44"
+      ],
+      "estado": "Cobertura inicial: lectura y normalización no agotadas",
+      "pendiente": "Revisión y cotejo sistemáticos"
+    },
+    {
+      "id": "H10",
+      "eje": "Historiografía general",
+      "referencias": [
+        "B11",
+        "B26",
+        "B28",
+        "B30",
+        "B31",
+        "B32",
+        "B34"
+      ],
+      "estado": "Cobertura inicial: lectura y normalización no agotadas",
+      "pendiente": "Revisión y cotejo sistemáticos"
+    },
+    {
+      "id": "H11",
+      "eje": "Legitimidades coloniales",
+      "referencias": [
+        "B09",
+        "B21",
+        "B22",
+        "B23",
+        "B24",
+        "B25",
+        "B43",
+        "B45"
+      ],
+      "estado": "Cobertura inicial: lectura y normalización no agotadas",
+      "pendiente": "Revisión y cotejo sistemáticos"
+    },
+    {
+      "id": "H12",
+      "eje": "Transmisión y circulación",
+      "referencias": [
+        "B01",
+        "B03",
+        "B05",
+        "B36",
+        "B37",
+        "B41",
+        "B42",
+        "B44",
+        "B46"
+      ],
+      "estado": "Cobertura inicial: lectura y normalización no agotadas",
+      "pendiente": "Revisión y cotejo sistemáticos"
     }
   ]
 }
