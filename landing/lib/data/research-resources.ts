@@ -15,6 +15,17 @@ export type ResearchResource = {
 
 export const RESEARCH_RESOURCES: ResearchResource[] = [
   {
+    slug: "cronicas-conquista",
+    href: "/recursos/cronicas-conquista",
+    icon: "account_tree",
+    kicker: { es: "Catálogo de investigación", en: "Research catalogue" },
+    title: { es: "Crónicas y documentos de la conquista de México", en: "Chronicles and documents of the conquest of Mexico" },
+    description: {
+      es: "Catálogo crítico, cronológico y relacional de fuentes históricas, con fichas documentales, cronologías, grafos de filiación, confrontación de testimonios y bibliografía. Versión preliminar 0.2.0.",
+      en: "A critical, chronological and relational catalogue of historical sources, with documentary entries, timelines, textual relationship graphs, comparative readings and bibliography. Preliminary version 0.2.0; research content currently in Spanish.",
+    },
+  },
+  {
     slug: "culturas-normativas-hispanicas",
     href: "/recursos/culturas-normativas-hispanicas",
     icon: "menu_book",
