@@ -1347,7 +1347,7 @@
           "categoria": "edicion"
         },
         {
-          "titulo": "Grunberg, Bernard. La relación geográfica de Cholula: un testimonio sobre la conquista. Estudios de Cultura Náhuatl; pp. 286–287 del artículo (título abreviado).",
+          "titulo": "Grunberg, Bernard. La Relación geográfica de Cholula o la mirada realista de un investigador sobre el mundo indígena. Estudios de Cultura Náhuatl 40 (2009), pasaje pp. 286–287.",
           "url": "https://nahuatl.historicas.unam.mx/index.php/ecn/article/download/78716/69666",
           "categoria": "estudio",
           "estado": "consulta selectiva",
@@ -4894,7 +4894,7 @@
     {
       "id": "RC-025-03",
       "legacy_id": "CC-025",
-      "titulo": "Grunberg, Bernard. La relación geográfica de Cholula: un testimonio sobre la conquista. Estudios de Cultura Náhuatl; pp. 286–287 del artículo (título abreviado).",
+      "titulo": "Grunberg, Bernard. La Relación geográfica de Cholula o la mirada realista de un investigador sobre el mundo indígena. Estudios de Cultura Náhuatl 40 (2009), pasaje pp. 286–287.",
       "url": "https://nahuatl.historicas.unam.mx/index.php/ecn/article/download/78716/69666",
       "categoria": "estudio",
       "estado": "consulta selectiva",
@@ -7771,7 +7771,7 @@
     },
     {
       "id": "B105",
-      "referencia": "Grunberg, Bernard. La relación geográfica de Cholula: un testimonio sobre la conquista. Estudios de Cultura Náhuatl; pp. 286–287 del artículo (título abreviado).",
+      "referencia": "Grunberg, Bernard. La Relación geográfica de Cholula o la mirada realista de un investigador sobre el mundo indígena. Estudios de Cultura Náhuatl 40 (2009), pasaje pp. 286–287.",
       "url": "https://nahuatl.historicas.unam.mx/index.php/ecn/article/download/78716/69666",
       "categoria": "estudio",
       "consulta": "V3 extracto mediado",
@@ -22962,10 +22962,10 @@
       "id": "HUM-16",
       "prioridad": "prioridad 2",
       "ficha": "CC-025",
-      "material": "René Acuña (ed.), Relaciones geográficas del siglo XVI: Tlaxcala, tomo I, Relación de Cholula, pp. 125 ss.",
-      "url": "https://librosoa.unam.mx/handle/123456789/1612",
-      "obstaculo": "Ficha y URL institucional recuperadas; enlace al PDF/repositorio no abrió; extracto apud Grunberg consultado.",
-      "accion_usuario": "Si acceso normal lo permite, aportar sección de Cholula o el tomo I; no comprar.",
+      "material": "René Acuña (ed.), Relaciones geográficas del siglo XVI: Tlaxcala, tomo II (1985), Relación de Cholula, pp. 125–145.",
+      "url": "https://librosoa.unam.mx/handle/123456789/1613",
+      "obstaculo": "Grunberg cita tomo II, pp. 125–145; el índice del tomo I también menciona Cholula, pero no se comprobó el PDF. El enlace al PDF del tomo II no abrió.",
+      "accion_usuario": "Si acceso normal lo permite, aportar sección de Cholula del tomo II, pp. 125–145; no comprar.",
       "estado": "solicitud condicional"
     }
   ],
