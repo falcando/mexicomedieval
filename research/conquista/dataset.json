@@ -4,7 +4,7 @@
     "commit": "66c8ef90ea965b61b86e33017fe9d70e6af8c4ce",
     "fecha": "2026-12-13",
     "estado": "trabajo documental; no depositable",
-    "ultimo_commit_base": "39857fbdf67b329b18f3b76322ef96f0180c112f",
+    "ultimo_commit_base": "0eabe83208f7cb7a9cb88e46338a69479fbec518",
     "fecha_revision": "2026-12-14"
   },
   "legacy_records": [
@@ -47,9 +47,18 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "estudio"
+        },
+        {
+          "titulo": "Amatl. Matrícula de Tributos, reproducción histórica Peñafiel (1890), vol. III, láminas 228–259.",
+          "url": "https://amatl.com.mx/codice/matricula-de-tributos",
+          "categoria": "edicion",
+          "estado": "consulta selectiva",
+          "nota": "Ruta alternativa localizada y descripción consultada; imágenes no inspeccionadas.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "Separar temporalidad del contenido, producción de los folios y ensamblaje del manuscrito. La posición de 1522 es una clave de orden convencional, no una fecha establecida.",
+      "nota_revision": "Separar temporalidad del contenido, producción de los folios y ensamblaje del manuscrito. La posición de 1522 es una clave de orden convencional, no una fecha establecida. Ruta Peñafiel 1890 localizada; imágenes no inspeccionadas.",
       "origen": "Cronicas Conquista.docx, fila 1",
       "texto_local": false,
       "fecha_contenido": "Orden tributario mexica anterior a 1521",
@@ -403,9 +412,18 @@
           "fecha_consulta": "2026-12-12",
           "categoria": "edicion",
           "fecha_reconsulta": "2026-12-13"
+        },
+        {
+          "titulo": "Cervantes de Salazar, Francisco. Crónica de la Nueva España, caps. CVII–CVIII. Biblioteca Virtual Miguel de Cervantes.",
+          "url": "https://www.letrasmexicanas.mx/portales/biblioteca_nacional_de_mexico/obra-visor/cronica-de-la-nueva-espana--0/html/29922ac8-e981-4372-adcc-8c3c6643fdaa_6.htm",
+          "categoria": "edicion",
+          "estado": "consulta selectiva",
+          "nota": "Texto HTML consultado: mediación de Alonso de Ojeda y respuesta atribuida a Xicoténcatl.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
+      "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización. Caps. CVII–CVIII consultados: mediación y agencia política; ampliar contraste.",
       "origen": "Cronicas Conquista.docx, fila 9",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -669,9 +687,27 @@
           "fecha_consulta": "2026-12-12",
           "categoria": "documento",
           "fecha_reconsulta": "2026-12-13"
+        },
+        {
+          "titulo": "UNAM. Reconstrucción histórica digital del Lienzo de Tlaxcala: lámina 5.",
+          "url": "https://lienzodetlaxcala.unam.mx/lamina-5/",
+          "categoria": "estudio",
+          "estado": "consulta selectiva",
+          "nota": "Contraste de comentarios y versiones Yllanes/López–Chavero; imagen no recuperada directamente.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
+        },
+        {
+          "titulo": "UNAM. Reconstrucción histórica digital del Lienzo de Tlaxcala: Fragmento de Texas, descripción basada en Reyes García (1993).",
+          "url": "https://lienzodetlaxcala.unam.mx/fragmento-de-texas/",
+          "categoria": "estudio",
+          "estado": "consulta selectiva",
+          "nota": "Descripción, foliación y concordancias consultadas; no inspección directa de las cuatro pinturas.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "El proyecto UNAM sitúa el encargo en 1552; originales perdidos, copias posteriores. No trazar dependencia directa Glasgow–Lienzo sin cotejo.",
+      "nota_revision": "El proyecto UNAM sitúa el encargo en 1552; originales perdidos, copias posteriores. No trazar dependencia directa Glasgow–Lienzo sin cotejo. Lámina 5 y fragmento Texas: concordancias publicadas consultadas; no imágenes independientes.",
       "origen": "Cronicas Conquista.docx, fila 14",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -788,9 +824,18 @@
           "categoria": "estudio",
           "copia_local": false,
           "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Castañeda de la Paz, María, y Michel R. Oudijk. 2012. La conquista y la colonia en el Códice Azcatitlan. Journal de la Société des Américanistes 98(2): 59–95.",
+          "url": "https://www.academia.edu/8043718/La_Conquista_y_la_Colonia_en_el_C%C3%B3dice_Azcatitlan",
+          "categoria": "estudio",
+          "estado": "estudio consultado",
+          "nota": "Texto completo accesible; sección pp. 61–68 consultada; no facsímil independiente.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "Datación/autenticidad abiertas; evitar convertir la manufactura tardía en hecho establecido.",
+      "nota_revision": "Datación/autenticidad abiertas; evitar convertir la manufactura tardía en hecho establecido. Estudio Castañeda/Oudijk 2012 recuperado; secuencia ff. 22v–24r y lagunas delimitadas. Pendiente inspección del facsímil.",
       "origen": "Cronicas Conquista.docx, fila 16",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -890,9 +935,18 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "edicion"
+        },
+        {
+          "titulo": "Herrera y Tordesillas, Antonio de. Historia general de los hechos de los castellanos, década III, libro I, cap. VI. Madrid: Nicolás Rodríguez Franco, 1726.",
+          "url": "https://www.mercaba.es/america/conquista_del_oceano_I_de_antonio_de_herrera.pdf",
+          "categoria": "edicion",
+          "estado": "consulta selectiva",
+          "nota": "Texto extraído consultado; captura de página no recuperada. Herrera menciona expresamente a Martín López como fuente escrita.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
+      "nota_revision": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización. Década III, libro I, cap. VI, consultado en edición 1726; atribución explícita a Martín López. Pendiente fuente citada y colación Herrera–Torquemada.",
       "origen": "Cronicas Conquista.docx, fila 18",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1291,9 +1345,18 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "edicion"
+        },
+        {
+          "titulo": "Grunberg, Bernard. La relación geográfica de Cholula: un testimonio sobre la conquista. Estudios de Cultura Náhuatl; pp. 286–287 del artículo (título abreviado).",
+          "url": "https://nahuatl.historicas.unam.mx/index.php/ecn/article/download/78716/69666",
+          "categoria": "estudio",
+          "estado": "consulta selectiva",
+          "nota": "Texto y captura de p. 287 consultados. Cita a Gabriel de Rojas (1581), relación de Cholula, ed. Acuña, p. 125, §2; no consulta íntegra de la edición primaria.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "Ampliación propuesta y documentada; no contabilizar como entrada consolidada.",
+      "nota_revision": "Ampliación propuesta y documentada; no contabilizar como entrada consolidada. Extracto de Rojas 1581, §2, consultado apud Grunberg pp. 286–287. Pendiente edición íntegra Acuña, no cotejo directo.",
       "origen": "Investigación del 2026-12-12",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1590,11 +1653,20 @@
           "nota": "Datación conflictiva dentro de ficha: no resolver sin estudio material.",
           "copia_local": false,
           "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Amatl. Códice Borbónico, facsímil de Ernest-Théodore Hamy (1899).",
+          "url": "https://amatl.com.mx/codice/borbonico",
+          "categoria": "edicion",
+          "estado": "consulta selectiva",
+          "nota": "Descripción de edición cromolitográfica; no resuelve datación ni equivale a inspección del original.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
       "estado": "candidato",
       "alcance": "complementario",
-      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. BnF identifica Ms. Y 120 y presenta dataciones incompatibles; no cerrar datación.",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. BnF identifica Ms. Y 120 y presenta dataciones incompatibles; no cerrar datación. Facsímil Hamy 1899 localizado; no inspección visual ni resolución de datación.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1647,11 +1719,20 @@
           "nota": "Tres unidades, fecha de pintura y anotación diferenciadas.",
           "copia_local": false,
           "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Amatl. Códice Telleriano-Remensis, facsímil Kingsborough/Aglio (1831).",
+          "url": "https://amatl.com.mx/codice/telleriano-remensis-kingsborough-facsimil",
+          "categoria": "edicion",
+          "estado": "consulta selectiva",
+          "nota": "Descripción consultada; omite glosas castellanas y foliación original, por lo que no sustituye facsímil completo.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
       "estado": "candidato",
       "alcance": "complementario",
-      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. BnF distingue tres unidades; pintura ca. 1554–1555, anotaciones hasta 1563, crónica 1198–1562 según catálogo.",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. BnF distingue tres unidades; pintura ca. 1554–1555, anotaciones hasta 1563, crónica 1198–1562 según catálogo. Facsímil Kingsborough localizado; carece de glosas y foliación original; pendiente original.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1819,11 +1900,20 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "procedencia"
+        },
+        {
+          "titulo": "Piña Rubio, Liza Nereyda. Un ídolo en el Manual de ministros de indios de Jacinto de la Serna (1656). Probanza de abominación idolátrica ante los ojos de un extirpador. Acta Literaria 70 (2025), pp. 103–141.",
+          "url": "https://doi.org/10.29393/al70-5idpi10005",
+          "categoria": "estudio",
+          "estado": "consulta selectiva",
+          "nota": "Estudio consultado; citas de edición de 1900 contextualizadas. No colación independiente de los tres manuscritos.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
       "estado": "candidato",
       "alcance": "complementario",
-      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Estudio Piña Rubio 2025 consultado; INAH no disponible (503); edición primaria contextual pendiente.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1871,11 +1961,20 @@
           "categoria": "estudio",
           "copia_local": false,
           "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "López Luján, Leonardo y Xavier Noguez. El Códice de Teotenantzin y las imágenes prehispánicas de la Sierra de Guadalupe, México. En La quête du serpent à plumes (2011), pp. 251–276.",
+          "url": "https://www.mesoweb.com/es/articulos/sub/Teotenantzin.pdf",
+          "categoria": "estudio",
+          "estado": "consulta selectiva",
+          "nota": "Texto y reproducción publicada, fig. 1, p. 252, inspeccionados. BNAH 35-86; identificación topográfica debatida.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
       "estado": "candidato",
       "alcance": "complementario",
-      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. BNAH 35-86 identificado; fig. 1 de López Luján/Noguez inspeccionada. Pendiente original de alta resolución solo si necesario, no localizar signatura nuevamente.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1923,11 +2022,20 @@
           "nota": "No contabilizar como acceso primario comprobado; localizar pieza y derechos.",
           "copia_local": false,
           "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Hernández Ibáñez, José Alberto. Barrios prehispánicos de la Sierra de Guadalupe en la preparación del culto mariano, primera parte. Boletín de la Basílica de Guadalupe, enero de 2020, p. 35.",
+          "url": "https://virgendeguadalupe.org.mx/wp-content/uploads/2020/01/Enero2020.pdf",
+          "categoria": "estudio",
+          "estado": "consulta selectiva",
+          "nota": "Texto completo del boletín recuperado; leyenda identifica plan 1795, sin crédito archivístico en la leyenda. Captura fallida: no inspección visual.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
       "estado": "candidato",
       "alcance": "complementario",
-      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Reproducción rotulada 1795 localizada por índice de boletín enero 2020; comprobar la imagen, custodia y signatura, no identificar con 1794.",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Reproducción rotulada 1795 localizada por índice de boletín enero 2020; comprobar la imagen, custodia y signatura, no identificar con 1794. Boletín 2020, p. 35, leyenda confirmada; no captura visual, custodio y signatura pendientes. Distinguir planos 1690/1794.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1964,11 +2072,20 @@
           "estado": "índice editorial localizado",
           "nota": "Unidad textual identificada en el índice; texto y folios pendientes de consulta directa.",
           "categoria": "edicion"
+        },
+        {
+          "titulo": "Hernández de León-Portilla, Ascensión. Kalendario mexicano, latino y castellano. Estudio y transcripción paleográfica. En Cantares mexicanos, vol. III, UNAM, edición digital 2020 (registro 2019).",
+          "url": "https://ru.historicas.unam.mx/handle/20.500.12525/4780",
+          "categoria": "edicion",
+          "estado": "consulta selectiva",
+          "nota": "PDF textual recuperado en ruta alternativa: estudio pp. 19–24 y transcripción ff. 86r, 93v, 94r; no inspección material.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
       "estado": "candidato",
       "alcance": "complementario",
-      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Transcripción paleográfica y estudio consultados; ff. 86r, 93v, 94r; unidad material documentada por edición. Pendiente original y cotejo iconográfico Tovar.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -2838,7 +2955,7 @@
         "CC-012",
         "CC-037"
       ],
-      "estado": "referencias previas e índice editorial; cotejo material pendiente",
+      "estado": "Identificación del manuscrito compuesto y unidad Kalendario en estudio codicológico publicado; ff. 86r, 93v y 94r consultados en transcripción; original pendiente.",
       "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/550t4/cantares_mexicanos.html",
       "institution_id": "IN-003"
     },
@@ -3132,6 +3249,30 @@
       "url": "https://www.loc.gov/collections/hans-peter-kraus-collection-of-spanish-american-documents/articles-and-essays/overview-and-significant-items/",
       "estado": "Colección institucional indexada; autoría discutida, no colación",
       "institution_id": "IN-007"
+    },
+    {
+      "id": "TS-028",
+      "titulo": "Fragmento de Texas del Lienzo de Tlaxcala",
+      "signatura": "Pendiente; no confundir número de catálogo con signatura",
+      "custodia": "Benson Latin American Collection, University of Texas at Austin",
+      "legacy_ids": [
+        "CC-014"
+      ],
+      "url": "https://lienzodetlaxcala.unam.mx/fragmento-de-texas/",
+      "estado": "descripción y concordancias UNAM consultadas; imágenes pendientes",
+      "institution_id": "IN-015"
+    },
+    {
+      "id": "TS-029",
+      "titulo": "Códice de Teotenantzin",
+      "signatura": "35-86",
+      "custodia": "Biblioteca Nacional de Antropología e Historia, fondo testimonios pictográficos",
+      "legacy_ids": [
+        "CC-035"
+      ],
+      "url": "https://www.mesoweb.com/es/articulos/sub/Teotenantzin.pdf",
+      "estado": "signatura comprobada por estudio especializado; reproducción fig. 1 inspeccionada; no original",
+      "institution_id": "IN-013"
     }
   ],
   "resources": [
@@ -4723,6 +4864,175 @@
       "fecha_consulta": "2026-12-14",
       "estado_derechos": "Enlace; no autorización implícita de reproducción",
       "estado_verificacion": "V3 selectivo; extracción textual o HTML, no cotejo material"
+    },
+    {
+      "id": "RC-018-03",
+      "legacy_id": "CC-018",
+      "titulo": "Herrera y Tordesillas, Antonio de. Historia general de los hechos de los castellanos, década III, libro I, cap. VI. Madrid: Nicolás Rodríguez Franco, 1726.",
+      "url": "https://www.mercaba.es/america/conquista_del_oceano_I_de_antonio_de_herrera.pdf",
+      "categoria": "edicion",
+      "estado": "consulta selectiva",
+      "nota": "Texto extraído consultado; captura de página no recuperada. Herrera menciona expresamente a Martín López como fuente escrita.",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace y paráfrasis; no autorización implícita de reproducción",
+      "estado_verificacion": "V3 texto selectivo"
+    },
+    {
+      "id": "RC-009-02",
+      "legacy_id": "CC-009",
+      "titulo": "Cervantes de Salazar, Francisco. Crónica de la Nueva España, caps. CVII–CVIII. Biblioteca Virtual Miguel de Cervantes.",
+      "url": "https://www.letrasmexicanas.mx/portales/biblioteca_nacional_de_mexico/obra-visor/cronica-de-la-nueva-espana--0/html/29922ac8-e981-4372-adcc-8c3c6643fdaa_6.htm",
+      "categoria": "edicion",
+      "estado": "consulta selectiva",
+      "nota": "Texto HTML consultado: mediación de Alonso de Ojeda y respuesta atribuida a Xicoténcatl.",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace y paráfrasis; no autorización implícita de reproducción",
+      "estado_verificacion": "V3 texto selectivo"
+    },
+    {
+      "id": "RC-025-03",
+      "legacy_id": "CC-025",
+      "titulo": "Grunberg, Bernard. La relación geográfica de Cholula: un testimonio sobre la conquista. Estudios de Cultura Náhuatl; pp. 286–287 del artículo (título abreviado).",
+      "url": "https://nahuatl.historicas.unam.mx/index.php/ecn/article/download/78716/69666",
+      "categoria": "estudio",
+      "estado": "consulta selectiva",
+      "nota": "Texto y captura de p. 287 consultados. Cita a Gabriel de Rojas (1581), relación de Cholula, ed. Acuña, p. 125, §2; no consulta íntegra de la edición primaria.",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace y paráfrasis; no autorización implícita de reproducción",
+      "estado_verificacion": "V3 extracto mediado"
+    },
+    {
+      "id": "RC-014-02",
+      "legacy_id": "CC-014",
+      "titulo": "UNAM. Reconstrucción histórica digital del Lienzo de Tlaxcala: lámina 5.",
+      "url": "https://lienzodetlaxcala.unam.mx/lamina-5/",
+      "categoria": "estudio",
+      "estado": "consulta selectiva",
+      "nota": "Contraste de comentarios y versiones Yllanes/López–Chavero; imagen no recuperada directamente.",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace y paráfrasis; no autorización implícita de reproducción",
+      "estado_verificacion": "estudio o descripción consultada"
+    },
+    {
+      "id": "RC-014-03",
+      "legacy_id": "CC-014",
+      "titulo": "UNAM. Reconstrucción histórica digital del Lienzo de Tlaxcala: Fragmento de Texas, descripción basada en Reyes García (1993).",
+      "url": "https://lienzodetlaxcala.unam.mx/fragmento-de-texas/",
+      "categoria": "estudio",
+      "estado": "consulta selectiva",
+      "nota": "Descripción, foliación y concordancias consultadas; no inspección directa de las cuatro pinturas.",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace y paráfrasis; no autorización implícita de reproducción",
+      "estado_verificacion": "estudio o descripción consultada"
+    },
+    {
+      "id": "RC-035-04",
+      "legacy_id": "CC-035",
+      "titulo": "López Luján, Leonardo y Xavier Noguez. El Códice de Teotenantzin y las imágenes prehispánicas de la Sierra de Guadalupe, México. En La quête du serpent à plumes (2011), pp. 251–276.",
+      "url": "https://www.mesoweb.com/es/articulos/sub/Teotenantzin.pdf",
+      "categoria": "estudio",
+      "estado": "consulta selectiva",
+      "nota": "Texto y reproducción publicada, fig. 1, p. 252, inspeccionados. BNAH 35-86; identificación topográfica debatida.",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace y paráfrasis; no autorización implícita de reproducción",
+      "estado_verificacion": "V3 reproducción publicada y estudio"
+    },
+    {
+      "id": "RC-037-03",
+      "legacy_id": "CC-037",
+      "titulo": "Hernández de León-Portilla, Ascensión. Kalendario mexicano, latino y castellano. Estudio y transcripción paleográfica. En Cantares mexicanos, vol. III, UNAM, edición digital 2020 (registro 2019).",
+      "url": "https://ru.historicas.unam.mx/handle/20.500.12525/4780",
+      "categoria": "edicion",
+      "estado": "consulta selectiva",
+      "nota": "PDF textual recuperado en ruta alternativa: estudio pp. 19–24 y transcripción ff. 86r, 93v, 94r; no inspección material.",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace y paráfrasis; no autorización implícita de reproducción",
+      "estado_verificacion": "V3 texto selectivo"
+    },
+    {
+      "id": "RC-036-04",
+      "legacy_id": "CC-036",
+      "titulo": "Hernández Ibáñez, José Alberto. Barrios prehispánicos de la Sierra de Guadalupe en la preparación del culto mariano, primera parte. Boletín de la Basílica de Guadalupe, enero de 2020, p. 35.",
+      "url": "https://virgendeguadalupe.org.mx/wp-content/uploads/2020/01/Enero2020.pdf",
+      "categoria": "estudio",
+      "estado": "consulta selectiva",
+      "nota": "Texto completo del boletín recuperado; leyenda identifica plan 1795, sin crédito archivístico en la leyenda. Captura fallida: no inspección visual.",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace y paráfrasis; no autorización implícita de reproducción",
+      "estado_verificacion": "estudio o descripción consultada"
+    },
+    {
+      "id": "RC-034-03",
+      "legacy_id": "CC-034",
+      "titulo": "Piña Rubio, Liza Nereyda. Un ídolo en el Manual de ministros de indios de Jacinto de la Serna (1656). Probanza de abominación idolátrica ante los ojos de un extirpador. Acta Literaria 70 (2025), pp. 103–141.",
+      "url": "https://doi.org/10.29393/al70-5idpi10005",
+      "categoria": "estudio",
+      "estado": "consulta selectiva",
+      "nota": "Estudio consultado; citas de edición de 1900 contextualizadas. No colación independiente de los tres manuscritos.",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace y paráfrasis; no autorización implícita de reproducción",
+      "estado_verificacion": "estudio o descripción consultada"
+    },
+    {
+      "id": "RC-001-04",
+      "legacy_id": "CC-001",
+      "titulo": "Amatl. Matrícula de Tributos, reproducción histórica Peñafiel (1890), vol. III, láminas 228–259.",
+      "url": "https://amatl.com.mx/codice/matricula-de-tributos",
+      "categoria": "edicion",
+      "estado": "consulta selectiva",
+      "nota": "Ruta alternativa localizada y descripción consultada; imágenes no inspeccionadas.",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace y paráfrasis; no autorización implícita de reproducción",
+      "estado_verificacion": "estudio o descripción consultada"
+    },
+    {
+      "id": "RC-030-04",
+      "legacy_id": "CC-030",
+      "titulo": "Amatl. Códice Borbónico, facsímil de Ernest-Théodore Hamy (1899).",
+      "url": "https://amatl.com.mx/codice/borbonico",
+      "categoria": "edicion",
+      "estado": "consulta selectiva",
+      "nota": "Descripción de edición cromolitográfica; no resuelve datación ni equivale a inspección del original.",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace y paráfrasis; no autorización implícita de reproducción",
+      "estado_verificacion": "estudio o descripción consultada"
+    },
+    {
+      "id": "RC-031-05",
+      "legacy_id": "CC-031",
+      "titulo": "Amatl. Códice Telleriano-Remensis, facsímil Kingsborough/Aglio (1831).",
+      "url": "https://amatl.com.mx/codice/telleriano-remensis-kingsborough-facsimil",
+      "categoria": "edicion",
+      "estado": "consulta selectiva",
+      "nota": "Descripción consultada; omite glosas castellanas y foliación original, por lo que no sustituye facsímil completo.",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace y paráfrasis; no autorización implícita de reproducción",
+      "estado_verificacion": "estudio o descripción consultada"
+    },
+    {
+      "id": "RC-016-06",
+      "legacy_id": "CC-016",
+      "titulo": "Castañeda de la Paz, María, y Michel R. Oudijk. 2012. La conquista y la colonia en el Códice Azcatitlan. Journal de la Société des Américanistes 98(2): 59–95.",
+      "url": "https://www.academia.edu/8043718/La_Conquista_y_la_Colonia_en_el_C%C3%B3dice_Azcatitlan",
+      "categoria": "estudio",
+      "estado": "estudio consultado",
+      "nota": "Texto completo accesible; sección pp. 61–68 consultada; no facsímil independiente.",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace y paráfrasis; no autorización implícita de reproducción",
+      "estado_verificacion": "estudio consultado"
     }
   ],
   "claims": [
@@ -5430,6 +5740,180 @@
         "B102"
       ],
       "estado": "consulta selectiva; paráfrasis, sin colación de manuscrito"
+    },
+    {
+      "id": "AF-060",
+      "legacy_id": "CC-018",
+      "tipo": "observación textual / afirmación atribuida",
+      "texto": "Herrera atribuye expresamente una noticia a un escrito de Martín López. No se ha localizado ni colacionado dicho escrito.",
+      "evidencias": [
+        "E-034"
+      ],
+      "bibliografia": [
+        "B103"
+      ],
+      "estado": "Consulta selectiva; paráfrasis; Texto extraído consultado; captura fallida"
+    },
+    {
+      "id": "AF-061",
+      "legacy_id": "CC-009",
+      "tipo": "observación textual / afirmación atribuida",
+      "texto": "La crónica atribuye a Alonso de Ojeda una mediación en disputa territorial entre Cholula y Topoyanco y una convocatoria de aliados; atribuye a Xicoténcatl disposición a apoyar una coalición frente a adversarios propios. Son afirmaciones narradas, no actas de negociación.",
+      "evidencias": [
+        "E-035"
+      ],
+      "bibliografia": [
+        "B104"
+      ],
+      "estado": "Consulta selectiva; paráfrasis; Texto HTML consultado"
+    },
+    {
+      "id": "AF-062",
+      "legacy_id": "CC-025",
+      "tipo": "observación textual / afirmación atribuida",
+      "texto": "Rojas registra una memoria local contraria a la acusación de conspiración, asociando el episodio a la negativa o falta de víveres, y rechaza esa versión. Su conservación no demuestra su verdad factual.",
+      "evidencias": [
+        "E-036"
+      ],
+      "bibliografia": [
+        "B105"
+      ],
+      "estado": "Consulta selectiva; paráfrasis; Cita primaria dentro de estudio; captura p. 287 inspeccionada"
+    },
+    {
+      "id": "AF-063",
+      "legacy_id": "CC-035",
+      "tipo": "observación visual",
+      "texto": "En la reproducción se distinguen dos figuras antropomorfas centrales de gran tamaño, un paisaje de relieve y estructuras pequeñas a la izquierda, con glosa a la derecha. Identidad y localización de las figuras no se deducen de la imagen por sí sola.",
+      "evidencias": [
+        "E-037"
+      ],
+      "bibliografia": [
+        "B108"
+      ],
+      "estado": "Consulta selectiva; paráfrasis; Imagen de figura 1 examinada; no original"
+    },
+    {
+      "id": "AF-064",
+      "legacy_id": "CC-037",
+      "tipo": "observación textual / afirmación atribuida",
+      "texto": "El texto correlaciona los dieciocho periodos de veinte días con los meses del calendario europeo, explicando sus diferencias de duración.",
+      "evidencias": [
+        "E-038"
+      ],
+      "bibliografia": [
+        "B109"
+      ],
+      "estado": "Consulta selectiva; paráfrasis; Texto paleográfico extraído; no captura"
+    },
+    {
+      "id": "AF-065",
+      "legacy_id": "CC-037",
+      "tipo": "observación textual / afirmación atribuida",
+      "texto": "Explica los cinco días nemontemi y les atribuye valor desfavorable. La caracterización pertenece al discurso del compilador colonial.",
+      "evidencias": [
+        "E-039"
+      ],
+      "bibliografia": [
+        "B109"
+      ],
+      "estado": "Consulta selectiva; paráfrasis; Texto paleográfico extraído; no captura"
+    },
+    {
+      "id": "AF-066",
+      "legacy_id": "CC-037",
+      "tipo": "observación textual / afirmación atribuida",
+      "texto": "Justifica la utilidad del calendario para los ministros de conversión, ante la posibilidad de persistencia de ritos que se creían extirpados.",
+      "evidencias": [
+        "E-040"
+      ],
+      "bibliografia": [
+        "B109"
+      ],
+      "estado": "Consulta selectiva; paráfrasis; Texto paleográfico extraído; no captura"
+    },
+    {
+      "id": "AF-067",
+      "legacy_id": "CC-014",
+      "tipo": "observación atribuida",
+      "texto": "La descripción comparativa de la lámina 5 señala una diferencia entre Yllanes y López–Chavero en la figura del religioso y distingue dos momentos narrativos. Es una colación publicada, no observación independiente.",
+      "evidencias": [],
+      "bibliografia": [
+        "B106"
+      ],
+      "estado": "estudio consultado; no colación independiente"
+    },
+    {
+      "id": "AF-068",
+      "legacy_id": "CC-014",
+      "tipo": "observación atribuida",
+      "texto": "Según la descripción de Reyes García reproducida por la UNAM, dos folios del fragmento de Texas (cuatro caras pintadas) corresponden a láminas 4–7 de Chavero y 31, 32, 34 y 35 de Glasgow; la concordancia no prueba filiación directa.",
+      "evidencias": [],
+      "bibliografia": [
+        "B107"
+      ],
+      "estado": "estudio consultado; no colación independiente"
+    },
+    {
+      "id": "AF-069",
+      "legacy_id": "CC-016",
+      "tipo": "observación atribuida",
+      "texto": "Castañeda y Oudijk distinguen tres escenas en ff. 22v–24r, interrumpidas por pérdida de folios. La recepción de 1519 y la matanza de Toxcatl incluyen reconstrucciones comparativas de partes perdidas; no describir esas partes como imágenes conservadas.",
+      "evidencias": [],
+      "bibliografia": [
+        "B38"
+      ],
+      "estado": "estudio consultado; no colación independiente"
+    },
+    {
+      "id": "AF-070",
+      "legacy_id": "CC-035",
+      "tipo": "identificación codicológica atribuida",
+      "texto": "Los autores identifican BNAH, testimonios pictográficos 35-86, papel europeo de 44 × 117 cm y filigrana RR. Relacionan inventario Boturini 8-52; discuten emplazamiento de los relieves y la glosa. La identificación archivística está documentada por estudio especializado.",
+      "evidencias": [
+        "E-037"
+      ],
+      "bibliografia": [
+        "B108"
+      ],
+      "estado": "estudio consultado; no colación independiente"
+    },
+    {
+      "id": "AF-071",
+      "legacy_id": "CC-037",
+      "tipo": "descripción codicológica publicada",
+      "texto": "La edición identifica el Kalendario como segunda unidad del manuscrito compuesto Cantares mexicanos, seguida del Arte adiuinatoria. Su estudio distingue prólogo, calendario, sección Al lector y once láminas conservadas; faltan ocho fiestas.",
+      "evidencias": [
+        "E-038",
+        "E-039",
+        "E-040"
+      ],
+      "bibliografia": [
+        "B109"
+      ],
+      "estado": "estudio consultado; no colación independiente"
+    },
+    {
+      "id": "AF-072",
+      "legacy_id": "CC-036",
+      "tipo": "observación atribuida",
+      "texto": "El boletín de enero de 2020, p. 35, reproduce una pieza rotulada con el título y fecha 1795. La leyenda no permite identificar custodio o signatura; no se confunde con el plano de 1690 o la copia de 1794.",
+      "evidencias": [],
+      "bibliografia": [
+        "B110"
+      ],
+      "estado": "estudio consultado; no colación independiente"
+    },
+    {
+      "id": "AF-073",
+      "legacy_id": "CC-034",
+      "tipo": "observación atribuida",
+      "texto": "Piña Rubio examina el uso de un objeto como prueba de idolatría en el Manual de Serna; distingue prácticas de investigación del extirpador y representación de indígenas ladinos. Citas de la edición de 1900; no consulta autónoma de los manuscritos.",
+      "evidencias": [],
+      "bibliografia": [
+        "B111"
+      ],
+      "estado": "estudio consultado; no colación independiente"
     }
   ],
   "passages": [
@@ -5799,6 +6283,83 @@
       "verificacion": "V3",
       "alcance": "Describe elección deliberativa entre nobles, ancianos, militares y sacerdotes y designación de cuatro consejeros. Marco institucional retrospectivo, no acta de una elección concreta.",
       "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-034",
+      "documento": "CC-018",
+      "localizador": "Década III, libro I, cap. VI",
+      "cita": "",
+      "url": "https://www.mercaba.es/america/conquista_del_oceano_I_de_antonio_de_herrera.pdf",
+      "acceso": "Texto extraído consultado; captura fallida",
+      "verificacion": "V3",
+      "alcance": "Herrera atribuye expresamente una noticia a un escrito de Martín López. No se ha localizado ni colacionado dicho escrito.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-035",
+      "documento": "CC-009",
+      "localizador": "Caps. CVII–CVIII",
+      "cita": "",
+      "url": "https://www.letrasmexicanas.mx/portales/biblioteca_nacional_de_mexico/obra-visor/cronica-de-la-nueva-espana--0/html/29922ac8-e981-4372-adcc-8c3c6643fdaa_6.htm",
+      "acceso": "Texto HTML consultado",
+      "verificacion": "V3",
+      "alcance": "La crónica atribuye a Alonso de Ojeda una mediación en disputa territorial entre Cholula y Topoyanco y una convocatoria de aliados; atribuye a Xicoténcatl disposición a apoyar una coalición frente a adversarios propios. Son afirmaciones narradas, no actas de negociación.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-036",
+      "documento": "CC-025",
+      "localizador": "Gabriel de Rojas, Relación geográfica de Cholula (1581), §2, ed. Acuña p. 125, citado por Grunberg pp. 286–287",
+      "cita": "",
+      "url": "https://nahuatl.historicas.unam.mx/index.php/ecn/article/download/78716/69666",
+      "acceso": "Cita primaria dentro de estudio; captura p. 287 inspeccionada",
+      "verificacion": "V3 extracto mediado",
+      "alcance": "Rojas registra una memoria local contraria a la acusación de conspiración, asociando el episodio a la negativa o falta de víveres, y rechaza esa versión. Su conservación no demuestra su verdad factual.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-037",
+      "documento": "CC-035",
+      "localizador": "Fig. 1, p. 252, BNAH 35-86",
+      "cita": "",
+      "url": "https://www.mesoweb.com/es/articulos/sub/Teotenantzin.pdf",
+      "acceso": "Imagen de figura 1 examinada; no original",
+      "verificacion": "V3 reproducción publicada",
+      "alcance": "En la reproducción se distinguen dos figuras antropomorfas centrales de gran tamaño, un paisaje de relieve y estructuras pequeñas a la izquierda, con glosa a la derecha. Identidad y localización de las figuras no se deducen de la imagen por sí sola.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-038",
+      "documento": "CC-037",
+      "localizador": "Transcripción, f. 86r, prólogo",
+      "cita": "",
+      "url": "https://ru.historicas.unam.mx/handle/20.500.12525/4780",
+      "acceso": "Texto paleográfico extraído; no captura",
+      "verificacion": "V3",
+      "alcance": "El texto correlaciona los dieciocho periodos de veinte días con los meses del calendario europeo, explicando sus diferencias de duración.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-039",
+      "documento": "CC-037",
+      "localizador": "Transcripción, f. 93v, p. 95",
+      "cita": "",
+      "url": "https://ru.historicas.unam.mx/handle/20.500.12525/4780",
+      "acceso": "Texto paleográfico extraído; no captura",
+      "verificacion": "V3",
+      "alcance": "Explica los cinco días nemontemi y les atribuye valor desfavorable. La caracterización pertenece al discurso del compilador colonial.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-040",
+      "documento": "CC-037",
+      "localizador": "Transcripción, f. 94r, p. 96",
+      "cita": "",
+      "url": "https://ru.historicas.unam.mx/handle/20.500.12525/4780",
+      "acceso": "Texto paleográfico extraído; no captura",
+      "verificacion": "V3",
+      "alcance": "Justifica la utilidad del calendario para los ministros de conversión, ante la posibilidad de persistencia de ritos que se creían extirpados.",
+      "fecha_consulta": "2026-12-14"
     }
   ],
   "relations": [
@@ -5980,10 +6541,12 @@
       "referencias": [
         "B07",
         "B08",
-        "B46"
+        "B46",
+        "B106",
+        "B107"
       ],
       "localizador": "Ms. 242 [U.3.15], ff. 263r–317r; descripción Reyes García (1993)",
-      "estado_cotejo": "Descripción consultada; cotejo de láminas pendiente.",
+      "estado_cotejo": "Descripción consultada; cotejo de láminas pendiente.; concordancias de la lámina 5 y fragmento de Texas consultadas en descripción UNAM, no imágenes independientes.",
       "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca",
       "direccion_semantica": "no direccional"
     },
@@ -6057,16 +6620,21 @@
       "origen": "CC-012",
       "destino": "CC-037",
       "tipo": "coincidencia de soporte manuscrito",
-      "certeza": "probable",
-      "evidencia": "Rivas cita el Calendario en el manuscrito 1628 bis de la BNM, que contiene los Cantares mexicanos. Compartir soporte no demuestra autoría ni filiación.",
+      "certeza": "documentada",
+      "evidencia": "La edición de Hernández de León-Portilla identifica Kalendario como segunda unidad del manuscrito compuesto Cantares mexicanos. Coincidencia de soporte documentada por descripción codicológica publicada; no demuestra filiación ni autoría común.",
       "referencias": [
         "B21",
-        "B40"
+        "B40",
+        "B109"
       ],
-      "localizador": "Rivas, pp. 14–16, nota 7, f. 94.",
-      "estado_cotejo": "Índice editorial del volumen III localizado; folio 94 y unidad material pendientes de comprobación.",
+      "localizador": "Estudio introductorio pp. 19–24; transcripción ff. 86r y 94r",
+      "estado_cotejo": "Descripción codicológica y transcripción consultadas; no examen físico",
       "direccion_semantica": "no direccional",
-      "convencion_direccion": "La conexión expresa únicamente el tipo registrado; no implica filiación salvo cuando se establece explícitamente."
+      "convencion_direccion": "La conexión expresa únicamente el tipo registrado; no implica filiación salvo cuando se establece explícitamente.",
+      "evidencias": [
+        "E-038",
+        "E-040"
+      ]
     },
     {
       "id": "R-017",
@@ -6670,8 +7238,8 @@
       "referencia": "Castañeda de la Paz, María, y Michel R. Oudijk. 2012. La conquista y la colonia en el Códice Azcatitlan. Journal de la Société des Américanistes 98(2): 59–95.",
       "url": "https://doi.org/10.4000/jsa.12322",
       "categoria": "especializada",
-      "nota": "Datos editoriales reproducidos en copia del artículo: volumen 98(2), 31 diciembre 2012, pp. 59–95; edición electrónica 10 diciembre 2015. Humanindex consigna 2013; se prefiere año del volumen. OpenEdition bloqueó acceso automatizado; no cotejo de texto íntegro.",
-      "consulta": "Referencia localizada"
+      "nota": "Datos editoriales reproducidos en copia del artículo: volumen 98(2), 31 diciembre 2012, pp. 59–95; edición electrónica 10 diciembre 2015. Humanindex consigna 2013; se prefiere año del volumen. OpenEdition bloqueó acceso automatizado; no cotejo de texto íntegro. Sección de conquista ff. 22v–24r consultada por texto; reconstrucción de folios perdidos atribuida a autores; no inspección de facsímil.",
+      "consulta": "Texto del artículo recuperado en ruta alternativa"
     },
     {
       "id": "B39",
@@ -7184,6 +7752,102 @@
       "categoria": "edicion",
       "consulta": "Pasaje consultado",
       "nota": "Capítulo XVIII consultado directamente en HTML. Edición castellana; no cotejo de manuscrito ni columna nahua."
+    },
+    {
+      "id": "B103",
+      "referencia": "Herrera y Tordesillas, Antonio de. Historia general de los hechos de los castellanos, década III, libro I, cap. VI. Madrid: Nicolás Rodríguez Franco, 1726.",
+      "url": "https://www.mercaba.es/america/conquista_del_oceano_I_de_antonio_de_herrera.pdf",
+      "categoria": "edicion",
+      "consulta": "V3 texto selectivo",
+      "nota": "Texto extraído consultado; captura de página no recuperada. Herrera menciona expresamente a Martín López como fuente escrita."
+    },
+    {
+      "id": "B104",
+      "referencia": "Cervantes de Salazar, Francisco. Crónica de la Nueva España, caps. CVII–CVIII. Biblioteca Virtual Miguel de Cervantes.",
+      "url": "https://www.letrasmexicanas.mx/portales/biblioteca_nacional_de_mexico/obra-visor/cronica-de-la-nueva-espana--0/html/29922ac8-e981-4372-adcc-8c3c6643fdaa_6.htm",
+      "categoria": "edicion",
+      "consulta": "V3 texto selectivo",
+      "nota": "Texto HTML consultado: mediación de Alonso de Ojeda y respuesta atribuida a Xicoténcatl."
+    },
+    {
+      "id": "B105",
+      "referencia": "Grunberg, Bernard. La relación geográfica de Cholula: un testimonio sobre la conquista. Estudios de Cultura Náhuatl; pp. 286–287 del artículo (título abreviado).",
+      "url": "https://nahuatl.historicas.unam.mx/index.php/ecn/article/download/78716/69666",
+      "categoria": "estudio",
+      "consulta": "V3 extracto mediado",
+      "nota": "Texto y captura de p. 287 consultados. Cita a Gabriel de Rojas (1581), relación de Cholula, ed. Acuña, p. 125, §2; no consulta íntegra de la edición primaria."
+    },
+    {
+      "id": "B106",
+      "referencia": "UNAM. Reconstrucción histórica digital del Lienzo de Tlaxcala: lámina 5.",
+      "url": "https://lienzodetlaxcala.unam.mx/lamina-5/",
+      "categoria": "estudio",
+      "consulta": "estudio o descripción consultada",
+      "nota": "Contraste de comentarios y versiones Yllanes/López–Chavero; imagen no recuperada directamente."
+    },
+    {
+      "id": "B107",
+      "referencia": "UNAM. Reconstrucción histórica digital del Lienzo de Tlaxcala: Fragmento de Texas, descripción basada en Reyes García (1993).",
+      "url": "https://lienzodetlaxcala.unam.mx/fragmento-de-texas/",
+      "categoria": "estudio",
+      "consulta": "estudio o descripción consultada",
+      "nota": "Descripción, foliación y concordancias consultadas; no inspección directa de las cuatro pinturas."
+    },
+    {
+      "id": "B108",
+      "referencia": "López Luján, Leonardo y Xavier Noguez. El Códice de Teotenantzin y las imágenes prehispánicas de la Sierra de Guadalupe, México. En La quête du serpent à plumes (2011), pp. 251–276.",
+      "url": "https://www.mesoweb.com/es/articulos/sub/Teotenantzin.pdf",
+      "categoria": "estudio",
+      "consulta": "V3 reproducción publicada y estudio",
+      "nota": "Texto y reproducción publicada, fig. 1, p. 252, inspeccionados. BNAH 35-86; identificación topográfica debatida."
+    },
+    {
+      "id": "B109",
+      "referencia": "Hernández de León-Portilla, Ascensión. Kalendario mexicano, latino y castellano. Estudio y transcripción paleográfica. En Cantares mexicanos, vol. III, UNAM, edición digital 2020 (registro 2019).",
+      "url": "https://ru.historicas.unam.mx/handle/20.500.12525/4780",
+      "categoria": "edicion",
+      "consulta": "V3 texto selectivo",
+      "nota": "PDF textual recuperado en ruta alternativa: estudio pp. 19–24 y transcripción ff. 86r, 93v, 94r; no inspección material."
+    },
+    {
+      "id": "B110",
+      "referencia": "Hernández Ibáñez, José Alberto. Barrios prehispánicos de la Sierra de Guadalupe en la preparación del culto mariano, primera parte. Boletín de la Basílica de Guadalupe, enero de 2020, p. 35.",
+      "url": "https://virgendeguadalupe.org.mx/wp-content/uploads/2020/01/Enero2020.pdf",
+      "categoria": "estudio",
+      "consulta": "estudio o descripción consultada",
+      "nota": "Texto completo del boletín recuperado; leyenda identifica plan 1795, sin crédito archivístico en la leyenda. Captura fallida: no inspección visual."
+    },
+    {
+      "id": "B111",
+      "referencia": "Piña Rubio, Liza Nereyda. Un ídolo en el Manual de ministros de indios de Jacinto de la Serna (1656). Probanza de abominación idolátrica ante los ojos de un extirpador. Acta Literaria 70 (2025), pp. 103–141.",
+      "url": "https://doi.org/10.29393/al70-5idpi10005",
+      "categoria": "estudio",
+      "consulta": "estudio o descripción consultada",
+      "nota": "Estudio consultado; citas de edición de 1900 contextualizadas. No colación independiente de los tres manuscritos."
+    },
+    {
+      "id": "B112",
+      "referencia": "Amatl. Matrícula de Tributos, reproducción histórica Peñafiel (1890), vol. III, láminas 228–259.",
+      "url": "https://amatl.com.mx/codice/matricula-de-tributos",
+      "categoria": "edicion",
+      "consulta": "estudio o descripción consultada",
+      "nota": "Ruta alternativa localizada y descripción consultada; imágenes no inspeccionadas."
+    },
+    {
+      "id": "B113",
+      "referencia": "Amatl. Códice Borbónico, facsímil de Ernest-Théodore Hamy (1899).",
+      "url": "https://amatl.com.mx/codice/borbonico",
+      "categoria": "edicion",
+      "consulta": "estudio o descripción consultada",
+      "nota": "Descripción de edición cromolitográfica; no resuelve datación ni equivale a inspección del original."
+    },
+    {
+      "id": "B114",
+      "referencia": "Amatl. Códice Telleriano-Remensis, facsímil Kingsborough/Aglio (1831).",
+      "url": "https://amatl.com.mx/codice/telleriano-remensis-kingsborough-facsimil",
+      "categoria": "edicion",
+      "consulta": "estudio o descripción consultada",
+      "nota": "Descripción consultada; omite glosas castellanas y foliación original, por lo que no sustituye facsímil completo."
     }
   ],
   "comparisons": [
@@ -7209,12 +7873,14 @@
     },
     {
       "id": "D03",
-      "resultado": "Tres ejemplares perdidos, dos copias tardías del ejemplar tlaxcalteca; Glasgow comparte tradición mural. No establecer flecha de copia directa sin colación.",
+      "resultado": "Tres ejemplares perdidos, dos copias tardías del ejemplar tlaxcalteca; Glasgow comparte tradición mural. No establecer flecha de copia directa sin colación. La UNAM identifica variantes de la lámina 5 y concordancias de los cuatro lados pintados del fragmento de Texas con Chavero y Glasgow.",
       "evidencias": [],
-      "estado": "identificación material ampliada",
+      "estado": "Colación publicada recuperada; cotejo imagen–imagen pendiente.",
       "bibliografia": [
         "B46",
-        "B61"
+        "B61",
+        "B106",
+        "B107"
       ]
     },
     {
@@ -7232,14 +7898,23 @@
     },
     {
       "id": "D05",
-      "resultado": "Noguez cuestiona naturaleza prehispánica y ubicación de esculturas; Valero documenta títulos y una copia de plano de 1794. La pieza de 1795 sigue sin identificar inequívocamente.",
-      "evidencias": [],
-      "estado": "contraste historiográfico; sin cotejo material",
+      "resultado": "Noguez cuestiona naturaleza prehispánica y ubicación de esculturas; Valero documenta títulos y una copia de plano de 1794. La pieza de 1795 sigue sin identificar inequívocamente. Teotenantzin queda identificado; el Kalendario testimonia interés evangelizador; el plano de 1795 no se identifica con otros planos ni demuestra continuidad cultual.",
+      "evidencias": [
+        "E-037",
+        "E-038",
+        "E-039",
+        "E-040"
+      ],
+      "estado": "Avance textual, visual publicado y codicológico; hipótesis topográficas pendientes.",
       "bibliografia": [
         "B58",
         "B59",
         "B60",
-        "B21"
+        "B21",
+        "B108",
+        "B109",
+        "B110",
+        "B111"
       ]
     },
     {
@@ -7286,17 +7961,19 @@
     },
     {
       "id": "D08",
-      "resultado": "La tabla de fuentes identifica Gómara, Herrera, Sahagún, Ixtlilxóchitl y Tovar; muestra transmisión de Muñoz Camargo por Herrera. Distingue además variante editorial de 1615/1723 en IV.LXVI. No son filiaciones cotejadas por este proyecto. Cotejo propio del capítulo inicial confirma coincidencia estrecha y reelaboración bíblica.",
+      "resultado": "La tabla de fuentes identifica Gómara, Herrera, Sahagún, Ixtlilxóchitl y Tovar; muestra transmisión de Muñoz Camargo por Herrera. Distingue además variante editorial de 1615/1723 en IV.LXVI. No son filiaciones cotejadas por este proyecto. Cotejo propio del capítulo inicial confirma coincidencia estrecha y reelaboración bíblica. Se añade atribución expresa en Herrera a Martín López, independiente de establecer filiación Herrera–Torquemada.",
       "bibliografia": [
         "B93",
         "B97",
-        "B98"
+        "B98",
+        "B103"
       ],
       "evidencias": [
         "E-026",
-        "E-027"
+        "E-027",
+        "E-034"
       ],
-      "estado": "primer locus confrontado; restante cotejo pendiente"
+      "estado": "Primer locus Gómara–Torquemada confrontado; nuevas referencias expresas, otras dependencias pendientes."
     },
     {
       "id": "D09",
@@ -7328,6 +8005,31 @@
         "E-007"
       ],
       "estado": "comparación selectiva"
+    },
+    {
+      "id": "D11",
+      "resultado": "Cervantes de Salazar atribuye a actores indígenas deliberaciones y decisiones sobre intereses propios; Herrera reconoce fuente escrita concreta y la descripción del Lienzo preserva un repertorio de servicios. No se infiere filiación ni se equipara voz narrativa con registro de negociación.",
+      "evidencias": [
+        "E-034",
+        "E-035"
+      ],
+      "bibliografia": [
+        "B103",
+        "B104",
+        "B107"
+      ],
+      "estado": "Comparación selectiva; requiere más pasajes."
+    },
+    {
+      "id": "D12",
+      "resultado": "Rojas conserva una tradición local disidente, aunque la rechaza. El extracto permite documentar una controversia retrospectiva, no decidir la causa del episodio.",
+      "evidencias": [
+        "E-036"
+      ],
+      "bibliografia": [
+        "B105"
+      ],
+      "estado": "Extracto primario mediado; cotejo integral pendiente."
     }
   ],
   "chronology": [
@@ -7611,35 +8313,35 @@
       "id": "I004",
       "prioridad": "crítica",
       "modulo": "M3",
-      "problema": "33 pasajes de 24 fichas; verificación selectiva, no integral.",
+      "problema": "40 registros de evidencia de 28 fichas; separar consulta textual, mediación y reproducción. Verificación selectiva.",
       "estado": "abierta"
     },
     {
       "id": "I005",
       "prioridad": "alta",
       "modulo": "M3",
-      "problema": "Ruta alternativa a Huamantla/Uppsala; Teotenantzin signatura pendiente; pista de reproducción de plan 1795 localizada, sin inspección. Portal antiguo INAH con enlaces sospechosos.",
+      "problema": "Teotenantzin signatura BNAH 35-86 y reproducción publicada comprobadas; Kalendario transcripción recuperada; plano 1795 leyenda confirmada, imagen y custodia pendientes. Rutas alternativas pictográficas localizadas sin inspección independiente.",
       "estado": "abierta"
     },
     {
       "id": "I006",
       "prioridad": "alta",
       "modulo": "M4",
-      "problema": "102 referencias; cotejo primario Gómara/Torquemada y correspondencia Tovar; lectura integral pendiente.",
+      "problema": "114 referencias; nueva lectura de estudios, ediciones y descripciones; lectura integral pendiente.",
       "estado": "abierta"
     },
     {
       "id": "I007",
       "prioridad": "alta",
       "modulo": "M5",
-      "problema": "32 relaciones, 11 documentadas; un préstamo cotejado y tres vínculos de comparación nuevos.",
+      "problema": "32 relaciones; 12 documentadas, incluida coincidencia material del Kalendario por descripción codicológica publicada.",
       "estado": "abierta"
     },
     {
       "id": "I008",
       "prioridad": "alta",
       "modulo": "M6",
-      "problema": "10 expedientes abiertos; D07 y D08 ampliados, D10 nuevo.",
+      "problema": "12 expedientes; D03, D05, D08 ampliados; D11, D12 iniciales.",
       "estado": "abierta"
     },
     {
@@ -7727,22 +8429,22 @@
     {
       "modulo": "M3",
       "estado": "parcial",
-      "evidencia": "33 pasajes; 22 fichas con consulta de edición, 24 incluyendo fragmentos traducidos. No colación integral."
+      "evidencia": "40 registros, 24 fichas textuales directas, 28 incluyendo traducciones, extractos mediados y reproducción publicada; no colación integral."
     },
     {
       "modulo": "M4",
       "estado": "parcial",
-      "evidencia": "102 referencias, seis nuevas ediciones consultadas."
+      "evidencia": "114 referencias; estudios y descripciones nuevas consultadas selectivamente."
     },
     {
       "modulo": "M5",
       "estado": "parcial",
-      "evidencia": "32 relaciones, 11 documentadas; primer locus Gómara/Torquemada cotejado."
+      "evidencia": "32 relaciones, 12 documentadas; R-016 documentada por edición codicológica, no filiación."
     },
     {
       "modulo": "M6",
       "estado": "parcial",
-      "evidencia": "10 expedientes; D07 y D08 ampliados, D10 añadido."
+      "evidencia": "12 expedientes; 3 ampliados y 2 añadidos."
     },
     {
       "modulo": "M7",
@@ -7752,7 +8454,7 @@
     {
       "modulo": "M8",
       "estado": "parcial",
-      "evidencia": "64 comprobaciones JavaScript sin fallo; no equivalen a validación histórica ni ejecución Node."
+      "evidencia": "65 comprobaciones JavaScript sin fallo; no equivalen a validación histórica ni ejecución Node."
     },
     {
       "modulo": "M9",
@@ -7789,22 +8491,22 @@
     {
       "name": "unicidad witnesses",
       "ok": true,
-      "detail": "27 registros"
+      "detail": "29 registros"
     },
     {
       "name": "unicidad resources",
       "ok": true,
-      "detail": "123 registros"
+      "detail": "136 registros"
     },
     {
       "name": "unicidad claims",
       "ok": true,
-      "detail": "59 registros"
+      "detail": "73 registros"
     },
     {
       "name": "unicidad passages",
       "ok": true,
-      "detail": "33 registros"
+      "detail": "40 registros"
     },
     {
       "name": "unicidad relations",
@@ -7814,12 +8516,12 @@
     {
       "name": "unicidad bibliography",
       "ok": true,
-      "detail": "102 registros"
+      "detail": "114 registros"
     },
     {
       "name": "unicidad comparisons",
       "ok": true,
-      "detail": "10 registros"
+      "detail": "12 registros"
     },
     {
       "name": "unicidad provenance",
@@ -7849,7 +8551,7 @@
     {
       "name": "unicidad revisions",
       "ok": true,
-      "detail": "19 registros"
+      "detail": "20 registros"
     },
     {
       "name": "unicidad pair_register",
@@ -7864,7 +8566,7 @@
     {
       "name": "unicidad editions",
       "ok": true,
-      "detail": "64 registros"
+      "detail": "70 registros"
     },
     {
       "name": "unicidad agents",
@@ -7874,7 +8576,7 @@
     {
       "name": "unicidad institutions",
       "ok": true,
-      "detail": "14 registros"
+      "detail": "15 registros"
     },
     {
       "name": "unicidad date_assertions",
@@ -7889,7 +8591,7 @@
     {
       "name": "unicidad acquisition_requests",
       "ok": true,
-      "detail": "15 registros"
+      "detail": "16 registros"
     },
     {
       "name": "unicidad documentary_audit",
@@ -8090,6 +8792,11 @@
       "name": "cobertura coherente",
       "ok": true,
       "detail": ""
+    },
+    {
+      "name": "observación visual y extracto mediado diferenciados",
+      "ok": true,
+      "detail": ""
     }
   ],
   "prospects": [
@@ -8103,7 +8810,7 @@
         "B80"
       ],
       "justificacion": "Recepción y reelaboración de una obra castellana impresa por historiador nahua; identificar testimonio y variantes.",
-      "estado": "edición digital indexada; apertura bloqueada; cotejo pendiente",
+      "estado": "Índice de edición electrónica 2019 abierto; PDF de análisis y caps. 101–110 inaccesibles; no cotejo primario.",
       "url": "https://historicas.unam.mx/publicaciones/catalogo/ficha?id=568"
     },
     {
@@ -8182,7 +8889,9 @@
         "B89",
         "B93",
         "B97",
-        "B98"
+        "B98",
+        "B103",
+        "B104"
       ],
       "estado": "Cobertura inicial: lectura y normalización no agotadas",
       "pendiente": "Revisión y cotejo sistemáticos"
@@ -8255,7 +8964,10 @@
         "B76",
         "B77",
         "B90",
-        "B93"
+        "B93",
+        "B105",
+        "B106",
+        "B107"
       ],
       "estado": "Cobertura inicial: lectura y normalización no agotadas",
       "pendiente": "Inoue y O’Gorman incorporados; cotejar fuentes acolhuas y tradiciones externas."
@@ -8278,7 +8990,9 @@
         "B96",
         "B98",
         "B101",
-        "B102"
+        "B102",
+        "B109",
+        "B111"
       ],
       "estado": "Cobertura inicial: lectura y normalización no agotadas",
       "pendiente": "Revisión y cotejo sistemáticos"
@@ -8327,7 +9041,14 @@
         "B84",
         "B85",
         "B94",
-        "B95"
+        "B95",
+        "B106",
+        "B107",
+        "B108",
+        "B109",
+        "B112",
+        "B113",
+        "B114"
       ],
       "estado": "Cobertura inicial: lectura y normalización no agotadas",
       "pendiente": "Revisión y cotejo sistemáticos"
@@ -8364,7 +9085,9 @@
         "B32",
         "B34",
         "B51",
-        "B67"
+        "B67",
+        "B108",
+        "B111"
       ],
       "estado": "Cobertura inicial: lectura y normalización no agotadas",
       "pendiente": "Revisión y cotejo sistemáticos"
@@ -8391,7 +9114,12 @@
         "B91",
         "B96",
         "B101",
-        "B102"
+        "B102",
+        "B104",
+        "B105",
+        "B108",
+        "B109",
+        "B110"
       ],
       "estado": "Cobertura inicial: lectura y normalización no agotadas",
       "pendiente": "Revisión y cotejo sistemáticos"
@@ -8432,7 +9160,10 @@
         "B97",
         "B98",
         "B99",
-        "B100"
+        "B100",
+        "B103",
+        "B107",
+        "B109"
       ],
       "estado": "Cobertura inicial: lectura y normalización no agotadas",
       "pendiente": "Revisión y cotejo sistemáticos"
@@ -8726,6 +9457,15 @@
       "anterior": "probable",
       "nuevo": "documentada",
       "fuente": "https://historicas.unam.mx/publicaciones/publicadigital/monarquia/volumen/02/02Libro_Cuarto/miv2004.pdf",
+      "fecha": "2026-12-14"
+    },
+    {
+      "id": "RV-20261214-003",
+      "entidad_afectada": "R-016",
+      "campo": "certeza",
+      "anterior": "probable",
+      "nuevo": "documentada",
+      "fuente": "https://ru.historicas.unam.mx/handle/20.500.12525/4780",
       "fecha": "2026-12-14"
     }
   ],
@@ -15856,7 +16596,7 @@
       "id": "EN-001-nota_revision",
       "legacy_id": "CC-001",
       "campo": "nota_revision",
-      "texto": "Separar temporalidad del contenido, producción de los folios y ensamblaje del manuscrito. La posición de 1522 es una clave de orden convencional, no una fecha establecida.",
+      "texto": "Separar temporalidad del contenido, producción de los folios y ensamblaje del manuscrito. La posición de 1522 es una clave de orden convencional, no una fecha establecida. Ruta Peñafiel 1890 localizada; imágenes no inspeccionadas.",
       "procedencia": "Cronicas Conquista.docx, fila 1",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": []
@@ -16189,7 +16929,8 @@
       "procedencia": "Cronicas Conquista.docx, fila 9",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-014"
+        "AF-014",
+        "AF-061"
       ]
     },
     {
@@ -16200,7 +16941,8 @@
       "procedencia": "Cronicas Conquista.docx, fila 9",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-014"
+        "AF-014",
+        "AF-061"
       ]
     },
     {
@@ -16211,18 +16953,20 @@
       "procedencia": "Cronicas Conquista.docx, fila 9",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-014"
+        "AF-014",
+        "AF-061"
       ]
     },
     {
       "id": "EN-009-nota_revision",
       "legacy_id": "CC-009",
       "campo": "nota_revision",
-      "texto": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
+      "texto": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización. Caps. CVII–CVIII consultados: mediación y agencia política; ampliar contraste.",
       "procedencia": "Cronicas Conquista.docx, fila 9",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-014"
+        "AF-014",
+        "AF-061"
       ]
     },
     {
@@ -16433,7 +17177,9 @@
       "procedencia": "Cronicas Conquista.docx, fila 14",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-016"
+        "AF-016",
+        "AF-067",
+        "AF-068"
       ]
     },
     {
@@ -16444,7 +17190,9 @@
       "procedencia": "Cronicas Conquista.docx, fila 14",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-016"
+        "AF-016",
+        "AF-067",
+        "AF-068"
       ]
     },
     {
@@ -16455,18 +17203,22 @@
       "procedencia": "Cronicas Conquista.docx, fila 14",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-016"
+        "AF-016",
+        "AF-067",
+        "AF-068"
       ]
     },
     {
       "id": "EN-014-nota_revision",
       "legacy_id": "CC-014",
       "campo": "nota_revision",
-      "texto": "El proyecto UNAM sitúa el encargo en 1552; originales perdidos, copias posteriores. No trazar dependencia directa Glasgow–Lienzo sin cotejo.",
+      "texto": "El proyecto UNAM sitúa el encargo en 1552; originales perdidos, copias posteriores. No trazar dependencia directa Glasgow–Lienzo sin cotejo. Lámina 5 y fragmento Texas: concordancias publicadas consultadas; no imágenes independientes.",
       "procedencia": "Cronicas Conquista.docx, fila 14",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-016"
+        "AF-016",
+        "AF-067",
+        "AF-068"
       ]
     },
     {
@@ -16520,7 +17272,9 @@
       "texto": "segundo tercio del siglo XVII según una línea de estudio; BnF lo cataloga como 1601-1700; debate abierto",
       "procedencia": "Cronicas Conquista.docx, fila 16",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-069"
+      ]
     },
     {
       "id": "EN-016-descripcion",
@@ -16529,7 +17283,9 @@
       "texto": "Documento visual que narra migración, señorío mexica, conquista y primera colonia. Su datación oscila entre propuestas de fines del XVI, siglo XVII e incluso hipótesis recientes de manufactura tardía con agenda política colonial.",
       "procedencia": "Cronicas Conquista.docx, fila 16",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-069"
+      ]
     },
     {
       "id": "EN-016-critica",
@@ -16538,16 +17294,20 @@
       "texto": "Debe conservarse en la tabla, pero con advertencia fuerte. Aun si fuera una fabricación o impostura colonial tardía, sería pertinente para estudiar cómo se produjeron, conservaron, reescribieron y difundieron memorias sobre la conquista. Su valor no depende sólo de ser testimonio inmediato de 1521.",
       "procedencia": "Cronicas Conquista.docx, fila 16",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-069"
+      ]
     },
     {
       "id": "EN-016-nota_revision",
       "legacy_id": "CC-016",
       "campo": "nota_revision",
-      "texto": "Datación/autenticidad abiertas; evitar convertir la manufactura tardía en hecho establecido.",
+      "texto": "Datación/autenticidad abiertas; evitar convertir la manufactura tardía en hecho establecido. Estudio Castañeda/Oudijk 2012 recuperado; secuencia ff. 22v–24r y lagunas delimitadas. Pendiente inspección del facsímil.",
       "procedencia": "Cronicas Conquista.docx, fila 16",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-069"
+      ]
     },
     {
       "id": "EN-017-fecha",
@@ -16604,7 +17364,9 @@
       "texto": "1601-1615",
       "procedencia": "Cronicas Conquista.docx, fila 18",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-060"
+      ]
     },
     {
       "id": "EN-018-descripcion",
@@ -16613,7 +17375,9 @@
       "texto": "Compilación oficial de la monarquía hispánica producida desde el cargo de cronista mayor de Indias. Ordena, archiva y canoniza una versión autorizada de los hechos.",
       "procedencia": "Cronicas Conquista.docx, fila 18",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-060"
+      ]
     },
     {
       "id": "EN-018-critica",
@@ -16622,16 +17386,20 @@
       "texto": "Importa menos como testigo inmediato que como máquina de canonización. Fija una versión de gran circulación ya desde la perspectiva de una monarquía consolidada.",
       "procedencia": "Cronicas Conquista.docx, fila 18",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-060"
+      ]
     },
     {
       "id": "EN-018-nota_revision",
       "legacy_id": "CC-018",
       "campo": "nota_revision",
-      "texto": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
+      "texto": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización. Década III, libro I, cap. VI, consultado en edición 1726; atribución explícita a Martín López. Pendiente fuente citada y colación Herrera–Torquemada.",
       "procedencia": "Cronicas Conquista.docx, fila 18",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-060"
+      ]
     },
     {
       "id": "EN-019-fecha",
@@ -16925,7 +17693,8 @@
       "procedencia": "Investigación del 2026-12-12",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-035"
+        "AF-035",
+        "AF-062"
       ]
     },
     {
@@ -16936,7 +17705,8 @@
       "procedencia": "Investigación del 2026-12-12",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-035"
+        "AF-035",
+        "AF-062"
       ]
     },
     {
@@ -16947,18 +17717,20 @@
       "procedencia": "Investigación del 2026-12-12",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-035"
+        "AF-035",
+        "AF-062"
       ]
     },
     {
       "id": "EN-025-nota_revision",
       "legacy_id": "CC-025",
       "campo": "nota_revision",
-      "texto": "Ampliación propuesta y documentada; no contabilizar como entrada consolidada.",
+      "texto": "Ampliación propuesta y documentada; no contabilizar como entrada consolidada. Extracto de Rojas 1581, §2, consultado apud Grunberg pp. 286–287. Pendiente edición íntegra Acuña, no cotejo directo.",
       "procedencia": "Investigación del 2026-12-12",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-035"
+        "AF-035",
+        "AF-062"
       ]
     },
     {
@@ -17198,7 +17970,7 @@
       "id": "EN-030-nota_revision",
       "legacy_id": "CC-030",
       "campo": "nota_revision",
-      "texto": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. BnF identifica Ms. Y 120 y presenta dataciones incompatibles; no cerrar datación.",
+      "texto": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. BnF identifica Ms. Y 120 y presenta dataciones incompatibles; no cerrar datación. Facsímil Hamy 1899 localizado; no inspección visual ni resolución de datación.",
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
@@ -17242,7 +18014,7 @@
       "id": "EN-031-nota_revision",
       "legacy_id": "CC-031",
       "campo": "nota_revision",
-      "texto": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. BnF distingue tres unidades; pintura ca. 1554–1555, anotaciones hasta 1563, crónica 1198–1562 según catálogo.",
+      "texto": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. BnF distingue tres unidades; pintura ca. 1554–1555, anotaciones hasta 1563, crónica 1198–1562 según catálogo. Facsímil Kingsborough localizado; carece de glosas y foliación original; pendiente original.",
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
@@ -17344,7 +18116,9 @@
       "texto": "c. 1656 según la nota de Rivas; 1661 en su exposición",
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-073"
+      ]
     },
     {
       "id": "EN-034-descripcion",
@@ -17353,7 +18127,9 @@
       "texto": "Testimonio tardío de la interpretación eclesiástica de cultos y peregrinaciones.",
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-073"
+      ]
     },
     {
       "id": "EN-034-critica",
@@ -17362,16 +18138,20 @@
       "texto": "Rivas, p. 16, remite a pp. 321 y 326–327 de la edición de 1892. La discrepancia de fechas debe comprobarse; distinguir observación, compilación y discurso normativo.",
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-073"
+      ]
     },
     {
       "id": "EN-034-nota_revision",
       "legacy_id": "CC-034",
       "campo": "nota_revision",
-      "texto": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "texto": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Estudio Piña Rubio 2025 consultado; INAH no disponible (503); edición primaria contextual pendiente.",
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-073"
+      ]
     },
     {
       "id": "EN-035-fecha",
@@ -17381,7 +18161,9 @@
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-018"
+        "AF-018",
+        "AF-063",
+        "AF-070"
       ]
     },
     {
@@ -17392,7 +18174,9 @@
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-018"
+        "AF-018",
+        "AF-063",
+        "AF-070"
       ]
     },
     {
@@ -17403,18 +18187,22 @@
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-018"
+        "AF-018",
+        "AF-063",
+        "AF-070"
       ]
     },
     {
       "id": "EN-035-nota_revision",
       "legacy_id": "CC-035",
       "campo": "nota_revision",
-      "texto": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "texto": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. BNAH 35-86 identificado; fig. 1 de López Luján/Noguez inspeccionada. Pendiente original de alta resolución solo si necesario, no localizar signatura nuevamente.",
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-018"
+        "AF-018",
+        "AF-063",
+        "AF-070"
       ]
     },
     {
@@ -17426,7 +18214,8 @@
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
         "AF-019",
-        "AF-036"
+        "AF-036",
+        "AF-072"
       ]
     },
     {
@@ -17438,7 +18227,8 @@
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
         "AF-019",
-        "AF-036"
+        "AF-036",
+        "AF-072"
       ]
     },
     {
@@ -17450,19 +18240,21 @@
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
         "AF-019",
-        "AF-036"
+        "AF-036",
+        "AF-072"
       ]
     },
     {
       "id": "EN-036-nota_revision",
       "legacy_id": "CC-036",
       "campo": "nota_revision",
-      "texto": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Reproducción rotulada 1795 localizada por índice de boletín enero 2020; comprobar la imagen, custodia y signatura, no identificar con 1794.",
+      "texto": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Reproducción rotulada 1795 localizada por índice de boletín enero 2020; comprobar la imagen, custodia y signatura, no identificar con 1794. Boletín 2020, p. 35, leyenda confirmada; no captura visual, custodio y signatura pendientes. Distinguir planos 1690/1794.",
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
         "AF-019",
-        "AF-036"
+        "AF-036",
+        "AF-072"
       ]
     },
     {
@@ -17473,7 +18265,11 @@
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-007"
+        "AF-007",
+        "AF-064",
+        "AF-065",
+        "AF-066",
+        "AF-071"
       ]
     },
     {
@@ -17484,7 +18280,11 @@
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-007"
+        "AF-007",
+        "AF-064",
+        "AF-065",
+        "AF-066",
+        "AF-071"
       ]
     },
     {
@@ -17495,18 +18295,26 @@
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-007"
+        "AF-007",
+        "AF-064",
+        "AF-065",
+        "AF-066",
+        "AF-071"
       ]
     },
     {
       "id": "EN-037-nota_revision",
       "legacy_id": "CC-037",
       "campo": "nota_revision",
-      "texto": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "texto": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Transcripción paleográfica y estudio consultados; ff. 86r, 93v, 94r; unidad material documentada por edición. Pendiente original y cotejo iconográfico Tovar.",
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-007"
+        "AF-007",
+        "AF-064",
+        "AF-065",
+        "AF-066",
+        "AF-071"
       ]
     },
     {
@@ -18202,6 +19010,66 @@
       "estado": "pasaje consultado",
       "nota": "Capítulo XVIII consultado directamente en HTML. Edición castellana; no cotejo de manuscrito ni columna nahua.",
       "alcance": "Edición consultada; no colación material"
+    },
+    {
+      "id": "ED-018-03",
+      "legacy_id": "CC-018",
+      "resource_id": "RC-018-03",
+      "titulo": "Herrera y Tordesillas, Antonio de. Historia general de los hechos de los castellanos, década III, libro I, cap. VI. Madrid: Nicolás Rodríguez Franco, 1726.",
+      "url": "https://www.mercaba.es/america/conquista_del_oceano_I_de_antonio_de_herrera.pdf",
+      "estado": "consulta selectiva",
+      "nota": "Texto extraído consultado; captura de página no recuperada. Herrera menciona expresamente a Martín López como fuente escrita.",
+      "alcance": "Consultar edición; no colación material"
+    },
+    {
+      "id": "ED-009-02",
+      "legacy_id": "CC-009",
+      "resource_id": "RC-009-02",
+      "titulo": "Cervantes de Salazar, Francisco. Crónica de la Nueva España, caps. CVII–CVIII. Biblioteca Virtual Miguel de Cervantes.",
+      "url": "https://www.letrasmexicanas.mx/portales/biblioteca_nacional_de_mexico/obra-visor/cronica-de-la-nueva-espana--0/html/29922ac8-e981-4372-adcc-8c3c6643fdaa_6.htm",
+      "estado": "consulta selectiva",
+      "nota": "Texto HTML consultado: mediación de Alonso de Ojeda y respuesta atribuida a Xicoténcatl.",
+      "alcance": "Consultar edición; no colación material"
+    },
+    {
+      "id": "ED-037-03",
+      "legacy_id": "CC-037",
+      "resource_id": "RC-037-03",
+      "titulo": "Hernández de León-Portilla, Ascensión. Kalendario mexicano, latino y castellano. Estudio y transcripción paleográfica. En Cantares mexicanos, vol. III, UNAM, edición digital 2020 (registro 2019).",
+      "url": "https://ru.historicas.unam.mx/handle/20.500.12525/4780",
+      "estado": "consulta selectiva",
+      "nota": "PDF textual recuperado en ruta alternativa: estudio pp. 19–24 y transcripción ff. 86r, 93v, 94r; no inspección material.",
+      "alcance": "Consultar edición; no colación material"
+    },
+    {
+      "id": "ED-001-04",
+      "legacy_id": "CC-001",
+      "resource_id": "RC-001-04",
+      "titulo": "Amatl. Matrícula de Tributos, reproducción histórica Peñafiel (1890), vol. III, láminas 228–259.",
+      "url": "https://amatl.com.mx/codice/matricula-de-tributos",
+      "estado": "consulta selectiva",
+      "nota": "Ruta alternativa localizada y descripción consultada; imágenes no inspeccionadas.",
+      "alcance": "Consultar edición; no colación material"
+    },
+    {
+      "id": "ED-030-04",
+      "legacy_id": "CC-030",
+      "resource_id": "RC-030-04",
+      "titulo": "Amatl. Códice Borbónico, facsímil de Ernest-Théodore Hamy (1899).",
+      "url": "https://amatl.com.mx/codice/borbonico",
+      "estado": "consulta selectiva",
+      "nota": "Descripción de edición cromolitográfica; no resuelve datación ni equivale a inspección del original.",
+      "alcance": "Consultar edición; no colación material"
+    },
+    {
+      "id": "ED-031-05",
+      "legacy_id": "CC-031",
+      "resource_id": "RC-031-05",
+      "titulo": "Amatl. Códice Telleriano-Remensis, facsímil Kingsborough/Aglio (1831).",
+      "url": "https://amatl.com.mx/codice/telleriano-remensis-kingsborough-facsimil",
+      "estado": "consulta selectiva",
+      "nota": "Descripción consultada; omite glosas castellanas y foliación original, por lo que no sustituye facsímil completo.",
+      "alcance": "Consultar edición; no colación material"
     }
   ],
   "agent_links": [
@@ -18716,6 +19584,11 @@
       "id": "IN-014",
       "nombre": "Staatsbibliothek zu Berlin",
       "estado": "custodia registrada; autoridad pendiente"
+    },
+    {
+      "id": "IN-015",
+      "nombre": "Benson Latin American Collection, University of Texas at Austin",
+      "estado": "custodia reportada por UNAM; signatura exacta pendiente"
     }
   ],
   "date_assertions": [
@@ -20225,6 +21098,123 @@
       "distribucion": "Enlace, metadatos y paráfrasis; no redistribuir PDF ni transcripción moderna",
       "licencia": "condiciones particulares por verificar",
       "estado": "sin redistribución de reproducciones"
+    },
+    {
+      "resource_id": "RC-018-03",
+      "legacy_id": "CC-018",
+      "url": "https://www.mercaba.es/america/conquista_del_oceano_I_de_antonio_de_herrera.pdf",
+      "tipo": "edicion",
+      "distribucion": "Metadatos, enlace y paráfrasis; no redistribuir facsímiles ni PDF",
+      "licencia": "Condiciones particulares por verificar",
+      "estado": "sin redistribución de reproducciones"
+    },
+    {
+      "resource_id": "RC-009-02",
+      "legacy_id": "CC-009",
+      "url": "https://www.letrasmexicanas.mx/portales/biblioteca_nacional_de_mexico/obra-visor/cronica-de-la-nueva-espana--0/html/29922ac8-e981-4372-adcc-8c3c6643fdaa_6.htm",
+      "tipo": "edicion",
+      "distribucion": "Metadatos, enlace y paráfrasis; no redistribuir facsímiles ni PDF",
+      "licencia": "Condiciones particulares por verificar",
+      "estado": "sin redistribución de reproducciones"
+    },
+    {
+      "resource_id": "RC-025-03",
+      "legacy_id": "CC-025",
+      "url": "https://nahuatl.historicas.unam.mx/index.php/ecn/article/download/78716/69666",
+      "tipo": "estudio",
+      "distribucion": "Metadatos, enlace y paráfrasis; no redistribuir facsímiles ni PDF",
+      "licencia": "Condiciones particulares por verificar",
+      "estado": "sin redistribución de reproducciones"
+    },
+    {
+      "resource_id": "RC-014-02",
+      "legacy_id": "CC-014",
+      "url": "https://lienzodetlaxcala.unam.mx/lamina-5/",
+      "tipo": "estudio",
+      "distribucion": "Metadatos, enlace y paráfrasis; no redistribuir facsímiles ni PDF",
+      "licencia": "Condiciones particulares por verificar",
+      "estado": "sin redistribución de reproducciones"
+    },
+    {
+      "resource_id": "RC-014-03",
+      "legacy_id": "CC-014",
+      "url": "https://lienzodetlaxcala.unam.mx/fragmento-de-texas/",
+      "tipo": "estudio",
+      "distribucion": "Metadatos, enlace y paráfrasis; no redistribuir facsímiles ni PDF",
+      "licencia": "Condiciones particulares por verificar",
+      "estado": "sin redistribución de reproducciones"
+    },
+    {
+      "resource_id": "RC-035-04",
+      "legacy_id": "CC-035",
+      "url": "https://www.mesoweb.com/es/articulos/sub/Teotenantzin.pdf",
+      "tipo": "estudio",
+      "distribucion": "Metadatos, enlace y paráfrasis; no redistribuir facsímiles ni PDF",
+      "licencia": "Condiciones particulares por verificar",
+      "estado": "sin redistribución de reproducciones"
+    },
+    {
+      "resource_id": "RC-037-03",
+      "legacy_id": "CC-037",
+      "url": "https://ru.historicas.unam.mx/handle/20.500.12525/4780",
+      "tipo": "edicion",
+      "distribucion": "Metadatos, enlace y paráfrasis; no redistribuir facsímiles ni PDF",
+      "licencia": "Condiciones particulares por verificar",
+      "estado": "sin redistribución de reproducciones"
+    },
+    {
+      "resource_id": "RC-036-04",
+      "legacy_id": "CC-036",
+      "url": "https://virgendeguadalupe.org.mx/wp-content/uploads/2020/01/Enero2020.pdf",
+      "tipo": "estudio",
+      "distribucion": "Metadatos, enlace y paráfrasis; no redistribuir facsímiles ni PDF",
+      "licencia": "Condiciones particulares por verificar",
+      "estado": "sin redistribución de reproducciones"
+    },
+    {
+      "resource_id": "RC-034-03",
+      "legacy_id": "CC-034",
+      "url": "https://doi.org/10.29393/al70-5idpi10005",
+      "tipo": "estudio",
+      "distribucion": "Metadatos, enlace y paráfrasis; no redistribuir facsímiles ni PDF",
+      "licencia": "Condiciones particulares por verificar",
+      "estado": "sin redistribución de reproducciones"
+    },
+    {
+      "resource_id": "RC-001-04",
+      "legacy_id": "CC-001",
+      "url": "https://amatl.com.mx/codice/matricula-de-tributos",
+      "tipo": "edicion",
+      "distribucion": "Metadatos, enlace y paráfrasis; no redistribuir facsímiles ni PDF",
+      "licencia": "Condiciones particulares por verificar",
+      "estado": "sin redistribución de reproducciones"
+    },
+    {
+      "resource_id": "RC-030-04",
+      "legacy_id": "CC-030",
+      "url": "https://amatl.com.mx/codice/borbonico",
+      "tipo": "edicion",
+      "distribucion": "Metadatos, enlace y paráfrasis; no redistribuir facsímiles ni PDF",
+      "licencia": "Condiciones particulares por verificar",
+      "estado": "sin redistribución de reproducciones"
+    },
+    {
+      "resource_id": "RC-031-05",
+      "legacy_id": "CC-031",
+      "url": "https://amatl.com.mx/codice/telleriano-remensis-kingsborough-facsimil",
+      "tipo": "edicion",
+      "distribucion": "Metadatos, enlace y paráfrasis; no redistribuir facsímiles ni PDF",
+      "licencia": "Condiciones particulares por verificar",
+      "estado": "sin redistribución de reproducciones"
+    },
+    {
+      "resource_id": "RC-016-06",
+      "legacy_id": "CC-016",
+      "url": "https://www.academia.edu/8043718/La_Conquista_y_la_Colonia_en_el_C%C3%B3dice_Azcatitlan",
+      "tipo": "estudio",
+      "distribucion": "Metadatos, enlace y paráfrasis; no redistribuir facsímiles ni PDF",
+      "licencia": "Condiciones particulares por verificar",
+      "estado": "sin redistribución de reproducciones"
     }
   ],
   "link_audit": [
@@ -20593,6 +21583,138 @@
       "url": "https://amatl.com.mx/cronista/sahagun-historia-general-libro-8-texto",
       "fecha": "2026-12-14",
       "resultado": "Capítulo XVIII consultado directamente en HTML. Edición castellana; no cotejo de manuscrito ni columna nahua."
+    },
+    {
+      "legacy_id": "CC-018",
+      "url": "https://www.mercaba.es/america/conquista_del_oceano_I_de_antonio_de_herrera.pdf",
+      "fecha": "2026-12-14",
+      "resultado": "Texto extraído consultado; captura de página no recuperada. Herrera menciona expresamente a Martín López como fuente escrita."
+    },
+    {
+      "legacy_id": "CC-009",
+      "url": "https://www.letrasmexicanas.mx/portales/biblioteca_nacional_de_mexico/obra-visor/cronica-de-la-nueva-espana--0/html/29922ac8-e981-4372-adcc-8c3c6643fdaa_6.htm",
+      "fecha": "2026-12-14",
+      "resultado": "Texto HTML consultado: mediación de Alonso de Ojeda y respuesta atribuida a Xicoténcatl."
+    },
+    {
+      "legacy_id": "CC-025",
+      "url": "https://nahuatl.historicas.unam.mx/index.php/ecn/article/download/78716/69666",
+      "fecha": "2026-12-14",
+      "resultado": "Texto y captura de p. 287 consultados. Cita a Gabriel de Rojas (1581), relación de Cholula, ed. Acuña, p. 125, §2; no consulta íntegra de la edición primaria."
+    },
+    {
+      "legacy_id": "CC-014",
+      "url": "https://lienzodetlaxcala.unam.mx/lamina-5/",
+      "fecha": "2026-12-14",
+      "resultado": "Contraste de comentarios y versiones Yllanes/López–Chavero; imagen no recuperada directamente."
+    },
+    {
+      "legacy_id": "CC-014",
+      "url": "https://lienzodetlaxcala.unam.mx/fragmento-de-texas/",
+      "fecha": "2026-12-14",
+      "resultado": "Descripción, foliación y concordancias consultadas; no inspección directa de las cuatro pinturas."
+    },
+    {
+      "legacy_id": "CC-035",
+      "url": "https://www.mesoweb.com/es/articulos/sub/Teotenantzin.pdf",
+      "fecha": "2026-12-14",
+      "resultado": "Texto y reproducción publicada, fig. 1, p. 252, inspeccionados. BNAH 35-86; identificación topográfica debatida."
+    },
+    {
+      "legacy_id": "CC-037",
+      "url": "https://ru.historicas.unam.mx/handle/20.500.12525/4780",
+      "fecha": "2026-12-14",
+      "resultado": "PDF textual recuperado en ruta alternativa: estudio pp. 19–24 y transcripción ff. 86r, 93v, 94r; no inspección material."
+    },
+    {
+      "legacy_id": "CC-036",
+      "url": "https://virgendeguadalupe.org.mx/wp-content/uploads/2020/01/Enero2020.pdf",
+      "fecha": "2026-12-14",
+      "resultado": "Texto completo del boletín recuperado; leyenda identifica plan 1795, sin crédito archivístico en la leyenda. Captura fallida: no inspección visual."
+    },
+    {
+      "legacy_id": "CC-034",
+      "url": "https://doi.org/10.29393/al70-5idpi10005",
+      "fecha": "2026-12-14",
+      "resultado": "Estudio consultado; citas de edición de 1900 contextualizadas. No colación independiente de los tres manuscritos."
+    },
+    {
+      "legacy_id": "CC-001",
+      "url": "https://amatl.com.mx/codice/matricula-de-tributos",
+      "fecha": "2026-12-14",
+      "resultado": "Ruta alternativa localizada y descripción consultada; imágenes no inspeccionadas."
+    },
+    {
+      "legacy_id": "CC-030",
+      "url": "https://amatl.com.mx/codice/borbonico",
+      "fecha": "2026-12-14",
+      "resultado": "Descripción de edición cromolitográfica; no resuelve datación ni equivale a inspección del original."
+    },
+    {
+      "legacy_id": "CC-031",
+      "url": "https://amatl.com.mx/codice/telleriano-remensis-kingsborough-facsimil",
+      "fecha": "2026-12-14",
+      "resultado": "Descripción consultada; omite glosas castellanas y foliación original, por lo que no sustituye facsímil completo."
+    },
+    {
+      "legacy_id": "CC-016",
+      "url": "https://www.academia.edu/8043718/La_Conquista_y_la_Colonia_en_el_C%C3%B3dice_Azcatitlan",
+      "fecha": "2026-12-14",
+      "resultado": "Texto completo accesible; sección pp. 61–68 consultada; no facsímil independiente."
+    },
+    {
+      "legacy_id": "CC-017",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/735/cronica_mexicana.html",
+      "fecha": "2026-12-14",
+      "resultado": "Índice abierto por vía alternativa; PDF manuscrito y relaciones fallaron."
+    },
+    {
+      "legacy_id": "CC-019",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/730/cronica_mexicayotl.html",
+      "fecha": "2026-12-14",
+      "resultado": "Índice abierto; segunda parte y apéndice fallaron."
+    },
+    {
+      "legacy_id": "CP-001",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/568/chimalpahin_conquista.html",
+      "fecha": "2026-12-14",
+      "resultado": "Índice abierto; PDF análisis y caps. 101–110 fallaron."
+    },
+    {
+      "legacy_id": "CC-023",
+      "url": "https://archive.org/details/tovarcodex00tova",
+      "fecha": "2026-12-14",
+      "resultado": "Ficha abierta; no imágenes inspeccionadas."
+    },
+    {
+      "legacy_id": "CC-026",
+      "url": "https://www.juntadeandalucia.es/cultura/archivos_html/sites/default/contenidos/archivos/ahpsevilla/documentos/Poder_Hernan_Cortes.pdf",
+      "fecha": "2026-12-14",
+      "resultado": "Timeout en ruta alternativa."
+    },
+    {
+      "legacy_id": "CC-025",
+      "url": "https://librosoa.unam.mx/handle/123456789/1612",
+      "fecha": "2026-12-14",
+      "resultado": "Ficha de tomo I recuperada; enlace de repositorio de PDF falló."
+    },
+    {
+      "legacy_id": "CC-025",
+      "url": "https://librosoa.unam.mx/handle/123456789/1613",
+      "fecha": "2026-12-14",
+      "resultado": "Ficha de tomo II recuperada; enlace de repositorio de PDF falló."
+    },
+    {
+      "legacy_id": "CC-034",
+      "url": "https://revistas.inah.gob.mx/index.php/anales/article/view/6632",
+      "fecha": "2026-12-14",
+      "resultado": "HTTP 503 por ruta alternativa."
+    },
+    {
+      "legacy_id": "CC-037",
+      "url": "https://ru.historicas.unam.mx/bitstream/handle/20.500.12525/4780/550t4_04_01_Kalendario.pdf?sequence=1&isAllowed=y",
+      "fecha": "2026-12-14",
+      "resultado": "PDF recuperado como extracción textual; no inspección de láminas."
     }
   ],
   "link_inventory": [
@@ -21579,6 +22701,110 @@
       "estado_heredado": "pasaje consultado",
       "prueba_esta_pasada": "texto accesible; Capítulo XVIII consultado directamente en HTML. Edición castellana; no cotejo de manuscrito ni columna nahua.",
       "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-018-03",
+      "legacy_id": "CC-018",
+      "url": "https://www.mercaba.es/america/conquista_del_oceano_I_de_antonio_de_herrera.pdf",
+      "estado_heredado": "consulta selectiva",
+      "prueba_esta_pasada": "Texto extraído consultado; captura de página no recuperada. Herrera menciona expresamente a Martín López como fuente escrita.",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-009-02",
+      "legacy_id": "CC-009",
+      "url": "https://www.letrasmexicanas.mx/portales/biblioteca_nacional_de_mexico/obra-visor/cronica-de-la-nueva-espana--0/html/29922ac8-e981-4372-adcc-8c3c6643fdaa_6.htm",
+      "estado_heredado": "consulta selectiva",
+      "prueba_esta_pasada": "Texto HTML consultado: mediación de Alonso de Ojeda y respuesta atribuida a Xicoténcatl.",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-025-03",
+      "legacy_id": "CC-025",
+      "url": "https://nahuatl.historicas.unam.mx/index.php/ecn/article/download/78716/69666",
+      "estado_heredado": "consulta selectiva",
+      "prueba_esta_pasada": "Texto y captura de p. 287 consultados. Cita a Gabriel de Rojas (1581), relación de Cholula, ed. Acuña, p. 125, §2; no consulta íntegra de la edición primaria.",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-014-02",
+      "legacy_id": "CC-014",
+      "url": "https://lienzodetlaxcala.unam.mx/lamina-5/",
+      "estado_heredado": "consulta selectiva",
+      "prueba_esta_pasada": "Contraste de comentarios y versiones Yllanes/López–Chavero; imagen no recuperada directamente.",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-014-03",
+      "legacy_id": "CC-014",
+      "url": "https://lienzodetlaxcala.unam.mx/fragmento-de-texas/",
+      "estado_heredado": "consulta selectiva",
+      "prueba_esta_pasada": "Descripción, foliación y concordancias consultadas; no inspección directa de las cuatro pinturas.",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-035-04",
+      "legacy_id": "CC-035",
+      "url": "https://www.mesoweb.com/es/articulos/sub/Teotenantzin.pdf",
+      "estado_heredado": "consulta selectiva",
+      "prueba_esta_pasada": "Texto y reproducción publicada, fig. 1, p. 252, inspeccionados. BNAH 35-86; identificación topográfica debatida.",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-037-03",
+      "legacy_id": "CC-037",
+      "url": "https://ru.historicas.unam.mx/handle/20.500.12525/4780",
+      "estado_heredado": "consulta selectiva",
+      "prueba_esta_pasada": "PDF textual recuperado en ruta alternativa: estudio pp. 19–24 y transcripción ff. 86r, 93v, 94r; no inspección material.",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-036-04",
+      "legacy_id": "CC-036",
+      "url": "https://virgendeguadalupe.org.mx/wp-content/uploads/2020/01/Enero2020.pdf",
+      "estado_heredado": "consulta selectiva",
+      "prueba_esta_pasada": "Texto completo del boletín recuperado; leyenda identifica plan 1795, sin crédito archivístico en la leyenda. Captura fallida: no inspección visual.",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-034-03",
+      "legacy_id": "CC-034",
+      "url": "https://doi.org/10.29393/al70-5idpi10005",
+      "estado_heredado": "consulta selectiva",
+      "prueba_esta_pasada": "Estudio consultado; citas de edición de 1900 contextualizadas. No colación independiente de los tres manuscritos.",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-001-04",
+      "legacy_id": "CC-001",
+      "url": "https://amatl.com.mx/codice/matricula-de-tributos",
+      "estado_heredado": "consulta selectiva",
+      "prueba_esta_pasada": "Ruta alternativa localizada y descripción consultada; imágenes no inspeccionadas.",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-030-04",
+      "legacy_id": "CC-030",
+      "url": "https://amatl.com.mx/codice/borbonico",
+      "estado_heredado": "consulta selectiva",
+      "prueba_esta_pasada": "Descripción de edición cromolitográfica; no resuelve datación ni equivale a inspección del original.",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-031-05",
+      "legacy_id": "CC-031",
+      "url": "https://amatl.com.mx/codice/telleriano-remensis-kingsborough-facsimil",
+      "estado_heredado": "consulta selectiva",
+      "prueba_esta_pasada": "Descripción consultada; omite glosas castellanas y foliación original, por lo que no sustituye facsímil completo.",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-016-06",
+      "legacy_id": "CC-016",
+      "url": "https://www.academia.edu/8043718/La_Conquista_y_la_Colonia_en_el_C%C3%B3dice_Azcatitlan",
+      "estado_heredado": "estudio consultado",
+      "prueba_esta_pasada": "Texto completo accesible; sección pp. 61–68 consultada; no facsímil independiente.",
+      "fecha_prueba": "2026-12-14"
     }
   ],
   "acquisition_requests": [
@@ -21608,8 +22834,8 @@
       "ficha": "CC-017",
       "material": "Crónica mexicana. Manuscrito Kraus 117, UNAM 2021",
       "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/735/cronica_mexicana.html",
-      "obstaculo": "Página/ficha indexadas; apertura bloqueada; no asumir que requiere pago. Cap. CX de edición antigua recuperado; Kraus 117 2021 pendiente.",
-      "accion_usuario": "Abrir en navegador normal y descargar PDF(s) de edición; subirlos.",
+      "obstaculo": "Índice UNAM recuperado por ruta alternativa; los dos PDF precisos fallaron en ambos dominios.",
+      "accion_usuario": "Facilitar https://historicas.unam.mx/publicaciones/publicadigital/libros/735/735_04_08_elmanuscrito.pdf y https://historicas.unam.mx/publicaciones/publicadigital/libros/735/735_04_05_relacionescronica.pdf. No descargar la edición completa si no hace falta.",
       "estado": "solicitud condicional: no asumir inexistencia ni necesidad de compra"
     },
     {
@@ -21618,8 +22844,8 @@
       "ficha": "CC-019",
       "material": "Crónica mexicáyotl, edición Gabriel Kenrick Kruell, UNAM 2021",
       "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/730/cronica_mexicayotl.html",
-      "obstaculo": "Página indexada; apertura bloqueada. Edición León 1998 recuperada en PDF; Kruell 2021 sigue pendiente para variantes.",
-      "accion_usuario": "Descargar PDFs de texto, traducción y estudio introductorio y subirlos.",
+      "obstaculo": "Índice UNAM recuperado; PDF de segunda parte y apéndice fallaron. León 1998 ya consultado.",
+      "accion_usuario": "Facilitar https://historicas.unam.mx/publicaciones/publicadigital/libros/730/730_04_05_segundaparte.pdf y https://historicas.unam.mx/publicaciones/publicadigital/libros/730/730_04_06_apendicecalendarico.pdf.",
       "estado": "solicitud condicional: no asumir inexistencia ni necesidad de compra"
     },
     {
@@ -21628,8 +22854,8 @@
       "ficha": "CP-001",
       "material": "Chimalpáhin y La conquista de México, UNAM 2012, 554 pp.",
       "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/568/chimalpahin_conquista.html",
-      "obstaculo": "Índice localizado, apertura bloqueada.",
-      "accion_usuario": "Descargar capítulos completos y aparato de variantes; subirlos.",
+      "obstaculo": "Índice UNAM recuperado (edición electrónica 2019); PDF concretos fallaron.",
+      "accion_usuario": "Facilitar https://historicas.unam.mx/publicaciones/publicadigital/libros/568/568_04_02_conquistarecobrada.pdf y https://historicas.unam.mx/publicaciones/publicadigital/libros/568/568_04_14_101.pdf (caps. 101–110).",
       "estado": "solicitud condicional: no asumir inexistencia ni necesidad de compra"
     },
     {
@@ -21638,8 +22864,8 @@
       "ficha": "CC-023",
       "material": "Tovar Codex, JCB Codex Ind 2",
       "url": "https://archive.org/details/tovarcodex00tova",
-      "obstaculo": "Visor no abierto en la ejecución anterior; no texto ni imágenes recuperados. Descripción de foliación recuperada; facsímil original pendiente. Correspondencia de Tovar y Acosta recuperada íntegramente en edición Pastrana 2002; facsímil JCB pendiente.",
-      "accion_usuario": "Descargar facsímil y, si disponible, edición Lafaye 1972 de cartas; subir archivos.",
+      "obstaculo": "Ficha de Internet Archive abierta; imágenes del facsímil JCB no examinadas. Correspondencia Pastrana recuperada.",
+      "accion_usuario": "Facilitar facsímil JCB Codex Ind 2 si el visor permite descarga; no adquirir correspondencia Pastrana.",
       "estado": "solicitud condicional: no asumir inexistencia ni necesidad de compra"
     },
     {
@@ -21678,9 +22904,9 @@
       "ficha": "CC-016",
       "material": "Castañeda y Oudijk, La conquista y la colonia en el Códice Azcatitlan, JSA 98(2), 2012, 59–95",
       "url": "https://doi.org/10.4000/jsa.12322",
-      "obstaculo": "OpenEdition bloqueó acceso; datos recuperados por vía indirecta.",
-      "accion_usuario": "Descargar PDF si disponible; facilitar también facsímil o edición Barlow/Graulich si se tiene.",
-      "estado": "solicitud condicional: no asumir inexistencia ni necesidad de compra"
+      "obstaculo": "Artículo íntegro accesible por ruta alternativa, sección conquista consultada. Facsímil pendiente.",
+      "accion_usuario": "No descargar el artículo; solo facilitar imágenes del códice o edición Barlow/Graulich si ya se dispone.",
+      "estado": "mitigada: estudio recuperado; facsímil condicional"
     },
     {
       "id": "HUM-11",
@@ -21688,8 +22914,8 @@
       "ficha": "CC-026",
       "material": "AHP Sevilla, Protocolos notariales 2230P, traslado del poder 6 julio 1519, carta obligación 9 diciembre 1519",
       "url": "https://www.juntadeandalucia.es/cultura/archivos/web_es/contenido?id=7d663f75-2510-11ec-bec7-000ae4865a5f&idActivo=&idArchivo=d9f0f1ac-58a4-11dd-b44b-31450f5b9dd5&idContArch=9fa14e6d-3893-11de-8026-000ae4865a5f",
-      "obstaculo": "Ficha consultada; reproducción no recuperada.",
-      "accion_usuario": "Si PDF institucional sigue sin funcionar en navegador, solicitar al AHP folios y reproducción; no realizar viaje sin necesidad.",
+      "obstaculo": "Ficha de Sevilla consultada; enlace a reproducción falló también por ruta alternativa.",
+      "accion_usuario": "Intentar PDF de la ficha en navegador; si falla y es necesario, solicitar al AHP Sevilla folios y reproducción del traslado, protocolo 2230P.",
       "estado": "solicitud condicional: no asumir inexistencia ni necesidad de compra"
     },
     {
@@ -21698,9 +22924,9 @@
       "ficha": "CC-035",
       "material": "Códice de Teotenantzin, BNAH, Sala de Testimonios Pictográficos",
       "url": "https://arqueologiamexicana.mx/mexico-antiguo/codice-de-teotenantzin-ni-codice-ni-prehispanico",
-      "obstaculo": "Estudios y pista de custodia, falta signatura y reproducción inequívoca.",
-      "accion_usuario": "Solo si se mantiene en el corpus complementario: pedir signatura y reproducción a BNAH.",
-      "estado": "solicitud condicional: no asumir inexistencia ni necesidad de compra"
+      "obstaculo": "Signatura BNAH 35-86 y reproducción fig. 1 comprobadas.",
+      "accion_usuario": "Ninguna para el cotejo actual. Alta resolución solo si se decide emprender colación material.",
+      "estado": "mitigada: identificación y reproducción publicada recuperadas"
     },
     {
       "id": "HUM-13",
@@ -21708,9 +22934,9 @@
       "ficha": "CC-036",
       "material": "Plan que pertenece a los naturales de Santa Isabel Tola 1795",
       "url": "https://virgendeguadalupe.org.mx/wp-content/uploads/2020/01/Enero2020.pdf",
-      "obstaculo": "Leyenda indexada; imagen, custodio y signatura no comprobados.",
-      "accion_usuario": "Abrir p. 35 del PDF y comprobar crédito; subir página. Si no identifica custodio, solicitar datos al editor o archivo.",
-      "estado": "solicitud condicional: no asumir inexistencia ni necesidad de compra"
+      "obstaculo": "Boletín completo recuperado; leyenda de p. 35 confirmada, captura visual falló; sin signatura en leyenda.",
+      "accion_usuario": "Solo si se mantiene en apéndice contextual, aportar página 35 como imagen o identificación del custodio; no es necesario obtener todo el boletín.",
+      "estado": "condicional al corpus contextual"
     },
     {
       "id": "HUM-14",
@@ -21728,9 +22954,19 @@
       "ficha": "CC-034",
       "material": "Jacinto de la Serna, Manual de ministros de indios, edición INAH/1892",
       "url": "https://revistas.inah.gob.mx/index.php/anales/article/view/6632",
-      "obstaculo": "Apertura bloqueada.",
-      "accion_usuario": "Facilitar texto si se conserva el expediente contextual.",
-      "estado": "solicitud condicional: no asumir inexistencia ni necesidad de compra"
+      "obstaculo": "Estudio Piña Rubio 2025 recuperado; sitio INAH devolvió 503. Edición primaria pendiente.",
+      "accion_usuario": "Solo si se conserva expediente contextual, aportar edición 1892/1900 que ya se tenga.",
+      "estado": "condicional al corpus contextual"
+    },
+    {
+      "id": "HUM-16",
+      "prioridad": "prioridad 2",
+      "ficha": "CC-025",
+      "material": "René Acuña (ed.), Relaciones geográficas del siglo XVI: Tlaxcala, tomo I, Relación de Cholula, pp. 125 ss.",
+      "url": "https://librosoa.unam.mx/handle/123456789/1612",
+      "obstaculo": "Ficha y URL institucional recuperadas; enlace al PDF/repositorio no abrió; extracto apud Grunberg consultado.",
+      "accion_usuario": "Si acceso normal lo permite, aportar sección de Cholula o el tomo I; no comprar.",
+      "estado": "solicitud condicional"
     }
   ],
   "documentary_audit": [
@@ -21739,11 +22975,13 @@
       "nombre": "Matrícula de Tributos",
       "pasajes_directos": 0,
       "afirmaciones": 0,
-      "nivel": "registro heredado o localizado; no lectura primaria acreditada",
-      "pendiente": "Revisar folios tributarios y estratos con Gómez Tejada; LoC bloqueó apertura directa.",
+      "nivel": "estudio o descripción consultada; no cotejo primario independiente",
+      "pendiente": "Ruta Peñafiel 1890 localizada; imágenes no inspeccionadas.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-002",
@@ -21754,7 +22992,9 @@
       "pendiente": "Cotejar impresión italiana de 1520 y traducción castellana, atribución y datación.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-003",
@@ -21765,7 +23005,9 @@
       "pendiente": "Leer carta completa y colacionar copia de Viena/ediciones; proemio ya leído.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-004",
@@ -21776,7 +23018,9 @@
       "pendiente": "Individualizar y cotejar relaciones II–V, transmisión y fechas; II ya consultada selectivamente.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-005",
@@ -21787,7 +23031,9 @@
       "pendiente": "Identificar signatura exacta y comparar transcripción con registro de cancillería.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-006",
@@ -21798,7 +23044,9 @@
       "pendiente": "Libro XXXV proemio consultado; localizar y cotejar XXXIII, separar Sumario.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-007",
@@ -21811,7 +23059,9 @@
         "HUM-01"
       ],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 1
+      "fragmentos_traducidos": 1,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-008",
@@ -21822,18 +23072,22 @@
       "pendiente": "La reproducción de Grupo Salinas exige permiso de reutilización: enlazar sin republicar imágenes. Cap. I en edición digital cotejado con Torquemada IV.I; edición base por identificar.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-009",
       "nombre": "Cervantes de Salazar",
-      "pasajes_directos": 1,
-      "afirmaciones": 1,
-      "nivel": "V3 selectivo; no colación íntegra",
-      "pendiente": "Continuar cotejo libro por libro; primera sección consultada.",
+      "pasajes_directos": 2,
+      "afirmaciones": 2,
+      "nivel": "V3 textual selectivo; no colación material",
+      "pendiente": "Caps. CVII–CVIII consultados: mediación y agencia política; ampliar contraste.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-010",
@@ -21844,7 +23098,9 @@
       "pendiente": "Colacionar manuscritos y edición 1632 con edición Tejado; ampliar pasajes.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-011",
@@ -21857,7 +23113,9 @@
         "HUM-02"
       ],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-012",
@@ -21868,7 +23126,9 @@
       "pendiente": "Canto traducido consultado; identificar folio y edición crítica.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 1
+      "fragmentos_traducidos": 1,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-013",
@@ -21879,18 +23139,22 @@
       "pendiente": "Confrontar Historia, Descripción y pictografías; cap. VI leído.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-014",
       "nombre": "Lienzo de Tlaxcala",
       "pasajes_directos": 0,
-      "afirmaciones": 1,
-      "nivel": "descripción o recurso consultado; verificar tipo",
-      "pendiente": "Colación lámina por lámina de Yllanes, López y Glasgow; no inferir original perdido.",
+      "afirmaciones": 3,
+      "nivel": "estudio o descripción consultada; no cotejo primario independiente",
+      "pendiente": "Lámina 5 y fragmento Texas: concordancias publicadas consultadas; no imágenes independientes.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-015",
@@ -21903,20 +23167,24 @@
         "HUM-07"
       ],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-016",
       "nombre": "Códice Azcatitlan",
       "pasajes_directos": 0,
-      "afirmaciones": 0,
-      "nivel": "registro heredado o localizado; no lectura primaria acreditada",
-      "pendiente": "Recuperar edición facsimilar y estudios íntegros; cotejar folios conservados y propuestas de reconstrucción.",
+      "afirmaciones": 1,
+      "nivel": "estudio o descripción consultada; no cotejo primario independiente",
+      "pendiente": "Estudio Castañeda/Oudijk 2012 recuperado; secuencia ff. 22v–24r y lagunas delimitadas. Pendiente inspección del facsímil.",
       "adquisicion_condicional": [
         "HUM-10"
       ],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-017",
@@ -21929,18 +23197,22 @@
         "HUM-03"
       ],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-018",
       "nombre": "Herrera",
-      "pasajes_directos": 0,
-      "afirmaciones": 0,
-      "nivel": "registro heredado o localizado; no lectura primaria acreditada",
-      "pendiente": "Individualizar libros/décadas pertinentes y cotejar fuentes utilizadas.",
+      "pasajes_directos": 1,
+      "afirmaciones": 1,
+      "nivel": "V3 textual selectivo; no colación material",
+      "pendiente": "Década III, libro I, cap. VI, consultado en edición 1726; atribución explícita a Martín López. Pendiente fuente citada y colación Herrera–Torquemada.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-019",
@@ -21953,7 +23225,9 @@
         "HUM-04"
       ],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-020",
@@ -21966,7 +23240,9 @@
         "HUM-08"
       ],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-021",
@@ -21977,7 +23253,9 @@
       "pendiente": "Colacionar relato completo de Tapia con copia RAH; episodio tributario leído.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-022",
@@ -21990,7 +23268,9 @@
         "HUM-09"
       ],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-023",
@@ -22003,7 +23283,9 @@
         "HUM-06"
       ],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-024",
@@ -22014,18 +23296,24 @@
       "pendiente": "Ampliar colación libro VII y Tovar; VI.1 y VII.XXVI leídos.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-025",
       "nombre": "Relaciones geográficas",
       "pasajes_directos": 0,
-      "afirmaciones": 1,
-      "nivel": "descripción o recurso consultado; verificar tipo",
-      "pendiente": "Seleccionar relaciones individuales pertinentes a la conquista; consultar tomos I y II.",
-      "adquisicion_condicional": [],
+      "afirmaciones": 2,
+      "nivel": "V3 extracto primario mediado; no edición íntegra",
+      "pendiente": "Extracto de Rojas 1581, §2, consultado apud Grunberg pp. 286–287. Pendiente edición íntegra Acuña, no cotejo directo.",
+      "adquisicion_condicional": [
+        "HUM-16"
+      ],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 1,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-026",
@@ -22038,7 +23326,9 @@
         "HUM-11"
       ],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-027",
@@ -22049,7 +23339,9 @@
       "pendiente": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Tabla UNAM de fuentes del IV consultada en texto extraído; distingue mediación y variantes de 1615/1723. Colación propia pendiente. Cotejo Gómara I–Torquemada IV.I comprobado; adiciones bíblicas, restantes loci pendientes.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-028",
@@ -22060,7 +23352,9 @@
       "pendiente": "Historia I.1 consultada; cotejar edición crítica y Memoriales, verificar manuscrito y calendario.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-029",
@@ -22073,29 +23367,35 @@
         "HUM-14"
       ],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-030",
       "nombre": "Códice Borbónico",
       "pasajes_directos": 0,
       "afirmaciones": 1,
-      "nivel": "descripción o recurso consultado; verificar tipo",
-      "pendiente": "Recuperar facsímil Ms. Y 120 y estudios de datación; catálogo contiene discrepancia.",
+      "nivel": "estudio o descripción consultada; no cotejo primario independiente",
+      "pendiente": "Facsímil Hamy 1899 localizado; no inspección visual ni resolución de datación.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-031",
       "nombre": "Telleriano-Remensis",
       "pasajes_directos": 0,
       "afirmaciones": 1,
-      "nivel": "descripción o recurso consultado; verificar tipo",
-      "pendiente": "Localizar folios de sección histórica en Mexicain 385 y edición Quiñones Keber.",
+      "nivel": "estudio o descripción consultada; no cotejo primario independiente",
+      "pendiente": "Facsímil Kingsborough localizado; carece de glosas y foliación original; pendiente original.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-032",
@@ -22106,7 +23406,9 @@
       "pendiente": "Recuperar fragmentos México, Berlín e Iztapalapa; evitar formulario sospechoso; revisar secuencia y fecha.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-033",
@@ -22117,57 +23419,67 @@
       "pendiente": "Recuperar imagen original por ruta alternativa y cotejar topónimos; Alvin bloqueado.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-034",
       "nombre": "Jacinto de la Serna",
       "pasajes_directos": 0,
-      "afirmaciones": 0,
-      "nivel": "registro heredado o localizado; no lectura primaria acreditada",
-      "pendiente": "Recuperar edición Manual de ministros (1892 u otra crítica); verificar fechas.",
+      "afirmaciones": 1,
+      "nivel": "estudio o descripción consultada; no cotejo primario independiente",
+      "pendiente": "Estudio Piña Rubio 2025 consultado; INAH no disponible (503); edición primaria contextual pendiente.",
       "adquisicion_condicional": [
         "HUM-15"
       ],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-035",
       "nombre": "Códice Teotenantzin",
       "pasajes_directos": 0,
-      "afirmaciones": 1,
-      "nivel": "descripción o recurso consultado; verificar tipo",
-      "pendiente": "Identificar signatura en BNAH Sala Testimonios Pictográficos; cotejar reproducción, datación y derechos.",
+      "afirmaciones": 3,
+      "nivel": "V3 reproducción publicada; no original",
+      "pendiente": "BNAH 35-86 identificado; fig. 1 de López Luján/Noguez inspeccionada. Pendiente original de alta resolución solo si necesario, no localizar signatura nuevamente.",
       "adquisicion_condicional": [
         "HUM-12"
       ],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 1
     },
     {
       "id": "CC-036",
       "nombre": "Plan de Santa Isabel Tola",
       "pasajes_directos": 0,
-      "afirmaciones": 2,
-      "nivel": "descripción o recurso consultado; verificar tipo",
-      "pendiente": "Examinar reproducción rotulada 1795, localizar custodio y cotejar con títulos 94/222 y plano 1794.",
+      "afirmaciones": 3,
+      "nivel": "estudio o descripción consultada; no cotejo primario independiente",
+      "pendiente": "Boletín 2020, p. 35, leyenda confirmada; no captura visual, custodio y signatura pendientes. Distinguir planos 1690/1794.",
       "adquisicion_condicional": [
         "HUM-13"
       ],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-037",
       "nombre": "Calendario mexicano",
-      "pasajes_directos": 0,
-      "afirmaciones": 1,
-      "nivel": "registro heredado o localizado; no lectura primaria acreditada",
-      "pendiente": "Recuperar volumen III Cantares y folios 1628 bis; comparar calendario Tovar.",
+      "pasajes_directos": 3,
+      "afirmaciones": 5,
+      "nivel": "V3 textual selectivo; no colación material",
+      "pendiente": "Transcripción paleográfica y estudio consultados; ff. 86r, 93v, 94r; unidad material documentada por edición. Pendiente original y cotejo iconográfico Tovar.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     },
     {
       "id": "CC-038",
@@ -22178,7 +23490,9 @@
       "pendiente": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Libro VIII XVIII consultado en edición castellana; faltan I, XI y colación nahua.",
       "adquisicion_condicional": [],
       "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
-      "fragmentos_traducidos": 0
+      "fragmentos_traducidos": 0,
+      "extractos_mediados": 0,
+      "observaciones_visuales": 0
     }
   ]
 }

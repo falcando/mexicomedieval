@@ -213,3 +213,5 @@
 "pruebas_acceso","url","string","Campo url; valores y alcance según metodología","según tabla"
 "pruebas_acceso","fecha","string","Campo fecha; valores y alcance según metodología","según tabla"
 "pruebas_acceso","resultado","string","Campo resultado; valores y alcance según metodología","según tabla"
+"auditoria_documental","extractos_mediados","integer","Extractos primarios consultados mediante cita en estudio; no lectura de edición íntegra","sí"
+"auditoria_documental","observaciones_visuales","integer","Observaciones de reproducciones publicadas; no inspección del original","sí"

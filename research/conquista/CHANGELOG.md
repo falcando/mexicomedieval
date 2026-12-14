@@ -13,3 +13,5 @@
 2026-12-14: seis pasajes (dos traducidos), nueve referencias, seis relaciones por cotejo publicado, dos expedientes y corrección del final de Crónica mexicana.
 
 2026-12-14: ocho pasajes, seis fuentes, tres relaciones nuevas y primer cotejo de Gómara/Torquemada; recuento de cobertura corregido.
+
+2026-12-14: siete evidencias, doce referencias nuevas, una relación codicológica promovida, dos expedientes nuevos y solicitudes delimitadas.

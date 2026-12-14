@@ -23,3 +23,5 @@ Las tablas de trabajo contienen una primera extracción de entidades y afirmacio
 ## Control de pares y unidades
 
 Se enumeran todos los pares del universo actual para garantizar trazabilidad de la búsqueda; los pares sin vínculo no se consideran históricamente descartados. Las afirmaciones heredadas se conservan como enunciados de dossier, distintos de factoids verificados. Los registros de ediciones son recursos editoriales inicialmente identificados, no una autoridad bibliográfica definitiva. Derechos por recurso y consultas con resultado de acceso se separan del nivel de evidencia histórica.
+
+La cobertura de ficha separa consulta textual directa, fragmento traducido, extracto primario mediado y observación de reproducción publicada; ninguna equivale por sí sola a colación del original. Las descripciones de especialistas se registran como afirmaciones atribuidas, no como observaciones independientes.
