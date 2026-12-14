@@ -11,3 +11,5 @@
 2026-12-13: siete pasajes nuevos, confrontación Moctezuma, ampliación de fichas y bibliografía, matriz individual de acceso y solicitudes condicionadas; sin DOI.
 
 2026-12-14: seis pasajes (dos traducidos), nueve referencias, seis relaciones por cotejo publicado, dos expedientes y corrección del final de Crónica mexicana.
+
+2026-12-14: ocho pasajes, seis fuentes, tres relaciones nuevas y primer cotejo de Gómara/Torquemada; recuento de cobertura corregido.

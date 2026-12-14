@@ -352,9 +352,18 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "estudio"
+        },
+        {
+          "titulo": "López de Gómara, Francisco. La conquista de México, capítulo I, versión digital Biblioteca Antológica.",
+          "url": "https://www.biblioteca-antologica.org/es/wp-content/uploads/2018/03/L%C3%93PEZ-DE-G%C3%93MARA-La-conquista-de-Mexico.pdf",
+          "categoria": "edicion",
+          "estado": "pasaje consultado",
+          "nota": "Capítulo I consultado en extracción textual; captura de página no disponible; edición base por identificar.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "La reproducción de Grupo Salinas exige permiso de reutilización: enlazar sin republicar imágenes.",
+      "nota_revision": "La reproducción de Grupo Salinas exige permiso de reutilización: enlazar sin republicar imágenes. Cap. I en edición digital cotejado con Torquemada IV.I; edición base por identificar.",
       "origen": "Cronicas Conquista.docx, fila 8",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -942,9 +951,18 @@
           "nota": "Autoría controvertida.",
           "copia_local": false,
           "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Crónica mexicáyotl. Traducción y paleografía de Adrián León. 3.ª ed., México: UNAM, 1998, 194 pp. (digital 2017).",
+          "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/cronica/008c_04_02_cronicamexicayotl.pdf",
+          "categoria": "edicion",
+          "estado": "pasaje consultado",
+          "nota": "Párrafos 303–304, pp. 148–149, texto extraído consultado. Captura falló. Distinguir manuscrito de base y edición Kruell.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "Incorporar composición por capas y agencia de Chimalpáin y Alonso Franco según la edición Kruell 2021. Kruell (2013) identifica problemas de atribución a Chimalpáhin y Tezozómoc y una inserción de Alonso Franco; conservar como problema explícito, sin modificar la columna original.",
+      "nota_revision": "Incorporar composición por capas y agencia de Chimalpáin y Alonso Franco según la edición Kruell 2021. Kruell (2013) identifica problemas de atribución a Chimalpáhin y Tezozómoc y una inserción de Alonso Franco; conservar como problema explícito, sin modificar la columna original. Adrián León 1998, §§303–304 consultados; fecha 23 noviembre y atribución de muerte a españoles; contrastar edición Kruell 2021.",
       "origen": "Cronicas Conquista.docx, fila 19",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1156,9 +1174,18 @@
           "categoria": "documento",
           "copia_local": false,
           "fecha_consulta": "2026-12-14"
+        },
+        {
+          "titulo": "Pastrana Flores, Miguel (ed.). Correspondencia entre los padres José de Acosta y Juan de Tovar. Históricas 63 (2002): 31–34.",
+          "url": "https://ru.historicas.unam.mx/handle/20.500.12525/3980",
+          "categoria": "edicion",
+          "estado": "pasaje consultado",
+          "nota": "Cartas pp. 32–34 consultadas en extracción textual del PDF. Captura falló. Repositorio indica CC BY-NC-SA 4.0 para el ítem.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "Original JCB Codex Ind 2 y copia Phillipps ca. 1862 en LoC; distinguir correspondencia, historia, ritos, calendario y Códice Ramírez. Descripción con foliación provisional; facsímil JCB aún pendiente.",
+      "nota_revision": "Original JCB Codex Ind 2 y copia Phillipps ca. 1862 en LoC; distinguir correspondencia, historia, ritos, calendario y Códice Ramírez. Descripción con foliación provisional; facsímil JCB aún pendiente. Correspondencia editada por Pastrana consultada; distinción de primera y segunda historia, dominico sin nombrar; facsímil JCB pendiente.",
       "origen": "Investigación del 2026-12-12",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1356,11 +1383,20 @@
           "categoria": "estudio",
           "copia_local": false,
           "fecha_consulta": "2026-12-14"
+        },
+        {
+          "titulo": "Torquemada, Juan de. Monarquía indiana, vol. II, libro IV, capítulo I, pp. 13–15. 3.ª ed., UNAM, 1975.",
+          "url": "https://historicas.unam.mx/publicaciones/publicadigital/monarquia/volumen/02/02Libro_Cuarto/miv2004.pdf",
+          "categoria": "edicion",
+          "estado": "pasaje consultado",
+          "nota": "Texto extraído consultado; captura falló. Confrontado con Gómara I.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
       "estado": "candidato",
       "alcance": "principal",
-      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Tabla UNAM de fuentes del IV consultada en texto extraído; distingue mediación y variantes de 1615/1723. Colación propia pendiente.",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Tabla UNAM de fuentes del IV consultada en texto extraído; distingue mediación y variantes de 1615/1723. Colación propia pendiente. Cotejo Gómara I–Torquemada IV.I comprobado; adiciones bíblicas, restantes loci pendientes.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1485,11 +1521,20 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "procedencia"
+        },
+        {
+          "titulo": "Ciudad Real, Antonio de. Tratado curioso y docto, ed. Josefina García Quintana y Víctor M. Castillo Farreras, 3.ª ed., t. I (UNAM, 1993), cap. XV, pp. 109–116.",
+          "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/156_01/156_01_04_22_Estada.pdf",
+          "categoria": "edicion",
+          "estado": "pasaje consultado",
+          "nota": "Texto extraído consultado, p. 113: recibimiento virreinal en Guadalupe. Captura falló.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
       "estado": "candidato",
       "alcance": "principal",
-      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Cap. XV p. 113 consultado: recibimiento virreinal en Guadalupe; no implica continuidad cultual.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1954,11 +1999,20 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "procedencia"
+        },
+        {
+          "titulo": "Sahagún, Bernardino de. Historia general, libro VIII, edición Kingsborough, Antiquities of Mexico VII (1830), transcripción Amatl.",
+          "url": "https://amatl.com.mx/cronista/sahagun-historia-general-libro-8-texto",
+          "categoria": "edicion",
+          "estado": "pasaje consultado",
+          "nota": "Capítulo XVIII consultado directamente en HTML. Edición castellana; no cotejo de manuscrito ni columna nahua.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
       "estado": "candidato",
       "alcance": "principal",
-      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Libro VIII XVIII consultado en edición castellana; faltan I, XI y colación nahua.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -2113,15 +2167,19 @@
       "destino": "CC-023",
       "tipo": "reelaboración propuesta",
       "certeza": "probable",
-      "evidencia": "Battcock reproduce la carta de Tovar en la que declara haberse auxiliado de un libro de un dominico. Identificación con Durán es argumento historiográfico; no equivale a dependencia total.",
+      "evidencia": "Tovar declara uso de historia de dominico pariente. Pastrana y Battcock identifican probable Durán. No se verifica cada préstamo.",
       "referencias": [
         "B03",
-        "B02"
+        "B02",
+        "B99"
       ],
-      "localizador": "Tovar, Respuesta al padre Acosta, ed. Lafaye 1972, pp. 3–5, citada por Battcock 2025",
-      "estado_cotejo": "Cita primaria mediada por estudio; verificar carta directamente.",
+      "localizador": "Respuesta de Tovar a Acosta, Pastrana 2002, p. 33",
+      "estado_cotejo": "Carta consultada en extracción textual. Reconocimiento de un dominico documentado, identificación con Durán probable.",
       "convencion_direccion": "origen y destino del registro; no implica filiación salvo que el tipo lo establezca",
-      "direccion_semantica": "direccional"
+      "direccion_semantica": "direccional",
+      "evidencias": [
+        "E-029"
+      ]
     },
     {
       "id": "R-009",
@@ -2398,15 +2456,20 @@
       "id": "R-025",
       "origen": "CC-008",
       "destino": "CC-027",
-      "tipo": "préstamo textual identificado en cotejo publicado",
-      "certeza": "probable",
-      "evidencia": "UNAM identifica transcripción de Gómara con variantes.",
+      "tipo": "préstamo textual localizado y confrontado",
+      "certeza": "documentada",
+      "evidencia": "Mismo orden y formulaciones en Gómara I y Torquemada IV.I, con reducción y añadidos bíblicos en Torquemada. Cotejo publicado B93 confirmado por consulta de ambas ediciones digitales.",
       "referencias": [
-        "B93"
+        "B93",
+        "B97",
+        "B98"
       ],
-      "evidencias": [],
+      "evidencias": [
+        "E-026",
+        "E-027"
+      ],
       "localizador": "Torquemada IV.I; Gómara I–II",
-      "estado_cotejo": "identificación por tabla de cotejo académico; falta confrontación primaria propia",
+      "estado_cotejo": "cotejo de extracción textual de dos ediciones; capturas fallaron; no colación de primeras ediciones",
       "direccion_semantica": "direccional",
       "convencion_direccion": "antecedente hacia recepción; no afirmar independencia ni filiación global"
     },
@@ -2489,6 +2552,66 @@
       "estado_cotejo": "identificación por tabla de cotejo académico; falta confrontación primaria propia",
       "direccion_semantica": "direccional",
       "convencion_direccion": "antecedente hacia recepción; no afirmar independencia ni filiación global"
+    },
+    {
+      "id": "R-031",
+      "origen": "CC-019",
+      "destino": "CC-004",
+      "tipo": "contradicción de atribución de responsabilidad",
+      "certeza": "documentada",
+      "referencias": [
+        "B100",
+        "B16"
+      ],
+      "evidencias": [
+        "E-031",
+        "E-011"
+      ],
+      "evidencia": "La Crónica mexicáyotl atribuye a españoles la muerte de Moctezuma; Cortés a sus súbditos.",
+      "localizador": "Mexicáyotl 304; Segunda relación",
+      "estado_cotejo": "comparación de ediciones digitales; no colación material",
+      "direccion_semantica": "no direccional",
+      "convencion_direccion": "Contraste o convergencia de declaraciones; no filiación"
+    },
+    {
+      "id": "R-032",
+      "origen": "CC-019",
+      "destino": "CC-024",
+      "tipo": "convergencia parcial de tradición narrativa",
+      "certeza": "documentada",
+      "referencias": [
+        "B100",
+        "B48"
+      ],
+      "evidencias": [
+        "E-031",
+        "E-014"
+      ],
+      "evidencia": "Mexicáyotl coincide con una de dos versiones de Acosta; no demuestra dependencia.",
+      "localizador": "Mexicáyotl 304; Acosta VII.XXVI",
+      "estado_cotejo": "comparación de ediciones digitales; no colación material",
+      "direccion_semantica": "no direccional",
+      "convencion_direccion": "Contraste o convergencia de declaraciones; no filiación"
+    },
+    {
+      "id": "R-033",
+      "origen": "CC-019",
+      "destino": "CC-010",
+      "tipo": "contradicción de atribución de responsabilidad",
+      "certeza": "documentada",
+      "referencias": [
+        "B100",
+        "B69"
+      ],
+      "evidencias": [
+        "E-031",
+        "E-012"
+      ],
+      "evidencia": "Mexicáyotl atribuye muerte a españoles; Bernal a heridas causadas por súbditos.",
+      "localizador": "Mexicáyotl 304; Bernal II.CXXVI",
+      "estado_cotejo": "comparación de ediciones digitales; no colación material",
+      "direccion_semantica": "no direccional",
+      "convencion_direccion": "Contraste o convergencia de declaraciones; no filiación"
     }
   ],
   "bib": [
@@ -3259,6 +3382,54 @@
       "categoria": "especializada",
       "consulta": "Estudio y citas primarias consultados",
       "nota": "Confronta las diez plagas de la Historia con la carta al emperador; no tomar paráfrasis del editor por texto del fraile."
+    },
+    {
+      "id": "B97",
+      "referencia": "López de Gómara, Francisco. La conquista de México, capítulo I, versión digital Biblioteca Antológica.",
+      "url": "https://www.biblioteca-antologica.org/es/wp-content/uploads/2018/03/L%C3%93PEZ-DE-G%C3%93MARA-La-conquista-de-Mexico.pdf",
+      "categoria": "edicion",
+      "consulta": "Pasaje consultado",
+      "nota": "Capítulo I consultado en extracción textual; captura de página no disponible; edición base por identificar."
+    },
+    {
+      "id": "B98",
+      "referencia": "Torquemada, Juan de. Monarquía indiana, vol. II, libro IV, capítulo I, pp. 13–15. 3.ª ed., UNAM, 1975.",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/monarquia/volumen/02/02Libro_Cuarto/miv2004.pdf",
+      "categoria": "edicion",
+      "consulta": "Pasaje consultado",
+      "nota": "Texto extraído consultado; captura falló. Confrontado con Gómara I."
+    },
+    {
+      "id": "B99",
+      "referencia": "Pastrana Flores, Miguel (ed.). Correspondencia entre los padres José de Acosta y Juan de Tovar. Históricas 63 (2002): 31–34.",
+      "url": "https://ru.historicas.unam.mx/handle/20.500.12525/3980",
+      "categoria": "edicion",
+      "consulta": "Pasaje consultado",
+      "nota": "Cartas pp. 32–34 consultadas en extracción textual del PDF. Captura falló. Repositorio indica CC BY-NC-SA 4.0 para el ítem."
+    },
+    {
+      "id": "B100",
+      "referencia": "Crónica mexicáyotl. Traducción y paleografía de Adrián León. 3.ª ed., México: UNAM, 1998, 194 pp. (digital 2017).",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/cronica/008c_04_02_cronicamexicayotl.pdf",
+      "categoria": "edicion",
+      "consulta": "Pasaje consultado",
+      "nota": "Párrafos 303–304, pp. 148–149, texto extraído consultado. Captura falló. Distinguir manuscrito de base y edición Kruell."
+    },
+    {
+      "id": "B101",
+      "referencia": "Ciudad Real, Antonio de. Tratado curioso y docto, ed. Josefina García Quintana y Víctor M. Castillo Farreras, 3.ª ed., t. I (UNAM, 1993), cap. XV, pp. 109–116.",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/156_01/156_01_04_22_Estada.pdf",
+      "categoria": "edicion",
+      "consulta": "Pasaje consultado",
+      "nota": "Texto extraído consultado, p. 113: recibimiento virreinal en Guadalupe. Captura falló."
+    },
+    {
+      "id": "B102",
+      "referencia": "Sahagún, Bernardino de. Historia general, libro VIII, edición Kingsborough, Antiquities of Mexico VII (1830), transcripción Amatl.",
+      "url": "https://amatl.com.mx/cronista/sahagun-historia-general-libro-8-texto",
+      "categoria": "edicion",
+      "consulta": "Pasaje consultado",
+      "nota": "Capítulo XVIII consultado directamente en HTML. Edición castellana; no cotejo de manuscrito ni columna nahua."
     }
   ],
   "compar": [
@@ -3495,7 +3666,8 @@
         "CC-010",
         "CC-013",
         "CC-024",
-        "CC-011"
+        "CC-011",
+        "CC-019"
       ],
       "pregunta": "¿Qué afirman las fuentes, qué contradicciones conservan y qué cambian las redacciones posteriores?",
       "pasajes": [
@@ -3539,9 +3711,17 @@
           "evidencias": [
             "E-018"
           ]
+        },
+        {
+          "id": "CC-019",
+          "localizador": "Párrafo 304, p. 149",
+          "observacion": "Atribución explícita de responsabilidad española; consultar edición Kruell para variantes.",
+          "evidencias": [
+            "E-031"
+          ]
         }
       ],
-      "estado": "Cinco transcripciones y dos estudios filológicos; cotejo manuscrito y 1585 pendiente."
+      "estado": "Seis testimonios consultados selectivamente; edición 1585 y colación de testimonios pendientes. Causa histórica no resuelta."
     },
     {
       "id": "D08",
@@ -3562,9 +3742,25 @@
           "localizador": "IV.I, IX, XXXVII, XLIV, LXVI, XC, XCIII, XCIX, CIII",
           "observacion": "Tabla de cotejo UNAM pp. 167–179; evidencia secundaria, colación propia pendiente.",
           "evidencias": []
+        },
+        {
+          "id": "CC-008",
+          "localizador": "Conquista, cap. I",
+          "observacion": "Secuencia biográfica y formulaciones coincidentes.",
+          "evidencias": [
+            "E-026"
+          ]
+        },
+        {
+          "id": "CC-027",
+          "localizador": "IV.I, pp. 13–14",
+          "observacion": "Conserva esquema y reelabora con Proverbios 30.",
+          "evidencias": [
+            "E-027"
+          ]
         }
       ],
-      "estado": "Análisis de cotejo publicado. Distinción de préstamos directos y mediados; contrastar originales."
+      "estado": "Primer locus de préstamo confrontado; restantes identificaciones de tabla UNAM pendientes de cotejo independiente."
     },
     {
       "id": "D09",
@@ -3602,6 +3798,44 @@
         }
       ],
       "estado": "Comparación selectiva de géneros; traducciones antológicas no cotejadas."
+    },
+    {
+      "id": "D10",
+      "titulo": "Autoridad historiográfica y mediación de informantes",
+      "documentos": [
+        "CC-023",
+        "CC-020",
+        "CC-024"
+      ],
+      "pregunta": "¿Cómo se construye y justifica la autoridad de los materiales indígenas recopilados?",
+      "pasajes": [
+        {
+          "id": "CC-023",
+          "localizador": "Respuesta, pp. 33–34",
+          "observacion": "Primera historia perdida para el autor; memoria y materiales escritos en la segunda; consulta de informantes.",
+          "evidencias": [
+            "E-028",
+            "E-029"
+          ]
+        },
+        {
+          "id": "CC-020",
+          "localizador": "Dedicatoria",
+          "observacion": "Declaración de recopilación de pinturas y consulta.",
+          "evidencias": [
+            "E-022"
+          ]
+        },
+        {
+          "id": "CC-024",
+          "localizador": "VI.I",
+          "observacion": "Reconoce información de Tovar.",
+          "evidencias": [
+            "E-007"
+          ]
+        }
+      ],
+      "estado": "Comparación selectiva; distinguir declaración de método, transmisión y fiabilidad efectiva."
     }
   ],
   "chron": [
@@ -3677,13 +3911,13 @@
     "nucleo": 20,
     "candidatos": 18,
     "nodos_hipoteticos": 2,
-    "relaciones": 29,
-    "documentadas": 7,
-    "probables": 15,
+    "relaciones": 32,
+    "documentadas": 11,
+    "probables": 14,
     "hipoteticas": 7,
-    "recursos": 117,
-    "bibliografia": 96,
-    "expedientes": 9
+    "recursos": 123,
+    "bibliografia": 102,
+    "expedientes": 10
   },
   "paragraphs": [
     "Crónicas y documentos de la conquista de México",
@@ -4081,6 +4315,94 @@
       "acceso": "fragmento consultado en traducción antológica",
       "verificacion": "V3 fragmento traducido; no original",
       "alcance": "Traducción de fragmento atribuido por el compilador al manuscrito de 1528; formula experiencia colectiva de degradación. No confundir con primer canto de Cantares; fecha del manuscrito y localizador exacto pendientes.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-026",
+      "documento": "CC-008",
+      "localizador": "Conquista de México, cap. I, Nacimiento de Hernán Cortés",
+      "cita": "",
+      "url": "https://www.biblioteca-antologica.org/es/wp-content/uploads/2018/03/L%C3%93PEZ-DE-G%C3%93MARA-La-conquista-de-Mexico.pdf",
+      "acceso": "extracción textual de edición PDF consultada; captura no disponible",
+      "verificacion": "V3",
+      "alcance": "Biografía de Cortés: linajes, honra, formación en Salamanca y elección de carrera. Base de comparación con Torquemada IV.I.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-027",
+      "documento": "CC-027",
+      "localizador": "Monarquía indiana, IV.I, pp. 13–14",
+      "cita": "",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/monarquia/volumen/02/02Libro_Cuarto/miv2004.pdf",
+      "acceso": "extracción textual de edición PDF consultada; captura no disponible",
+      "verificacion": "V3",
+      "alcance": "Coinciden secuencia, datos familiares y formulaciones de Gómara I. Torquemada incorpora reflexión de Proverbios 30 y reelabora juventud y vocación; no dependencia de todo el libro.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-028",
+      "documento": "CC-023",
+      "localizador": "Respuesta de Tovar a Acosta, p. 33",
+      "cita": "",
+      "url": "https://ru.historicas.unam.mx/handle/20.500.12525/3980",
+      "acceso": "extracción textual de edición PDF consultada; captura no disponible",
+      "verificacion": "V3",
+      "alcance": "Tovar declara reunión de documentos pictográficos por mandato de Martín Enríquez y consultas con sabios de México, Texcoco y Tula. Dice que la primera historia partió con el doctor Portillo sin quedar copia disponible.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-029",
+      "documento": "CC-023",
+      "localizador": "Respuesta de Tovar a Acosta, pp. 33–34",
+      "cita": "",
+      "url": "https://ru.historicas.unam.mx/handle/20.500.12525/3980",
+      "acceso": "extracción textual de edición PDF consultada; captura no disponible",
+      "verificacion": "V3",
+      "alcance": "Declara recurso a memoria e historia de un dominico pariente. Identificación con Durán procede de crítica historiográfica; no menciona nombre. Distingue comunicación de conceptos por signos y conservación verbal por repetición; remite a calendarios.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-030",
+      "documento": "CC-019",
+      "localizador": "Crónica mexicáyotl, párr. 303, p. 148, traducciones y paleografía de Adrián León",
+      "cita": "",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/cronica/008c_04_02_cronicamexicayotl.pdf",
+      "acceso": "extracción textual de edición PDF consultada; captura no disponible",
+      "verificacion": "V3",
+      "alcance": "Registra entrada de Cortés en 1519 con equivalencia calendárica al 23 de noviembre y cuatro gobernantes receptores. No normalizar al 8 de noviembre sin explicar discrepancia; revisar conversión en Kruell 2021.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-031",
+      "documento": "CC-019",
+      "localizador": "Crónica mexicáyotl, párr. 304, p. 149",
+      "cita": "",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/cronica/008c_04_02_cronicamexicayotl.pdf",
+      "acceso": "extracción textual de edición PDF consultada; captura no disponible",
+      "verificacion": "V3",
+      "alcance": "Atribuye a españoles la muerte de Moctezuma, Itzcuauhtzin y Cacamatzin. La atribución explícita contradice a Cortés y Bernal y converge con una versión recogida por Acosta; no resuelve responsabilidad histórica.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-032",
+      "documento": "CC-029",
+      "localizador": "Tratado curioso, t. I, cap. XV, p. 113",
+      "cita": "",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/156_01/156_01_04_22_Estada.pdf",
+      "acceso": "extracción textual de edición PDF consultada; captura no disponible",
+      "verificacion": "V3",
+      "alcance": "Refiere recepción del virrey en Nuestra Señora de Guadalupe por Audiencia y arzobispo. Evidencia del espacio ceremonial colonial tardío; no acredita continuidad cultual prehispánica ni fecha de origen de la devoción.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-033",
+      "documento": "CC-038",
+      "localizador": "Historia general, libro VIII, cap. XVIII, De la manera que tenian en elegir los Señores",
+      "cita": "",
+      "url": "https://amatl.com.mx/cronista/sahagun-historia-general-libro-8-texto",
+      "acceso": "texto HTML consultado",
+      "verificacion": "V3",
+      "alcance": "Describe elección deliberativa entre nobles, ancianos, militares y sacerdotes y designación de cuatro consejeros. Marco institucional retrospectivo, no acta de una elección concreta.",
       "fecha_consulta": "2026-12-14"
     }
   ],
