@@ -111,3 +111,7 @@ El registro de todos los pares es un inventario de posibilidades, no una inferen
 ## Corrección de integridad
 
 La primera ejecución de la tercera pasada detectó una colisión: el campo id repetía el identificador de la entidad revisada. Se renombró a entidad_afectada y se empleó el identificador persistente de revisión como clave primaria. La prueba volvió a ejecutarse y pasó. Resultado acumulado: 57 comprobaciones, 0 fallos estructurales registrados. La primera ejecución y el fallo siguen documentados en el historial Git.
+
+## Investigación documental posterior
+
+Véanse EJECUCION_DOCUMENTAL.md, data/auditoria_documental.csv y data/solicitudes_adquisicion.csv. Se amplió el cotejo selectivo y se documentaron bloqueos reales.

@@ -419,6 +419,15 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "edicion"
+        },
+        {
+          "titulo": "Bernal Díaz, tomo II, caps. CXXVI–CXXVII",
+          "url": "https://www.gutenberg.org/files/64946/64946-h/64946-h.htm",
+          "categoria": "edicion",
+          "estado": "pasaje consultado",
+          "nota": "Relato de muerte y conversión; edición digital, sin cotejo manuscrito.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
         }
       ],
       "nota_revision": "Distinguir manuscritos y edición de Alonso Remón (1632); confrontación con Gómara documentada, dependencia de cada pasaje por demostrar.",
@@ -461,9 +470,27 @@
           "categoria": "edicion",
           "copia_local": false,
           "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Baudot (2002), comparación de columnas",
+          "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/393/393_04_14_ConquistaMexico.pdf",
+          "categoria": "estudio",
+          "estado": "secciones consultadas",
+          "nota": "Libro XII, cap. XXIII, pp. 259–260; resultado de cotejo ajeno, no inspección propia del manuscrito.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Pastrana Flores, diferencias de versión 1585",
+          "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/mundo/663_04_05_Miguel_Pastrana.pdf",
+          "categoria": "estudio",
+          "estado": "secciones consultadas",
+          "nota": "pp. 90–91; versión 1585 modifica discurso y responsabilidad. Texto primario citado por estudio, no consultado en edición crítica 2026.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
         }
       ],
-      "nota_revision": "Distinguir columnas castellana y nahua del Florentino, y redacción castellana de 1585, Ms. 811 de Montserrat; edición crítica 2026 localizada.",
+      "nota_revision": "Distinguir columnas castellana y nahua del Florentino, y redacción castellana de 1585, Ms. 811 de Montserrat; edición crítica 2026 localizada. Baudot 2002 y Pastrana permiten identificar diferencias de atribución de responsabilidad y discurso entre versiones, pero no sustituyen colación primaria.",
       "origen": "Cronicas Conquista.docx, fila 11",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -546,6 +573,15 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "edicion"
+        },
+        {
+          "titulo": "Historia de Tlaxcala, cap. VI",
+          "url": "https://cervantesvirtual.com/obra-visor/historia-de-tlaxcala--0/html/1b8b1fa4-b981-4eff-8e8e-29bba72dbdc8_49.html",
+          "categoria": "edicion",
+          "estado": "pasaje consultado",
+          "nota": "pp. 215–218, versión de muerte y bautismo; tradición de conquistadores citada por autor.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
         }
       ],
       "nota_revision": "No equiparar la Descripción de Glasgow con Historia de Tlaxcala; versiones y títulos no intercambiables. Signatura Hunter 242 [U.3.15], confirmada por la ficha del proyecto UNAM.",
@@ -704,7 +740,7 @@
     },
     {
       "fecha": "1598",
-      "agente": "Hernando Alvarado Tezozómoc",
+      "agente": "Hernando de Alvarado Tezozómoc (atribución tradicional discutida); autoría alternativa propuesta",
       "obra": "Crónica mexicana",
       "caracter": "historia nobiliaria de tradición indígena",
       "descripcion": "Historia aristocrática y tenochca escrita en castellano, centrada en memoria de linaje, política y legitimación retrospectiva. No representa la misma tradición que los textos tlatelolcas o sahaguntinos.",
@@ -723,9 +759,27 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "edicion"
+        },
+        {
+          "titulo": "Townsend (2026): atribución de Crónica mexicana",
+          "url": "https://doi.org/10.22201/iih.30618002e.2026.72.78820",
+          "categoria": "estudio",
+          "estado": "resumen consultado",
+          "nota": "Hipótesis reciente contra autoría tradicional; mantener discrepancia abierta.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "UNAM, edición del Kraus 117, ficha",
+          "url": "https://historicas.unam.mx/publicaciones/catalogo/ficha?id=735",
+          "categoria": "edicion",
+          "estado": "referencia indexada; acceso bloqueado",
+          "nota": "Edición de 2021, no texto recuperado.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
         }
       ],
-      "nota_revision": "La sección de conquista no está conservada en la Crónica mexicana según la reseña de Peperstraete; no utilizar como testimonio narrativo directo de 1521 sin verificar.",
+      "nota_revision": "La sección de conquista no está conservada en la Crónica mexicana según la reseña de Peperstraete; no utilizar como testimonio narrativo directo de 1521 sin verificar. Townsend (2026) propone otro autor a partir del Kraus 117; tratar como controversia y no como autoría definitivamente resuelta.",
       "origen": "Cronicas Conquista.docx, fila 17",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -807,6 +861,33 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "estudio"
+        },
+        {
+          "titulo": "UNAM, Crónica mexicáyotl, ficha editorial",
+          "url": "https://historicas.unam.mx/publicaciones/catalogo/ficha?id=730",
+          "categoria": "edicion",
+          "estado": "referencia indexada; acceso bloqueado",
+          "nota": "Edición de 2021, no texto recuperado.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Kruell: Resucitando la Crónica X",
+          "url": "https://ru.historicas.unam.mx/handle/20.500.12525/1152",
+          "categoria": "estudio",
+          "estado": "resumen indexado",
+          "nota": "Hipótesis filológica no demostrada aquí.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Kruell y Peperstraete: dos hipótesis",
+          "url": "https://www.cambridge.org/core/journals/americas/article/abs/determining-the-authorship-of-the-cronica-mexicayotl-two-hypotheses/B783D9A35857F65FAB0F12F861EEAC9F",
+          "categoria": "estudio",
+          "estado": "referencia y resumen localizados",
+          "nota": "Autoría controvertida.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
         }
       ],
       "nota_revision": "Incorporar composición por capas y agencia de Chimalpáin y Alonso Franco según la edición Kruell 2021. Kruell (2013) identifica problemas de atribución a Chimalpáhin y Tezozómoc y una inserción de Alonso Franco; conservar como problema explícito, sin modificar la columna original.",
@@ -943,9 +1024,18 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "edicion"
+        },
+        {
+          "titulo": "Relación breve, proemio y primeras jornadas",
+          "url": "https://artehistoria.com/index.php/contextos/relacion-breve-de-la-conquista-de-la-nueva-espana-0?libro=88130",
+          "categoria": "edicion",
+          "estado": "pasaje consultado",
+          "nota": "No se ha comprobado edición base; contrastar con edición crítica.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
         }
       ],
-      "nota_revision": "Ampliación propuesta y documentada; no contabilizar como entrada consolidada.",
+      "nota_revision": "Ampliación propuesta y documentada; no contabilizar como entrada consolidada. Proemio y tercera jornada consultados en Artehistoria; falta edición crítica de Gurría Lacroix para colación.",
       "origen": "Investigación del 2026-12-12",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1330,11 +1420,20 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "procedencia"
+        },
+        {
+          "titulo": "BnF: autoridad de obra, Ms. Y 120",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb16686675p",
+          "categoria": "documento",
+          "estado": "ficha consultada",
+          "nota": "Datación conflictiva dentro de ficha: no resolver sin estudio material.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
         }
       ],
       "estado": "candidato",
       "alcance": "complementario",
-      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. BnF identifica Ms. Y 120 y presenta dataciones incompatibles; no cerrar datación.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1378,11 +1477,20 @@
           "estado": "ficha consultada",
           "nota": "Edición facsimilar y comentario en inglés; no se ha cotejado el volumen.",
           "categoria": "edicion"
+        },
+        {
+          "titulo": "BnF: autoridad de obra, Mexicain 385",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb145132362",
+          "categoria": "documento",
+          "estado": "ficha consultada",
+          "nota": "Tres unidades, fecha de pintura y anotación diferenciadas.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
         }
       ],
       "estado": "candidato",
       "alcance": "complementario",
-      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. BnF distingue tres unidades; pintura ca. 1554–1555, anotaciones hasta 1563, crónica 1198–1562 según catálogo.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1421,11 +1529,38 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "procedencia"
+        },
+        {
+          "titulo": "Amatl: seis fragmentos de Huamantla",
+          "url": "https://amatl.com.mx/codice/huamantla",
+          "categoria": "documento",
+          "estado": "descripción consultada",
+          "nota": "No contiene por separado fragmentos berlineses ni Iztapalapa.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Wiki Filología: localizaciones de Huamantla",
+          "url": "https://iifilologicas.unam.mx/wikfil/index.php/Huamantla%2C_Mapa_de",
+          "categoria": "estudio",
+          "estado": "referencia indexada; acceso bloqueado",
+          "nota": "Signaturas parciales según índice; comprobar ficha completa.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "LoC/WDL: Huamantla",
+          "url": "https://www.loc.gov/resource/gdcwdl.wdl_03244/",
+          "categoria": "documento",
+          "estado": "referencia localizada",
+          "nota": "Registro indexado; imagen no cotejada.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
         }
       ],
       "estado": "candidato",
       "alcance": "complementario",
-      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Ficha INAH y Amatl describen fragmentación y contenido histórico; contrastar fragmentos mexicanos y berlineses e Iztapalapa. No usar formulario del portal antiguo: incluye enlaces ajenos sospechosos.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1462,11 +1597,29 @@
           "estado": "referencia localizada",
           "nota": "Registro identificado mediante Amatl y la descripción de la biblioteca de Uppsala; acceso directo bloqueado durante la comprobación.",
           "categoria": "documento"
+        },
+        {
+          "titulo": "Amatl: ruta alternativa al mapa de Uppsala",
+          "url": "https://amatl.com.mx/codice/mapa-de-santa-cruz",
+          "categoria": "documento",
+          "estado": "descripción consultada",
+          "nota": "Enlace alternativo LoC/WDL; no inspección detallada de la imagen.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "LoC/WDL: registro del mapa",
+          "url": "https://www.loc.gov/item/2021668313/",
+          "categoria": "documento",
+          "estado": "referencia localizada",
+          "nota": "Ruta alternativa; no comprobación directa.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
         }
       ],
       "estado": "candidato",
       "alcance": "complementario",
-      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Alvin devuelve Access Denied; ruta alternativa Amatl y LoC/WDL; falta inspección detallada.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1600,11 +1753,20 @@
           "categoria": "estudio",
           "copia_local": false,
           "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Plan de Santa Isabel Tola 1795: pista de reproducción en boletín",
+          "url": "https://virgendeguadalupe.org.mx/wp-content/uploads/2020/01/Enero2020.pdf",
+          "categoria": "procedencia",
+          "estado": "reproducción referenciada; no inspeccionada",
+          "nota": "No contabilizar como acceso primario comprobado; localizar pieza y derechos.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13"
         }
       ],
       "estado": "candidato",
       "alcance": "complementario",
-      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Reproducción rotulada 1795 localizada por índice de boletín enero 2020; comprobar la imagen, custodia y signatura, no identificar con 1794.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -2063,6 +2225,66 @@
       "estado_cotejo": "Referencia secundaria; colación pendiente",
       "direccion_semantica": "direccional",
       "convencion_direccion": "Fuente o antecedente hacia recepción, excepto referencia retrospectiva o relación no direccional; no implica filiación global."
+    },
+    {
+      "id": "R-022",
+      "origen": "CC-010",
+      "destino": "CC-013",
+      "tipo": "contradicción narrativa: bautismo de Moctezuma",
+      "certeza": "documentada",
+      "evidencia": "Bernal niega conversión; Muñoz Camargo recoge versión de bautismo, aunque indica dudas. No resuelve el hecho.",
+      "referencias": [
+        "B69",
+        "B70"
+      ],
+      "evidencias": [
+        "E-013",
+        "E-015"
+      ],
+      "localizador": "Bernal II, CXXVII; Muñoz Camargo VI, pp. 217–218",
+      "estado_cotejo": "Pasajes consultados en dos transcripciones; falta cotejo con testimonios.",
+      "direccion_semantica": "no direccional",
+      "convencion_direccion": "Comparación de declaraciones, no filiación; sin flecha."
+    },
+    {
+      "id": "R-023",
+      "origen": "CC-004",
+      "destino": "CC-024",
+      "tipo": "convergencia parcial y disenso sobre responsabilidad",
+      "certeza": "documentada",
+      "evidencia": "Acosta registra versión compatible con Cortés, pero también la contraria. No se deduce dependencia de pasaje.",
+      "referencias": [
+        "B16",
+        "B48"
+      ],
+      "evidencias": [
+        "E-011",
+        "E-014"
+      ],
+      "localizador": "Segunda relación; Acosta VII.XXVI",
+      "estado_cotejo": "Pasajes consultados; filiación no demostrada.",
+      "direccion_semantica": "no direccional",
+      "convencion_direccion": "Comparación de declaraciones, no filiación; sin flecha."
+    },
+    {
+      "id": "R-024",
+      "origen": "CC-004",
+      "destino": "CC-010",
+      "tipo": "convergencia de atribución de responsabilidad",
+      "certeza": "documentada",
+      "evidencia": "Ambos atribuyen responsabilidad a los propios súbditos, con distinta presentación de circunstancias. No acredita independencia ni copia.",
+      "referencias": [
+        "B16",
+        "B69"
+      ],
+      "evidencias": [
+        "E-011",
+        "E-012"
+      ],
+      "localizador": "Segunda relación; Bernal CXXVI",
+      "estado_cotejo": "Pasajes consultados; filiación no demostrada.",
+      "direccion_semantica": "no direccional",
+      "convencion_direccion": "Comparación de declaraciones, no filiación; sin flecha."
     }
   ],
   "bib": [
@@ -2463,8 +2685,8 @@
       "referencia": "Pastrana Flores, Miguel. Las cosas mal dichas y mal calladas: las diferencias entre la primera y la segunda versión de la Relación de la conquista de Nueva España de fray Bernardino de Sahagún. UNAM.",
       "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/mundo/663_04_05_Miguel_Pastrana.pdf",
       "categoria": "especializada",
-      "consulta": "Referencia localizada",
-      "nota": "Estudio comparativo identificado; lectura integral pendiente."
+      "consulta": "Secciones pertinentes del estudio consultadas en texto extraído",
+      "nota": "Pastrana, El mundo de los conquistadores, pp. 85–94 aprox. Ver pp. 90–91: cambios en discurso jurídico, decisiones colegiadas y atribución de responsabilidad en versión 1585. Cita edición previa al manuscrito 811; colación con edición 2026 pendiente. Captura de PDF falló."
     },
     {
       "id": "B51",
@@ -2593,6 +2815,158 @@
       "categoria": "especializada",
       "consulta": "Ficha consultada",
       "nota": "Diferencia calendario y relato histórico; recoge hipótesis de Kubler y Gibson sobre relación pictográfica con Kalendario mexicano."
+    },
+    {
+      "id": "B67",
+      "referencia": "Townsend, Camilla. 2026. Those who Understood with their Hearts the Ancient Ones’ Accounts: Why Tezozomoc Would Not Want to Be Considered the Author of the Crónica Mexicana. Estudios de Cultura Náhuatl 72: 99–126.",
+      "url": "https://doi.org/10.22201/iih.30618002e.2026.72.78820",
+      "categoria": "especializada",
+      "consulta": "Resumen y primera página del texto consultados",
+      "nota": "Propone que Tezozómoc fue una fuente, no autor de la Crónica mexicana; hipótesis controvertida, no decisión de autoría. Texto extraído disponible; captura de página falló."
+    },
+    {
+      "id": "B68",
+      "referencia": "Baudot, Georges. 2002. La conquista de México según los testimonios recogidos por Sahagún. En Miguel León-Portilla (ed.), Bernardino de Sahagún: quinientos años de presencia, 245–264. México: UNAM.",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/393/393_04_14_ConquistaMexico.pdf",
+      "categoria": "especializada",
+      "consulta": "Secciones pertinentes consultadas en texto extraído",
+      "nota": "pp. 259–260: capítulo XXIII, distintas narraciones del tratamiento de los cuerpos; ambas columnas omiten causa de muerte. No cotejo directo del manuscrito; captura falló."
+    },
+    {
+      "id": "B69",
+      "referencia": "Díaz del Castillo, Bernal. Verdadera historia de los sucesos de la conquista de la Nueva-España. Madrid: Imprenta de Tejado, 1862–1863, tomo II. Project Gutenberg, eBook 64946.",
+      "url": "https://www.gutenberg.org/files/64946/64946-h/64946-h.htm",
+      "categoria": "edicion",
+      "consulta": "Pasaje consultado",
+      "nota": "Capítulos CXXVI–CXXVII, pp. 98–100: atribución de responsabilidad por muerte y rechazo del bautismo."
+    },
+    {
+      "id": "B70",
+      "referencia": "Muñoz Camargo, Diego. Historia de Tlaxcala. Ed. Alfredo Chavero, México, 1892, capítulo VI, pp. 215–218. Biblioteca Virtual Miguel de Cervantes.",
+      "url": "https://cervantesvirtual.com/obra-visor/historia-de-tlaxcala--0/html/1b8b1fa4-b981-4eff-8e8e-29bba72dbdc8_49.html",
+      "categoria": "edicion",
+      "consulta": "Pasaje consultado",
+      "nota": "Atribuye muerte a los súbditos; recoge con dudas tradición de bautismo, apoyada en noticias de conquistadores."
+    },
+    {
+      "id": "B71",
+      "referencia": "Aguilar, Francisco de. Relación breve de la conquista de la Nueva España. Transcripción en Artehistoria, proemio y primeras jornadas.",
+      "url": "https://artehistoria.com/index.php/contextos/relacion-breve-de-la-conquista-de-la-nueva-espana-0?libro=88130",
+      "categoria": "edicion",
+      "consulta": "Pasaje consultado",
+      "nota": "Proemio y tercera jornada; edición base no indicada claramente en la página. Colación pendiente con Gurría Lacroix (UNAM, 1980)."
+    },
+    {
+      "id": "B72",
+      "referencia": "Bibliothèque nationale de France. Notice de titre conventionnel: Codex Telleriano-Remensis (mexicain). FRBNF14513236.",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb145132362",
+      "categoria": "documento",
+      "consulta": "Ficha de autoridad consultada",
+      "nota": "Mexicain 385; pintura ca. 1554–1555, anotaciones hasta 1563, crónica 1198–1562. Fechas según ficha, no datación independiente."
+    },
+    {
+      "id": "B73",
+      "referencia": "Bibliothèque nationale de France. Notice de titre conventionnel: Codex Borbonicus (aztèque). FRBNF16686675.",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb16686675p",
+      "categoria": "documento",
+      "consulta": "Ficha de autoridad consultada",
+      "nota": "Custodia Assemblée nationale, Ms. Y 120. Propone 1522–1540 con interrogación; la misma ficha presenta otra datación, no resolver por catálogo."
+    },
+    {
+      "id": "B74",
+      "referencia": "Amatl. Mapa de Santa Cruz: la Ciudad de México hacia 1550.",
+      "url": "https://amatl.com.mx/codice/mapa-de-santa-cruz",
+      "categoria": "documento",
+      "consulta": "Descripción y enlace a reproducción consultados",
+      "nota": "Ruta alternativa a Alvin bloqueado. Reproducción LoC/WDL; imagen no examinada en detalle."
+    },
+    {
+      "id": "B75",
+      "referencia": "Amatl. Códice de Huamantla.",
+      "url": "https://amatl.com.mx/codice/huamantla",
+      "categoria": "documento",
+      "consulta": "Descripción y enlaces de seis fragmentos consultados",
+      "nota": "No incluye por separado fragmentos de Berlín ni reforzamiento de Iztapalapa. No colación pictográfica."
+    },
+    {
+      "id": "B76",
+      "referencia": "Instituto de Investigaciones Filológicas, UNAM. Huamantla, Mapa de. Wiki Filología.",
+      "url": "https://iifilologicas.unam.mx/wikfil/index.php/Huamantla%2C_Mapa_de",
+      "categoria": "especializada",
+      "consulta": "Ficha indexada; apertura falló",
+      "nota": "Identifica seis signaturas mexicanas y colección Manuscripta Americana 1 de Berlín; no verificación de ficha completa."
+    },
+    {
+      "id": "B77",
+      "referencia": "Acuña, René (ed.). Relaciones geográficas del siglo XVI: Tlaxcala, tomo I. Repositorio de libros de acceso abierto UNAM.",
+      "url": "https://librosoa.unam.mx/handle/123456789/1612",
+      "categoria": "edicion",
+      "consulta": "Registro institucional consultado",
+      "nota": "Identifica relaciones de Cholula, Veracruz, Tepeaca, Xalapa y otras; registro digital 2017, no confundir con fecha de edición impresa ni textos leídos."
+    },
+    {
+      "id": "B78",
+      "referencia": "Kruell, Gabriel Kenrick. Resucitando la Crónica X. Reconstrucción filológica de un fragmento inicial de la Crónica Mexicáyotl de Hernando de Alvarado Tezozómoc. Repositorio IIH-UNAM.",
+      "url": "https://ru.historicas.unam.mx/handle/20.500.12525/1152",
+      "categoria": "especializada",
+      "consulta": "Resumen indexado",
+      "nota": "Hipótesis sobre fragmentos e interpolaciones de Chimalpáin; no identificar toda la obra con Crónica X."
+    },
+    {
+      "id": "B79",
+      "referencia": "Kruell, Gabriel Kenrick y Sylvie Peperstraete. Determining the Authorship of the Crónica Mexicayotl: Two Hypotheses. The Americas 71(2).",
+      "url": "https://www.cambridge.org/core/journals/americas/article/abs/determining-the-authorship-of-the-cronica-mexicayotl-two-hypotheses/B783D9A35857F65FAB0F12F861EEAC9F",
+      "categoria": "especializada",
+      "consulta": "Referencia y resumen localizados",
+      "nota": "Dos hipótesis de autoría; texto completo pendiente."
+    },
+    {
+      "id": "B80",
+      "referencia": "UNAM. Chimalpáhin y La conquista de México: edición digital de 2012, Susan Schroeder, David Tavárez Bermúdez y Cristián Roa-de-la-Carrera (eds.).",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/568/chimalpahin_conquista.html",
+      "categoria": "edicion",
+      "consulta": "Índice indexado; apertura bloqueada",
+      "nota": "Acceso alternativo a ficha B44; no variantes cotejadas."
+    },
+    {
+      "id": "B81",
+      "referencia": "UNAM. Crónica mexicana. Manuscrito Kraus 117. Edición coordinada por José Rubén Romero Galván; estudio codicológico y paleografía de Gonzalo Díaz-Migoyo, 2021.",
+      "url": "https://historicas.unam.mx/publicaciones/catalogo/ficha?id=735",
+      "categoria": "edicion",
+      "consulta": "Registro editorial indexado; apertura falló",
+      "nota": "Edición del Kraus 117; comparar con Orozco y Berra. No texto íntegro."
+    },
+    {
+      "id": "B82",
+      "referencia": "UNAM. Crónica mexicáyotl. Edición de Gabriel Kenrick Kruell, 2021.",
+      "url": "https://historicas.unam.mx/publicaciones/catalogo/ficha?id=730",
+      "categoria": "edicion",
+      "consulta": "Registro editorial indexado; apertura falló",
+      "nota": "Basada en Códice Chimalpáin; edición distinta de León 1949. No texto íntegro."
+    },
+    {
+      "id": "B83",
+      "referencia": "Library of Congress. Tenochtitlán, 1521 [1550]. World Digital Library (mapa de Uppsala).",
+      "url": "https://www.loc.gov/item/2021668313/",
+      "categoria": "documento",
+      "consulta": "Referencia localizada mediante Amatl",
+      "nota": "Fecha histórica y fecha de producción no equivalentes; verificar directamente."
+    },
+    {
+      "id": "B84",
+      "referencia": "Library of Congress. Codex of Huamantla. World Digital Library.",
+      "url": "https://www.loc.gov/resource/gdcwdl.wdl_03244/",
+      "categoria": "documento",
+      "consulta": "Registro indexado",
+      "nota": "Original atribuido al INAH; imagen no cotejada."
+    },
+    {
+      "id": "B85",
+      "referencia": "Basílica de Guadalupe, boletín de enero de 2020, p. 35 del PDF: imagen rotulada Plan que pertenece a los naturales de Santa Isabel Tola 1795.",
+      "url": "https://virgendeguadalupe.org.mx/wp-content/uploads/2020/01/Enero2020.pdf",
+      "categoria": "documento",
+      "consulta": "Referencia a reproducción indexada",
+      "nota": "La leyenda coincide con título buscado; falta comprobar imagen, custodio, signatura y procedencia. No equiparar con plano 1794 de Amoxcalli."
     }
   ],
   "compar": [
@@ -2774,7 +3148,9 @@
       "documentos": [
         "CC-003",
         "CC-005",
-        "CC-026"
+        "CC-026",
+        "CC-022",
+        "CC-021"
       ],
       "pregunta": "¿Qué diferencia hay entre representación del cabildo, mandato de procuradores y jurisdicción otorgada por la Corona?",
       "pasajes": [
@@ -2799,9 +3175,79 @@
           "localizador": "Protocolos 2230P",
           "observacion": "Instrumento de representación, descripción institucional; traslado no cotejado.",
           "evidencias": []
+        },
+        {
+          "id": "CC-022",
+          "localizador": "Tercera jornada",
+          "observacion": "Proclamación por el rey en el viaje, según memoria de Aguilar.",
+          "evidencias": [
+            "E-016"
+          ]
+        },
+        {
+          "id": "CC-021",
+          "localizador": "Episodio de recaudadores",
+          "observacion": "Tapia registra conflicto tributario y declaración cortesiana de desconocimiento del derecho de cada parte.",
+          "evidencias": [
+            "E-017"
+          ]
         }
       ],
-      "estado": "Cotejo parcial de transcripciones y ficha archivística."
+      "estado": "Cotejo selectivo de carta cabildal, cédula, descripciones de poder y memorias tardías. Distinguir jurisdicción, autoridad pretendida, mandato y alianzas."
+    },
+    {
+      "id": "D07",
+      "titulo": "Muerte y bautismo de Moctezuma: versiones y transmisión",
+      "documentos": [
+        "CC-004",
+        "CC-010",
+        "CC-013",
+        "CC-024",
+        "CC-011"
+      ],
+      "pregunta": "¿Qué afirman las fuentes, qué contradicciones conservan y qué cambian las redacciones posteriores?",
+      "pasajes": [
+        {
+          "id": "CC-004",
+          "localizador": "Segunda relación",
+          "observacion": "Responsabilidad de los súbditos según Cortés.",
+          "evidencias": [
+            "E-011"
+          ]
+        },
+        {
+          "id": "CC-010",
+          "localizador": "Tomo II, CXXVI–CXXVII",
+          "observacion": "Relato de lesiones y rechazo de conversión.",
+          "evidencias": [
+            "E-012",
+            "E-013"
+          ]
+        },
+        {
+          "id": "CC-013",
+          "localizador": "Cap. VI, pp. 217–218",
+          "observacion": "Noticia de bautismo con reservas; memoria transmitida por conquistadores.",
+          "evidencias": [
+            "E-015"
+          ]
+        },
+        {
+          "id": "CC-024",
+          "localizador": "VII.XXVI",
+          "observacion": "Reconoce dos tradiciones de atribución contrapuestas.",
+          "evidencias": [
+            "E-014"
+          ]
+        },
+        {
+          "id": "CC-011",
+          "localizador": "Libro XII, cap. XXIII; versión 1585, cap. XXXIII",
+          "observacion": "Según Baudot y Pastrana (B68, B50), las dos columnas iniciales omiten la causa, pero la redacción tardía atribuye responsabilidad a españoles; falta lectura primaria independiente.",
+          "evidencias": []
+        }
+      ],
+      "estado": "Comparación de cuatro transcripciones consultadas y dos estudios filológicos. No resolver causa ni bautismo; cotejar edición crítica y manuscritos."
     }
   ],
   "chron": [
@@ -2877,13 +3323,13 @@
     "nucleo": 20,
     "candidatos": 18,
     "nodos_hipoteticos": 2,
-    "relaciones": 20,
-    "documentadas": 4,
+    "relaciones": 23,
+    "documentadas": 7,
     "probables": 9,
     "hipoteticas": 7,
-    "recursos": 87,
-    "bibliografia": 66,
-    "expedientes": 6
+    "recursos": 105,
+    "bibliografia": 85,
+    "expedientes": 7
   },
   "paragraphs": [
     "Crónicas y documentos de la conquista de México",
@@ -3116,6 +3562,83 @@
       "acceso": "pasaje consultado en edición digital",
       "verificacion": "V3",
       "alcance": "Alusión clásica explícita; argumento del libro I muestra combinación de erudición y descripción de Nueva España.",
+      "fecha_consulta": "2026-12-13"
+    },
+    {
+      "id": "E-011",
+      "documento": "CC-004",
+      "localizador": "Segunda relación, KCL, párrafo sobre muerte de Muteeçuma",
+      "cita": "dende a tres días murió",
+      "url": "https://ems.kcl.ac.uk/content/etext/e015.html",
+      "acceso": "pasaje consultado en transcripción digital",
+      "verificacion": "V3",
+      "alcance": "Cortés responsabiliza a los súbditos; atribución de parte interesada. No establece la verdad histórica.",
+      "fecha_consulta": "2026-12-13"
+    },
+    {
+      "id": "E-012",
+      "documento": "CC-010",
+      "localizador": "Historia verdadera, tomo II, cap. CXXVI, pp. 98–99",
+      "cita": "no quiso; ántes cuando no nos catamos, vinieron á decir que era muerto",
+      "url": "https://www.gutenberg.org/files/64946/64946-h/64946-h.htm",
+      "acceso": "pasaje consultado en transcripción digital",
+      "verificacion": "V3",
+      "alcance": "Bernal atribuye muerte a heridas y rechazo de cuidados; distingue su relato de causa médica probada.",
+      "fecha_consulta": "2026-12-13"
+    },
+    {
+      "id": "E-013",
+      "documento": "CC-010",
+      "localizador": "Historia verdadera, tomo II, cap. CXXVII, p. 99",
+      "cita": "no le pudo atraer á que se volviese cristiano",
+      "url": "https://www.gutenberg.org/files/64946/64946-h/64946-h.htm",
+      "acceso": "pasaje consultado en transcripción digital",
+      "verificacion": "V3",
+      "alcance": "Bernal niega éxito del intento de conversión; contradice tradición recogida por Muñoz Camargo.",
+      "fecha_consulta": "2026-12-13"
+    },
+    {
+      "id": "E-014",
+      "documento": "CC-024",
+      "localizador": "Historia natural y moral de las Indias, libro VII, cap. XXVI",
+      "cita": "Los indios de Méjico afirman que no hubo tal",
+      "url": "https://www.cervantesvirtual.com/obra-visor/historia-natural-y-moral-de-las-indias--0/html/fee5c626-82b1-11df-acc7-002185ce6064_30.html",
+      "acceso": "pasaje consultado en transcripción digital",
+      "verificacion": "V3",
+      "alcance": "Acosta distingue versión de responsabilidad indígena y versión de responsabilidad española. No las reduce a un hecho único.",
+      "fecha_consulta": "2026-12-13"
+    },
+    {
+      "id": "E-015",
+      "documento": "CC-013",
+      "localizador": "Historia de Tlaxcala, cap. VI, pp. 217–218",
+      "cita": "aunque en esto hay grandes dudas y diferentes pareceres",
+      "url": "https://cervantesvirtual.com/obra-visor/historia-de-tlaxcala--0/html/1b8b1fa4-b981-4eff-8e8e-29bba72dbdc8_49.html",
+      "acceso": "pasaje consultado en transcripción digital",
+      "verificacion": "V3",
+      "alcance": "Muñoz Camargo refiere bautismo según conquistadores conocidos, reconoce dudas; no equivale a observación presencial.",
+      "fecha_consulta": "2026-12-13"
+    },
+    {
+      "id": "E-016",
+      "documento": "CC-022",
+      "localizador": "Relación breve, tercera jornada",
+      "cita": "lo alzaron por capitán por el rey y no por don Diego Velázquez",
+      "url": "https://artehistoria.com/index.php/contextos/relacion-breve-de-la-conquista-de-la-nueva-espana-0?libro=88130",
+      "acceso": "pasaje consultado en transcripción digital",
+      "verificacion": "V3",
+      "alcance": "Aguilar sitúa proclamación en contexto de viaje; relato tardío; confrontar con expediente cabildal sin equiparar modalidades de nombramiento.",
+      "fecha_consulta": "2026-12-13"
+    },
+    {
+      "id": "E-017",
+      "documento": "CC-021",
+      "localizador": "Relación, pasaje sobre recaudadores de tributo y alianzas, ed. García Icazbalceta 1866, tomo II (paginación individual por comprobar)",
+      "cita": "no sabie la razon que cada uno tinie ó no",
+      "url": "https://amatl.com.mx/cronista/tapia-relacion-conquista-de-mexico",
+      "acceso": "pasaje consultado en transcripción digital",
+      "verificacion": "V3",
+      "alcance": "Tapia atribuye a Cortés prudencia declarada ante conflictos tributarios; en el mismo relato se reconoce su interés en la discordia. No asumir legitimidad de pretensiones.",
       "fecha_consulta": "2026-12-13"
     }
   ],

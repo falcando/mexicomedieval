@@ -7,3 +7,5 @@
 2026-12-13: revisión documental selectiva, ampliación de evidencia, tablas normalizadas, registro íntegro de pares (no cotejo), derechos y control de enlaces; sin publicación.
 
 2026-12-13: corrección de clave primaria en revisiones; validación de unicidad repetida y superada.
+
+2026-12-13: siete pasajes nuevos, confrontación Moctezuma, ampliación de fichas y bibliografía, matriz individual de acceso y solicitudes condicionadas; sin DOI.
