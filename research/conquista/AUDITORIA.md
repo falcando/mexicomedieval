@@ -154,3 +154,7 @@ Aprobar alcance definitivo, decidir si los testimonios tardíos de Tepeyac son p
 ## Validación
 
 62 pruebas programáticas sin fallos; no equivalen a validación histórica. No se ha ejecutado Node en esta pasada. La ficha antigua INAH de Huamantla contiene enlaces ajenos sospechosos: evitar formularios y credenciales.
+
+## Pasada documental 2026-12-14
+
+E-020–E-023: Oviedo XXXV proemio, Crónica mexicana CX (final), Ixtlilxóchitl dedicatoria, Motolinía I.1 (página 13 del PDF inspeccionada). E-024–E-025: fragmentos traducidos de Cantares y Anales en una antología; no originales. Tabla UNAM de fuentes de Torquemada IV, pp. 167–179, consultada en extracción textual; capturas fallaron, no colación primaria. Se registran seis relaciones de certeza probable sustentadas en cotejo publicado (R-025–030); en particular la mediación Muñoz Camargo–Herrera–Torquemada. D08 y D09 abiertos. Descripción de Tovar y Memoriales consultada, signaturas y folios por verificar. Se corrigió la presentación del final de la Crónica mexicana; conserva la fase inicial de 1519 hasta Tlaxcala, no un relato completo de 1521. 25 pasajes, 51 afirmaciones, 96 referencias, 117 recursos, 29 vínculos, 9 expedientes, 63 comprobaciones sin fallo. 17 fichas con pasaje directo y 19 incluyendo dos fragmentos traducidos. No se ha publicado ni se ha agotado la investigación.

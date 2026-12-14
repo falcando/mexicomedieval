@@ -33,3 +33,7 @@ Aprobar alcance definitivo, decidir si los testimonios tardíos de Tepeyac son p
 ### Recuperación alternativa posterior
 
 Sahagún, libro XII, cap. XXIII, Kingsborough 1830 (E-018), y Durán, tomo I, cap. LXIV, Ramírez 1867 (E-019), consultados en transcripción digital. HUM-07 mitigada. Totales: 19 pasajes, 38 afirmaciones, 87 referencias, 107 recursos; 13 fichas con al menos un pasaje directo. No equivalen a colación de manuscritos.
+
+## Pasada documental 2026-12-14
+
+E-020–E-023: Oviedo XXXV proemio, Crónica mexicana CX (final), Ixtlilxóchitl dedicatoria, Motolinía I.1 (página 13 del PDF inspeccionada). E-024–E-025: fragmentos traducidos de Cantares y Anales en una antología; no originales. Tabla UNAM de fuentes de Torquemada IV, pp. 167–179, consultada en extracción textual; capturas fallaron, no colación primaria. Se registran seis relaciones de certeza probable sustentadas en cotejo publicado (R-025–030); en particular la mediación Muñoz Camargo–Herrera–Torquemada. D08 y D09 abiertos. Descripción de Tovar y Memoriales consultada, signaturas y folios por verificar. Se corrigió la presentación del final de la Crónica mexicana; conserva la fase inicial de 1519 hasta Tlaxcala, no un relato completo de 1521. 25 pasajes, 51 afirmaciones, 96 referencias, 117 recursos, 29 vínculos, 9 expedientes, 63 comprobaciones sin fallo. 17 fichas con pasaje directo y 19 incluyendo dos fragmentos traducidos. No se ha publicado ni se ha agotado la investigación.

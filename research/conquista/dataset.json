@@ -4,8 +4,8 @@
     "commit": "66c8ef90ea965b61b86e33017fe9d70e6af8c4ce",
     "fecha": "2026-12-13",
     "estado": "trabajo documental; no depositable",
-    "ultimo_commit_base": "7d8ffdee881f2dc1e85199b87c874d51248e533a",
-    "fecha_revision": "2026-12-13"
+    "ultimo_commit_base": "a9ed5f4e077166bb157fdb0e35bebd93e222fc81",
+    "fecha_revision": "2026-12-14"
   },
   "legacy_records": [
     {
@@ -249,9 +249,18 @@
           "estado": "referencia localizada",
           "nota": "Recuperación de bibliografía del documento rector; lectura integral pendiente.",
           "categoria": "estudio"
+        },
+        {
+          "titulo": "KCL: Historia general, libro XXXV",
+          "url": "https://ems.kcl.ac.uk/content/etext/e001.html",
+          "estado": "pasaje consultado",
+          "nota": "Proemio; remite al XXXIII y refiere conversación de 1525.",
+          "categoria": "edicion",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "El Sumario es obra independiente de 1526, no un extracto mecánico de la Historia general; conservar conjunto con entidades de obra separables.",
+      "nota_revision": "El Sumario es obra independiente de 1526, no un extracto mecánico de la Historia general; conservar conjunto con entidades de obra separables. Libro XXXV, proemio consultado: conversación con Narváez (1525), remite al XXXIII. Cotejar XXXIII.",
       "origen": "Cronicas Conquista.docx, fila 6",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -300,9 +309,18 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "edicion"
+        },
+        {
+          "titulo": "Visión de los vencidos, cap. XV, segundo fragmento",
+          "url": "https://inference.pueblosoriginarios.com/textos/vencidos/15.html",
+          "estado": "fragmento traducido consultado",
+          "nota": "Identificado por compilador como manuscrito de 1528; comprobar unidad y folio en Tena.",
+          "categoria": "edicion",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "BnF Mexicain 22 y 22bis son testimonios distintos. No asignar 1528 a todo el conjunto. No confundir fecha inscrita, composición y copia. BnF confirma edición de Rafael Tena (2004, 207 pp., ISBN 970-35-0507-4) con ambos textos.",
+      "nota_revision": "BnF Mexicain 22 y 22bis son testimonios distintos. No asignar 1528 a todo el conjunto. No confundir fecha inscrita, composición y copia. BnF confirma edición de Rafael Tena (2004, 207 pp., ISBN 970-35-0507-4) con ambos textos. Fragmento traducido consultado en Visión de los vencidos XV; falta colación Tena y folios.",
       "origen": "Cronicas Conquista.docx, fila 7",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -538,9 +556,18 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "edicion"
+        },
+        {
+          "titulo": "Visión de los vencidos, cap. XV, primer canto",
+          "url": "https://inference.pueblosoriginarios.com/textos/vencidos/15.html",
+          "estado": "fragmento traducido consultado",
+          "nota": "Atribución de compilador a Cantares mexicanos; original nahua y folio pendientes.",
+          "categoria": "edicion",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "El ms. 1628 bis es un volumen compuesto; separar unidades textuales y fechas.",
+      "nota_revision": "El ms. 1628 bis es un volumen compuesto; separar unidades textuales y fechas. Primer canto de Visión de los vencidos XV identificado; original y folio pendientes.",
       "origen": "Cronicas Conquista.docx, fila 12",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -803,9 +830,18 @@
           "nota": "Edición de 2021, no texto recuperado.",
           "copia_local": false,
           "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Crónica mexicana: capítulos finales, transcripción Amatl",
+          "url": "https://amatl.com.mx/cronista/tezozomoc-cronica-mexicana-parte-9",
+          "estado": "pasaje consultado",
+          "nota": "Cap. CX, cierre del texto en Tlaxcala; atribución tradicional discutida.",
+          "categoria": "edicion",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "La sección de conquista no está conservada en la Crónica mexicana según la reseña de Peperstraete; no utilizar como testimonio narrativo directo de 1521 sin verificar. Townsend (2026) propone otro autor a partir del Kraus 117; tratar como controversia y no como autoría definitivamente resuelta.",
+      "nota_revision": "La sección de conquista no está conservada en la Crónica mexicana según la reseña de Peperstraete; no utilizar como testimonio narrativo directo de 1521 sin verificar. Townsend (2026) propone otro autor a partir del Kraus 117; tratar como controversia y no como autoría definitivamente resuelta. El cap. CX de la transcripción antigua consultada termina con llegada a Tlaxcala y anuncia otro cuaderno: sí conserva episodios iniciales de conquista; no conserva allí el relato completo de 1521.",
       "origen": "Cronicas Conquista.docx, fila 17",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -974,9 +1010,18 @@
           "categoria": "estudio",
           "copia_local": false,
           "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Historia chichimeca, dedicatoria, Chavero 1892",
+          "url": "https://amatl.com.mx/cronista/ixtlilxochitl-historia-chichimeca-parte-1",
+          "estado": "pasaje consultado",
+          "nota": "Declaración de método de recopilación; capítulos de conquista todavía por cotejar.",
+          "categoria": "edicion",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "No reducir memoria a una voz únicamente acolhua: Inoue Okubo identifica fuentes castellanas y otras indígenas, entre ellas Tlaxcala, Chalco y Michoacán. Cotejo primario pendiente.",
+      "nota_revision": "No reducir memoria a una voz únicamente acolhua: Inoue Okubo identifica fuentes castellanas y otras indígenas, entre ellas Tlaxcala, Chalco y Michoacán. Cotejo primario pendiente. Dedicatoria Chavero consultada; declara procedimiento de reunión e interpretación de fuentes. Cotejar capítulos de conquista.",
       "origen": "Cronicas Conquista.docx, fila 20",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1110,9 +1155,18 @@
           "categoria": "estudio",
           "copia_local": false,
           "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Manuscrito Tovar: estructura material",
+          "url": "https://amatl.com.mx/cronista/manuscrito-tovar",
+          "estado": "descripción consultada",
+          "nota": "Localizadores provisionales de unidades; no inspección del manuscrito.",
+          "categoria": "documento",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "Original JCB Codex Ind 2 y copia Phillipps ca. 1862 en LoC; distinguir correspondencia, historia, ritos, calendario y Códice Ramírez.",
+      "nota_revision": "Original JCB Codex Ind 2 y copia Phillipps ca. 1862 en LoC; distinguir correspondencia, historia, ritos, calendario y Códice Ramírez. Descripción con foliación provisional; facsímil JCB aún pendiente.",
       "origen": "Investigación del 2026-12-12",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1301,11 +1355,20 @@
           "estado": "referencia localizada",
           "nota": "Volumen VII, pp. 93–128; estudio especializado independiente de Rivas.",
           "categoria": "estudio"
+        },
+        {
+          "titulo": "UNAM: tabla de fuentes de Monarquía indiana, IV",
+          "url": "https://historicas.unam.mx/publicaciones/publicadigital/monarquia/volumen/07/miv7012.pdf",
+          "estado": "cotejo publicado consultado en texto extraído",
+          "nota": "pp. 167–179; captura no disponible; colación propia pendiente.",
+          "categoria": "estudio",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
       "estado": "candidato",
       "alcance": "principal",
-      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Tabla UNAM de fuentes del IV consultada en texto extraído; distingue mediación y variantes de 1615/1723. Colación propia pendiente.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1351,11 +1414,38 @@
           "estado": "ficha editorial localizada",
           "nota": "Edición identificada; no asumir identidad con Historia de los indios.",
           "categoria": "edicion"
+        },
+        {
+          "titulo": "Historia de los indios, tratado I, cap. I",
+          "url": "https://www.biblioteca-antologica.org/es/wp-content/uploads/2018/03/MOTOLIN%C3%8DA-Historia-de-la-Nueva-Espa%C3%B1a.pdf",
+          "estado": "pasaje consultado; página PDF inspeccionada",
+          "nota": "Marco de las diez plagas; edición base no identificada.",
+          "categoria": "edicion",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
+        },
+        {
+          "titulo": "Memoriales, cap. XVI, edición 1903",
+          "url": "https://amatl.com.mx/tlahtolli/motolinia-memoriales-calendario",
+          "estado": "descripción de facsímil consultada",
+          "nota": "Manuscrito JGI XXXI según descripción; calendario en cuaderno aparte.",
+          "categoria": "edicion",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
+        },
+        {
+          "titulo": "Ramírez: crítica de Historia y carta de Motolinía",
+          "url": "https://www.cervantesvirtual.com/obra-visor/coleccion-de-documentos-para-la-historia-de-mexicotomo-primero--0/html/p0000003.htm",
+          "estado": "estudio y extractos consultados",
+          "nota": "Distinción de registros discursivos y contextos de producción.",
+          "categoria": "estudio",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
       "estado": "candidato",
       "alcance": "principal",
-      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Tratado I, I consultado; Memoriales y calendario no identificables automáticamente; manuscrito JGI XXXI por corroborar.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -4371,6 +4461,136 @@
       "categoria": "edicion",
       "estado_derechos": "Enlace; no autorización implícita de reproducción",
       "estado_verificacion": "V3"
+    },
+    {
+      "id": "RC-006-04",
+      "legacy_id": "CC-006",
+      "titulo": "KCL: Historia general, libro XXXV",
+      "url": "https://ems.kcl.ac.uk/content/etext/e001.html",
+      "estado": "pasaje consultado",
+      "nota": "Proemio; remite al XXXIII y refiere conversación de 1525.",
+      "categoria": "edicion",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace; no autorización de reproducción",
+      "estado_verificacion": "V3"
+    },
+    {
+      "id": "RC-017-04",
+      "legacy_id": "CC-017",
+      "titulo": "Crónica mexicana: capítulos finales, transcripción Amatl",
+      "url": "https://amatl.com.mx/cronista/tezozomoc-cronica-mexicana-parte-9",
+      "estado": "pasaje consultado",
+      "nota": "Cap. CX, cierre del texto en Tlaxcala; atribución tradicional discutida.",
+      "categoria": "edicion",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace; no autorización de reproducción",
+      "estado_verificacion": "V3"
+    },
+    {
+      "id": "RC-020-05",
+      "legacy_id": "CC-020",
+      "titulo": "Historia chichimeca, dedicatoria, Chavero 1892",
+      "url": "https://amatl.com.mx/cronista/ixtlilxochitl-historia-chichimeca-parte-1",
+      "estado": "pasaje consultado",
+      "nota": "Declaración de método de recopilación; capítulos de conquista todavía por cotejar.",
+      "categoria": "edicion",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace; no autorización de reproducción",
+      "estado_verificacion": "V3"
+    },
+    {
+      "id": "RC-028-04",
+      "legacy_id": "CC-028",
+      "titulo": "Historia de los indios, tratado I, cap. I",
+      "url": "https://www.biblioteca-antologica.org/es/wp-content/uploads/2018/03/MOTOLIN%C3%8DA-Historia-de-la-Nueva-Espa%C3%B1a.pdf",
+      "estado": "pasaje consultado; página PDF inspeccionada",
+      "nota": "Marco de las diez plagas; edición base no identificada.",
+      "categoria": "edicion",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace; no autorización de reproducción",
+      "estado_verificacion": "V3"
+    },
+    {
+      "id": "RC-012-02",
+      "legacy_id": "CC-012",
+      "titulo": "Visión de los vencidos, cap. XV, primer canto",
+      "url": "https://inference.pueblosoriginarios.com/textos/vencidos/15.html",
+      "estado": "fragmento traducido consultado",
+      "nota": "Atribución de compilador a Cantares mexicanos; original nahua y folio pendientes.",
+      "categoria": "edicion",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace; no autorización de reproducción",
+      "estado_verificacion": "V3 fragmento en traducción; no original"
+    },
+    {
+      "id": "RC-007-04",
+      "legacy_id": "CC-007",
+      "titulo": "Visión de los vencidos, cap. XV, segundo fragmento",
+      "url": "https://inference.pueblosoriginarios.com/textos/vencidos/15.html",
+      "estado": "fragmento traducido consultado",
+      "nota": "Identificado por compilador como manuscrito de 1528; comprobar unidad y folio en Tena.",
+      "categoria": "edicion",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace; no autorización de reproducción",
+      "estado_verificacion": "V3 fragmento en traducción; no original"
+    },
+    {
+      "id": "RC-027-04",
+      "legacy_id": "CC-027",
+      "titulo": "UNAM: tabla de fuentes de Monarquía indiana, IV",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/monarquia/volumen/07/miv7012.pdf",
+      "estado": "cotejo publicado consultado en texto extraído",
+      "nota": "pp. 167–179; captura no disponible; colación propia pendiente.",
+      "categoria": "estudio",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace; no autorización de reproducción",
+      "estado_verificacion": "V1 cotejo secundario"
+    },
+    {
+      "id": "RC-028-05",
+      "legacy_id": "CC-028",
+      "titulo": "Memoriales, cap. XVI, edición 1903",
+      "url": "https://amatl.com.mx/tlahtolli/motolinia-memoriales-calendario",
+      "estado": "descripción de facsímil consultada",
+      "nota": "Manuscrito JGI XXXI según descripción; calendario en cuaderno aparte.",
+      "categoria": "edicion",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace; no autorización de reproducción",
+      "estado_verificacion": "V1 descripción"
+    },
+    {
+      "id": "RC-023-04",
+      "legacy_id": "CC-023",
+      "titulo": "Manuscrito Tovar: estructura material",
+      "url": "https://amatl.com.mx/cronista/manuscrito-tovar",
+      "estado": "descripción consultada",
+      "nota": "Localizadores provisionales de unidades; no inspección del manuscrito.",
+      "categoria": "documento",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace; no autorización de reproducción",
+      "estado_verificacion": "V1 descripción"
+    },
+    {
+      "id": "RC-028-06",
+      "legacy_id": "CC-028",
+      "titulo": "Ramírez: crítica de Historia y carta de Motolinía",
+      "url": "https://www.cervantesvirtual.com/obra-visor/coleccion-de-documentos-para-la-historia-de-mexicotomo-primero--0/html/p0000003.htm",
+      "estado": "estudio y extractos consultados",
+      "nota": "Distinción de registros discursivos y contextos de producción.",
+      "categoria": "estudio",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-14",
+      "estado_derechos": "Enlace; no autorización de reproducción",
+      "estado_verificacion": "V1 estudio"
     }
   ],
   "claims": [
@@ -4819,6 +5039,161 @@
         "B87"
       ],
       "estado": "pasaje consultado; no colación de manuscrito"
+    },
+    {
+      "id": "AF-039",
+      "legacy_id": "CC-006",
+      "tipo": "observación textual / afirmación atribuida",
+      "texto": "Oviedo declara conversación con Narváez en 1525 y remite a libro XXXIII para conflicto con Cortés. Testimonio de información, no garantía de verdad.",
+      "evidencias": [
+        "E-020"
+      ],
+      "bibliografia": [
+        "B88"
+      ],
+      "estado": "consulta selectiva; no colación manuscrita"
+    },
+    {
+      "id": "AF-040",
+      "legacy_id": "CC-017",
+      "tipo": "observación textual / afirmación atribuida",
+      "texto": "La edición consultada termina con estancia en Tlaxcala y anuncia continuación. No contiene relato completo de caída de 1521; no inferir estado exacto del Kraus 117.",
+      "evidencias": [
+        "E-021"
+      ],
+      "bibliografia": [
+        "B89"
+      ],
+      "estado": "consulta selectiva; no colación manuscrita"
+    },
+    {
+      "id": "AF-041",
+      "legacy_id": "CC-020",
+      "tipo": "observación textual / afirmación atribuida",
+      "texto": "Ixtlilxóchitl declara reunir pinturas, anales, cantos y consultar principales; dice haber hallado dos informantes capaces de interpretarlos. Declaración de método, no certificación de independencia.",
+      "evidencias": [
+        "E-022"
+      ],
+      "bibliografia": [
+        "B90"
+      ],
+      "estado": "consulta selectiva; no colación manuscrita"
+    },
+    {
+      "id": "AF-042",
+      "legacy_id": "CC-028",
+      "tipo": "observación textual / afirmación atribuida",
+      "texto": "Motolinía encuadra daños en lenguaje providencial; primera plaga viruelas. No certificar cifras epidemiológicas ni explicaciones etiológicas del texto.",
+      "evidencias": [
+        "E-023"
+      ],
+      "bibliografia": [
+        "B91"
+      ],
+      "estado": "consulta selectiva; no colación manuscrita"
+    },
+    {
+      "id": "AF-043",
+      "legacy_id": "CC-012",
+      "tipo": "observación textual / afirmación atribuida",
+      "texto": "Traducción de fragmento que el compilador atribuye a Cantares mexicanos; memoria poética de pérdida. Fecha aproximada de 1523 es hipótesis editorial. Original y folio pendientes.",
+      "evidencias": [
+        "E-024"
+      ],
+      "bibliografia": [
+        "B92"
+      ],
+      "estado": "consulta selectiva; no colación manuscrita"
+    },
+    {
+      "id": "AF-044",
+      "legacy_id": "CC-007",
+      "tipo": "observación textual / afirmación atribuida",
+      "texto": "Traducción de fragmento atribuido por el compilador al manuscrito de 1528; formula experiencia colectiva de degradación. No confundir con primer canto de Cantares; fecha del manuscrito y localizador exacto pendientes.",
+      "evidencias": [
+        "E-025"
+      ],
+      "bibliografia": [
+        "B92"
+      ],
+      "estado": "consulta selectiva; no colación manuscrita"
+    },
+    {
+      "id": "AF-045",
+      "legacy_id": "CC-027",
+      "tipo": "observación bibliográfica atribuida",
+      "texto": "La tabla UNAM atribuye al capítulo IV.I de Torquemada texto de Gómara I–II; IV.IX depende de Herrera, década II, libro IV, VII, con intervención providencial de Torquemada.",
+      "evidencias": [],
+      "bibliografia": [
+        "B93"
+      ],
+      "estado": "cotejo publicado o descripción consultada; no colación propia"
+    },
+    {
+      "id": "AF-046",
+      "legacy_id": "CC-027",
+      "tipo": "observación bibliográfica atribuida",
+      "texto": "La tabla identifica transmisión de Muñoz Camargo (Historia II.III–IV) a Herrera (década II, libro VI.XII), y de Herrera a Torquemada IV.XXXVII. No presume contacto directo en este lugar.",
+      "evidencias": [],
+      "bibliografia": [
+        "B93"
+      ],
+      "estado": "cotejo publicado o descripción consultada; no colación propia"
+    },
+    {
+      "id": "AF-047",
+      "legacy_id": "CC-027",
+      "tipo": "observación bibliográfica atribuida",
+      "texto": "La tabla indica utilización del libro XII de Sahagún en IV.XC, XCIII y XCIX, entre otros; distingue pasajes de Herrera e interpolaciones.",
+      "evidencias": [],
+      "bibliografia": [
+        "B93"
+      ],
+      "estado": "cotejo publicado o descripción consultada; no colación propia"
+    },
+    {
+      "id": "AF-048",
+      "legacy_id": "CC-027",
+      "tipo": "observación bibliográfica atribuida",
+      "texto": "En IV.LXVI el aparato distingue final de la edición 1615 y contenido añadido en 1723; la explicación editorial de recuperación del manuscrito es conjetura.",
+      "evidencias": [],
+      "bibliografia": [
+        "B93"
+      ],
+      "estado": "cotejo publicado o descripción consultada; no colación propia"
+    },
+    {
+      "id": "AF-049",
+      "legacy_id": "CC-027",
+      "tipo": "observación bibliográfica atribuida",
+      "texto": "La tabla identifica en IV.XLIV la Historia de la nación chichimeca, cap. LXXXV, y en IV.CIII una declaración de información procedente de Tovar; no certificar identidad con manuscrito Tovar.",
+      "evidencias": [],
+      "bibliografia": [
+        "B93"
+      ],
+      "estado": "cotejo publicado o descripción consultada; no colación propia"
+    },
+    {
+      "id": "AF-050",
+      "legacy_id": "CC-028",
+      "tipo": "observación bibliográfica atribuida",
+      "texto": "La descripción de Memoriales 1903 señala que el calendario sigue al cap. XVI en cuaderno y letra aparte, por lo que su autoría no se atribuye automáticamente a Motolinía.",
+      "evidencias": [],
+      "bibliografia": [
+        "B94"
+      ],
+      "estado": "cotejo publicado o descripción consultada; no colación propia"
+    },
+    {
+      "id": "AF-051",
+      "legacy_id": "CC-023",
+      "tipo": "observación bibliográfica atribuida",
+      "texto": "La descripción de Manuscrito Tovar ubica correspondencia inicial ff. 2–4, relación histórica ff. 1–58 y tratado de ritos ff. 59–81; verificar foliación en facsímil.",
+      "evidencias": [],
+      "bibliografia": [
+        "B95"
+      ],
+      "estado": "cotejo publicado o descripción consultada; no colación propia"
     }
   ],
   "passages": [
@@ -5034,6 +5409,72 @@
       "verificacion": "V3",
       "alcance": "Durán distingue el seguimiento de una historia previa de las reivindicaciones de prestigio local recogidas oralmente, cuya fiabilidad cuestiona. No identifica por sí solo la Crónica X.",
       "fecha_consulta": "2026-12-13"
+    },
+    {
+      "id": "E-020",
+      "documento": "CC-006",
+      "localizador": "Historia general, libro XXXV, proemio",
+      "cita": "lo cual el mismo Pánfilo de Narváez me certificó en Toledo",
+      "url": "https://ems.kcl.ac.uk/content/etext/e001.html",
+      "acceso": "pasaje consultado en edición digital",
+      "verificacion": "V3",
+      "alcance": "Oviedo declara conversación con Narváez en 1525 y remite a libro XXXIII para conflicto con Cortés. Testimonio de información, no garantía de verdad.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-021",
+      "documento": "CC-017",
+      "localizador": "Crónica mexicana, cap. CX, final",
+      "cita": "como adelante se dirá en otro cuaderno",
+      "url": "https://amatl.com.mx/cronista/tezozomoc-cronica-mexicana-parte-9",
+      "acceso": "pasaje consultado en edición digital",
+      "verificacion": "V3",
+      "alcance": "La edición consultada termina con estancia en Tlaxcala y anuncia continuación. No contiene relato completo de caída de 1521; no inferir estado exacto del Kraus 117.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-022",
+      "documento": "CC-020",
+      "localizador": "Historia de la nación chichimeca, dedicatoria",
+      "cita": "entera relación y conocimiento de las pinturas y caracteres",
+      "url": "https://amatl.com.mx/cronista/ixtlilxochitl-historia-chichimeca-parte-1",
+      "acceso": "pasaje consultado en edición digital",
+      "verificacion": "V3",
+      "alcance": "Ixtlilxóchitl declara reunir pinturas, anales, cantos y consultar principales; dice haber hallado dos informantes capaces de interpretarlos. Declaración de método, no certificación de independencia.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-023",
+      "documento": "CC-028",
+      "localizador": "Historia de los indios, tratado I, cap. I, PDF p. 13",
+      "cita": "con diez plagas trabajosas",
+      "url": "https://www.biblioteca-antologica.org/es/wp-content/uploads/2018/03/MOTOLIN%C3%8DA-Historia-de-la-Nueva-Espa%C3%B1a.pdf",
+      "acceso": "pasaje consultado en edición digital",
+      "verificacion": "V3",
+      "alcance": "Motolinía encuadra daños en lenguaje providencial; primera plaga viruelas. No certificar cifras epidemiológicas ni explicaciones etiológicas del texto.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-024",
+      "documento": "CC-012",
+      "localizador": "Visión de los vencidos, cap. XV, Se ha perdido el pueblo mexica",
+      "cita": "El llanto se extiende",
+      "url": "https://inference.pueblosoriginarios.com/textos/vencidos/15.html",
+      "acceso": "fragmento consultado en traducción antológica",
+      "verificacion": "V3 fragmento traducido; no original",
+      "alcance": "Traducción de fragmento que el compilador atribuye a Cantares mexicanos; memoria poética de pérdida. Fecha aproximada de 1523 es hipótesis editorial. Original y folio pendientes.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-025",
+      "documento": "CC-007",
+      "localizador": "Visión de los vencidos, cap. XV, Los últimos días del sitio de Tenochtitlan",
+      "cita": "Se nos puso precio",
+      "url": "https://inference.pueblosoriginarios.com/textos/vencidos/15.html",
+      "acceso": "fragmento consultado en traducción antológica",
+      "verificacion": "V3 fragmento traducido; no original",
+      "alcance": "Traducción de fragmento atribuido por el compilador al manuscrito de 1528; formula experiencia colectiva de degradación. No confundir con primer canto de Cantares; fecha del manuscrito y localizador exacto pendientes.",
+      "fecha_consulta": "2026-12-14"
     }
   ],
   "relations": [
@@ -5436,6 +5877,102 @@
       "estado_cotejo": "Pasajes consultados; filiación no demostrada.",
       "direccion_semantica": "no direccional",
       "convencion_direccion": "Comparación de declaraciones, no filiación; sin flecha."
+    },
+    {
+      "id": "R-025",
+      "origen": "CC-008",
+      "destino": "CC-027",
+      "tipo": "préstamo textual identificado en cotejo publicado",
+      "certeza": "probable",
+      "evidencia": "UNAM identifica transcripción de Gómara con variantes.",
+      "referencias": [
+        "B93"
+      ],
+      "evidencias": [],
+      "localizador": "Torquemada IV.I; Gómara I–II",
+      "estado_cotejo": "identificación por tabla de cotejo académico; falta confrontación primaria propia",
+      "direccion_semantica": "direccional",
+      "convencion_direccion": "antecedente hacia recepción; no afirmar independencia ni filiación global"
+    },
+    {
+      "id": "R-026",
+      "origen": "CC-018",
+      "destino": "CC-027",
+      "tipo": "préstamo textual identificado en cotejo publicado",
+      "certeza": "probable",
+      "evidencia": "UNAM identifica copia extensa de Herrera, con intervenciones de Torquemada.",
+      "referencias": [
+        "B93"
+      ],
+      "evidencias": [],
+      "localizador": "Torquemada IV.IX, Herrera década II, IV.VII; también IV.XXXVII",
+      "estado_cotejo": "identificación por tabla de cotejo académico; falta confrontación primaria propia",
+      "direccion_semantica": "direccional",
+      "convencion_direccion": "antecedente hacia recepción; no afirmar independencia ni filiación global"
+    },
+    {
+      "id": "R-027",
+      "origen": "CC-013",
+      "destino": "CC-018",
+      "tipo": "préstamo mediado identificado en cotejo publicado",
+      "certeza": "probable",
+      "evidencia": "UNAM indica que Herrera tomó pasaje de Muñoz Camargo que luego pasa a Torquemada IV.XXXVII.",
+      "referencias": [
+        "B93"
+      ],
+      "evidencias": [],
+      "localizador": "Muñoz Camargo II.III–IV; Herrera década II, VI.XII",
+      "estado_cotejo": "identificación por tabla de cotejo académico; falta confrontación primaria propia",
+      "direccion_semantica": "direccional",
+      "convencion_direccion": "antecedente hacia recepción; no afirmar independencia ni filiación global"
+    },
+    {
+      "id": "R-028",
+      "origen": "CC-011",
+      "destino": "CC-027",
+      "tipo": "préstamos y recepción identificados en cotejo publicado",
+      "certeza": "probable",
+      "evidencia": "UNAM identifica citas y empleo de Sahagún XII, no libros I,VIII,XI en estos loci.",
+      "referencias": [
+        "B93"
+      ],
+      "evidencias": [],
+      "localizador": "Torquemada IV.XC, XCIII, XCIX; Sahagún XII.XXXI–XXXIII, XXXVII–XXXVIII",
+      "estado_cotejo": "identificación por tabla de cotejo académico; falta confrontación primaria propia",
+      "direccion_semantica": "direccional",
+      "convencion_direccion": "antecedente hacia recepción; no afirmar independencia ni filiación global"
+    },
+    {
+      "id": "R-029",
+      "origen": "CC-020",
+      "destino": "CC-027",
+      "tipo": "fuente identificada en cotejo publicado",
+      "certeza": "probable",
+      "evidencia": "Tabla UNAM identifica Historia de la nación chichimeca.",
+      "referencias": [
+        "B93"
+      ],
+      "evidencias": [],
+      "localizador": "Torquemada IV.XLIV; Ixtlilxóchitl LXXXV",
+      "estado_cotejo": "identificación por tabla de cotejo académico; falta confrontación primaria propia",
+      "direccion_semantica": "direccional",
+      "convencion_direccion": "antecedente hacia recepción; no afirmar independencia ni filiación global"
+    },
+    {
+      "id": "R-030",
+      "origen": "CC-023",
+      "destino": "CC-027",
+      "tipo": "reconocimiento de información según cotejo publicado",
+      "certeza": "probable",
+      "evidencia": "Tabla UNAM indica declaración de información recibida de Tovar, sin acreditar manuscrito exacto.",
+      "referencias": [
+        "B93"
+      ],
+      "evidencias": [],
+      "localizador": "Torquemada IV.CIII",
+      "estado_cotejo": "identificación por tabla de cotejo académico; falta confrontación primaria propia",
+      "direccion_semantica": "direccional",
+      "convencion_direccion": "antecedente hacia recepción; no afirmar independencia ni filiación global"
     }
   ],
   "bibliography": [
@@ -6134,6 +6671,78 @@
       "categoria": "edicion",
       "consulta": "pasaje consultado en transcripción digital",
       "nota": "Durán distingue el seguimiento de una historia previa de las reivindicaciones de prestigio local recogidas oralmente, cuya fiabilidad cuestiona. No identifica por sí solo la Crónica X."
+    },
+    {
+      "id": "B88",
+      "referencia": "Fernández de Oviedo y Valdés, Gonzalo. Historia general y natural de las Indias, segunda parte, libro XXXV. Early Modern Spain, King’s College London.",
+      "url": "https://ems.kcl.ac.uk/content/etext/e001.html",
+      "categoria": "edicion",
+      "consulta": "Proemio consultado",
+      "nota": "Remite a libro XXXIII y registra conversación personal de 1525 con Narváez; no se ha consultado libro XXXIII."
+    },
+    {
+      "id": "B89",
+      "referencia": "Crónica mexicana (atribución tradicional a Hernando Alvarado Tezozómoc), caps. CII–CX, transcripción digital Amatl de edición antigua.",
+      "url": "https://amatl.com.mx/cronista/tezozomoc-cronica-mexicana-parte-9",
+      "categoria": "edicion",
+      "consulta": "Último capítulo consultado",
+      "nota": "La transcripción llega al recibimiento en Tlaxcala y anuncia otro cuaderno. No atribuir autoría definitivamente ni confundir con edición de Kraus 117."
+    },
+    {
+      "id": "B90",
+      "referencia": "Alva Ixtlilxóchitl, Fernando de. Historia de la nación chichimeca. En Obras históricas, ed. Alfredo Chavero, t. II, México, 1892. Dedicatoria y prólogo.",
+      "url": "https://amatl.com.mx/cronista/ixtlilxochitl-historia-chichimeca-parte-1",
+      "categoria": "edicion",
+      "consulta": "Dedicatoria consultada",
+      "nota": "Declara recopilación de pinturas, anales y cantos y consulta de informantes; no presume transparencia de su traducción."
+    },
+    {
+      "id": "B91",
+      "referencia": "Motolinía, Toribio de Benavente. Historia de los indios de la Nueva España, tratado I, capítulo I. Biblioteca Antológica, edición digital (edición base no especificada en la página consultada).",
+      "url": "https://www.biblioteca-antologica.org/es/wp-content/uploads/2018/03/MOTOLIN%C3%8DA-Historia-de-la-Nueva-Espa%C3%B1a.pdf",
+      "categoria": "edicion",
+      "consulta": "Texto y página 13 del PDF consultados",
+      "nota": "Marco providencial de las diez plagas; no tomar sus cifras ni etiologías médicas como hechos demostrados."
+    },
+    {
+      "id": "B92",
+      "referencia": "León-Portilla, Miguel (comp.). Visión de los vencidos, cap. XV, Cantares tristes de la conquista. Reproducción digital Pueblos Originarios.",
+      "url": "https://inference.pueblosoriginarios.com/textos/vencidos/15.html",
+      "categoria": "edicion",
+      "consulta": "Fragmentos en traducción consultados",
+      "nota": "El primer canto se atribuye a Cantares mexicanos; el segundo a los Anales de Tlatelolco. No confundir las piezas; verificar traducciones, páginas, folios y edición original."
+    },
+    {
+      "id": "B93",
+      "referencia": "Seminario de Fuentes de Tradición Indígena, Tablas de análisis de las fuentes, libro IV. En Juan de Torquemada, Monarquía indiana, vol. VII, UNAM, pp. 167–179.",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/monarquia/volumen/07/miv7012.pdf",
+      "categoria": "especializada",
+      "consulta": "Tabla de fuentes consultada en texto extraído",
+      "nota": "Identifica préstamos capítulo a capítulo; imágenes de las páginas no recuperadas. Es cotejo publicado, no colación propia."
+    },
+    {
+      "id": "B94",
+      "referencia": "Motolinía, Memoriales, cap. XVI y Calendario de toda la Yndica gente. Ed. Luis García Pimentel, México, 1903, pp. 35–59. Descripción y facsímil parcial en Amatl.",
+      "url": "https://amatl.com.mx/tlahtolli/motolinia-memoriales-calendario",
+      "categoria": "edicion",
+      "consulta": "Descripción consultada",
+      "nota": "Separa capítulo XVI y calendario en cuaderno y letra aparte; manuscrito Benson JGI XXXI según descripción, catálogo custodio pendiente."
+    },
+    {
+      "id": "B95",
+      "referencia": "Amatl. Manuscrito Tovar: descripción de estructura material y calendario.",
+      "url": "https://amatl.com.mx/cronista/manuscrito-tovar",
+      "categoria": "documento",
+      "consulta": "Descripción y localizadores consultados",
+      "nota": "Cartas al principio, relación ff. 1–58, ritos ff. 59–81. Confirmar foliación en original JCB; no se han inspeccionado imágenes."
+    },
+    {
+      "id": "B96",
+      "referencia": "Ramírez, José Fernando. Estudio sobre Motolinía en Colección de documentos para la historia de México, t. I, México, 1858, pp. CXLVII–CXLIX.",
+      "url": "https://www.cervantesvirtual.com/obra-visor/coleccion-de-documentos-para-la-historia-de-mexicotomo-primero--0/html/p0000003.htm",
+      "categoria": "especializada",
+      "consulta": "Estudio y citas primarias consultados",
+      "nota": "Confronta las diez plagas de la Historia con la carta al emperador; no tomar paráfrasis del editor por texto del fraile."
     }
   ],
   "comparisons": [
@@ -6231,6 +6840,30 @@
         "E-018"
       ],
       "estado": "confrontación selectiva de cinco textos; columna nahua y 1585 por cotejo publicado"
+    },
+    {
+      "id": "D08",
+      "resultado": "La tabla de fuentes identifica Gómara, Herrera, Sahagún, Ixtlilxóchitl y Tovar; muestra transmisión de Muñoz Camargo por Herrera. Distingue además variante editorial de 1615/1723 en IV.LXVI. No son filiaciones cotejadas por este proyecto.",
+      "bibliografia": [
+        "B93"
+      ],
+      "evidencias": [],
+      "estado": "cotejo secundario sistematizado; pendiente primaria"
+    },
+    {
+      "id": "D09",
+      "resultado": "Memoria colectiva de pérdida y representación franciscana de calamidad son registros distintos; convergencia temática no acredita dependencia. Verificar textos nahuas y tradiciones de edición.",
+      "bibliografia": [
+        "B91",
+        "B92",
+        "B96"
+      ],
+      "evidencias": [
+        "E-023",
+        "E-024",
+        "E-025"
+      ],
+      "estado": "confrontación preliminar"
     }
   ],
   "chronology": [
@@ -6514,7 +7147,7 @@
       "id": "I004",
       "prioridad": "crítica",
       "modulo": "M3",
-      "problema": "17 pasajes selectivos; persisten afirmaciones heredadas no atomizadas. No depositar como verificación exhaustiva.",
+      "problema": "25 pasajes registrados, incluidos 2 fragmentos traducidos nuevos; 153 enunciados heredados no atomizados exhaustivamente.",
       "estado": "abierta"
     },
     {
@@ -6528,28 +7161,28 @@
       "id": "I006",
       "prioridad": "alta",
       "modulo": "M4",
-      "problema": "85 registros; incorporadas hipótesis rivales de autoría, cotejos publicados y catálogo de códices; lectura integral pendiente.",
+      "problema": "96 referencias; nuevas ediciones y tabla UNAM consultada; lectura integral pendiente.",
       "estado": "abierta"
     },
     {
       "id": "I007",
       "prioridad": "alta",
       "modulo": "M5",
-      "problema": "23 relaciones, incluidas 7 documentadas; tres nuevos vínculos comparativos no direccionales, no filiación.",
+      "problema": "29 vínculos, 7 documentados por cotejos previos; 6 nuevas relaciones probables sustentadas en cotejo publicado.",
       "estado": "abierta"
     },
     {
       "id": "I008",
       "prioridad": "alta",
       "modulo": "M6",
-      "problema": "Siete expedientes, nuevo cotejo de muerte y bautismo de Moctezuma. Colación intertextual y pictográfica completa pendiente.",
+      "problema": "9 expedientes abiertos; nuevos D08 y D09.",
       "estado": "abierta"
     },
     {
       "id": "I009",
       "prioridad": "alta",
       "modulo": "M7",
-      "problema": "Migración relacional inicial; falta separar ediciones, autoridades, lugares, fechas y afirmaciones restantes.",
+      "problema": "Normalización de datos de trabajo; corregida distinción de fragmentos traducidos en auditoría. Esquema final pendiente.",
       "estado": "abierta"
     },
     {
@@ -6630,22 +7263,22 @@
     {
       "modulo": "M3",
       "estado": "parcial",
-      "evidencia": "19 pasajes; 28 nuevas pruebas/consultas; 38 fichas auditadas; 15 solicitudes registradas, una mitigada. Colación no exhaustiva."
+      "evidencia": "25 pasajes; 17 fichas con pasajes directos en ediciones y 19 incluyendo fragmentos traducidos. 55 pruebas acumuladas. Colación no exhaustiva."
     },
     {
       "modulo": "M4",
       "estado": "parcial",
-      "evidencia": "85 registros, 12 ejes; autoría Tezozómoc debatida, estudios filológicos consultados selectivamente."
+      "evidencia": "96 referencias y tabla de fuentes IV, ejes actualizados; lectura integral pendiente."
     },
     {
       "modulo": "M5",
       "estado": "parcial",
-      "evidencia": "23 relaciones (7 documentadas), sin presumir filiación por convergencia."
+      "evidencia": "29 relaciones, 7 documentadas; 6 vínculos nuevos por cotejo publicado, no colación propia."
     },
     {
       "modulo": "M6",
       "estado": "parcial",
-      "evidencia": "7 expedientes, nuevo cotejo de muerte y bautismo, avance en legitimación. No cerrados en su totalidad."
+      "evidencia": "9 expedientes abiertos, D08 y D09 nuevos."
     },
     {
       "modulo": "M7",
@@ -6655,7 +7288,7 @@
     {
       "modulo": "M8",
       "estado": "parcial",
-      "evidencia": "62 comprobaciones previas; unicidades actualizadas y comprobación adicional. No implica cotejo histórico completo ni ejecución Node."
+      "evidencia": "63 comprobaciones JS ejecutadas sin fallo; no equivalen a validación histórica ni ejecución de Node."
     },
     {
       "modulo": "M9",
@@ -6697,32 +7330,32 @@
     {
       "name": "unicidad resources",
       "ok": true,
-      "detail": "107 registros"
+      "detail": "117 registros"
     },
     {
       "name": "unicidad claims",
       "ok": true,
-      "detail": "38 registros"
+      "detail": "51 registros"
     },
     {
       "name": "unicidad passages",
       "ok": true,
-      "detail": "19 registros"
+      "detail": "25 registros"
     },
     {
       "name": "unicidad relations",
       "ok": true,
-      "detail": "23 registros"
+      "detail": "29 registros"
     },
     {
       "name": "unicidad bibliography",
       "ok": true,
-      "detail": "87 registros"
+      "detail": "96 registros"
     },
     {
       "name": "unicidad comparisons",
       "ok": true,
-      "detail": "7 registros"
+      "detail": "9 registros"
     },
     {
       "name": "unicidad provenance",
@@ -6752,7 +7385,7 @@
     {
       "name": "unicidad revisions",
       "ok": true,
-      "detail": "17 registros"
+      "detail": "18 registros"
     },
     {
       "name": "unicidad pair_register",
@@ -6767,7 +7400,7 @@
     {
       "name": "unicidad editions",
       "ok": true,
-      "detail": "51 registros"
+      "detail": "58 registros"
     },
     {
       "name": "unicidad agents",
@@ -6985,9 +7618,9 @@
       "detail": ""
     },
     {
-      "name": "integridad de dos pasajes y recursos alternativos",
+      "name": "fragmentos traducidos separados",
       "ok": true,
-      "detail": "Referencias nuevas, recursos, derechos y enlaces comprobados"
+      "detail": ""
     }
   ],
   "prospects": [
@@ -7075,7 +7708,10 @@
         "B64",
         "B69",
         "B70",
-        "B71"
+        "B71",
+        "B88",
+        "B89",
+        "B93"
       ],
       "estado": "Cobertura inicial: lectura y normalización no agotadas",
       "pendiente": "Revisión y cotejo sistemáticos"
@@ -7097,7 +7733,10 @@
         "B68",
         "B78",
         "B79",
-        "B80"
+        "B80",
+        "B89",
+        "B90",
+        "B92"
       ],
       "estado": "Cobertura inicial: lectura y normalización no agotadas",
       "pendiente": "Revisión y cotejo sistemáticos"
@@ -7117,7 +7756,8 @@
         "B78",
         "B79",
         "B81",
-        "B82"
+        "B82",
+        "B92"
       ],
       "estado": "Cobertura inicial: lectura y normalización no agotadas",
       "pendiente": "Revisión y cotejo sistemáticos"
@@ -7138,7 +7778,9 @@
         "B70",
         "B75",
         "B76",
-        "B77"
+        "B77",
+        "B90",
+        "B93"
       ],
       "estado": "Cobertura inicial: lectura y normalización no agotadas",
       "pendiente": "Inoue y O’Gorman incorporados; cotejar fuentes acolhuas y tradiciones externas."
@@ -7154,7 +7796,11 @@
         "B49",
         "B50",
         "B68",
-        "B71"
+        "B71",
+        "B91",
+        "B93",
+        "B94",
+        "B96"
       ],
       "estado": "Cobertura inicial: lectura y normalización no agotadas",
       "pendiente": "Revisión y cotejo sistemáticos"
@@ -7173,7 +7819,9 @@
         "B57",
         "B67",
         "B78",
-        "B79"
+        "B79",
+        "B89",
+        "B95"
       ],
       "estado": "Cobertura inicial: lectura y normalización no agotadas",
       "pendiente": "Revisión y cotejo sistemáticos"
@@ -7198,7 +7846,9 @@
         "B76",
         "B83",
         "B84",
-        "B85"
+        "B85",
+        "B94",
+        "B95"
       ],
       "estado": "Cobertura inicial: lectura y normalización no agotadas",
       "pendiente": "Revisión y cotejo sistemáticos"
@@ -7214,7 +7864,9 @@
         "B49",
         "B50",
         "B68",
-        "B80"
+        "B80",
+        "B90",
+        "B92"
       ],
       "estado": "Cobertura inicial: lectura y normalización no agotadas",
       "pendiente": "Revisión y cotejo sistemáticos"
@@ -7254,7 +7906,9 @@
         "B63",
         "B70",
         "B71",
-        "B85"
+        "B85",
+        "B91",
+        "B96"
       ],
       "estado": "Cobertura inicial: lectura y normalización no agotadas",
       "pendiente": "Revisión y cotejo sistemáticos"
@@ -7285,7 +7939,13 @@
         "B79",
         "B80",
         "B81",
-        "B82"
+        "B82",
+        "B88",
+        "B89",
+        "B90",
+        "B93",
+        "B94",
+        "B95"
       ],
       "estado": "Cobertura inicial: lectura y normalización no agotadas",
       "pendiente": "Revisión y cotejo sistemáticos"
@@ -7562,6 +8222,15 @@
       "nuevo": "Hernando de Alvarado Tezozómoc (atribución tradicional discutida); autoría alternativa propuesta",
       "fuente": "https://doi.org/10.22201/iih.30618002e.2026.72.78820",
       "fecha": "2026-12-13"
+    },
+    {
+      "id": "RV-20261214-001",
+      "entidad_afectada": "CC-017",
+      "campo": "nota_revision",
+      "anterior": "La sección de conquista no está conservada en la Crónica mexicana según la reseña de Peperstraete; no utilizar como testimonio narrativo directo de 1521 sin verificar. Townsend (2026) propone otro autor a partir del Kraus 117; tratar como controversia y no como autoría definitivamente resuelta.",
+      "nuevo": "La sección de conquista no está conservada en la Crónica mexicana según la reseña de Peperstraete; no utilizar como testimonio narrativo directo de 1521 sin verificar. Townsend (2026) propone otro autor a partir del Kraus 117; tratar como controversia y no como autoría definitivamente resuelta. El cap. CX de la transcripción antigua consultada termina con llegada a Tlaxcala y anuncia otro cuaderno: sí conserva episodios iniciales de conquista; no conserva allí el relato completo de 1521.",
+      "fuente": "https://amatl.com.mx/cronista/tezozomoc-cronica-mexicana-parte-9",
+      "fecha": "2026-12-14"
     }
   ],
   "pair_register": [
@@ -10015,10 +10684,12 @@
       "id": "PAR-CC-008-CC-027",
       "origen": "CC-008",
       "destino": "CC-027",
-      "relaciones": [],
-      "estado": "sin investigación específica registrada",
-      "prioridad": "sin prioridad automática",
-      "nota": "El par se enumera para control; no se infiere relación ni ausencia de relación."
+      "relaciones": [
+        "R-025"
+      ],
+      "estado": "relación registrada; consultar nivel de evidencia",
+      "prioridad": "cotejar vínculo existente",
+      "nota": "No implica cotejo completo"
     },
     {
       "id": "PAR-CC-008-CC-028",
@@ -10827,10 +11498,12 @@
       "id": "PAR-CC-011-CC-027",
       "origen": "CC-011",
       "destino": "CC-027",
-      "relaciones": [],
-      "estado": "sin investigación específica registrada",
-      "prioridad": "sin prioridad automática",
-      "nota": "El par se enumera para control; no se infiere relación ni ausencia de relación."
+      "relaciones": [
+        "R-028"
+      ],
+      "estado": "relación registrada; consultar nivel de evidencia",
+      "prioridad": "cotejar vínculo existente",
+      "nota": "No implica cotejo completo"
     },
     {
       "id": "PAR-CC-011-CC-028",
@@ -11247,10 +11920,12 @@
       "id": "PAR-CC-013-CC-018",
       "origen": "CC-013",
       "destino": "CC-018",
-      "relaciones": [],
-      "estado": "sin investigación específica registrada",
-      "prioridad": "sin prioridad automática",
-      "nota": "El par se enumera para control; no se infiere relación ni ausencia de relación."
+      "relaciones": [
+        "R-027"
+      ],
+      "estado": "relación registrada; consultar nivel de evidencia",
+      "prioridad": "cotejar vínculo existente",
+      "nota": "No implica cotejo completo"
     },
     {
       "id": "PAR-CC-013-CC-019",
@@ -12416,10 +13091,12 @@
       "id": "PAR-CC-018-CC-027",
       "origen": "CC-018",
       "destino": "CC-027",
-      "relaciones": [],
-      "estado": "sin investigación específica registrada",
-      "prioridad": "sin prioridad automática",
-      "nota": "El par se enumera para control; no se infiere relación ni ausencia de relación."
+      "relaciones": [
+        "R-026"
+      ],
+      "estado": "relación registrada; consultar nivel de evidencia",
+      "prioridad": "cotejar vínculo existente",
+      "nota": "No implica cotejo completo"
     },
     {
       "id": "PAR-CC-018-CC-028",
@@ -12787,10 +13464,12 @@
       "id": "PAR-CC-020-CC-027",
       "origen": "CC-020",
       "destino": "CC-027",
-      "relaciones": [],
-      "estado": "sin investigación específica registrada",
-      "prioridad": "sin prioridad automática",
-      "nota": "El par se enumera para control; no se infiere relación ni ausencia de relación."
+      "relaciones": [
+        "R-029"
+      ],
+      "estado": "relación registrada; consultar nivel de evidencia",
+      "prioridad": "cotejar vínculo existente",
+      "nota": "No implica cotejo completo"
     },
     {
       "id": "PAR-CC-020-CC-028",
@@ -13275,10 +13954,12 @@
       "id": "PAR-CC-023-CC-027",
       "origen": "CC-023",
       "destino": "CC-027",
-      "relaciones": [],
-      "estado": "sin investigación específica registrada",
-      "prioridad": "sin prioridad automática",
-      "nota": "El par se enumera para control; no se infiere relación ni ausencia de relación."
+      "relaciones": [
+        "R-030"
+      ],
+      "estado": "relación registrada; consultar nivel de evidencia",
+      "prioridad": "cotejar vínculo existente",
+      "nota": "No implica cotejo completo"
     },
     {
       "id": "PAR-CC-023-CC-028",
@@ -14869,7 +15550,9 @@
       "texto": "1526; primera parte en 1535; edición completa de la Historia general, 1851-1855",
       "procedencia": "Cronicas Conquista.docx, fila 6",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-039"
+      ]
     },
     {
       "id": "EN-006-descripcion",
@@ -14878,7 +15561,9 @@
       "texto": "El Sumario de 1526 fue un adelanto panorámico de la obra mayor de Oviedo. La Historia general y natural desarrolló una historia enciclopédica de Indias, con fuerte atención a naturaleza, experiencia indiana, administración y construcción imperial.",
       "procedencia": "Cronicas Conquista.docx, fila 6",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-039"
+      ]
     },
     {
       "id": "EN-006-critica",
@@ -14887,16 +15572,20 @@
       "texto": "Se reduce a una sola entrada para no sobredimensionarlo en un expediente centrado en México. Su importancia es contextual: ayuda a situar la conquista dentro de una historia general de Indias, pero no debe desplazar a las fuentes específicamente mexicanas o nahuas.",
       "procedencia": "Cronicas Conquista.docx, fila 6",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-039"
+      ]
     },
     {
       "id": "EN-006-nota_revision",
       "legacy_id": "CC-006",
       "campo": "nota_revision",
-      "texto": "El Sumario es obra independiente de 1526, no un extracto mecánico de la Historia general; conservar conjunto con entidades de obra separables.",
+      "texto": "El Sumario es obra independiente de 1526, no un extracto mecánico de la Historia general; conservar conjunto con entidades de obra separables. Libro XXXV, proemio consultado: conversación con Narváez (1525), remite al XXXIII. Cotejar XXXIII.",
       "procedencia": "Cronicas Conquista.docx, fila 6",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-039"
+      ]
     },
     {
       "id": "EN-007-fecha",
@@ -14905,7 +15594,9 @@
       "texto": "mediados del siglo XVI; compilación heterogénea",
       "procedencia": "Cronicas Conquista.docx, fila 7",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-044"
+      ]
     },
     {
       "id": "EN-007-descripcion",
@@ -14914,7 +15605,9 @@
       "texto": "Memoria tlatelolca temprana de la derrota, la violencia y la reorganización del mundo mexica tras 1521. Su estructura es compilatoria y no responde a una narración lineal unitaria.",
       "procedencia": "Cronicas Conquista.docx, fila 7",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-044"
+      ]
     },
     {
       "id": "EN-007-critica",
@@ -14923,16 +15616,20 @@
       "texto": "Pieza capital para la memoria tlatelolca de 1521 y para la posterior construcción de la llamada visión indígena de la conquista. Debe leerse de primera mano precisamente para advertir cómo fue convertido en pilar de esa visión.",
       "procedencia": "Cronicas Conquista.docx, fila 7",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-044"
+      ]
     },
     {
       "id": "EN-007-nota_revision",
       "legacy_id": "CC-007",
       "campo": "nota_revision",
-      "texto": "BnF Mexicain 22 y 22bis son testimonios distintos. No asignar 1528 a todo el conjunto. No confundir fecha inscrita, composición y copia. BnF confirma edición de Rafael Tena (2004, 207 pp., ISBN 970-35-0507-4) con ambos textos.",
+      "texto": "BnF Mexicain 22 y 22bis son testimonios distintos. No asignar 1528 a todo el conjunto. No confundir fecha inscrita, composición y copia. BnF confirma edición de Rafael Tena (2004, 207 pp., ISBN 970-35-0507-4) con ambos textos. Fragmento traducido consultado en Visión de los vencidos XV; falta colación Tena y folios.",
       "procedencia": "Cronicas Conquista.docx, fila 7",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-044"
+      ]
     },
     {
       "id": "EN-008-fecha",
@@ -15084,7 +15781,8 @@
       "afirmaciones_relacionadas": [
         "AF-020",
         "AF-028",
-        "AF-029"
+        "AF-029",
+        "AF-037"
       ]
     },
     {
@@ -15097,7 +15795,8 @@
       "afirmaciones_relacionadas": [
         "AF-020",
         "AF-028",
-        "AF-029"
+        "AF-029",
+        "AF-037"
       ]
     },
     {
@@ -15110,7 +15809,8 @@
       "afirmaciones_relacionadas": [
         "AF-020",
         "AF-028",
-        "AF-029"
+        "AF-029",
+        "AF-037"
       ]
     },
     {
@@ -15123,7 +15823,8 @@
       "afirmaciones_relacionadas": [
         "AF-020",
         "AF-028",
-        "AF-029"
+        "AF-029",
+        "AF-037"
       ]
     },
     {
@@ -15133,7 +15834,9 @@
       "texto": "fines del siglo XVI",
       "procedencia": "Cronicas Conquista.docx, fila 12",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-043"
+      ]
     },
     {
       "id": "EN-012-descripcion",
@@ -15142,7 +15845,9 @@
       "texto": "Conjunto poético de gran densidad ritual, histórica y cultural. No es una crónica lineal, pero sí uno de los testimonios específicamente mexicas utilizados para construir la memoria de la caída y de la conquista.",
       "procedencia": "Cronicas Conquista.docx, fila 12",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-043"
+      ]
     },
     {
       "id": "EN-012-critica",
@@ -15151,16 +15856,20 @@
       "texto": "Debe integrarse con cuidado: como documento poético y cultural empleado en la construcción de una voz mexica de la conquista, no como simple relación narrativa. Junto con los Anales de Tlatelolco, es clave para discutir qué se ha llamado testimonio mexica.",
       "procedencia": "Cronicas Conquista.docx, fila 12",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-043"
+      ]
     },
     {
       "id": "EN-012-nota_revision",
       "legacy_id": "CC-012",
       "campo": "nota_revision",
-      "texto": "El ms. 1628 bis es un volumen compuesto; separar unidades textuales y fechas.",
+      "texto": "El ms. 1628 bis es un volumen compuesto; separar unidades textuales y fechas. Primer canto de Visión de los vencidos XV identificado; original y folio pendientes.",
       "procedencia": "Cronicas Conquista.docx, fila 12",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-043"
+      ]
     },
     {
       "id": "EN-013-fecha",
@@ -15261,7 +15970,9 @@
       "texto": "c. 1579-1581",
       "procedencia": "Cronicas Conquista.docx, fila 15",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-038"
+      ]
     },
     {
       "id": "EN-015-descripcion",
@@ -15270,7 +15981,9 @@
       "texto": "Obra dominica que reorganiza materiales indígenas y tradiciones históricas desde un marco distinto del sahaguntino. Suele ponerse en relación con la llamada Crónica X.",
       "procedencia": "Cronicas Conquista.docx, fila 15",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-038"
+      ]
     },
     {
       "id": "EN-015-critica",
@@ -15279,7 +15992,9 @@
       "texto": "Su texto no representa la misma tradición que Sahagún ni puede fundirse con ella. Conviene mantenerlo como tradición separada, vinculada a otros circuitos de materiales indígenas y a otras intenciones historiográficas.",
       "procedencia": "Cronicas Conquista.docx, fila 15",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-038"
+      ]
     },
     {
       "id": "EN-015-nota_revision",
@@ -15288,7 +16003,9 @@
       "texto": "Sin modificación del texto rector; pendiente cotejo de fuentes y normalización.",
       "procedencia": "Cronicas Conquista.docx, fila 15",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-038"
+      ]
     },
     {
       "id": "EN-016-fecha",
@@ -15334,7 +16051,8 @@
       "procedencia": "Cronicas Conquista.docx, fila 17",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-030"
+        "AF-030",
+        "AF-040"
       ]
     },
     {
@@ -15345,7 +16063,8 @@
       "procedencia": "Cronicas Conquista.docx, fila 17",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-030"
+        "AF-030",
+        "AF-040"
       ]
     },
     {
@@ -15356,18 +16075,20 @@
       "procedencia": "Cronicas Conquista.docx, fila 17",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-030"
+        "AF-030",
+        "AF-040"
       ]
     },
     {
       "id": "EN-017-nota_revision",
       "legacy_id": "CC-017",
       "campo": "nota_revision",
-      "texto": "La sección de conquista no está conservada en la Crónica mexicana según la reseña de Peperstraete; no utilizar como testimonio narrativo directo de 1521 sin verificar. Townsend (2026) propone otro autor a partir del Kraus 117; tratar como controversia y no como autoría definitivamente resuelta.",
+      "texto": "La sección de conquista no está conservada en la Crónica mexicana según la reseña de Peperstraete; no utilizar como testimonio narrativo directo de 1521 sin verificar. Townsend (2026) propone otro autor a partir del Kraus 117; tratar como controversia y no como autoría definitivamente resuelta. El cap. CX de la transcripción antigua consultada termina con llegada a Tlaxcala y anuncia otro cuaderno: sí conserva episodios iniciales de conquista; no conserva allí el relato completo de 1521.",
       "procedencia": "Cronicas Conquista.docx, fila 17",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-030"
+        "AF-030",
+        "AF-040"
       ]
     },
     {
@@ -15449,7 +16170,9 @@
       "texto": "primeras décadas del siglo XVII",
       "procedencia": "Cronicas Conquista.docx, fila 20",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-041"
+      ]
     },
     {
       "id": "EN-020-descripcion",
@@ -15458,7 +16181,9 @@
       "texto": "Reordena la conquista y el pasado regional desde las pretensiones políticas y genealógicas acolhuas. Su punto de vista es aliado, texcocano y distinto del tlatelolca o del tenochca.",
       "procedencia": "Cronicas Conquista.docx, fila 20",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-041"
+      ]
     },
     {
       "id": "EN-020-critica",
@@ -15467,16 +16192,20 @@
       "texto": "Fundamental para la memoria de los aliados acolhuas. No puede meterse en el mismo saco que los textos tlatelolcas o tenochcas: responde a otra agenda política, otro linaje y otra apropiación del acontecimiento.",
       "procedencia": "Cronicas Conquista.docx, fila 20",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-041"
+      ]
     },
     {
       "id": "EN-020-nota_revision",
       "legacy_id": "CC-020",
       "campo": "nota_revision",
-      "texto": "No reducir memoria a una voz únicamente acolhua: Inoue Okubo identifica fuentes castellanas y otras indígenas, entre ellas Tlaxcala, Chalco y Michoacán. Cotejo primario pendiente.",
+      "texto": "No reducir memoria a una voz únicamente acolhua: Inoue Okubo identifica fuentes castellanas y otras indígenas, entre ellas Tlaxcala, Chalco y Michoacán. Cotejo primario pendiente. Dedicatoria Chavero consultada; declara procedimiento de reunión e interpretación de fuentes. Cotejar capítulos de conquista.",
       "procedencia": "Cronicas Conquista.docx, fila 20",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-041"
+      ]
     },
     {
       "id": "EN-021-fecha",
@@ -15574,7 +16303,8 @@
       "procedencia": "Investigación del 2026-12-12",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-017"
+        "AF-017",
+        "AF-051"
       ]
     },
     {
@@ -15585,7 +16315,8 @@
       "procedencia": "Investigación del 2026-12-12",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-017"
+        "AF-017",
+        "AF-051"
       ]
     },
     {
@@ -15596,18 +16327,20 @@
       "procedencia": "Investigación del 2026-12-12",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-017"
+        "AF-017",
+        "AF-051"
       ]
     },
     {
       "id": "EN-023-nota_revision",
       "legacy_id": "CC-023",
       "campo": "nota_revision",
-      "texto": "Original JCB Codex Ind 2 y copia Phillipps ca. 1862 en LoC; distinguir correspondencia, historia, ritos, calendario y Códice Ramírez.",
+      "texto": "Original JCB Codex Ind 2 y copia Phillipps ca. 1862 en LoC; distinguir correspondencia, historia, ritos, calendario y Códice Ramírez. Descripción con foliación provisional; facsímil JCB aún pendiente.",
       "procedencia": "Investigación del 2026-12-12",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
       "afirmaciones_relacionadas": [
-        "AF-017"
+        "AF-017",
+        "AF-051"
       ]
     },
     {
@@ -15753,7 +16486,13 @@
       "texto": "1615; edición UNAM 1975",
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-045",
+        "AF-046",
+        "AF-047",
+        "AF-048",
+        "AF-049"
+      ]
     },
     {
       "id": "EN-027-descripcion",
@@ -15762,7 +16501,13 @@
       "texto": "Reconstruye la historia indígena, conquista y evangelización mediante materiales anteriores.",
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-045",
+        "AF-046",
+        "AF-047",
+        "AF-048",
+        "AF-049"
+      ]
     },
     {
       "id": "EN-027-critica",
@@ -15771,16 +16516,28 @@
       "texto": "Distinguir las tradiciones compiladas y las intervenciones del autor. Rivas, pp. 19, 21 y 24, remite a los libros VI, X y II (cap. LVIII); su atribución de fuentes concretas requiere cotejo.",
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-045",
+        "AF-046",
+        "AF-047",
+        "AF-048",
+        "AF-049"
+      ]
     },
     {
       "id": "EN-027-nota_revision",
       "legacy_id": "CC-027",
       "campo": "nota_revision",
-      "texto": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "texto": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Tabla UNAM de fuentes del IV consultada en texto extraído; distingue mediación y variantes de 1615/1723. Colación propia pendiente.",
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-045",
+        "AF-046",
+        "AF-047",
+        "AF-048",
+        "AF-049"
+      ]
     },
     {
       "id": "EN-028-fecha",
@@ -15789,7 +16546,10 @@
       "texto": "Siglo XVI, c. década de 1540; datación y redacción por revisar",
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-042",
+        "AF-050"
+      ]
     },
     {
       "id": "EN-028-descripcion",
@@ -15798,7 +16558,10 @@
       "texto": "Testimonio de la evangelización y reorganización social posterior a la conquista.",
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-042",
+        "AF-050"
+      ]
     },
     {
       "id": "EN-028-critica",
@@ -15807,16 +16570,22 @@
       "texto": "Diferenciar Historia y Memoriales: su relación textual es controvertida; no suponer una obra única o independencia sin cotejo. Rivas, p. 19, lo identifica entre las fuentes de Torquemada.",
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-042",
+        "AF-050"
+      ]
     },
     {
       "id": "EN-028-nota_revision",
       "legacy_id": "CC-028",
       "campo": "nota_revision",
-      "texto": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "texto": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Tratado I, I consultado; Memoriales y calendario no identificables automáticamente; manuscrito JGI XXXI por corroborar.",
       "procedencia": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "estado": "enunciado del dossier; no equivale a afirmación atómica verificada",
-      "afirmaciones_relacionadas": []
+      "afirmaciones_relacionadas": [
+        "AF-042",
+        "AF-050"
+      ]
     },
     {
       "id": "EN-029-fecha",
@@ -16761,6 +17530,76 @@
       "estado": "pasaje consultado en transcripción digital",
       "nota": "Durán distingue el seguimiento de una historia previa de las reivindicaciones de prestigio local recogidas oralmente, cuya fiabilidad cuestiona. No identifica por sí solo la Crónica X.",
       "alcance": "Transcripción de edición antigua, no cotejada con facsímil"
+    },
+    {
+      "id": "ED-006-04",
+      "legacy_id": "CC-006",
+      "resource_id": "RC-006-04",
+      "titulo": "KCL: Historia general, libro XXXV",
+      "url": "https://ems.kcl.ac.uk/content/etext/e001.html",
+      "estado": "pasaje consultado",
+      "nota": "Proemio; remite al XXXIII y refiere conversación de 1525.",
+      "alcance": "Recurso editorial o traducción; verificar edición y testimonio"
+    },
+    {
+      "id": "ED-017-04",
+      "legacy_id": "CC-017",
+      "resource_id": "RC-017-04",
+      "titulo": "Crónica mexicana: capítulos finales, transcripción Amatl",
+      "url": "https://amatl.com.mx/cronista/tezozomoc-cronica-mexicana-parte-9",
+      "estado": "pasaje consultado",
+      "nota": "Cap. CX, cierre del texto en Tlaxcala; atribución tradicional discutida.",
+      "alcance": "Recurso editorial o traducción; verificar edición y testimonio"
+    },
+    {
+      "id": "ED-020-05",
+      "legacy_id": "CC-020",
+      "resource_id": "RC-020-05",
+      "titulo": "Historia chichimeca, dedicatoria, Chavero 1892",
+      "url": "https://amatl.com.mx/cronista/ixtlilxochitl-historia-chichimeca-parte-1",
+      "estado": "pasaje consultado",
+      "nota": "Declaración de método de recopilación; capítulos de conquista todavía por cotejar.",
+      "alcance": "Recurso editorial o traducción; verificar edición y testimonio"
+    },
+    {
+      "id": "ED-028-04",
+      "legacy_id": "CC-028",
+      "resource_id": "RC-028-04",
+      "titulo": "Historia de los indios, tratado I, cap. I",
+      "url": "https://www.biblioteca-antologica.org/es/wp-content/uploads/2018/03/MOTOLIN%C3%8DA-Historia-de-la-Nueva-Espa%C3%B1a.pdf",
+      "estado": "pasaje consultado; página PDF inspeccionada",
+      "nota": "Marco de las diez plagas; edición base no identificada.",
+      "alcance": "Recurso editorial o traducción; verificar edición y testimonio"
+    },
+    {
+      "id": "ED-012-02",
+      "legacy_id": "CC-012",
+      "resource_id": "RC-012-02",
+      "titulo": "Visión de los vencidos, cap. XV, primer canto",
+      "url": "https://inference.pueblosoriginarios.com/textos/vencidos/15.html",
+      "estado": "fragmento traducido consultado",
+      "nota": "Atribución de compilador a Cantares mexicanos; original nahua y folio pendientes.",
+      "alcance": "Recurso editorial o traducción; verificar edición y testimonio"
+    },
+    {
+      "id": "ED-007-04",
+      "legacy_id": "CC-007",
+      "resource_id": "RC-007-04",
+      "titulo": "Visión de los vencidos, cap. XV, segundo fragmento",
+      "url": "https://inference.pueblosoriginarios.com/textos/vencidos/15.html",
+      "estado": "fragmento traducido consultado",
+      "nota": "Identificado por compilador como manuscrito de 1528; comprobar unidad y folio en Tena.",
+      "alcance": "Recurso editorial o traducción; verificar edición y testimonio"
+    },
+    {
+      "id": "ED-028-05",
+      "legacy_id": "CC-028",
+      "resource_id": "RC-028-05",
+      "titulo": "Memoriales, cap. XVI, edición 1903",
+      "url": "https://amatl.com.mx/tlahtolli/motolinia-memoriales-calendario",
+      "estado": "descripción de facsímil consultada",
+      "nota": "Manuscrito JGI XXXI según descripción; calendario en cuaderno aparte.",
+      "alcance": "Recurso editorial o traducción; verificar edición y testimonio"
     }
   ],
   "agent_links": [
@@ -18640,6 +19479,96 @@
       "distribucion": "Enlace y cita breve",
       "licencia": "edición histórica de dominio público; licencia de transcripción digital no confirmada",
       "estado": "revisar derechos antes de depósito"
+    },
+    {
+      "resource_id": "RC-006-04",
+      "legacy_id": "CC-006",
+      "url": "https://ems.kcl.ac.uk/content/etext/e001.html",
+      "tipo": "edicion",
+      "distribucion": "Enlace y metadatos; no reproducción extensa",
+      "licencia": "no confirmada",
+      "estado": "revisar derechos antes del depósito"
+    },
+    {
+      "resource_id": "RC-017-04",
+      "legacy_id": "CC-017",
+      "url": "https://amatl.com.mx/cronista/tezozomoc-cronica-mexicana-parte-9",
+      "tipo": "edicion",
+      "distribucion": "Enlace y metadatos; no reproducción extensa",
+      "licencia": "no confirmada",
+      "estado": "revisar derechos antes del depósito"
+    },
+    {
+      "resource_id": "RC-020-05",
+      "legacy_id": "CC-020",
+      "url": "https://amatl.com.mx/cronista/ixtlilxochitl-historia-chichimeca-parte-1",
+      "tipo": "edicion",
+      "distribucion": "Enlace y metadatos; no reproducción extensa",
+      "licencia": "no confirmada",
+      "estado": "revisar derechos antes del depósito"
+    },
+    {
+      "resource_id": "RC-028-04",
+      "legacy_id": "CC-028",
+      "url": "https://www.biblioteca-antologica.org/es/wp-content/uploads/2018/03/MOTOLIN%C3%8DA-Historia-de-la-Nueva-Espa%C3%B1a.pdf",
+      "tipo": "edicion",
+      "distribucion": "Enlace y metadatos; no reproducción extensa",
+      "licencia": "no confirmada",
+      "estado": "revisar derechos antes del depósito"
+    },
+    {
+      "resource_id": "RC-012-02",
+      "legacy_id": "CC-012",
+      "url": "https://inference.pueblosoriginarios.com/textos/vencidos/15.html",
+      "tipo": "edicion",
+      "distribucion": "Enlace y metadatos; no reproducción extensa",
+      "licencia": "no confirmada",
+      "estado": "revisar derechos antes del depósito"
+    },
+    {
+      "resource_id": "RC-007-04",
+      "legacy_id": "CC-007",
+      "url": "https://inference.pueblosoriginarios.com/textos/vencidos/15.html",
+      "tipo": "edicion",
+      "distribucion": "Enlace y metadatos; no reproducción extensa",
+      "licencia": "no confirmada",
+      "estado": "revisar derechos antes del depósito"
+    },
+    {
+      "resource_id": "RC-027-04",
+      "legacy_id": "CC-027",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/monarquia/volumen/07/miv7012.pdf",
+      "tipo": "estudio",
+      "distribucion": "Enlace y metadatos; no reproducción extensa",
+      "licencia": "no confirmada",
+      "estado": "revisar derechos antes del depósito"
+    },
+    {
+      "resource_id": "RC-028-05",
+      "legacy_id": "CC-028",
+      "url": "https://amatl.com.mx/tlahtolli/motolinia-memoriales-calendario",
+      "tipo": "edicion",
+      "distribucion": "Enlace y metadatos; no reproducción extensa",
+      "licencia": "no confirmada",
+      "estado": "revisar derechos antes del depósito"
+    },
+    {
+      "resource_id": "RC-023-04",
+      "legacy_id": "CC-023",
+      "url": "https://amatl.com.mx/cronista/manuscrito-tovar",
+      "tipo": "documento",
+      "distribucion": "Enlace y metadatos; no reproducción extensa",
+      "licencia": "no confirmada",
+      "estado": "revisar derechos antes del depósito"
+    },
+    {
+      "resource_id": "RC-028-06",
+      "legacy_id": "CC-028",
+      "url": "https://www.cervantesvirtual.com/obra-visor/coleccion-de-documentos-para-la-historia-de-mexicotomo-primero--0/html/p0000003.htm",
+      "tipo": "estudio",
+      "distribucion": "Enlace y metadatos; no reproducción extensa",
+      "licencia": "no confirmada",
+      "estado": "revisar derechos antes del depósito"
     }
   ],
   "link_audit": [
@@ -18912,6 +19841,66 @@
       "url": "https://amatl.com.mx/cronista/duran-historia-de-las-indias-parte-13",
       "fecha": "2026-12-13",
       "resultado": "apertura correcta; pasaje leído"
+    },
+    {
+      "legacy_id": "CC-006",
+      "url": "https://ems.kcl.ac.uk/content/etext/e001.html",
+      "fecha": "2026-12-14",
+      "resultado": "pasaje consultado"
+    },
+    {
+      "legacy_id": "CC-017",
+      "url": "https://amatl.com.mx/cronista/tezozomoc-cronica-mexicana-parte-9",
+      "fecha": "2026-12-14",
+      "resultado": "pasaje consultado"
+    },
+    {
+      "legacy_id": "CC-020",
+      "url": "https://amatl.com.mx/cronista/ixtlilxochitl-historia-chichimeca-parte-1",
+      "fecha": "2026-12-14",
+      "resultado": "pasaje consultado"
+    },
+    {
+      "legacy_id": "CC-028",
+      "url": "https://www.biblioteca-antologica.org/es/wp-content/uploads/2018/03/MOTOLIN%C3%8DA-Historia-de-la-Nueva-Espa%C3%B1a.pdf",
+      "fecha": "2026-12-14",
+      "resultado": "pasaje consultado; página PDF inspeccionada"
+    },
+    {
+      "legacy_id": "CC-012",
+      "url": "https://inference.pueblosoriginarios.com/textos/vencidos/15.html",
+      "fecha": "2026-12-14",
+      "resultado": "fragmento traducido consultado"
+    },
+    {
+      "legacy_id": "CC-007",
+      "url": "https://inference.pueblosoriginarios.com/textos/vencidos/15.html",
+      "fecha": "2026-12-14",
+      "resultado": "fragmento traducido consultado"
+    },
+    {
+      "legacy_id": "CC-027",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/monarquia/volumen/07/miv7012.pdf",
+      "fecha": "2026-12-14",
+      "resultado": "cotejo publicado consultado en texto extraído"
+    },
+    {
+      "legacy_id": "CC-028",
+      "url": "https://amatl.com.mx/tlahtolli/motolinia-memoriales-calendario",
+      "fecha": "2026-12-14",
+      "resultado": "descripción de facsímil consultada"
+    },
+    {
+      "legacy_id": "CC-023",
+      "url": "https://amatl.com.mx/cronista/manuscrito-tovar",
+      "fecha": "2026-12-14",
+      "resultado": "descripción consultada"
+    },
+    {
+      "legacy_id": "CC-028",
+      "url": "https://www.cervantesvirtual.com/obra-visor/coleccion-de-documentos-para-la-historia-de-mexicotomo-primero--0/html/p0000003.htm",
+      "fecha": "2026-12-14",
+      "resultado": "estudio y extractos consultados"
     }
   ],
   "link_inventory": [
@@ -19770,6 +20759,86 @@
       "estado_heredado": "pasaje consultado en transcripción digital",
       "prueba_esta_pasada": "apertura correcta; pasaje leído",
       "fecha_prueba": "2026-12-13"
+    },
+    {
+      "resource_id": "RC-006-04",
+      "legacy_id": "CC-006",
+      "url": "https://ems.kcl.ac.uk/content/etext/e001.html",
+      "estado_heredado": "pasaje consultado",
+      "prueba_esta_pasada": "pasaje consultado",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-017-04",
+      "legacy_id": "CC-017",
+      "url": "https://amatl.com.mx/cronista/tezozomoc-cronica-mexicana-parte-9",
+      "estado_heredado": "pasaje consultado",
+      "prueba_esta_pasada": "pasaje consultado",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-020-05",
+      "legacy_id": "CC-020",
+      "url": "https://amatl.com.mx/cronista/ixtlilxochitl-historia-chichimeca-parte-1",
+      "estado_heredado": "pasaje consultado",
+      "prueba_esta_pasada": "pasaje consultado",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-028-04",
+      "legacy_id": "CC-028",
+      "url": "https://www.biblioteca-antologica.org/es/wp-content/uploads/2018/03/MOTOLIN%C3%8DA-Historia-de-la-Nueva-Espa%C3%B1a.pdf",
+      "estado_heredado": "pasaje consultado; página PDF inspeccionada",
+      "prueba_esta_pasada": "pasaje consultado; página PDF inspeccionada",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-012-02",
+      "legacy_id": "CC-012",
+      "url": "https://inference.pueblosoriginarios.com/textos/vencidos/15.html",
+      "estado_heredado": "fragmento traducido consultado",
+      "prueba_esta_pasada": "fragmento traducido consultado",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-007-04",
+      "legacy_id": "CC-007",
+      "url": "https://inference.pueblosoriginarios.com/textos/vencidos/15.html",
+      "estado_heredado": "fragmento traducido consultado",
+      "prueba_esta_pasada": "fragmento traducido consultado",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-027-04",
+      "legacy_id": "CC-027",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/monarquia/volumen/07/miv7012.pdf",
+      "estado_heredado": "cotejo publicado consultado en texto extraído",
+      "prueba_esta_pasada": "cotejo publicado consultado en texto extraído",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-028-05",
+      "legacy_id": "CC-028",
+      "url": "https://amatl.com.mx/tlahtolli/motolinia-memoriales-calendario",
+      "estado_heredado": "descripción de facsímil consultada",
+      "prueba_esta_pasada": "descripción de facsímil consultada",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-023-04",
+      "legacy_id": "CC-023",
+      "url": "https://amatl.com.mx/cronista/manuscrito-tovar",
+      "estado_heredado": "descripción consultada",
+      "prueba_esta_pasada": "descripción consultada",
+      "fecha_prueba": "2026-12-14"
+    },
+    {
+      "resource_id": "RC-028-06",
+      "legacy_id": "CC-028",
+      "url": "https://www.cervantesvirtual.com/obra-visor/coleccion-de-documentos-para-la-historia-de-mexicotomo-primero--0/html/p0000003.htm",
+      "estado_heredado": "estudio y extractos consultados",
+      "prueba_esta_pasada": "estudio y extractos consultados",
+      "fecha_prueba": "2026-12-14"
     }
   ],
   "acquisition_requests": [
@@ -19779,7 +20848,7 @@
       "ficha": "CC-007",
       "material": "Rafael Tena (ed.), Anales de Tlatelolco, CONACULTA 2004, 207 pp., ISBN 970-35-0507-4",
       "url": "https://catalogue.bnf.fr/ark:/12148/cb410615114",
-      "obstaculo": "Gallica no abre; edición identificada, no texto disponible en herramienta.",
+      "obstaculo": "Gallica no abre; edición identificada, no texto disponible en herramienta. Fragmento traducido recuperado; Tena sigue necesario para colación.",
       "accion_usuario": "Subir PDF legalmente disponible o escaneo de secciones de conquista y aparato crítico. Si no se tiene, solicitar préstamo/consulta.",
       "estado": "solicitud condicional: no asumir inexistencia ni necesidad de compra"
     },
@@ -19799,7 +20868,7 @@
       "ficha": "CC-017",
       "material": "Crónica mexicana. Manuscrito Kraus 117, UNAM 2021",
       "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/735/cronica_mexicana.html",
-      "obstaculo": "Página/ficha indexadas; apertura bloqueada; no asumir que requiere pago.",
+      "obstaculo": "Página/ficha indexadas; apertura bloqueada; no asumir que requiere pago. Cap. CX de edición antigua recuperado; Kraus 117 2021 pendiente.",
       "accion_usuario": "Abrir en navegador normal y descargar PDF(s) de edición; subirlos.",
       "estado": "solicitud condicional: no asumir inexistencia ni necesidad de compra"
     },
@@ -19829,7 +20898,7 @@
       "ficha": "CC-023",
       "material": "Tovar Codex, JCB Codex Ind 2",
       "url": "https://archive.org/details/tovarcodex00tova",
-      "obstaculo": "Visor no abierto en la ejecución anterior; no texto ni imágenes recuperados.",
+      "obstaculo": "Visor no abierto en la ejecución anterior; no texto ni imágenes recuperados. Descripción de foliación recuperada; facsímil original pendiente.",
       "accion_usuario": "Descargar facsímil y, si disponible, edición Lafaye 1972 de cartas; subir archivos.",
       "estado": "solicitud condicional: no asumir inexistencia ni necesidad de compra"
     },
@@ -19849,7 +20918,7 @@
       "ficha": "CC-020",
       "material": "Fernando de Alva Ixtlilxóchitl, Obras históricas, ed. Edmundo O’Gorman, 2 vols.",
       "url": "https://historicas.unam.mx/publicaciones/catalogo/ficha?id=152a",
-      "obstaculo": "Edición identificada; acceso al texto no establecido.",
+      "obstaculo": "Edición identificada; acceso al texto no establecido. Dedicatoria Chavero 1892 recuperada; edición crítica O’Gorman pendiente.",
       "accion_usuario": "Facilitar edición y pasajes de Historia de la nación chichimeca.",
       "estado": "solicitud condicional: no asumir inexistencia ni necesidad de compra"
     },
@@ -19933,7 +21002,8 @@
       "nivel": "registro heredado o localizado; no lectura primaria acreditada",
       "pendiente": "Revisar folios tributarios y estratos con Gómez Tejada; LoC bloqueó apertura directa.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-002",
@@ -19943,7 +21013,8 @@
       "nivel": "V3 selectivo; no colación íntegra",
       "pendiente": "Cotejar impresión italiana de 1520 y traducción castellana, atribución y datación.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-003",
@@ -19953,7 +21024,8 @@
       "nivel": "V3 selectivo; no colación íntegra",
       "pendiente": "Leer carta completa y colacionar copia de Viena/ediciones; proemio ya leído.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-004",
@@ -19963,7 +21035,8 @@
       "nivel": "V3 selectivo; no colación íntegra",
       "pendiente": "Individualizar y cotejar relaciones II–V, transmisión y fechas; II ya consultada selectivamente.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-005",
@@ -19973,39 +21046,43 @@
       "nivel": "V3 selectivo; no colación íntegra",
       "pendiente": "Identificar signatura exacta y comparar transcripción con registro de cancillería.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-006",
       "nombre": "Fernández de Oviedo",
-      "pasajes_directos": 0,
-      "afirmaciones": 0,
-      "nivel": "registro heredado o localizado; no lectura primaria acreditada",
-      "pendiente": "Separar obras y localizar pasajes de conquista de Historia general; leer Baraibar.",
+      "pasajes_directos": 1,
+      "afirmaciones": 1,
+      "nivel": "V3 selectivo; no colación íntegra",
+      "pendiente": "Libro XXXV proemio consultado; localizar y cotejar XXXIII, separar Sumario.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-007",
       "nombre": "Anales de Tlatelolco",
       "pasajes_directos": 0,
-      "afirmaciones": 0,
-      "nivel": "registro heredado o localizado; no lectura primaria acreditada",
-      "pendiente": "Obtener Tena 2004 (ambos manuscritos); separar unidades y traducir/colacionar pasajes.",
+      "afirmaciones": 1,
+      "nivel": "fragmento traducido consultado; no original",
+      "pendiente": "Traducción antológica consultada; Tena 2004, textos nahuas y folios aún necesarios.",
       "adquisicion_condicional": [
         "HUM-01"
       ],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 1
     },
     {
       "id": "CC-008",
       "nombre": "Gómara",
-      "pasajes_directos": 1,
+      "pasajes_directos": 0,
       "afirmaciones": 1,
       "nivel": "V3 selectivo; no colación íntegra",
       "pendiente": "Recuperar edición íntegra de Conquista de México; confrontar Gómara con Bernal, Chimalpáhin e Ixtlilxóchitl.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-009",
@@ -20015,7 +21092,8 @@
       "nivel": "V3 selectivo; no colación íntegra",
       "pendiente": "Continuar cotejo libro por libro; primera sección consultada.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-010",
@@ -20025,7 +21103,8 @@
       "nivel": "V3 selectivo; no colación íntegra",
       "pendiente": "Colacionar manuscritos y edición 1632 con edición Tejado; ampliar pasajes.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-011",
@@ -20037,17 +21116,19 @@
       "adquisicion_condicional": [
         "HUM-02"
       ],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-012",
       "nombre": "Cantares mexicanos",
       "pasajes_directos": 0,
-      "afirmaciones": 0,
-      "nivel": "registro heredado o localizado; no lectura primaria acreditada",
-      "pendiente": "Individualizar cantares de conquista por folio, edición y traducción.",
+      "afirmaciones": 1,
+      "nivel": "fragmento traducido consultado; no original",
+      "pendiente": "Canto traducido consultado; identificar folio y edición crítica.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 1
     },
     {
       "id": "CC-013",
@@ -20057,7 +21138,8 @@
       "nivel": "V3 selectivo; no colación íntegra",
       "pendiente": "Confrontar Historia, Descripción y pictografías; cap. VI leído.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-014",
@@ -20067,7 +21149,8 @@
       "nivel": "descripción o recurso consultado; verificar tipo",
       "pendiente": "Colación lámina por lámina de Yllanes, López y Glasgow; no inferir original perdido.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-015",
@@ -20079,7 +21162,8 @@
       "adquisicion_condicional": [
         "HUM-07"
       ],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-016",
@@ -20091,19 +21175,21 @@
       "adquisicion_condicional": [
         "HUM-10"
       ],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-017",
       "nombre": "Crónica mexicana",
-      "pasajes_directos": 0,
-      "afirmaciones": 1,
-      "nivel": "descripción o recurso consultado; verificar tipo",
-      "pendiente": "Recuperar edición Kraus 117 de 2021 y Orozco y Berra 1878; leer Townsend 2026 completo y contrastar autoría y sección final.",
+      "pasajes_directos": 1,
+      "afirmaciones": 2,
+      "nivel": "V3 selectivo; no colación íntegra",
+      "pendiente": "Final cap. CX leído en edición antigua; Kraus 117 2021 pendiente; autoría no resuelta.",
       "adquisicion_condicional": [
         "HUM-03"
       ],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-018",
@@ -20113,7 +21199,8 @@
       "nivel": "registro heredado o localizado; no lectura primaria acreditada",
       "pendiente": "Individualizar libros/décadas pertinentes y cotejar fuentes utilizadas.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-019",
@@ -20125,19 +21212,21 @@
       "adquisicion_condicional": [
         "HUM-04"
       ],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-020",
       "nombre": "Ixtlilxóchitl",
-      "pasajes_directos": 0,
-      "afirmaciones": 0,
-      "nivel": "descripción o recurso consultado; verificar tipo",
-      "pendiente": "Recuperar O’Gorman; comparar historia acolhua con Gómara y otras fuentes.",
+      "pasajes_directos": 1,
+      "afirmaciones": 1,
+      "nivel": "V3 selectivo; no colación íntegra",
+      "pendiente": "Dedicatoria leída en Chavero; capítulos de conquista y edición O’Gorman pendientes.",
       "adquisicion_condicional": [
         "HUM-08"
       ],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-021",
@@ -20147,7 +21236,8 @@
       "nivel": "V3 selectivo; no colación íntegra",
       "pendiente": "Colacionar relato completo de Tapia con copia RAH; episodio tributario leído.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-022",
@@ -20159,19 +21249,21 @@
       "adquisicion_condicional": [
         "HUM-09"
       ],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-023",
       "nombre": "Tovar",
       "pasajes_directos": 0,
-      "afirmaciones": 1,
+      "afirmaciones": 2,
       "nivel": "registro heredado o localizado; no lectura primaria acreditada",
-      "pendiente": "Recuperar facsímil JCB Codex Ind 2 y cartas Lafaye; confrontar secciones con Durán/Acosta.",
+      "pendiente": "Descripción de foliación consultada; imágenes y cartas originales pendientes.",
       "adquisicion_condicional": [
         "HUM-06"
       ],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-024",
@@ -20181,7 +21273,8 @@
       "nivel": "V3 selectivo; no colación íntegra",
       "pendiente": "Ampliar colación libro VII y Tovar; VI.1 y VII.XXVI leídos.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-025",
@@ -20191,7 +21284,8 @@
       "nivel": "descripción o recurso consultado; verificar tipo",
       "pendiente": "Seleccionar relaciones individuales pertinentes a la conquista; consultar tomos I y II.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-026",
@@ -20203,27 +21297,30 @@
       "adquisicion_condicional": [
         "HUM-11"
       ],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-027",
       "nombre": "Torquemada",
       "pasajes_directos": 0,
-      "afirmaciones": 0,
-      "nivel": "registro heredado o localizado; no lectura primaria acreditada",
-      "pendiente": "Usar tabla de fuentes León-Portilla, colacionar loci concretos de Torquemada y Motolinía/Mendieta.",
+      "afirmaciones": 5,
+      "nivel": "cotejo publicado consultado; no cotejo primario",
+      "pendiente": "Tabla de fuentes del IV leída; nueve loci priorizados; confrontar pasajes originales y variantes 1615/1723.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-028",
       "nombre": "Motolinía",
-      "pasajes_directos": 0,
-      "afirmaciones": 0,
-      "nivel": "registro heredado o localizado; no lectura primaria acreditada",
-      "pendiente": "Separar Historia y Memoriales; colacionar unidades y pasajes.",
+      "pasajes_directos": 1,
+      "afirmaciones": 2,
+      "nivel": "V3 selectivo; no colación íntegra",
+      "pendiente": "Historia I.1 consultada; cotejar edición crítica y Memoriales, verificar manuscrito y calendario.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-029",
@@ -20235,7 +21332,8 @@
       "adquisicion_condicional": [
         "HUM-14"
       ],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-030",
@@ -20245,7 +21343,8 @@
       "nivel": "descripción o recurso consultado; verificar tipo",
       "pendiente": "Recuperar facsímil Ms. Y 120 y estudios de datación; catálogo contiene discrepancia.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-031",
@@ -20255,7 +21354,8 @@
       "nivel": "descripción o recurso consultado; verificar tipo",
       "pendiente": "Localizar folios de sección histórica en Mexicain 385 y edición Quiñones Keber.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-032",
@@ -20265,7 +21365,8 @@
       "nivel": "descripción o recurso consultado; verificar tipo",
       "pendiente": "Recuperar fragmentos México, Berlín e Iztapalapa; evitar formulario sospechoso; revisar secuencia y fecha.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-033",
@@ -20275,7 +21376,8 @@
       "nivel": "descripción o recurso consultado; verificar tipo",
       "pendiente": "Recuperar imagen original por ruta alternativa y cotejar topónimos; Alvin bloqueado.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-034",
@@ -20287,7 +21389,8 @@
       "adquisicion_condicional": [
         "HUM-15"
       ],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-035",
@@ -20299,7 +21402,8 @@
       "adquisicion_condicional": [
         "HUM-12"
       ],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-036",
@@ -20311,7 +21415,8 @@
       "adquisicion_condicional": [
         "HUM-13"
       ],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-037",
@@ -20321,7 +21426,8 @@
       "nivel": "registro heredado o localizado; no lectura primaria acreditada",
       "pendiente": "Recuperar volumen III Cantares y folios 1628 bis; comparar calendario Tovar.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     },
     {
       "id": "CC-038",
@@ -20331,7 +21437,8 @@
       "nivel": "registro heredado o localizado; no lectura primaria acreditada",
       "pendiente": "Localizar folios pertinentes de libros I, VIII y XI; distinguir columnas, unidades y relaciones con XII.",
       "adquisicion_condicional": [],
-      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final"
+      "responsable": "asistente: búsqueda, extracción y cotejo cuando exista acceso; investigador: solo adquisición si acceso bloqueado y juicio final",
+      "fragmentos_traducidos": 0
     }
   ]
 }

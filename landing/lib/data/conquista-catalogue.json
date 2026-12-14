@@ -241,9 +241,18 @@
           "estado": "referencia localizada",
           "nota": "Recuperación de bibliografía del documento rector; lectura integral pendiente.",
           "categoria": "estudio"
+        },
+        {
+          "titulo": "KCL: Historia general, libro XXXV",
+          "url": "https://ems.kcl.ac.uk/content/etext/e001.html",
+          "estado": "pasaje consultado",
+          "nota": "Proemio; remite al XXXIII y refiere conversación de 1525.",
+          "categoria": "edicion",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "El Sumario es obra independiente de 1526, no un extracto mecánico de la Historia general; conservar conjunto con entidades de obra separables.",
+      "nota_revision": "El Sumario es obra independiente de 1526, no un extracto mecánico de la Historia general; conservar conjunto con entidades de obra separables. Libro XXXV, proemio consultado: conversación con Narváez (1525), remite al XXXIII. Cotejar XXXIII.",
       "origen": "Cronicas Conquista.docx, fila 6",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -292,9 +301,18 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "edicion"
+        },
+        {
+          "titulo": "Visión de los vencidos, cap. XV, segundo fragmento",
+          "url": "https://inference.pueblosoriginarios.com/textos/vencidos/15.html",
+          "estado": "fragmento traducido consultado",
+          "nota": "Identificado por compilador como manuscrito de 1528; comprobar unidad y folio en Tena.",
+          "categoria": "edicion",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "BnF Mexicain 22 y 22bis son testimonios distintos. No asignar 1528 a todo el conjunto. No confundir fecha inscrita, composición y copia. BnF confirma edición de Rafael Tena (2004, 207 pp., ISBN 970-35-0507-4) con ambos textos.",
+      "nota_revision": "BnF Mexicain 22 y 22bis son testimonios distintos. No asignar 1528 a todo el conjunto. No confundir fecha inscrita, composición y copia. BnF confirma edición de Rafael Tena (2004, 207 pp., ISBN 970-35-0507-4) con ambos textos. Fragmento traducido consultado en Visión de los vencidos XV; falta colación Tena y folios.",
       "origen": "Cronicas Conquista.docx, fila 7",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -530,9 +548,18 @@
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
           "categoria": "edicion"
+        },
+        {
+          "titulo": "Visión de los vencidos, cap. XV, primer canto",
+          "url": "https://inference.pueblosoriginarios.com/textos/vencidos/15.html",
+          "estado": "fragmento traducido consultado",
+          "nota": "Atribución de compilador a Cantares mexicanos; original nahua y folio pendientes.",
+          "categoria": "edicion",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "El ms. 1628 bis es un volumen compuesto; separar unidades textuales y fechas.",
+      "nota_revision": "El ms. 1628 bis es un volumen compuesto; separar unidades textuales y fechas. Primer canto de Visión de los vencidos XV identificado; original y folio pendientes.",
       "origen": "Cronicas Conquista.docx, fila 12",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -795,9 +822,18 @@
           "nota": "Edición de 2021, no texto recuperado.",
           "copia_local": false,
           "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Crónica mexicana: capítulos finales, transcripción Amatl",
+          "url": "https://amatl.com.mx/cronista/tezozomoc-cronica-mexicana-parte-9",
+          "estado": "pasaje consultado",
+          "nota": "Cap. CX, cierre del texto en Tlaxcala; atribución tradicional discutida.",
+          "categoria": "edicion",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "La sección de conquista no está conservada en la Crónica mexicana según la reseña de Peperstraete; no utilizar como testimonio narrativo directo de 1521 sin verificar. Townsend (2026) propone otro autor a partir del Kraus 117; tratar como controversia y no como autoría definitivamente resuelta.",
+      "nota_revision": "La sección de conquista no está conservada en la Crónica mexicana según la reseña de Peperstraete; no utilizar como testimonio narrativo directo de 1521 sin verificar. Townsend (2026) propone otro autor a partir del Kraus 117; tratar como controversia y no como autoría definitivamente resuelta. El cap. CX de la transcripción antigua consultada termina con llegada a Tlaxcala y anuncia otro cuaderno: sí conserva episodios iniciales de conquista; no conserva allí el relato completo de 1521.",
       "origen": "Cronicas Conquista.docx, fila 17",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -966,9 +1002,18 @@
           "categoria": "estudio",
           "copia_local": false,
           "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Historia chichimeca, dedicatoria, Chavero 1892",
+          "url": "https://amatl.com.mx/cronista/ixtlilxochitl-historia-chichimeca-parte-1",
+          "estado": "pasaje consultado",
+          "nota": "Declaración de método de recopilación; capítulos de conquista todavía por cotejar.",
+          "categoria": "edicion",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "No reducir memoria a una voz únicamente acolhua: Inoue Okubo identifica fuentes castellanas y otras indígenas, entre ellas Tlaxcala, Chalco y Michoacán. Cotejo primario pendiente.",
+      "nota_revision": "No reducir memoria a una voz únicamente acolhua: Inoue Okubo identifica fuentes castellanas y otras indígenas, entre ellas Tlaxcala, Chalco y Michoacán. Cotejo primario pendiente. Dedicatoria Chavero consultada; declara procedimiento de reunión e interpretación de fuentes. Cotejar capítulos de conquista.",
       "origen": "Cronicas Conquista.docx, fila 20",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1102,9 +1147,18 @@
           "categoria": "estudio",
           "copia_local": false,
           "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Manuscrito Tovar: estructura material",
+          "url": "https://amatl.com.mx/cronista/manuscrito-tovar",
+          "estado": "descripción consultada",
+          "nota": "Localizadores provisionales de unidades; no inspección del manuscrito.",
+          "categoria": "documento",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
-      "nota_revision": "Original JCB Codex Ind 2 y copia Phillipps ca. 1862 en LoC; distinguir correspondencia, historia, ritos, calendario y Códice Ramírez.",
+      "nota_revision": "Original JCB Codex Ind 2 y copia Phillipps ca. 1862 en LoC; distinguir correspondencia, historia, ritos, calendario y Códice Ramírez. Descripción con foliación provisional; facsímil JCB aún pendiente.",
       "origen": "Investigación del 2026-12-12",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1293,11 +1347,20 @@
           "estado": "referencia localizada",
           "nota": "Volumen VII, pp. 93–128; estudio especializado independiente de Rivas.",
           "categoria": "estudio"
+        },
+        {
+          "titulo": "UNAM: tabla de fuentes de Monarquía indiana, IV",
+          "url": "https://historicas.unam.mx/publicaciones/publicadigital/monarquia/volumen/07/miv7012.pdf",
+          "estado": "cotejo publicado consultado en texto extraído",
+          "nota": "pp. 167–179; captura no disponible; colación propia pendiente.",
+          "categoria": "estudio",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
       "estado": "candidato",
       "alcance": "principal",
-      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Tabla UNAM de fuentes del IV consultada en texto extraído; distingue mediación y variantes de 1615/1723. Colación propia pendiente.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -1343,11 +1406,38 @@
           "estado": "ficha editorial localizada",
           "nota": "Edición identificada; no asumir identidad con Historia de los indios.",
           "categoria": "edicion"
+        },
+        {
+          "titulo": "Historia de los indios, tratado I, cap. I",
+          "url": "https://www.biblioteca-antologica.org/es/wp-content/uploads/2018/03/MOTOLIN%C3%8DA-Historia-de-la-Nueva-Espa%C3%B1a.pdf",
+          "estado": "pasaje consultado; página PDF inspeccionada",
+          "nota": "Marco de las diez plagas; edición base no identificada.",
+          "categoria": "edicion",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
+        },
+        {
+          "titulo": "Memoriales, cap. XVI, edición 1903",
+          "url": "https://amatl.com.mx/tlahtolli/motolinia-memoriales-calendario",
+          "estado": "descripción de facsímil consultada",
+          "nota": "Manuscrito JGI XXXI según descripción; calendario en cuaderno aparte.",
+          "categoria": "edicion",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
+        },
+        {
+          "titulo": "Ramírez: crítica de Historia y carta de Motolinía",
+          "url": "https://www.cervantesvirtual.com/obra-visor/coleccion-de-documentos-para-la-historia-de-mexicotomo-primero--0/html/p0000003.htm",
+          "estado": "estudio y extractos consultados",
+          "nota": "Distinción de registros discursivos y contextos de producción.",
+          "categoria": "estudio",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-14"
         }
       ],
       "estado": "candidato",
       "alcance": "principal",
-      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente.",
+      "nota_revision": "Incorporación de v0.3.0: identificación bibliográfica inicial; cotejo primario pendiente. Tratado I, I consultado; Memoriales y calendario no identificables automáticamente; manuscrito JGI XXXI por corroborar.",
       "origen": "Rivas Castro (2000), Cuicuilco 7(20), pp. 13–32; localizadores en esta ficha.",
       "texto_local": false,
       "evaluacion_corpus": {
@@ -2303,6 +2393,102 @@
       "estado_cotejo": "Pasajes consultados; filiación no demostrada.",
       "direccion_semantica": "no direccional",
       "convencion_direccion": "Comparación de declaraciones, no filiación; sin flecha."
+    },
+    {
+      "id": "R-025",
+      "origen": "CC-008",
+      "destino": "CC-027",
+      "tipo": "préstamo textual identificado en cotejo publicado",
+      "certeza": "probable",
+      "evidencia": "UNAM identifica transcripción de Gómara con variantes.",
+      "referencias": [
+        "B93"
+      ],
+      "evidencias": [],
+      "localizador": "Torquemada IV.I; Gómara I–II",
+      "estado_cotejo": "identificación por tabla de cotejo académico; falta confrontación primaria propia",
+      "direccion_semantica": "direccional",
+      "convencion_direccion": "antecedente hacia recepción; no afirmar independencia ni filiación global"
+    },
+    {
+      "id": "R-026",
+      "origen": "CC-018",
+      "destino": "CC-027",
+      "tipo": "préstamo textual identificado en cotejo publicado",
+      "certeza": "probable",
+      "evidencia": "UNAM identifica copia extensa de Herrera, con intervenciones de Torquemada.",
+      "referencias": [
+        "B93"
+      ],
+      "evidencias": [],
+      "localizador": "Torquemada IV.IX, Herrera década II, IV.VII; también IV.XXXVII",
+      "estado_cotejo": "identificación por tabla de cotejo académico; falta confrontación primaria propia",
+      "direccion_semantica": "direccional",
+      "convencion_direccion": "antecedente hacia recepción; no afirmar independencia ni filiación global"
+    },
+    {
+      "id": "R-027",
+      "origen": "CC-013",
+      "destino": "CC-018",
+      "tipo": "préstamo mediado identificado en cotejo publicado",
+      "certeza": "probable",
+      "evidencia": "UNAM indica que Herrera tomó pasaje de Muñoz Camargo que luego pasa a Torquemada IV.XXXVII.",
+      "referencias": [
+        "B93"
+      ],
+      "evidencias": [],
+      "localizador": "Muñoz Camargo II.III–IV; Herrera década II, VI.XII",
+      "estado_cotejo": "identificación por tabla de cotejo académico; falta confrontación primaria propia",
+      "direccion_semantica": "direccional",
+      "convencion_direccion": "antecedente hacia recepción; no afirmar independencia ni filiación global"
+    },
+    {
+      "id": "R-028",
+      "origen": "CC-011",
+      "destino": "CC-027",
+      "tipo": "préstamos y recepción identificados en cotejo publicado",
+      "certeza": "probable",
+      "evidencia": "UNAM identifica citas y empleo de Sahagún XII, no libros I,VIII,XI en estos loci.",
+      "referencias": [
+        "B93"
+      ],
+      "evidencias": [],
+      "localizador": "Torquemada IV.XC, XCIII, XCIX; Sahagún XII.XXXI–XXXIII, XXXVII–XXXVIII",
+      "estado_cotejo": "identificación por tabla de cotejo académico; falta confrontación primaria propia",
+      "direccion_semantica": "direccional",
+      "convencion_direccion": "antecedente hacia recepción; no afirmar independencia ni filiación global"
+    },
+    {
+      "id": "R-029",
+      "origen": "CC-020",
+      "destino": "CC-027",
+      "tipo": "fuente identificada en cotejo publicado",
+      "certeza": "probable",
+      "evidencia": "Tabla UNAM identifica Historia de la nación chichimeca.",
+      "referencias": [
+        "B93"
+      ],
+      "evidencias": [],
+      "localizador": "Torquemada IV.XLIV; Ixtlilxóchitl LXXXV",
+      "estado_cotejo": "identificación por tabla de cotejo académico; falta confrontación primaria propia",
+      "direccion_semantica": "direccional",
+      "convencion_direccion": "antecedente hacia recepción; no afirmar independencia ni filiación global"
+    },
+    {
+      "id": "R-030",
+      "origen": "CC-023",
+      "destino": "CC-027",
+      "tipo": "reconocimiento de información según cotejo publicado",
+      "certeza": "probable",
+      "evidencia": "Tabla UNAM indica declaración de información recibida de Tovar, sin acreditar manuscrito exacto.",
+      "referencias": [
+        "B93"
+      ],
+      "evidencias": [],
+      "localizador": "Torquemada IV.CIII",
+      "estado_cotejo": "identificación por tabla de cotejo académico; falta confrontación primaria propia",
+      "direccion_semantica": "direccional",
+      "convencion_direccion": "antecedente hacia recepción; no afirmar independencia ni filiación global"
     }
   ],
   "bib": [
@@ -3001,6 +3187,78 @@
       "categoria": "edicion",
       "consulta": "pasaje consultado en transcripción digital",
       "nota": "Durán distingue el seguimiento de una historia previa de las reivindicaciones de prestigio local recogidas oralmente, cuya fiabilidad cuestiona. No identifica por sí solo la Crónica X."
+    },
+    {
+      "id": "B88",
+      "referencia": "Fernández de Oviedo y Valdés, Gonzalo. Historia general y natural de las Indias, segunda parte, libro XXXV. Early Modern Spain, King’s College London.",
+      "url": "https://ems.kcl.ac.uk/content/etext/e001.html",
+      "categoria": "edicion",
+      "consulta": "Proemio consultado",
+      "nota": "Remite a libro XXXIII y registra conversación personal de 1525 con Narváez; no se ha consultado libro XXXIII."
+    },
+    {
+      "id": "B89",
+      "referencia": "Crónica mexicana (atribución tradicional a Hernando Alvarado Tezozómoc), caps. CII–CX, transcripción digital Amatl de edición antigua.",
+      "url": "https://amatl.com.mx/cronista/tezozomoc-cronica-mexicana-parte-9",
+      "categoria": "edicion",
+      "consulta": "Último capítulo consultado",
+      "nota": "La transcripción llega al recibimiento en Tlaxcala y anuncia otro cuaderno. No atribuir autoría definitivamente ni confundir con edición de Kraus 117."
+    },
+    {
+      "id": "B90",
+      "referencia": "Alva Ixtlilxóchitl, Fernando de. Historia de la nación chichimeca. En Obras históricas, ed. Alfredo Chavero, t. II, México, 1892. Dedicatoria y prólogo.",
+      "url": "https://amatl.com.mx/cronista/ixtlilxochitl-historia-chichimeca-parte-1",
+      "categoria": "edicion",
+      "consulta": "Dedicatoria consultada",
+      "nota": "Declara recopilación de pinturas, anales y cantos y consulta de informantes; no presume transparencia de su traducción."
+    },
+    {
+      "id": "B91",
+      "referencia": "Motolinía, Toribio de Benavente. Historia de los indios de la Nueva España, tratado I, capítulo I. Biblioteca Antológica, edición digital (edición base no especificada en la página consultada).",
+      "url": "https://www.biblioteca-antologica.org/es/wp-content/uploads/2018/03/MOTOLIN%C3%8DA-Historia-de-la-Nueva-Espa%C3%B1a.pdf",
+      "categoria": "edicion",
+      "consulta": "Texto y página 13 del PDF consultados",
+      "nota": "Marco providencial de las diez plagas; no tomar sus cifras ni etiologías médicas como hechos demostrados."
+    },
+    {
+      "id": "B92",
+      "referencia": "León-Portilla, Miguel (comp.). Visión de los vencidos, cap. XV, Cantares tristes de la conquista. Reproducción digital Pueblos Originarios.",
+      "url": "https://inference.pueblosoriginarios.com/textos/vencidos/15.html",
+      "categoria": "edicion",
+      "consulta": "Fragmentos en traducción consultados",
+      "nota": "El primer canto se atribuye a Cantares mexicanos; el segundo a los Anales de Tlatelolco. No confundir las piezas; verificar traducciones, páginas, folios y edición original."
+    },
+    {
+      "id": "B93",
+      "referencia": "Seminario de Fuentes de Tradición Indígena, Tablas de análisis de las fuentes, libro IV. En Juan de Torquemada, Monarquía indiana, vol. VII, UNAM, pp. 167–179.",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/monarquia/volumen/07/miv7012.pdf",
+      "categoria": "especializada",
+      "consulta": "Tabla de fuentes consultada en texto extraído",
+      "nota": "Identifica préstamos capítulo a capítulo; imágenes de las páginas no recuperadas. Es cotejo publicado, no colación propia."
+    },
+    {
+      "id": "B94",
+      "referencia": "Motolinía, Memoriales, cap. XVI y Calendario de toda la Yndica gente. Ed. Luis García Pimentel, México, 1903, pp. 35–59. Descripción y facsímil parcial en Amatl.",
+      "url": "https://amatl.com.mx/tlahtolli/motolinia-memoriales-calendario",
+      "categoria": "edicion",
+      "consulta": "Descripción consultada",
+      "nota": "Separa capítulo XVI y calendario en cuaderno y letra aparte; manuscrito Benson JGI XXXI según descripción, catálogo custodio pendiente."
+    },
+    {
+      "id": "B95",
+      "referencia": "Amatl. Manuscrito Tovar: descripción de estructura material y calendario.",
+      "url": "https://amatl.com.mx/cronista/manuscrito-tovar",
+      "categoria": "documento",
+      "consulta": "Descripción y localizadores consultados",
+      "nota": "Cartas al principio, relación ff. 1–58, ritos ff. 59–81. Confirmar foliación en original JCB; no se han inspeccionado imágenes."
+    },
+    {
+      "id": "B96",
+      "referencia": "Ramírez, José Fernando. Estudio sobre Motolinía en Colección de documentos para la historia de México, t. I, México, 1858, pp. CXLVII–CXLIX.",
+      "url": "https://www.cervantesvirtual.com/obra-visor/coleccion-de-documentos-para-la-historia-de-mexicotomo-primero--0/html/p0000003.htm",
+      "categoria": "especializada",
+      "consulta": "Estudio y citas primarias consultados",
+      "nota": "Confronta las diez plagas de la Historia con la carta al emperador; no tomar paráfrasis del editor por texto del fraile."
     }
   ],
   "compar": [
@@ -3284,6 +3542,66 @@
         }
       ],
       "estado": "Cinco transcripciones y dos estudios filológicos; cotejo manuscrito y 1585 pendiente."
+    },
+    {
+      "id": "D08",
+      "titulo": "Compilación y mediación: fuentes del libro IV de Torquemada",
+      "documentos": [
+        "CC-027",
+        "CC-008",
+        "CC-018",
+        "CC-013",
+        "CC-011",
+        "CC-020",
+        "CC-023"
+      ],
+      "pregunta": "¿Cuándo una coincidencia procede de un intermediario y no de lectura independiente?",
+      "pasajes": [
+        {
+          "id": "CC-027",
+          "localizador": "IV.I, IX, XXXVII, XLIV, LXVI, XC, XCIII, XCIX, CIII",
+          "observacion": "Tabla de cotejo UNAM pp. 167–179; evidencia secundaria, colación propia pendiente.",
+          "evidencias": []
+        }
+      ],
+      "estado": "Análisis de cotejo publicado. Distinción de préstamos directos y mediados; contrastar originales."
+    },
+    {
+      "id": "D09",
+      "titulo": "Memoria de derrota y efectos de la conquista",
+      "documentos": [
+        "CC-007",
+        "CC-012",
+        "CC-028"
+      ],
+      "pregunta": "¿Cómo se articula la pérdida colectiva en la memoria poética y en la interpretación franciscana?",
+      "pasajes": [
+        {
+          "id": "CC-007",
+          "localizador": "Visión de los vencidos XV, segundo fragmento",
+          "observacion": "Experiencia colectiva traducida; fuente y fecha por cotejar.",
+          "evidencias": [
+            "E-025"
+          ]
+        },
+        {
+          "id": "CC-012",
+          "localizador": "Visión de los vencidos XV, primer canto",
+          "observacion": "Lamento poético; distinguir fecha de composición del manuscrito.",
+          "evidencias": [
+            "E-024"
+          ]
+        },
+        {
+          "id": "CC-028",
+          "localizador": "Historia, tratado I, cap. I",
+          "observacion": "Marco providencial de las plagas.",
+          "evidencias": [
+            "E-023"
+          ]
+        }
+      ],
+      "estado": "Comparación selectiva de géneros; traducciones antológicas no cotejadas."
     }
   ],
   "chron": [
@@ -3359,13 +3677,13 @@
     "nucleo": 20,
     "candidatos": 18,
     "nodos_hipoteticos": 2,
-    "relaciones": 23,
+    "relaciones": 29,
     "documentadas": 7,
-    "probables": 9,
+    "probables": 15,
     "hipoteticas": 7,
-    "recursos": 107,
-    "bibliografia": 87,
-    "expedientes": 7
+    "recursos": 117,
+    "bibliografia": 96,
+    "expedientes": 9
   },
   "paragraphs": [
     "Crónicas y documentos de la conquista de México",
@@ -3698,6 +4016,72 @@
       "verificacion": "V3",
       "alcance": "Durán distingue el seguimiento de una historia previa de las reivindicaciones de prestigio local recogidas oralmente, cuya fiabilidad cuestiona. No identifica por sí solo la Crónica X.",
       "fecha_consulta": "2026-12-13"
+    },
+    {
+      "id": "E-020",
+      "documento": "CC-006",
+      "localizador": "Historia general, libro XXXV, proemio",
+      "cita": "lo cual el mismo Pánfilo de Narváez me certificó en Toledo",
+      "url": "https://ems.kcl.ac.uk/content/etext/e001.html",
+      "acceso": "pasaje consultado en edición digital",
+      "verificacion": "V3",
+      "alcance": "Oviedo declara conversación con Narváez en 1525 y remite a libro XXXIII para conflicto con Cortés. Testimonio de información, no garantía de verdad.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-021",
+      "documento": "CC-017",
+      "localizador": "Crónica mexicana, cap. CX, final",
+      "cita": "como adelante se dirá en otro cuaderno",
+      "url": "https://amatl.com.mx/cronista/tezozomoc-cronica-mexicana-parte-9",
+      "acceso": "pasaje consultado en edición digital",
+      "verificacion": "V3",
+      "alcance": "La edición consultada termina con estancia en Tlaxcala y anuncia continuación. No contiene relato completo de caída de 1521; no inferir estado exacto del Kraus 117.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-022",
+      "documento": "CC-020",
+      "localizador": "Historia de la nación chichimeca, dedicatoria",
+      "cita": "entera relación y conocimiento de las pinturas y caracteres",
+      "url": "https://amatl.com.mx/cronista/ixtlilxochitl-historia-chichimeca-parte-1",
+      "acceso": "pasaje consultado en edición digital",
+      "verificacion": "V3",
+      "alcance": "Ixtlilxóchitl declara reunir pinturas, anales, cantos y consultar principales; dice haber hallado dos informantes capaces de interpretarlos. Declaración de método, no certificación de independencia.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-023",
+      "documento": "CC-028",
+      "localizador": "Historia de los indios, tratado I, cap. I, PDF p. 13",
+      "cita": "con diez plagas trabajosas",
+      "url": "https://www.biblioteca-antologica.org/es/wp-content/uploads/2018/03/MOTOLIN%C3%8DA-Historia-de-la-Nueva-Espa%C3%B1a.pdf",
+      "acceso": "pasaje consultado en edición digital",
+      "verificacion": "V3",
+      "alcance": "Motolinía encuadra daños en lenguaje providencial; primera plaga viruelas. No certificar cifras epidemiológicas ni explicaciones etiológicas del texto.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-024",
+      "documento": "CC-012",
+      "localizador": "Visión de los vencidos, cap. XV, Se ha perdido el pueblo mexica",
+      "cita": "El llanto se extiende",
+      "url": "https://inference.pueblosoriginarios.com/textos/vencidos/15.html",
+      "acceso": "fragmento consultado en traducción antológica",
+      "verificacion": "V3 fragmento traducido; no original",
+      "alcance": "Traducción de fragmento que el compilador atribuye a Cantares mexicanos; memoria poética de pérdida. Fecha aproximada de 1523 es hipótesis editorial. Original y folio pendientes.",
+      "fecha_consulta": "2026-12-14"
+    },
+    {
+      "id": "E-025",
+      "documento": "CC-007",
+      "localizador": "Visión de los vencidos, cap. XV, Los últimos días del sitio de Tenochtitlan",
+      "cita": "Se nos puso precio",
+      "url": "https://inference.pueblosoriginarios.com/textos/vencidos/15.html",
+      "acceso": "fragmento consultado en traducción antológica",
+      "verificacion": "V3 fragmento traducido; no original",
+      "alcance": "Traducción de fragmento atribuido por el compilador al manuscrito de 1528; formula experiencia colectiva de degradación. No confundir con primer canto de Cantares; fecha del manuscrito y localizador exacto pendientes.",
+      "fecha_consulta": "2026-12-14"
     }
   ],
   "acquisition": [
