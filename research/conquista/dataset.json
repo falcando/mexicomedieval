@@ -4,7 +4,7 @@
     "commit": "66c8ef90ea965b61b86e33017fe9d70e6af8c4ce",
     "fecha": "2026-12-13",
     "estado": "trabajo documental; no depositable",
-    "ultimo_commit_base": "3179f90312d9760569ab7aae60d97bb54a90e783",
+    "ultimo_commit_base": "7d8ffdee881f2dc1e85199b87c874d51248e533a",
     "fecha_revision": "2026-12-13"
   },
   "legacy_records": [
@@ -496,6 +496,15 @@
           "nota": "pp. 90–91; versión 1585 modifica discurso y responsabilidad. Texto primario citado por estudio, no consultado en edición crítica 2026.",
           "copia_local": false,
           "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Sahagún, libro XII, edición Kingsborough (1830), transcripción Amatl",
+          "url": "https://amatl.com.mx/cronista/sahagun-historia-general-libro-12-parte-1",
+          "estado": "pasaje consultado en transcripción digital",
+          "nota": "El capítulo castellano consultado no identifica la causa de muerte; no prueba el contenido de la columna nahua o la redacción de 1585.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13",
+          "categoria": "edicion"
         }
       ],
       "nota_revision": "Distinguir columnas castellana y nahua del Florentino, y redacción castellana de 1585, Ms. 811 de Montserrat; edición crítica 2026 localizada. Baudot 2002 y Pastrana permiten identificar diferencias de atribución de responsabilidad y discurso entre versiones, pero no sustituyen colación primaria.",
@@ -665,6 +674,15 @@
           "nota": "Enlace heredado; no comprobado en esta revisión.",
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
+        },
+        {
+          "titulo": "Durán, edición Ramírez (1867), transcripción Amatl, parte 13",
+          "url": "https://amatl.com.mx/cronista/duran-historia-de-las-indias-parte-13",
+          "estado": "pasaje consultado en transcripción digital",
+          "nota": "Durán distingue el seguimiento de una historia previa de las reivindicaciones de prestigio local recogidas oralmente, cuya fiabilidad cuestiona. No identifica por sí solo la Crónica X.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13",
           "categoria": "edicion"
         }
       ],
@@ -4327,6 +4345,32 @@
       "categoria": "procedencia",
       "estado_derechos": "Enlace; no autorización implícita de reproducción",
       "estado_verificacion": "V0"
+    },
+    {
+      "id": "RC-011-05",
+      "legacy_id": "CC-011",
+      "titulo": "Sahagún, libro XII, edición Kingsborough (1830), transcripción Amatl",
+      "url": "https://amatl.com.mx/cronista/sahagun-historia-general-libro-12-parte-1",
+      "estado": "pasaje consultado en transcripción digital",
+      "nota": "El capítulo castellano consultado no identifica la causa de muerte; no prueba el contenido de la columna nahua o la redacción de 1585.",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-13",
+      "categoria": "edicion",
+      "estado_derechos": "Enlace; no autorización implícita de reproducción",
+      "estado_verificacion": "V3"
+    },
+    {
+      "id": "RC-015-03",
+      "legacy_id": "CC-015",
+      "titulo": "Durán, edición Ramírez (1867), transcripción Amatl, parte 13",
+      "url": "https://amatl.com.mx/cronista/duran-historia-de-las-indias-parte-13",
+      "estado": "pasaje consultado en transcripción digital",
+      "nota": "Durán distingue el seguimiento de una historia previa de las reivindicaciones de prestigio local recogidas oralmente, cuya fiabilidad cuestiona. No identifica por sí solo la Crónica X.",
+      "copia_local": false,
+      "fecha_consulta": "2026-12-13",
+      "categoria": "edicion",
+      "estado_derechos": "Enlace; no autorización implícita de reproducción",
+      "estado_verificacion": "V3"
     }
   ],
   "claims": [
@@ -4749,6 +4793,32 @@
         "B85"
       ],
       "estado": "referencia indexada; imagen y procedencia por comprobar"
+    },
+    {
+      "id": "AF-037",
+      "legacy_id": "CC-011",
+      "tipo": "observación textual",
+      "texto": "El capítulo castellano consultado no identifica la causa de muerte; no prueba el contenido de la columna nahua o la redacción de 1585.",
+      "evidencias": [
+        "E-018"
+      ],
+      "bibliografia": [
+        "B86"
+      ],
+      "estado": "pasaje consultado; no colación de manuscrito"
+    },
+    {
+      "id": "AF-038",
+      "legacy_id": "CC-015",
+      "tipo": "observación textual",
+      "texto": "Durán distingue el seguimiento de una historia previa de las reivindicaciones de prestigio local recogidas oralmente, cuya fiabilidad cuestiona. No identifica por sí solo la Crónica X.",
+      "evidencias": [
+        "E-019"
+      ],
+      "bibliografia": [
+        "B87"
+      ],
+      "estado": "pasaje consultado; no colación de manuscrito"
     }
   ],
   "passages": [
@@ -4941,6 +5011,28 @@
       "acceso": "pasaje consultado en transcripción digital",
       "verificacion": "V3",
       "alcance": "Tapia atribuye a Cortés prudencia declarada ante conflictos tributarios; en el mismo relato se reconoce su interés en la discordia. No asumir legitimidad de pretensiones.",
+      "fecha_consulta": "2026-12-13"
+    },
+    {
+      "id": "E-018",
+      "documento": "CC-011",
+      "localizador": "Libro XII, cap. XXIII, paginación individual pendiente",
+      "cita": "hallaron los Mexicanos muertos á Motecuzuma y el gobernador del Tlatilulco",
+      "url": "https://amatl.com.mx/cronista/sahagun-historia-general-libro-12-parte-1",
+      "acceso": "pasaje consultado en transcripción digital",
+      "verificacion": "V3",
+      "alcance": "El capítulo castellano consultado no identifica la causa de muerte; no prueba el contenido de la columna nahua o la redacción de 1585.",
+      "fecha_consulta": "2026-12-13"
+    },
+    {
+      "id": "E-019",
+      "documento": "CC-015",
+      "localizador": "Tomo I, cap. LXIV, inicio, paginación individual pendiente",
+      "cita": "Basta poner meramente lo que esta ystoria va contando",
+      "url": "https://amatl.com.mx/cronista/duran-historia-de-las-indias-parte-13",
+      "acceso": "pasaje consultado en transcripción digital",
+      "verificacion": "V3",
+      "alcance": "Durán distingue el seguimiento de una historia previa de las reivindicaciones de prestigio local recogidas oralmente, cuya fiabilidad cuestiona. No identifica por sí solo la Crónica X.",
       "fecha_consulta": "2026-12-13"
     }
   ],
@@ -6026,6 +6118,22 @@
       "categoria": "documento",
       "consulta": "Referencia a reproducción indexada",
       "nota": "La leyenda coincide con título buscado; falta comprobar imagen, custodio, signatura y procedencia. No equiparar con plano 1794 de Amoxcalli."
+    },
+    {
+      "id": "B86",
+      "referencia": "Bernardino de Sahagún, Historia general, libro XII, ed. Kingsborough, Antiquities of Mexico, VII (Londres, 1830), pp. 414–447; transcripción Amatl.",
+      "url": "https://amatl.com.mx/cronista/sahagun-historia-general-libro-12-parte-1",
+      "categoria": "edicion",
+      "consulta": "pasaje consultado en transcripción digital",
+      "nota": "El capítulo castellano consultado no identifica la causa de muerte; no prueba el contenido de la columna nahua o la redacción de 1585."
+    },
+    {
+      "id": "B87",
+      "referencia": "Diego Durán, Historia de las Indias, ed. José F. Ramírez, I (México, 1867), pp. 493–530; transcripción Amatl.",
+      "url": "https://amatl.com.mx/cronista/duran-historia-de-las-indias-parte-13",
+      "categoria": "edicion",
+      "consulta": "pasaje consultado en transcripción digital",
+      "nota": "Durán distingue el seguimiento de una historia previa de las reivindicaciones de prestigio local recogidas oralmente, cuya fiabilidad cuestiona. No identifica por sí solo la Crónica X."
     }
   ],
   "comparisons": [
@@ -6104,23 +6212,25 @@
     },
     {
       "id": "D07",
-      "resultado": "Cortés y Bernal convergen en atribución indígena, Acosta registra disenso, Muñoz Camargo transmite una versión de bautismo incompatible con Bernal. Los estudios de Baudot y Pastrana muestran diferencias entre columnas y redacción de 1585. La pluralidad no determina un hecho médico ni una genealogía textual.",
+      "resultado": "Cortés y Bernal convergen en atribución indígena, Acosta registra disenso, Muñoz Camargo transmite una versión de bautismo incompatible con Bernal. Los estudios de Baudot y Pastrana muestran diferencias entre columnas y redacción de 1585. La pluralidad no determina un hecho médico ni una genealogía textual. La edición castellana de Kingsborough, cap. XXIII, confirma la omisión de la causa en ese pasaje.",
       "bibliografia": [
         "B16",
         "B48",
         "B69",
         "B70",
         "B68",
-        "B50"
+        "B50",
+        "B86"
       ],
       "evidencias": [
         "E-011",
         "E-012",
         "E-013",
         "E-014",
-        "E-015"
+        "E-015",
+        "E-018"
       ],
-      "estado": "confrontación selectiva de cuatro textos; Sahagún por cotejo publicado"
+      "estado": "confrontación selectiva de cinco textos; columna nahua y 1585 por cotejo publicado"
     }
   ],
   "chronology": [
@@ -6520,7 +6630,7 @@
     {
       "modulo": "M3",
       "estado": "parcial",
-      "evidencia": "17 pasajes, siete añadidos; 26 nuevas pruebas/consultas; matriz de 38 fichas y 15 solicitudes condicionales. Colación no exhaustiva."
+      "evidencia": "19 pasajes; 28 nuevas pruebas/consultas; 38 fichas auditadas; 15 solicitudes registradas, una mitigada. Colación no exhaustiva."
     },
     {
       "modulo": "M4",
@@ -6545,7 +6655,7 @@
     {
       "modulo": "M8",
       "estado": "parcial",
-      "evidencia": "62 comprobaciones ejecutadas en JavaScript; cero fallos. No implican cotejo histórico, ni ejecución del script Node."
+      "evidencia": "62 comprobaciones previas; unicidades actualizadas y comprobación adicional. No implica cotejo histórico completo ni ejecución Node."
     },
     {
       "modulo": "M9",
@@ -6587,17 +6697,17 @@
     {
       "name": "unicidad resources",
       "ok": true,
-      "detail": "105 registros"
+      "detail": "107 registros"
     },
     {
       "name": "unicidad claims",
       "ok": true,
-      "detail": "36 registros"
+      "detail": "38 registros"
     },
     {
       "name": "unicidad passages",
       "ok": true,
-      "detail": "17 registros"
+      "detail": "19 registros"
     },
     {
       "name": "unicidad relations",
@@ -6607,7 +6717,7 @@
     {
       "name": "unicidad bibliography",
       "ok": true,
-      "detail": "85 registros"
+      "detail": "87 registros"
     },
     {
       "name": "unicidad comparisons",
@@ -6657,7 +6767,7 @@
     {
       "name": "unicidad editions",
       "ok": true,
-      "detail": "49 registros"
+      "detail": "51 registros"
     },
     {
       "name": "unicidad agents",
@@ -6873,6 +6983,11 @@
       "name": "doce procedencias originales conservadas",
       "ok": true,
       "detail": ""
+    },
+    {
+      "name": "integridad de dos pasajes y recursos alternativos",
+      "ok": true,
+      "detail": "Referencias nuevas, recursos, derechos y enlaces comprobados"
     }
   ],
   "prospects": [
@@ -16626,6 +16741,26 @@
       "estado": "índice editorial localizado",
       "nota": "Unidad textual identificada en el índice; texto y folios pendientes de consulta directa.",
       "alcance": "Recurso editorial; desambiguación de edición y testimonio por comprobar"
+    },
+    {
+      "id": "ED-011-05",
+      "legacy_id": "CC-011",
+      "resource_id": "RC-011-05",
+      "titulo": "Sahagún, libro XII, edición Kingsborough (1830), transcripción Amatl",
+      "url": "https://amatl.com.mx/cronista/sahagun-historia-general-libro-12-parte-1",
+      "estado": "pasaje consultado en transcripción digital",
+      "nota": "El capítulo castellano consultado no identifica la causa de muerte; no prueba el contenido de la columna nahua o la redacción de 1585.",
+      "alcance": "Transcripción de edición antigua, no cotejada con facsímil"
+    },
+    {
+      "id": "ED-015-03",
+      "legacy_id": "CC-015",
+      "resource_id": "RC-015-03",
+      "titulo": "Durán, edición Ramírez (1867), transcripción Amatl, parte 13",
+      "url": "https://amatl.com.mx/cronista/duran-historia-de-las-indias-parte-13",
+      "estado": "pasaje consultado en transcripción digital",
+      "nota": "Durán distingue el seguimiento de una historia previa de las reivindicaciones de prestigio local recogidas oralmente, cuya fiabilidad cuestiona. No identifica por sí solo la Crónica X.",
+      "alcance": "Transcripción de edición antigua, no cotejada con facsímil"
     }
   ],
   "agent_links": [
@@ -18487,6 +18622,24 @@
       "distribucion": "Solo enlace y metadatos; sin imágenes ni textos extensos ajenos",
       "licencia": "no confirmada",
       "estado": "revisar derechos antes de depósito"
+    },
+    {
+      "resource_id": "RC-011-05",
+      "legacy_id": "CC-011",
+      "url": "https://amatl.com.mx/cronista/sahagun-historia-general-libro-12-parte-1",
+      "tipo": "edicion",
+      "distribucion": "Enlace y cita breve",
+      "licencia": "edición histórica de dominio público; licencia de transcripción digital no confirmada",
+      "estado": "revisar derechos antes de depósito"
+    },
+    {
+      "resource_id": "RC-015-03",
+      "legacy_id": "CC-015",
+      "url": "https://amatl.com.mx/cronista/duran-historia-de-las-indias-parte-13",
+      "tipo": "edicion",
+      "distribucion": "Enlace y cita breve",
+      "licencia": "edición histórica de dominio público; licencia de transcripción digital no confirmada",
+      "estado": "revisar derechos antes de depósito"
     }
   ],
   "link_audit": [
@@ -18747,6 +18900,18 @@
       "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/568/chimalpahin_conquista.html",
       "fecha": "2026-12-13",
       "resultado": "índice localizado, apertura bloqueada"
+    },
+    {
+      "legacy_id": "CC-011",
+      "url": "https://amatl.com.mx/cronista/sahagun-historia-general-libro-12-parte-1",
+      "fecha": "2026-12-13",
+      "resultado": "apertura correcta; pasaje leído"
+    },
+    {
+      "legacy_id": "CC-015",
+      "url": "https://amatl.com.mx/cronista/duran-historia-de-las-indias-parte-13",
+      "fecha": "2026-12-13",
+      "resultado": "apertura correcta; pasaje leído"
     }
   ],
   "link_inventory": [
@@ -19589,6 +19754,22 @@
       "estado_heredado": "referencia secundaria",
       "prueba_esta_pasada": "no reconsultado en las pasadas registradas",
       "fecha_prueba": ""
+    },
+    {
+      "resource_id": "RC-011-05",
+      "legacy_id": "CC-011",
+      "url": "https://amatl.com.mx/cronista/sahagun-historia-general-libro-12-parte-1",
+      "estado_heredado": "pasaje consultado en transcripción digital",
+      "prueba_esta_pasada": "apertura correcta; pasaje leído",
+      "fecha_prueba": "2026-12-13"
+    },
+    {
+      "resource_id": "RC-015-03",
+      "legacy_id": "CC-015",
+      "url": "https://amatl.com.mx/cronista/duran-historia-de-las-indias-parte-13",
+      "estado_heredado": "pasaje consultado en transcripción digital",
+      "prueba_esta_pasada": "apertura correcta; pasaje leído",
+      "fecha_prueba": "2026-12-13"
     }
   ],
   "acquisition_requests": [
@@ -19658,9 +19839,9 @@
       "ficha": "CC-015",
       "material": "Diego Durán, Historia de las Indias de Nueva España e islas de Tierra Firme, edición crítica o tomo I de Ramírez",
       "url": "https://www.cervantesvirtual.com/obra-visor/historia-de-las-indias-de-nueva-espana-y-islas-de-tierra-firme-tomo-i--0/html/",
-      "obstaculo": "Índice abierto pero dos páginas de capítulo no cargaron.",
-      "accion_usuario": "Si abre en navegador, descargar o aportar edición de sección de conquista y estudio crítico.",
-      "estado": "solicitud condicional: no asumir inexistencia ni necesidad de compra"
+      "obstaculo": "Cervantes falló; transcripción Ramírez 1867 localizada y consultada en Amatl.",
+      "accion_usuario": "No hace falta obtener la edición antigua. Aportar edición crítica solo si se dispone de ella.",
+      "estado": "mitigada por ruta digital alternativa; edición crítica condicional"
     },
     {
       "id": "HUM-08",
@@ -19849,10 +20030,10 @@
     {
       "id": "CC-011",
       "nombre": "Sahagún, libro XII",
-      "pasajes_directos": 0,
-      "afirmaciones": 3,
-      "nivel": "descripción o recurso consultado; verificar tipo",
-      "pendiente": "Recuperar columnas del Florentino y edición 1585 de Pastrana 2026; cotejar capítulos XXIII y XXXIII, otros episodios.",
+      "pasajes_directos": 1,
+      "afirmaciones": 4,
+      "nivel": "pasaje de edición antigua en transcripción digital consultado; colación pendiente",
+      "pendiente": "Colacionar columnas castellana y nahua del Florentino y redacción 1585; cap. XXIII castellano de Kingsborough consultado.",
       "adquisicion_condicional": [
         "HUM-02"
       ],
@@ -19891,10 +20072,10 @@
     {
       "id": "CC-015",
       "nombre": "Durán",
-      "pasajes_directos": 0,
-      "afirmaciones": 0,
-      "nivel": "registro heredado o localizado; no lectura primaria acreditada",
-      "pendiente": "Recuperar edición Durán: índice abierto pero capítulos fallan; colacionar con Tovar, Tezozómoc, Acosta.",
+      "pasajes_directos": 1,
+      "afirmaciones": 1,
+      "nivel": "pasaje de edición antigua en transcripción digital consultado; colación pendiente",
+      "pendiente": "Transcripción Ramírez 1867 recuperada, cap. LXIV consultado; consultar sección de conquista y cotejar con manuscrito y Tovar, Tezozómoc y Acosta.",
       "adquisicion_condicional": [
         "HUM-07"
       ],

@@ -488,6 +488,15 @@
           "nota": "pp. 90–91; versión 1585 modifica discurso y responsabilidad. Texto primario citado por estudio, no consultado en edición crítica 2026.",
           "copia_local": false,
           "fecha_consulta": "2026-12-13"
+        },
+        {
+          "titulo": "Sahagún, libro XII, edición Kingsborough (1830), transcripción Amatl",
+          "url": "https://amatl.com.mx/cronista/sahagun-historia-general-libro-12-parte-1",
+          "estado": "pasaje consultado en transcripción digital",
+          "nota": "El capítulo castellano consultado no identifica la causa de muerte; no prueba el contenido de la columna nahua o la redacción de 1585.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13",
+          "categoria": "edicion"
         }
       ],
       "nota_revision": "Distinguir columnas castellana y nahua del Florentino, y redacción castellana de 1585, Ms. 811 de Montserrat; edición crítica 2026 localizada. Baudot 2002 y Pastrana permiten identificar diferencias de atribución de responsabilidad y discurso entre versiones, pero no sustituyen colación primaria.",
@@ -657,6 +666,15 @@
           "nota": "Enlace heredado; no comprobado en esta revisión.",
           "copia_local": false,
           "fecha_consulta": "2026-12-12",
+          "categoria": "edicion"
+        },
+        {
+          "titulo": "Durán, edición Ramírez (1867), transcripción Amatl, parte 13",
+          "url": "https://amatl.com.mx/cronista/duran-historia-de-las-indias-parte-13",
+          "estado": "pasaje consultado en transcripción digital",
+          "nota": "Durán distingue el seguimiento de una historia previa de las reivindicaciones de prestigio local recogidas oralmente, cuya fiabilidad cuestiona. No identifica por sí solo la Crónica X.",
+          "copia_local": false,
+          "fecha_consulta": "2026-12-13",
           "categoria": "edicion"
         }
       ],
@@ -2967,6 +2985,22 @@
       "categoria": "documento",
       "consulta": "Referencia a reproducción indexada",
       "nota": "La leyenda coincide con título buscado; falta comprobar imagen, custodio, signatura y procedencia. No equiparar con plano 1794 de Amoxcalli."
+    },
+    {
+      "id": "B86",
+      "referencia": "Bernardino de Sahagún, Historia general, libro XII, ed. Kingsborough, Antiquities of Mexico, VII (Londres, 1830), pp. 414–447; transcripción Amatl.",
+      "url": "https://amatl.com.mx/cronista/sahagun-historia-general-libro-12-parte-1",
+      "categoria": "edicion",
+      "consulta": "pasaje consultado en transcripción digital",
+      "nota": "El capítulo castellano consultado no identifica la causa de muerte; no prueba el contenido de la columna nahua o la redacción de 1585."
+    },
+    {
+      "id": "B87",
+      "referencia": "Diego Durán, Historia de las Indias, ed. José F. Ramírez, I (México, 1867), pp. 493–530; transcripción Amatl.",
+      "url": "https://amatl.com.mx/cronista/duran-historia-de-las-indias-parte-13",
+      "categoria": "edicion",
+      "consulta": "pasaje consultado en transcripción digital",
+      "nota": "Durán distingue el seguimiento de una historia previa de las reivindicaciones de prestigio local recogidas oralmente, cuya fiabilidad cuestiona. No identifica por sí solo la Crónica X."
     }
   ],
   "compar": [
@@ -3243,11 +3277,13 @@
         {
           "id": "CC-011",
           "localizador": "Libro XII, cap. XXIII; versión 1585, cap. XXXIII",
-          "observacion": "Según Baudot y Pastrana (B68, B50), las dos columnas iniciales omiten la causa, pero la redacción tardía atribuye responsabilidad a españoles; falta lectura primaria independiente.",
-          "evidencias": []
+          "observacion": "Según Baudot y Pastrana (B68, B50), las dos columnas iniciales omiten la causa, pero la redacción tardía atribuye responsabilidad a españoles; falta lectura primaria independiente. Consultada transcripción castellana de 1830, cap. XXIII, sin causa de muerte explícita.",
+          "evidencias": [
+            "E-018"
+          ]
         }
       ],
-      "estado": "Comparación de cuatro transcripciones consultadas y dos estudios filológicos. No resolver causa ni bautismo; cotejar edición crítica y manuscritos."
+      "estado": "Cinco transcripciones y dos estudios filológicos; cotejo manuscrito y 1585 pendiente."
     }
   ],
   "chron": [
@@ -3327,8 +3363,8 @@
     "documentadas": 7,
     "probables": 9,
     "hipoteticas": 7,
-    "recursos": 105,
-    "bibliografia": 85,
+    "recursos": 107,
+    "bibliografia": 87,
     "expedientes": 7
   },
   "paragraphs": [
@@ -3639,6 +3675,28 @@
       "acceso": "pasaje consultado en transcripción digital",
       "verificacion": "V3",
       "alcance": "Tapia atribuye a Cortés prudencia declarada ante conflictos tributarios; en el mismo relato se reconoce su interés en la discordia. No asumir legitimidad de pretensiones.",
+      "fecha_consulta": "2026-12-13"
+    },
+    {
+      "id": "E-018",
+      "documento": "CC-011",
+      "localizador": "Libro XII, cap. XXIII, paginación individual pendiente",
+      "cita": "hallaron los Mexicanos muertos á Motecuzuma y el gobernador del Tlatilulco",
+      "url": "https://amatl.com.mx/cronista/sahagun-historia-general-libro-12-parte-1",
+      "acceso": "pasaje consultado en transcripción digital",
+      "verificacion": "V3",
+      "alcance": "El capítulo castellano consultado no identifica la causa de muerte; no prueba el contenido de la columna nahua o la redacción de 1585.",
+      "fecha_consulta": "2026-12-13"
+    },
+    {
+      "id": "E-019",
+      "documento": "CC-015",
+      "localizador": "Tomo I, cap. LXIV, inicio, paginación individual pendiente",
+      "cita": "Basta poner meramente lo que esta ystoria va contando",
+      "url": "https://amatl.com.mx/cronista/duran-historia-de-las-indias-parte-13",
+      "acceso": "pasaje consultado en transcripción digital",
+      "verificacion": "V3",
+      "alcance": "Durán distingue el seguimiento de una historia previa de las reivindicaciones de prestigio local recogidas oralmente, cuya fiabilidad cuestiona. No identifica por sí solo la Crónica X.",
       "fecha_consulta": "2026-12-13"
     }
   ],

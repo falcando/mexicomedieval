@@ -29,3 +29,7 @@ Aprobar alcance definitivo, decidir si los testimonios tardíos de Tepeyac son p
 ## Validación
 
 62 pruebas programáticas sin fallos; no equivalen a validación histórica. No se ha ejecutado Node en esta pasada. La ficha antigua INAH de Huamantla contiene enlaces ajenos sospechosos: evitar formularios y credenciales.
+
+### Recuperación alternativa posterior
+
+Sahagún, libro XII, cap. XXIII, Kingsborough 1830 (E-018), y Durán, tomo I, cap. LXIV, Ramírez 1867 (E-019), consultados en transcripción digital. HUM-07 mitigada. Totales: 19 pasajes, 38 afirmaciones, 87 referencias, 107 recursos; 13 fichas con al menos un pasaje directo. No equivalen a colación de manuscritos.
