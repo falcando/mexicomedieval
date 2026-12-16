@@ -50,8 +50,8 @@ export default function SilkiAtlasPage() {
       </p>
       <section aria-labelledby="atlas-heading">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-4">
-          <h2 id="atlas-heading" className="font-headline text-2xl font-bold text-primary">{en ? "Explore the documentary catalogue" : "Explorar el catálogo documental"}</h2>
-          {ready && <a className="rounded-md bg-primary px-5 py-3 text-sm font-medium text-on-primary" href={atlas}>{en ? "Open full screen" : "Abrir a pantalla completa"}</a>}
+          <h2 id="atlas-heading" className="font-headline text-2xl font-bold text-primary">{en ? "Explore the relational prosopography" : "Explorar la prosopografía relacional"}</h2>
+          
         </div>
         <p className="mb-4 border-l-2 border-primary pl-4 text-sm text-on-surface-variant">{en ? "The catalogue covers all 445 entries. Detailed relational consultation is currently available for two entries; other entries have bibliographic references. The complete research database and bulk exports remain restricted. The explorer is currently in Spanish." : "El catálogo reúne las 445 entradas. La consulta relacional detallada está disponible por ahora para dos entradas; las demás tienen su referencia bibliográfica. La base íntegra y sus exportaciones masivas permanecen restringidas."}</p>
         {ready === true ? <>
