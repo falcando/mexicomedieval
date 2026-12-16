@@ -50,21 +50,13 @@ export default function SilkiAtlasPage() {
       </p>
       <section aria-labelledby="atlas-heading">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-4">
-          <h2 id="atlas-heading" className="font-headline text-2xl font-bold text-primary">{en ? "Explore the public selection" : "Explorar la selección pública"}</h2>
+          <h2 id="atlas-heading" className="font-headline text-2xl font-bold text-primary">{en ? "Explore the documentary catalogue" : "Explorar el catálogo documental"}</h2>
           {ready && <a className="rounded-md bg-primary px-5 py-3 text-sm font-medium text-on-primary" href={atlas}>{en ? "Open full screen" : "Abrir a pantalla completa"}</a>}
         </div>
-        <p className="mb-4 border-l-2 border-primary pl-4 text-sm text-on-surface-variant">{en ? "Interactive public selection: entries 442 and 243. The full research database, bulk exports and internal materials remain restricted. The explorer is currently in Spanish." : "Selección pública interactiva: entradas 442 y 243. La base completa, las exportaciones masivas y los materiales internos permanecen restringidos."}</p>
+        <p className="mb-4 border-l-2 border-primary pl-4 text-sm text-on-surface-variant">{en ? "The catalogue covers all 445 entries. Detailed relational consultation is currently available for two entries; other entries have bibliographic references. The complete research database and bulk exports remain restricted. The explorer is currently in Spanish." : "El catálogo reúne las 445 entradas. La consulta relacional detallada está disponible por ahora para dos entradas; las demás tienen su referencia bibliográfica. La base íntegra y sus exportaciones masivas permanecen restringidas."}</p>
         {ready === true ? <>
-          <nav className="mb-4 flex flex-wrap gap-4 text-sm text-primary" aria-label={en ? "Direct atlas links" : "Accesos directos al atlas"}>
-            {[
-              ["doc=442&view=red",en ? "Genealogy" : "Genealogía"],
-              ["doc=243&view=red",en ? "Litigation and kinship" : "Litigio y parentesco"],
-              ["doc=442&view=presencias",en ? "Documentary occurrences" : "Presencias documentales"],
-              ["doc=442&view=fichas",en ? "Dossiers" : "Expedientes"],
-              ["doc=442&view=docs",en ? "Document and time" : "Documento y tiempo"]
-            ].map(([hash,label]) => <a key={hash} href={atlas+"#"+hash} className="underline underline-offset-4">{label}</a>)}
-          </nav>
-          <iframe src={atlas} title={title} className="h-[85vh] min-h-[620px] w-full border border-outline-variant/30 bg-white" />
+          
+          <iframe src={atlas} title={en ? "Silki documentary catalogue" : "Catálogo documental de Silki"} className="h-[85vh] min-h-[620px] w-full border border-outline-variant/30 bg-white" />
         </> : <p role="status" className="border border-outline-variant/30 bg-white p-6 text-on-surface-variant">
           {ready === null ? (en ? "Checking atlas availability…" : "Comprobando disponibilidad del atlas…") : (en ? "The web distribution is awaiting installation. The catalogue record and methodology are available below." : "La distribución web está pendiente de instalación. La ficha y la metodología se encuentran disponibles a continuación.")}
         </p>}
