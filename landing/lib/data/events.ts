@@ -36,6 +36,38 @@ type EventSource = {
 
 export const EVENTS: EventSource[] = [
   {
+    catalogId: "laboratorio-microhistorias-2027",
+    date: "2027-02-17",
+    endDate: "2027-06-09",
+    startsAt: "2027-02-17T17:00:00-06:00",
+    endsAt: "2027-06-09T18:30:00-06:00",
+    confirmed: true,
+    active: false,
+    ctaIcon: "arrow",
+    ctaKey: "",
+    href: "/presentations/programa-laboratorio-microhistorias-2027.pdf",
+    information: {
+      es: {
+        title: "Laboratorio de Microhistorias – primer ciclo 2027",
+        category: "Laboratorio de investigación",
+        format: "Presencial · seis sesiones",
+        institution: "El Colegio de Jalisco",
+        description: "Coordinado por el Dr. Hervin Fernández Aceves, el Laboratorio examina la microhistoria como práctica concreta de investigación histórica, más allá de sus declaraciones programáticas. Se discutirán obras de Carlo Ginzburg, Luis González y González, Natalie Zemon Davis, Giovanni Levi, Edoardo Grendi y Simona Cerutti, atendiendo a sus fuentes, estrategias de análisis, escalas de observación, alcances y límites. Lectura compartida y discusión abierta, sin ponencias. Convocatoria abierta con registro previo: hefernandez@up.edu.mx.",
+        footerNote: "17 de febrero, 10 de marzo, 7 y 28 de abril, 19 de mayo y 9 de junio de 2027 · miércoles, 17:00–18:30 h · El Colegio de Jalisco, Zapopan",
+        ctaLabel: "Consultar programa (PDF)",
+      },
+      en: {
+        title: "Microhistories Laboratory – first cycle 2027",
+        category: "Research workshop",
+        format: "In person · six sessions",
+        institution: "El Colegio de Jalisco",
+        description: "Coordinated by Dr Hervin Fernández Aceves, the Laboratory examines microhistory as a concrete practice of historical research, beyond programmatic statements. Shared readings and open discussion of works by Carlo Ginzburg, Luis González y González, Natalie Zemon Davis, Giovanni Levi, Edoardo Grendi and Simona Cerutti focus on sources, analytical strategies, scales of observation, explanatory scope and limitations. Open registration: hefernandez@up.edu.mx.",
+        footerNote: "17 February, 10 March, 7 and 28 April, 19 May and 9 June 2027 · Wednesdays, 17:00–18:30 · El Colegio de Jalisco, Zapopan",
+        ctaLabel: "View programme (PDF, Spanish)",
+      },
+    },
+  },
+  {
     catalogId: "vernacular-sardinia-fil-up-2026",
     date: "2026-11-29",
     startsAt: "2026-11-29T16:00:00-06:00",
