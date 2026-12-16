@@ -15,6 +15,17 @@ export type ResearchResource = {
 
 export const RESEARCH_RESOURCES: ResearchResource[] = [
   {
+    slug: "silki-prosopografia",
+    href: "/recursos/silki-prosopografia",
+    icon: "hub",
+    kicker: { es: "Base de datos de investigación", en: "Research database" },
+    title: { es: "Silki: atlas prosopográfico relacional", en: "Silki: a relational prosopographic atlas" },
+    description: {
+      es: "Prosopografía relacional de los servos, ankillas y sus contextos sociales en el Condaghe di San Pietro di Silki. Expedientes, presencias documentales, redes, genealogías y afirmaciones con referencias a la edición de 2026.",
+      en: "A relational prosopography of servos, ankillas and their social contexts in the Condaghe di San Pietro di Silki. Dossiers, documentary occurrences, networks, genealogies and assertions linked to the 2026 edition.",
+    },
+  },
+  {
     slug: "cronicas-conquista",
     href: "/recursos/cronicas-conquista",
     icon: "account_tree",
