@@ -7,11 +7,109 @@ type R=[string,string,string,string,string,string,string];
 type D=[string,string,string];
 type H=[string,string,string|null];
 type Data={P:P[];R:R[];D:D[];H:H[];version:string;scope:string};
-const labels:Record<string,string>={parentOf:"Filiación",siblingOf:"Hermanos",unionAsIndexed:"Unión documentada",uncleOf:"Tío de",lordOf:"Señor de",relSoninlawof:"Yerno de",coParents:"Progenitores comunes",spouseOf:"Cónyuge",relAuntof:"Tía de",grandfatherOf:"Abuelo de"};
+const labels: Record<string, [string, string]> = {
+  "parentOf": [
+    "Filiación (progenitor a descendiente)",
+    "Parentage (parent to child)"
+  ],
+  "siblingOf": [
+    "Hermanos o hermanas",
+    "Siblings"
+  ],
+  "unionAsIndexed": [
+    "Unión de pareja documentada",
+    "Documented partnership"
+  ],
+  "uncleOf": [
+    "Tío de",
+    "Uncle of"
+  ],
+  "lordOf": [
+    "Señor de",
+    "Lord of"
+  ],
+  "relSoninlawof": [
+    "Yerno de",
+    "Son-in-law of"
+  ],
+  "relHasnepote": [
+    "Parentesco con sobrino o nieto (nepote)",
+    "Nephew or grandson kinship (nepote)"
+  ],
+  "relHasnecta": [
+    "Parentesco con sobrina o nieta (necta)",
+    "Niece or granddaughter kinship (necta)"
+  ],
+  "coParents": [
+    "Progenitores de descendencia común",
+    "Co-parents"
+  ],
+  "relHasnepotes": [
+    "Parentesco con sobrinos o nietos (nepotes)",
+    "Nephews or grandsons kinship (nepotes)"
+  ],
+  "relAuntof": [
+    "Tía de",
+    "Aunt of"
+  ],
+  "relTookchargeof": [
+    "Se hace cargo de",
+    "Takes charge of"
+  ],
+  "relOpposes": [
+    "Contraparte en litigio",
+    "Opposing party in litigation"
+  ],
+  "relHasnetta": [
+    "Parentesco con sobrina o nieta (netta)",
+    "Niece or granddaughter kinship (netta)"
+  ],
+  "relAffinityconnatu": [
+    "Parentesco por afinidad (connatu)",
+    "Kinship by affinity (connatu)"
+  ],
+  "relGrandfatherof": [
+    "Abuelo de",
+    "Grandfather of"
+  ],
+  "relRecordswith": [
+    "Registro documental conjunto",
+    "Joint documentary recording"
+  ],
+  "relFostered": [
+    "Crianza de un menor (nutricare)",
+    "Fostering of a child (nutricare)"
+  ],
+  "relFratile": [
+    "Primo o pariente (fratile)",
+    "Cousin or kinsman (fratile)"
+  ],
+  "negotiatedUnion": [
+    "Unión de pareja negociada",
+    "Negotiated partnership"
+  ],
+  "reportedSexualUnion": [
+    "Relación sexual referida",
+    "Reported sexual relationship"
+  ],
+  "relRecordspurchasefrom": [
+    "Registra una compra a",
+    "Records a purchase from"
+  ],
+  "relLadyof": [
+    "Señora de",
+    "Lady of"
+  ],
+  "relKills": [
+    "Da muerte a",
+    "Kills"
+  ]
+};
 const norm=(s:string)=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 const sortDoc=(a:string,b:string)=>parseInt(a)-parseInt(b)||a.localeCompare(b);
 export default function SilkiAtlasPage(){
  const {locale}=useTranslations();const en=locale==="en";const t=(es:string,eng:string)=>en?eng:es;
+ const relationLabel=(p:string)=>labels[p]?.[en?1:0]??t("Relación sin etiqueta","Unlabelled relation");
  const [data,setData]=useState<Data|null>(null),[err,setErr]=useState(""),[tab,setTab]=useState("people"),[q,setQ]=useState(""),[role,setRole]=useState(""),[entry,setEntry]=useState(""),[kind,setKind]=useState(""),[page,setPage]=useState(0),[selected,setSelected]=useState(""),[claim,setClaim]=useState(""),[depth,setDepth]=useState(2),[pred,setPred]=useState(""),[scale,setScale]=useState(1);
  useEffect(()=>{fetch("/atlas/silki/r13/consultation.json").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(setData).catch(e=>setErr(String(e)))},[]);
  const people=useMemo(()=>data?.P||[],[data]);const edges=useMemo(()=>data?.R||[],[data]);const docs=useMemo(()=>[...(data?.D||[])].sort((a,b)=>sortDoc(a[0],b[0])),[data]);
@@ -39,10 +137,10 @@ export default function SilkiAtlasPage(){
  <nav className="mb-5 flex flex-wrap gap-2" aria-label={t("Herramientas","Tools")}>{tabs.map(([id,l])=><button key={id} type="button" onClick={()=>{setTab(id);setClaim("")}} aria-pressed={tab===id} className={btn+(tab===id?" !bg-primary !text-on-primary":"")}>{l}</button>)}</nav>
  <div className="grid gap-5 xl:grid-cols-[minmax(0,1fr)_340px]"><section className={panel}>
  {tab==="people"&&<><h2 className={title}>{t("Buscar personas y expedientes","Search people and dossiers")}</h2><div className="mt-4 grid gap-2 sm:grid-cols-2"><label className="text-sm">{t("Nombre o clave","Name or key")}<input className={cls+" mt-1 w-full"} value={q} onChange={e=>{setQ(e.target.value);setPage(0)}} placeholder="Maria, Susanna, SP-442.12"/></label><label className="text-sm">{t("Papel documentado","Documentary role")}<select className={cls+" mt-1 w-full"} value={role} onChange={e=>{setRole(e.target.value);setPage(0)}}><option value="">{t("Todos","All")}</option>{roles.map(x=><option key={x}>{x}</option>)}</select></label><label className="text-sm">{t("Entrada","Entry")}<select className={cls+" mt-1 w-full"} value={entry} onChange={e=>{setEntry(e.target.value);setPage(0)}}><option value="">{t("Todas las entradas","All entries")}</option>{docs.map(d=><option key={d[0]} value={d[0]}>{d[0]} · {d[1]}</option>)}</select></label><label className="text-sm">{t("Serie de claves","Key series")}<select className={cls+" mt-1 w-full"} value={kind} onChange={e=>{setKind(e.target.value);setPage(0)}}><option value="">{t("Todas","All")}</option>{["SP-","SX-","SC-","R-","SK"].map(x=><option key={x} value={x}>{x}</option>)}</select></label></div><div className="my-4 flex flex-wrap items-center justify-between gap-2"><span className="text-sm">{filtered.length} {t("resultados","results")}</span><button className={btn} onClick={reset}>{t("Restablecer","Reset")}</button></div><div className="overflow-x-auto"><table className="w-full text-left text-sm"><thead className="border-b"><tr><th className="p-2">{t("Nombre o referencia","Name or reference")}</th><th className="p-2">{t("Clave","Key")}</th><th className="p-2">{t("Entradas","Entries")}</th><th className="p-2">{t("Posiciones","Positions")}</th></tr></thead><tbody>{matches.map(p=><tr key={p[0]} className={"border-b border-outline-variant/20 "+(selected===p[0]?"bg-primary/10":"")}><td className="p-2"><button className="text-left font-medium text-primary underline underline-offset-2" onClick={()=>choose(p[0])}>{p[1]}</button></td><td className="p-2 text-xs">{p[0]}</td><td className="p-2">{p[2]}</td><td className="p-2">{p[3]}</td></tr>)}</tbody></table></div><div className="mt-4 flex items-center gap-3 text-sm"><button className={btn} disabled={!page} onClick={()=>setPage(x=>x-1)}>←</button><span>{page+1} / {Math.max(1,Math.ceil(filtered.length/30))}</span><button className={btn} disabled={(page+1)*30>=filtered.length} onClick={()=>setPage(x=>x+1)}>→</button></div></>}
- {(tab==="network"||tab==="genealogy")&&<><h2 className={title}>{tab==="genealogy"?t("Genealogía por filiaciones","Genealogy by parentage"):t("Red relacional","Relational network")}</h2><label className="mt-4 block text-sm">{t("Expediente central","Central dossier")}<select className={cls+" mt-1 w-full"} value={selected} onChange={e=>choose(e.target.value)}><option value="">{t("Seleccione un expediente","Select a dossier")}</option>{people.map(p=><option key={p[0]} value={p[0]}>{p[1]} · {p[0]}</option>)}</select></label><div className="my-3 flex flex-wrap items-center gap-2"><label className="text-sm">{t("Grados","Degrees")} <select className={cls} value={depth} onChange={e=>setDepth(+e.target.value)}>{[1,2,3,4,5].map(n=><option key={n}>{n}</option>)}</select></label>{tab==="network"&&<select className={cls} value={pred} onChange={e=>setPred(e.target.value)}><option value="">{t("Todas las relaciones","All relations")}</option>{preds.map(p=><option key={p} value={p}>{en?p:labels[p]||p}</option>)}</select>}<button className={btn} onClick={()=>setScale(x=>Math.max(.6,x-.2))}>−</button><button className={btn} onClick={()=>setScale(x=>Math.min(2,x+.2))}>+</button><button className={btn} onClick={()=>setScale(1)}>{t("Ajustar","Fit")}</button></div>{selected?<><p className="text-sm">{graph.nodes.length} / {graph.total} {t("expedientes","dossiers")} · {graph.links.length} {t("vínculos","links")}</p><div className="mt-3 overflow-auto border border-outline-variant/40 bg-surface-container-lowest"><svg role="group" aria-label={t("Grafo interactivo","Interactive graph")} viewBox={"0 0 "+W+" "+Ht} style={{width:scale*100+"%",minWidth:600*scale}}><defs><marker id="silki-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#785d87"/></marker></defs>{graph.links.map(e=>{const [x,y]=pos(e[3]),[a,b]=pos(e[4]);return <g key={e[0]}><line x1={x} y1={y} x2={a} y2={b} stroke={claim===e[0]?"#9a7439":"#9987a5"} strokeWidth={claim===e[0]?4:2} strokeDasharray={e[2].includes("union")?"6 4":undefined}/><line x1={x} y1={y} x2={a} y2={b} stroke="transparent" strokeWidth={15} role="button" tabIndex={0} aria-label={name(e[3])+" "+e[2]+" "+name(e[4])} onClick={()=>setClaim(e[0])} onKeyDown={k=>{if(k.key==="Enter"||k.key===" ")setClaim(e[0])}}><title>{e[2]} · {source(e[1])}</title></line>{e[2]==="parentOf"&&<circle cx={x+(a-x)*.72} cy={y+(b-y)*.72} r={3} fill="#785d87"/>}</g>})}{graph.nodes.map(id=>{const [x,y]=pos(id);const n=name(id);return <g key={id} role="button" tabIndex={0} aria-label={n+" "+id} onClick={()=>choose(id)} onKeyDown={k=>{if(k.key==="Enter"||k.key===" ")choose(id)}} className="cursor-pointer"><rect x={x-68} y={y-21} width={136} height={42} rx={5} fill={id===selected?"#f1e4c5":"white"} stroke={id===selected?"#9a7439":"#785d87"} strokeWidth={id===selected?2.5:1.2}/><text x={x} y={y-3} textAnchor="middle" fontSize={11} fill="#37243f">{n.length>23?n.slice(0,21)+"…":n}</text><text x={x} y={y+13} textAnchor="middle" fontSize={9} fill="#625469">{id}</text><title>{n}</title></g>})}</svg></div><p className="mt-2 text-xs">{t("Punto en la línea: lado del descendiente. Trazo discontinuo: unión. Las líneas no significan convivencia ni contemporaneidad.","Dot on line: descendant side. Dashed line: union. Lines do not imply co-residence or contemporaneity.")}</p><details className="mt-4"><summary>{t("Tabla de relaciones visibles","Visible relations table")}</summary>{graph.links.map(e=><button key={e[0]} onClick={()=>setClaim(e[0])} className="block border-b py-2 text-left text-sm text-primary">{name(e[3])} · {labels[e[2]]||e[2]} · {name(e[4])} · {e[1]}</button>)}</details></>:<p className="mt-4">{t("Seleccione una persona para explorar su entorno.","Select a dossier to explore its connections.")}</p>}</>}
+ {(tab==="network"||tab==="genealogy")&&<><h2 className={title}>{tab==="genealogy"?t("Genealogía por filiaciones","Genealogy by parentage"):t("Red relacional","Relational network")}</h2><label className="mt-4 block text-sm">{t("Expediente central","Central dossier")}<select className={cls+" mt-1 w-full"} value={selected} onChange={e=>choose(e.target.value)}><option value="">{t("Seleccione un expediente","Select a dossier")}</option>{people.map(p=><option key={p[0]} value={p[0]}>{p[1]} · {p[0]}</option>)}</select></label><div className="my-3 flex flex-wrap items-center gap-2"><label className="text-sm">{t("Grados","Degrees")} <select className={cls} value={depth} onChange={e=>setDepth(+e.target.value)}>{[1,2,3,4,5].map(n=><option key={n}>{n}</option>)}</select></label>{tab==="network"&&<select className={cls} value={pred} onChange={e=>setPred(e.target.value)}><option value="">{t("Todas las relaciones","All relations")}</option>{preds.map(p=><option key={p} value={p}>{relationLabel(p)}</option>)}</select>}<button className={btn} onClick={()=>setScale(x=>Math.max(.6,x-.2))}>−</button><button className={btn} onClick={()=>setScale(x=>Math.min(2,x+.2))}>+</button><button className={btn} onClick={()=>setScale(1)}>{t("Ajustar","Fit")}</button></div>{selected?<><p className="text-sm">{graph.nodes.length} / {graph.total} {t("expedientes","dossiers")} · {graph.links.length} {t("vínculos","links")}</p><div className="mt-3 overflow-auto border border-outline-variant/40 bg-surface-container-lowest"><svg role="group" aria-label={t("Grafo interactivo","Interactive graph")} viewBox={"0 0 "+W+" "+Ht} style={{width:scale*100+"%",minWidth:600*scale}}><defs><marker id="silki-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#785d87"/></marker></defs>{graph.links.map(e=>{const [x,y]=pos(e[3]),[a,b]=pos(e[4]);return <g key={e[0]}><line x1={x} y1={y} x2={a} y2={b} stroke={claim===e[0]?"#9a7439":"#9987a5"} strokeWidth={claim===e[0]?4:2} strokeDasharray={e[2].includes("union")?"6 4":undefined}/><line x1={x} y1={y} x2={a} y2={b} stroke="transparent" strokeWidth={15} role="button" tabIndex={0} aria-label={name(e[3])+" · "+relationLabel(e[2])+" · "+name(e[4])} onClick={()=>setClaim(e[0])} onKeyDown={k=>{if(k.key==="Enter"||k.key===" ")setClaim(e[0])}}><title>{relationLabel(e[2])} · {source(e[1])}</title></line>{e[2]==="parentOf"&&<circle cx={x+(a-x)*.72} cy={y+(b-y)*.72} r={3} fill="#785d87"/>}</g>})}{graph.nodes.map(id=>{const [x,y]=pos(id);const n=name(id);return <g key={id} role="button" tabIndex={0} aria-label={n+" "+id} onClick={()=>choose(id)} onKeyDown={k=>{if(k.key==="Enter"||k.key===" ")choose(id)}} className="cursor-pointer"><rect x={x-68} y={y-21} width={136} height={42} rx={5} fill={id===selected?"#f1e4c5":"white"} stroke={id===selected?"#9a7439":"#785d87"} strokeWidth={id===selected?2.5:1.2}/><text x={x} y={y-3} textAnchor="middle" fontSize={11} fill="#37243f">{n.length>23?n.slice(0,21)+"…":n}</text><text x={x} y={y+13} textAnchor="middle" fontSize={9} fill="#625469">{id}</text><title>{n}</title></g>})}</svg></div><p className="mt-2 text-xs">{t("Punto en la línea: lado del descendiente. Trazo discontinuo: unión. Las líneas no significan convivencia ni contemporaneidad.","Dot on line: descendant side. Dashed line: union. Lines do not imply co-residence or contemporaneity.")}</p><details className="mt-4"><summary>{t("Tabla de relaciones visibles","Visible relations table")}</summary>{graph.links.map(e=><button key={e[0]} onClick={()=>setClaim(e[0])} className="block border-b py-2 text-left text-sm text-primary">{name(e[3])} · {relationLabel(e[2])} · {name(e[4])} · {e[1]}</button>)}</details></>:<p className="mt-4">{t("Seleccione una persona para explorar su entorno.","Select a dossier to explore its connections.")}</p>}</>}
  {tab==="timeline"&&<><h2 className={title}>{t("Trayectoria documental","Documentary trajectory")}</h2><p className="my-3 text-sm">{t("Orden de entradas, no cronología de actos. No se inventan fechas para documentos sin datación.","Entry order, not chronology of acts. No dates are invented for undated documents.")}</p>{current?<div>{current[2].split(",").sort(sortDoc).map(id=><div key={id} className="border-l-2 border-primary/40 pl-4 py-3"><strong>{source(id)}</strong><p className="text-sm">{byTime.get(id)?.[2]||t("Sin año establecido","No established year")} · {byTime.get(id)?.[1]}</p><button className="text-sm text-primary underline" onClick={()=>{setEntry(id);setTab("people");setPage(0)}}>{t("Consultar expedientes de la entrada","Browse entry dossiers")}</button></div>)}</div>:<p>{t("Seleccione un expediente en el catálogo de personas.","Select a dossier in the people catalogue.")}</p>}</>}
  {tab==="documents"&&<><h2 className={title}>{t("Referencias documentales","Documentary references")}</h2><div className="mt-4 max-h-[650px] overflow-auto"><table className="w-full text-left text-sm"><tbody>{docs.map(d=><tr key={d[0]} className="border-b"><td className="p-2"><button className="text-primary underline" onClick={()=>{reset();setEntry(d[0]);setTab("people")}}>{d[0]}</button></td><td className="p-2">{d[1]}</td><td className="p-2">{d[2]}</td></tr>)}</tbody></table></div></>}
- {tab==="stats"&&<><h2 className={title}>{t("Distribución de relaciones consultables","Distribution of browsable relations")}</h2>{preds.map(p=>[p,edges.filter(e=>e[2]===p).length] as const).sort((a,b)=>b[1]-a[1]).map(([p,n])=><div key={p} className="mt-4"><div className="flex justify-between text-sm"><span>{labels[p]||p}</span><span>{n}</span></div><div className="mt-1 h-3 bg-primary/10"><div className="h-full bg-primary" style={{width:n/Math.max(1,edges.length)*100+"%"}}/></div></div>)}</>}
- </section><aside className={panel}><h2 className={title}>{t("Ficha prosopográfica","Prosopographic dossier")}</h2>{current?<><p className="mt-3 font-headline text-xl text-primary">{current[1]}</p><p className="text-xs">{current[0]} · {current[3]} {t("posiciones","positions")}</p><p className="my-3 text-sm">{current[4]}</p><div className="flex flex-wrap gap-2">{[["network",t("Red","Network")],["genealogy",t("Genealogía","Genealogy")],["timeline",t("Trayectoria","Trajectory")]].map(([id,l])=><button className={btn} key={id} onClick={()=>{setTab(id);setPred("")}}>{l}</button>)}</div><h3 className="mt-5 font-bold">{t("Evidencia documental","Documentary evidence")}</h3>{current[2].split(",").map(id=><p key={id} className="mt-2 text-sm">{source(id)}</p>)}<h3 className="mt-5 font-bold">{t("Relaciones consultables","Browsable relations")} ({currentEdges.length})</h3>{currentEdges.length?currentEdges.map(e=><div key={e[0]} className="border-b py-2 text-sm"><button onClick={()=>setClaim(e[0])} className="text-left text-primary underline">{labels[e[2]]||e[2]} · {source(e[1])}</button><button onClick={()=>choose(e[3]===selected?e[4]:e[3])} className="block text-left font-medium text-primary">{name(e[3]===selected?e[4]:e[3])}</button></div>):<p className="text-sm mt-2">{t("Sin vínculo en la selección pública. No implica aislamiento histórico.","No link in the public selection. This does not imply historical isolation.")}</p>}</>:<p className="mt-3 text-sm">{t("Seleccione un resultado para consultar su ficha, red, genealogía o trayectoria.","Select a result to inspect its dossier, network, genealogy or trajectory.")}</p>}{claim&&(()=>{const e=edges.find(x=>x[0]===claim);return e?<div className="mt-5 border-t pt-4"><h3 className="font-bold">{t("Afirmación","Assertion")}</h3><p className="text-xs">{e[0]}</p><p className="mt-2 text-sm">{name(e[3])} → {labels[e[2]]||e[2]} → {name(e[4])}</p><p className="text-sm">{e[5]} · {source(e[1])}</p><button className={btn+" mt-2"} onClick={()=>setClaim("")}>{t("Cerrar","Close")}</button></div>:null})()}</aside></div></>}
+ {tab==="stats"&&<><h2 className={title}>{t("Afirmaciones relacionales por tipo","Relational assertions by type")}</h2><p className="mt-3 text-sm text-on-surface-variant">{t("Recuento de afirmaciones textuales positivas, no de vínculos únicos ni de personas. Se conservan los términos sardos cuando su equivalencia moderna no es inequívoca; las uniones no implican necesariamente matrimonio.","Count of affirmative textual assertions, not unique ties or people. Sardinian terms are retained when their modern equivalents are ambiguous; unions do not necessarily imply marriage.")}</p>{preds.map(p=>[p,edges.filter(e=>e[2]===p).length] as const).sort((a,b)=>b[1]-a[1]).map(([p,n])=><div key={p} className="mt-4"><div className="flex items-baseline justify-between gap-4 text-sm"><span>{relationLabel(p)}</span><span className="shrink-0 tabular-nums font-medium">{n}</span></div><div className="mt-1 h-3 bg-primary/10"><div className="h-full bg-primary" style={{width:n/Math.max(1,edges.length)*100+"%"}}/></div></div>)}</>}
+ </section><aside className={panel}><h2 className={title}>{t("Ficha prosopográfica","Prosopographic dossier")}</h2>{current?<><p className="mt-3 font-headline text-xl text-primary">{current[1]}</p><p className="text-xs">{current[0]} · {current[3]} {t("posiciones","positions")}</p><p className="my-3 text-sm">{current[4]}</p><div className="flex flex-wrap gap-2">{[["network",t("Red","Network")],["genealogy",t("Genealogía","Genealogy")],["timeline",t("Trayectoria","Trajectory")]].map(([id,l])=><button className={btn} key={id} onClick={()=>{setTab(id);setPred("")}}>{l}</button>)}</div><h3 className="mt-5 font-bold">{t("Evidencia documental","Documentary evidence")}</h3>{current[2].split(",").map(id=><p key={id} className="mt-2 text-sm">{source(id)}</p>)}<h3 className="mt-5 font-bold">{t("Relaciones consultables","Browsable relations")} ({currentEdges.length})</h3>{currentEdges.length?currentEdges.map(e=><div key={e[0]} className="border-b py-2 text-sm"><button onClick={()=>setClaim(e[0])} className="text-left text-primary underline">{relationLabel(e[2])} · {source(e[1])}</button><button onClick={()=>choose(e[3]===selected?e[4]:e[3])} className="block text-left font-medium text-primary">{name(e[3]===selected?e[4]:e[3])}</button></div>):<p className="text-sm mt-2">{t("Sin vínculo en la selección pública. No implica aislamiento histórico.","No link in the public selection. This does not imply historical isolation.")}</p>}</>:<p className="mt-3 text-sm">{t("Seleccione un resultado para consultar su ficha, red, genealogía o trayectoria.","Select a result to inspect its dossier, network, genealogy or trajectory.")}</p>}{claim&&(()=>{const e=edges.find(x=>x[0]===claim);return e?<div className="mt-5 border-t pt-4"><h3 className="font-bold">{t("Afirmación","Assertion")}</h3><p className="text-xs">{e[0]}</p><p className="text-xs text-on-surface-variant">{t("Predicado de origen","Source predicate")}: {e[2]}</p><p className="mt-2 text-sm">{name(e[3])} → {relationLabel(e[2])} → {name(e[4])}</p><p className="text-sm">{e[5]} · {source(e[1])}</p><button className={btn+" mt-2"} onClick={()=>setClaim("")}>{t("Cerrar","Close")}</button></div>:null})()}</aside></div></>}
  <section className="mt-8 grid gap-4 md:grid-cols-2"><article className={panel}><h2 className={title}>{t("Método y acceso","Method and access")}</h2><p className="mt-3 text-sm">{t("R13 conserva 3.193 expedientes, 4.078 posiciones y 1.149 afirmaciones binarias. La consulta web emplea una proyección de campos seleccionados y 783 afirmaciones positivas clasificadas como lecturas textuales. Las alternativas, alegaciones y demás lecturas no se publican aquí. Los campos consultables son recuperables técnicamente por tratarse de una web estática.","R13 preserves 3,193 dossiers, 4,078 positions and 1,149 binary assertions. This website uses selected fields and 783 affirmative assertions classified as textual readings. Alternatives, allegations and other readings are not published here. Browsable fields are technically retrievable because this is a static site.")}</p></article><article className={panel}><h2 className={title}>{t("Citación y procedencia","Citation and provenance")}</h2><p className="mt-3 text-sm">Fernández Aceves, Hervin (2026). <em>Silki: atlas prosopográfico relacional.</em> R13. México Medieval.</p><p className="mt-3 text-sm">{t("Edición de referencia:","Source edition:")} <a className="text-primary underline" href="https://doi.org/10.1163/9789004750951_004">Vernacular Documents of Medieval Sardinia</a>. {t("DOI del atlas pendiente de asignación.","Atlas DOI not yet assigned.")}</p></article></section></main>
 }
