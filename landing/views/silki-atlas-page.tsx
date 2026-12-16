@@ -36,12 +36,13 @@ export default function SilkiAtlasPage() {
           {en ? "Explore the documentary evidence for servos, ankillas and their social contexts through named and unnamed actors, kinship, dependency, litigation and other recorded relationships. The atlas distinguishes documentary occurrences from relational claims and preserves alternative identifications." : "Explore la evidencia documental sobre servos, ankillas y sus contextos sociales mediante actores nominales y anónimos, parentesco, dependencia, litigios y otras relaciones documentadas. El atlas distingue las presencias documentales de las afirmaciones relacionales y conserva las identificaciones alternativas."}
         </p>
       </header>
+      <h2 className="mt-8 font-headline text-xl font-bold text-primary">{en ? "Scope of the complete R13 research database" : "Alcance de la base de investigación R13 completa"}</h2>
       <dl className="my-8 grid grid-cols-2 gap-3 lg:grid-cols-4">
         {[
           [445, en ? "Documentary entries" : "Entradas documentales"],
           [3193, en ? "Working dossiers" : "Expedientes de trabajo"],
           [4078, en ? "Reference positions" : "Posiciones de referencia"],
-          [1149, en ? "Relational assertions" : "Afirmaciones relacionales"],
+          [1149, en ? "Binary assertions" : "Afirmaciones binarias"],
         ].map(([n,label]) => <div key={String(label)} className="border border-outline-variant/30 bg-white p-4"><dd className="font-headline text-3xl font-bold text-primary">{Number(n).toLocaleString(en ? "en-GB" : "es-MX")}</dd><dt className="mt-1 text-sm text-on-surface-variant">{label}</dt></div>)}
       </dl>
       <p className="mb-6 max-w-4xl text-sm text-on-surface-variant">
@@ -49,18 +50,18 @@ export default function SilkiAtlasPage() {
       </p>
       <section aria-labelledby="atlas-heading">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-4">
-          <h2 id="atlas-heading" className="font-headline text-2xl font-bold text-primary">{en ? "Explore the atlas" : "Explorar el atlas"}</h2>
+          <h2 id="atlas-heading" className="font-headline text-2xl font-bold text-primary">{en ? "Explore the public selection" : "Explorar la selección pública"}</h2>
           {ready && <a className="rounded-md bg-primary px-5 py-3 text-sm font-medium text-on-primary" href={atlas}>{en ? "Open full screen" : "Abrir a pantalla completa"}</a>}
         </div>
+        <p className="mb-4 border-l-2 border-primary pl-4 text-sm text-on-surface-variant">{en ? "Interactive public selection: entries 442 and 243. The full research database, bulk exports and internal materials remain restricted. The explorer is currently in Spanish." : "Selección pública interactiva: entradas 442 y 243. La base completa, las exportaciones masivas y los materiales internos permanecen restringidos."}</p>
         {ready === true ? <>
           <nav className="mb-4 flex flex-wrap gap-4 text-sm text-primary" aria-label={en ? "Direct atlas links" : "Accesos directos al atlas"}>
             {[
-              ["red",en ? "Networks" : "Redes"],
-              ["conjuntos",en ? "Components" : "Conjuntos"],
-              ["fichas",en ? "Dossiers" : "Expedientes"],
-              ["docs",en ? "Documents" : "Documentos"],
-              ["events",en ? "Actions" : "Acciones"],
-              ["metodo",en ? "Method and data" : "Método y datos"]
+              ["doc=442&view=red",en ? "Genealogy" : "Genealogía"],
+              ["doc=243&view=red",en ? "Litigation and kinship" : "Litigio y parentesco"],
+              ["doc=442&view=presencias",en ? "Documentary occurrences" : "Presencias documentales"],
+              ["doc=442&view=fichas",en ? "Dossiers" : "Expedientes"],
+              ["doc=442&view=docs",en ? "Document and time" : "Documento y tiempo"]
             ].map(([hash,label]) => <a key={hash} href={atlas+"#"+hash} className="underline underline-offset-4">{label}</a>)}
           </nav>
           <iframe src={atlas} title={title} className="h-[85vh] min-h-[620px] w-full border border-outline-variant/30 bg-white" />
@@ -71,7 +72,7 @@ export default function SilkiAtlasPage() {
       <section className="mt-12 grid gap-6 md:grid-cols-2">
         <article className="border border-outline-variant/30 bg-white p-6">
           <h2 className="font-headline text-2xl font-bold text-primary">{en ? "Method and scope" : "Método y alcance"}</h2>
-          <p className="mt-3 leading-relaxed text-on-surface-variant">{en ? "The default scenario preserves conservative documentary identities. Binary assertions are distinct from co-occurrences in documents. The atlas retains roles, direction, polarity, alternative readings and source locators; the record's order is not automatically the chronology of the acts." : "El escenario predeterminado conserva las identidades documentales según el criterio conservador. Las afirmaciones binarias se distinguen de las coapariciones en documentos. El atlas conserva papeles, dirección, polaridad, lecturas alternativas y localizadores; el orden de registro no equivale automáticamente a la cronología de los actos."}</p>
+          <p className="mt-3 leading-relaxed text-on-surface-variant">{en ? "The default scenario preserves conservative documentary identities. Binary assertions are distinct from co-occurrences in documents. The atlas retains roles, direction, polarity, alternative readings and source locators; the record's order is not automatically the chronology of the acts." : "El escenario predeterminado conserva las identidades documentales según el criterio conservador. Las afirmaciones binarias se distinguen de las coapariciones en documentos. El modelo de investigación conserva papeles, dirección, polaridad, lecturas alternativas y localizadores; el orden de registro no equivale automáticamente a la cronología de los actos."}</p>
           <p className="mt-3 text-sm text-on-surface-variant">{en ? "The web distribution excludes complete transcriptions, translations and editorial notes. No independent manuscript collation is claimed." : "La distribución web excluye transcripciones completas, traducciones y notas editoriales. No se afirma haber realizado un cotejo manuscrito independiente."}</p>
         </article>
         <article className="border border-outline-variant/30 bg-white p-6">
