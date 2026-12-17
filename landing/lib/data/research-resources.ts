@@ -19,10 +19,10 @@ export const RESEARCH_RESOURCES: ResearchResource[] = [
     href: "/recursos/silki-prosopografia",
     icon: "hub",
     kicker: { es: "Base de datos de investigación", en: "Research database" },
-    title: { es: "Silki: atlas prosopográfico relacional", en: "Silki: a relational prosopographic atlas" },
+    title: { es: "Atlas prosopográfico de la servidumbre y la sujeción personal en Silki", en: "Prosopographical Atlas of Servitude and Personal Bondage in Silki" },
     description: {
-      es: "Prosopografía relacional de los servos, ankillas y sus contextos sociales en el Condaghe di San Pietro di Silki. Expedientes, presencias documentales, redes, genealogías y afirmaciones con referencias a la edición de 2026.",
-      en: "A relational prosopography of servos, ankillas and their social contexts in the Condaghe di San Pietro di Silki. Dossiers, documentary occurrences, networks, genealogies and assertions linked to the 2026 edition.",
+      es: "Exploración de la servidumbre, la sujeción personal y los márgenes de agencia en condiciones de autonomía limitada mediante prosopografía relacional basada en factoides. Expedientes, redes, genealogías, cronologías y composición del Condaghe di San Pietro di Silki.",
+      en: "Explore servitude, personal bondage and the scope for agency under conditions of constrained autonomy through relational factoid prosopography. Dossiers, networks, genealogies, chronologies and the composition of the Condaghe di San Pietro di Silki.",
     },
   },
   {
