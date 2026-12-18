@@ -15,6 +15,7 @@ import {
   type IndianLawEvent,
 } from "@/lib/data/indian-law-events";
 import { useMemo, useState } from "react";
+import { authorityLabel, dateLabel, sourceLabel } from "@/lib/data/indian-law-localisation";
 
 const sourceKindOrder: IndianLawSourceKind[] = [
   "primary",
@@ -32,8 +33,10 @@ function evidenceClass(evidence: "A" | "B" | "C") {
 function SourceList({
   sourceIds,
   labels,
+  locale,
 }: {
   sourceIds: string[];
+  locale: "es" | "en";
   labels: Record<IndianLawSourceKind, string>;
 }) {
   const grouped = sourceKindOrder
@@ -65,7 +68,7 @@ function SourceList({
                   <span className="material-symbols-outlined mt-0.5 text-base" aria-hidden="true">
                     open_in_new
                   </span>
-                  <span>{source.label}</span>
+                  <span>{sourceLabel(id,source.label,locale)}</span>
                 </a>
               </li>
             ))}
@@ -111,7 +114,7 @@ function TimelineEventCard({
           className="sticky top-24 inline-flex items-center rounded-full border-2 bg-background px-3 py-1.5 font-label text-xs font-bold tracking-wide text-on-surface"
           style={{ borderColor: category.color }}
         >
-          {event.year}
+          {dateLabel(event.year, locale)}
         </div>
       </div>
 
@@ -156,7 +159,7 @@ function TimelineEventCard({
             <dt className="font-label text-[10px] font-bold tracking-widest text-on-surface-variant uppercase">
               {labels.authority}
             </dt>
-            <dd className="mt-1">{event.authority}</dd>
+            <dd className="mt-1">{authorityLabel(event.authority, locale)}</dd>
           </div>
           <div>
             <dt className="font-label text-[10px] font-bold tracking-widest text-on-surface-variant uppercase">
@@ -202,7 +205,7 @@ function TimelineEventCard({
             </span>
           </summary>
           <div className="mt-5">
-            <SourceList sourceIds={event.sources} labels={labels.sourceKinds} />
+            <SourceList locale={locale} sourceIds={event.sources} labels={labels.sourceKinds} />
           </div>
         </details>
       </div>
@@ -228,12 +231,12 @@ export function IndianLawResourcePage() {
       if (theme !== "all" && event.theme !== theme) return false;
       if (!normalizedQuery) return true;
       const searchable = [
-        event.year,
+        event.year, dateLabel(event.year, locale),
         event.title[locale],
         event.summary[locale],
         event.interpretation[locale],
         event.form[locale],
-        event.authority,
+        event.authority, authorityLabel(event.authority, locale),
         event.scope[locale],
         event.sanction[locale],
         locale === "es" ? event.theme : INDIAN_LAW_THEMES[event.theme],
@@ -540,6 +543,7 @@ export function IndianLawResourcePage() {
         </p>
         <div className="mt-6">
           <SourceList
+            locale={locale}
             sourceIds={[...INDIAN_LAW_CORE_HISTORIOGRAPHY]}
             labels={sourceKinds}
           />

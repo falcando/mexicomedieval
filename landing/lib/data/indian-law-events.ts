@@ -131,8 +131,8 @@ export const INDIAN_LAW_EVENTS: IndianLawEvent[] = [
       "Royal ordinances / Royal Provision in the surviving copy",
     ),
     authority: "Fernando el Católico",
-    scope: bi("Antillas, con proyección indiana", "Antilles, with broader Indian projection"),
-    sanction: bi("Cuerpo normativo regio", "Royal normative body"),
+    scope: bi("Antillas, con proyección indiana", "Antilles, with implications for the wider Spanish Indies"),
+    sanction: bi("Cuerpo normativo regio", "Body of royal legislation"),
     evidence: "A",
     summary: bi(
       "Treinta y cinco capítulos sobre residencia, trabajo, alimentación, catequesis, descanso, mujeres, menores, caciques y control de los encomenderos. La copia de 1513 conservada en PARES identifica expresamente el original de 27 de diciembre de 1512.",
@@ -170,7 +170,7 @@ export const INDIAN_LAW_EVENTS: IndianLawEvent[] = [
     ),
     interpretation: bi(
       "Este caso muestra una característica central del derecho indiano: la norma se corrige y declara poco después de su expedición, por lo que la fecha del texto inicial no basta para reconstruir el régimen vigente.",
-      "This case illustrates a central feature of Indian law: a norm could be corrected and clarified soon after issue, so the date of the initial text alone is insufficient to reconstruct the regime in force.",
+      "This case illustrates a central feature of the law of the Indies: a norm could be corrected and clarified soon after issue, so the date of the initial text alone is insufficient to reconstruct the regime in force.",
     ),
     sources: ["valladolid_pares", "burgos_bne", "garcia_gallo"],
   },
@@ -302,7 +302,7 @@ export const INDIAN_LAW_EVENTS: IndianLawEvent[] = [
     ),
     interpretation: bi(
       "La secuencia 1530–1534 es un ejemplo especialmente claro de que el derecho indiano debe estudiarse como legislación móvil: promulgación, reacción, revisión y nueva regulación.",
-      "The 1530–1534 sequence is a particularly clear example of why Indian law must be studied as moving legislation: enactment, reaction, revision, and renewed regulation.",
+      "The 1530–1534 sequence is a particularly clear example of why the law of the Indies must be studied as moving legislation: enactment, reaction, revision, and renewed regulation.",
     ),
     sources: ["rah_docleg_10", "lillo_esclavitud"],
   },
@@ -318,7 +318,7 @@ export const INDIAN_LAW_EVENTS: IndianLawEvent[] = [
     ),
     authority: "Carlos V",
     scope: bi("Indias", "Indies"),
-    sanction: bi("Cuerpo normativo regio", "Royal normative body"),
+    sanction: bi("Cuerpo normativo regio", "Body of royal legislation"),
     evidence: "A",
     summary: bi(
       "Reforma mayor del gobierno indiano, las Audiencias, la encomienda y el tratamiento de los indígenas. El texto de PARES identifica la Real Provisión de Barcelona de 20 de noviembre de 1542 y su articulado.",
@@ -398,7 +398,7 @@ export const INDIAN_LAW_EVENTS: IndianLawEvent[] = [
     scope: bi("Nueva España", "New Spain"),
     sanction: bi(
       "Pieza híbrida: normativa territorial y repertorio",
-      "Hybrid object: territorial legislation and repertory",
+      "Hybrid document: territorial legislation and reference collection",
     ),
     evidence: "B",
     summary: bi(
@@ -491,7 +491,7 @@ export const INDIAN_LAW_EVENTS: IndianLawEvent[] = [
     evidence: "A",
     summary: bi(
       "Felipe II ordenó en 1560 formar una recopilación de las disposiciones conservadas en el archivo virreinal; Puga concluyó e imprimió el repertorio en 1563. Las cédulas y provisiones reproducidas conservan su autoridad por su origen, no porque el libro las vuelva a promulgar.",
-      "In 1560 Philip II ordered a compilation of provisions preserved in the viceregal archive; Puga completed and printed the repertory in 1563. The cédulas and provisions reproduced retained authority from their original enactment, not because the book enacted them again.",
+      "In 1560 Philip II ordered a compilation of provisions preserved in the viceregal archive; Puga completed and printed the reference collection in 1563. The cédulas and provisions reproduced retained authority from their original enactment, not because the book enacted them again.",
     ),
     interpretation: bi(
       "Ésta es una distinción central para todo el recurso: compilación oficial y recopilación promulgada no son equivalentes.",
@@ -549,7 +549,7 @@ export const INDIAN_LAW_EVENTS: IndianLawEvent[] = [
     ),
     sanction: bi(
       "Recopilación promulgada como cuerpo normativo",
-      "Compilation enacted as a normative body",
+      "Compilation enacted as a body of law",
     ),
     evidence: "A",
     summary: bi(
@@ -600,12 +600,12 @@ export const INDIAN_LAW_EVENTS: IndianLawEvent[] = [
     ),
     form: bi(
       "Balance / repertorio preparatorio manuscrito",
-      "Manuscript assessment / preparatory repertory",
+      "Manuscript assessment / preparatory reference collection",
     ),
     authority: "Consejo de Indias",
     scope: bi(
       "Normativa indiana de 1508–1570",
-      "Indian legislation from 1508 to 1570",
+      "Legislation of the Indies from 1508 to 1570",
     ),
     sanction: bi(
       "Instrumento oficial de trabajo; no promulgado como código",
@@ -614,7 +614,7 @@ export const INDIAN_LAW_EVENTS: IndianLawEvent[] = [
     evidence: "C",
     summary: bi(
       "La Copulata resume y organiza alrededor de 1.100 registros y funciona, según la revisión de Pérez Puente, como balance o estado de la cuestión indiana para apoyar la reforma de Felipe II.",
-      "The Copulata summarises and organises roughly 1,100 records and, in Pérez Puente's reassessment, functions as a review of the state of Indian law in support of Philip II's reform programme.",
+      "The Copulata summarises and organises roughly 1,100 records and, in Pérez Puente's reassessment, functions as a review of the state of the law of the Indies in support of Philip II's reform programme.",
     ),
     interpretation: bi(
       "La autoridad de una cédula resumida en la Copulata proviene de la cédula, no del manuscrito recopilador. La oficialidad de la génesis no equivale a fuerza normativa autónoma del conjunto.",
@@ -739,12 +739,12 @@ export const INDIAN_LAW_EVENTS: IndianLawEvent[] = [
       "Manuscript compilation / jurist's project",
     ),
     authority: "Alonso de Zorita",
-    scope: bi("Derecho indiano", "Indian law"),
+    scope: bi("Derecho indiano", "the law of the Indies"),
     sanction: bi("No promulgado como corpus", "Not enacted as a corpus"),
     evidence: "A",
     summary: bi(
       "El manuscrito de 1574 reúne y organiza derecho indiano y formula expresamente la relación subsidiaria con las leyes de Castilla. Su importancia documental no implica que el volumen se convirtiera por sí mismo en legislación.",
-      "The 1574 manuscript gathers and organises Indian law and explicitly formulates its subsidiary relationship with Castilian law. Its documentary importance does not mean that the volume itself became legislation.",
+      "The 1574 manuscript gathers and organises the law of the Indies and explicitly formulates its subsidiary relationship with Castilian law. Its documentary importance does not mean that the volume itself became legislation.",
     ),
     interpretation: bi(
       "Zorita es especialmente útil para distinguir autoridad de los textos copiados y autoridad del acto recopilador: las normas pueden ser regias aunque la compilación no sea sancionada como código.",
@@ -781,7 +781,7 @@ export const INDIAN_LAW_EVENTS: IndianLawEvent[] = [
     ),
     interpretation: bi(
       "García-Gallo permite precisar la fórmula: el alto grado de oficialidad administrativa no equivale a una nueva promulgación. La fuerza jurídica reside en las provisiones, cédulas y ordenanzas reproducidas, no en el volumen como código sancionado.",
-      "García-Gallo makes the distinction precise: a high degree of administrative officiality does not amount to a new enactment. Legal force resides in the provisions, cédulas, and ordinances reproduced, not in the volume as a sanctioned code.",
+      "García-Gallo makes the distinction precise: a high degree of official administrative provenance does not amount to a new enactment. Legal force resides in the provisions, cédulas, and ordinances reproduced, not in the volume as a sanctioned code.",
     ),
     sources: ["encinas_boe", "encinas_estudio", "cruz_barney"],
   },
@@ -816,7 +816,7 @@ export const INDIAN_LAW_EVENTS: IndianLawEvent[] = [
     theme: "Tierra y fiscalidad",
     title: bi(
       "Reales cédulas de composición de tierras y venta de baldíos",
-      "Royal cédulas on land composition and sale of vacant lands",
+      "Royal cédulas on regularisation of land titles (composición) and sale of vacant lands",
     ),
     form: bi("Conjunto de reales cédulas", "Set of royal cédulas"),
     authority: "Felipe II",

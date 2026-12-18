@@ -1,3 +1,5 @@
+import en from "@/lib/data/hispanias.en.json";
+import { lawLabel } from "@/lib/data/hispanias-labels";
 type Evidence = [string, string, string];
 type Branch = { space: string; evidence: Evidence[]; note?: string; source?: [string,string] };
 type Period = { span: string; title: string; change: string; branches: Branch[] };
@@ -42,17 +44,23 @@ const periods: Period[] = [
   ]}
 ];
 
-export default function LegalTrajectories() {
-  return <section id="trayectorias" className="mm-ages" lang="es">
-    <h2>Cronología de los ordenamientos</h2>
-    <p>Recorra los periodos de arriba abajo. Abra un ámbito para consultar sus textos y los documentos sobre los cambios de jurisdicción.</p>
-    <ol>{periods.map(period=><li key={period.span}>
-      <header><small>{period.span}</small><h3>{period.title}</h3><p>{period.change}</p></header>
-      <div className="mm-forks">{period.branches.map(branch=><details key={branch.space}>
-        <summary>{branch.space}</summary>
-        {branch.note && <p>{branch.note}</p>}
-        {branch.evidence.length>0 && <ul>{branch.evidence.map(([date,id,title])=><li key={id}><span>{date}</span> <a href={"#"+id}>{title}</a></li>)}</ul>}
-        {branch.source && <p><a href={branch.source[1]}>{branch.source[0]}</a></p>}
+const dates: Record<string,string> = {
+  "1017, fecha discutida": "1017, dating disputed",
+  "Finales del XI–primera mitad del XII, propuesta": "Late 11th–first half of 12th century, proposed",
+  "1272 · Tortosa": "1272 · Tortosa", "Datación discutida":"Dating disputed"
+};
+const titles: Record<string,{title:string}> = en.rows;
+export default function LegalTrajectories({ es }: { es: boolean }) {
+  return <section id="trayectorias" className="mm-ages" lang={es ? "es" : "en"}>
+    <h2>{es ? "Cronología de los ordenamientos" : "Timeline of legal orders"}</h2>
+    <p>{es ? "Recorra los periodos de arriba abajo. Abra un ámbito para consultar sus textos y los documentos sobre los cambios de jurisdicción." : "Follow the periods from top to bottom. Expand a region to consult its texts and the documents concerning jurisdictional change."}</p>
+    <ol>{periods.map((period,i)=><li key={period.span}>
+      <header><small>{period.span}</small><h3>{es ? period.title : en.periods[i].title}</h3><p>{es ? period.change : en.periods[i].change}</p></header>
+      <div className="mm-forks">{period.branches.map((branch,j)=><details key={es ? branch.space : en.periods[i].branches[j].space}>
+        <summary>{es ? branch.space : en.periods[i].branches[j].space}</summary>
+        {branch.note && <p>{es ? branch.note : en.periods[i].branches[j].note}</p>}
+        {branch.evidence.length>0 && <ul>{branch.evidence.map(([date,id,title])=><li key={id}><span>{es ? date : dates[date] ?? lawLabel(date, false)}</span> <a href={"#"+id}>{es ? title : titles[id]?.title ?? title}</a></li>)}</ul>}
+        {branch.source && <p><a href={branch.source[1]}>{es ? branch.source[0] : en.periods[i].branches[j].source}</a></p>}
       </details>)}</div>
     </li>)}</ol>
   </section>;

@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import { useTranslations } from "@/components/i18n/LocaleProvider";
 import { NewsletterSubscribeCard } from "@/components/sections/NewsletterSubscribeCard";
 import { useEventsPageQuery } from "@/lib/queries/events";
@@ -30,7 +31,7 @@ export function EventsPage() {
     const start = event.startsAt ?? (event.date ? `${event.date}T00:00:00-06:00` : null);
     return start ? new Date(start).getTime() : null;
   };
-  const now = Date.now();
+  const [now] = useState(() => Date.now());
   const isPast = (event: (typeof events)[number]) => {
     const end = eventEnd(event);
     return end == null ? event.active : end < now;

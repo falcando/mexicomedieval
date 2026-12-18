@@ -1,0 +1,879 @@
+{
+  "records": {
+    "CC-001": {
+      "nombre": "Matrícula de Tributos",
+      "agente": "Nahua painters and annotators; dating of production and assembly disputed",
+      "fecha": "c. 1522–1530 (conventional dating of the manuscript); composition and strata disputed",
+      "caracter": "Pictorial fiscal register",
+      "descripcion": "A pictorial register of tribute obligations under the Mexica order before the conquest. The information recorded does not determine the date when the surviving folios were physically produced.",
+      "critica": "Provisionally ordered according to the conventional colonial dating (1522–1530), rather than the historical period recorded. The possibility of earlier folios and later interventions remains open. Gómez Tejada (2022) proposes a heterogeneous composition, with materials possibly spanning the eve of the fall of Tenochtitlan to the 1560s. It is not a chronicle of the conquest.",
+      "nota_revision": "Distinguish the chronology of the content, production of the folios and assembly of the manuscript. Positioning at 1522 is a conventional sorting key, not an established date.",
+      "fecha_contenido": "Mexica tributary order before 1521"
+    },
+    "CC-002": {
+      "nombre": "Juan Díaz",
+      "agente": "Juan Díaz, chaplain of Grijalva's expedition",
+      "fecha": "1518, Grijalva's expedition; printed in 1520",
+      "caracter": "Eyewitness account",
+      "descripcion": "Expeditionary account associated with Juan de Grijalva's voyage. It serves as a crucial prelude to the conquest of Mexico, documenting coastal reconnaissance, information about Yucatán and the Gulf and the context before Cortés's enterprise.",
+      "critica": "It predates Cortés and helps establish the reconnaissance dossier. It should be retained as a starting point, although it does not yet concern the conquest of Mexico-Tenochtitlan in the strict sense.",
+      "nota_revision": "No modification of the founding text; collation of sources and normalisation pending."
+    },
+    "CC-003": {
+      "nombre": "Letter of the Veracruz town council",
+      "agente": "Magistrates and council of the Rica Villa de la Veracruz (cabildo)",
+      "fecha": "10 July 1519",
+      "caracter": "Corporate letter from the town council to the Crown; legal and political document",
+      "descripcion": "A letter from the town's magistrates and council justifying before the Crown the foundation of Veracruz, Cortés's appointment, the break with Diego Velázquez and the petition to be placed under royal authority.",
+      "critica": "A document distinct in genre and authorship from Cortés's personal letters. It has conventionally occupied the place of the ‘First Account’ in modern editions, without establishing its identity. References in the Second Account to the contents of an earlier communication do not fully correspond to the council's letter; a separate lost item or a reference to the dossier of communications may be considered, without resolving the question.",
+      "nota_revision": "Individual entry for the surviving document; the problem of the First Account is recorded separately as a textual referent of uncertain identity, not as part of or an alternative title for this letter."
+    },
+    "CC-004": {
+      "nombre": "Cortés: Accounts II–V",
+      "agente": "Hernán Cortés",
+      "fecha": "1520–1526; printed from 1522; originals not located",
+      "caracter": "Political and justificatory letters",
+      "descripcion": "Early narrative core of the Castilian corpus. They present the advance inland, Tenochtitlan, the crisis of 1520, the siege, the fall of the city and subsequent expansion. They are letters to the king, not neutral history.",
+      "critica": "An indispensable but interested source: it informs and legitimates. Distinguish the Second to Fifth Accounts from the so-called First Account, whose documentary identity is disputed, and remember that the originals have not been located; copies and editions form part of their textual history.",
+      "nota_revision": "No modification of the founding text; collation of sources and normalisation pending."
+    },
+    "CC-005": {
+      "nombre": "Royal cédula of 1522",
+      "agente": "Castilian Crown; royal chancery",
+      "fecha": "15 October 1522",
+      "caracter": "Legal and political document",
+      "descripcion": "Royal cédula formalising the new order of government after the military victory. It translates the outcome of conquest into jurisdictional and administrative language.",
+      "critica": "Not a chronicle, but it documents the transition from military event to legal order. It should be included because it shows how conquest became government, office, jurisdiction and royal grant.",
+      "nota_revision": "No modification of the founding text; collation of sources and normalisation pending."
+    },
+    "CC-006": {
+      "nombre": "Fernández de Oviedo",
+      "agente": "Gonzalo Fernández de Oviedo",
+      "fecha": "1526; first part in 1535; complete edition of the Historia general, 1851–1855",
+      "caracter": "Natural-historical and encyclopaedic project concerning the Indies",
+      "descripcion": "The Sumario of 1526 was a panoramic precursor to Oviedo's major work. The Historia general y natural developed an encyclopaedic history of the Indies, with particular attention to nature, experience in the Indies, administration and imperial construction.",
+      "critica": "It is consolidated into one entry to avoid giving it disproportionate weight in a dossier focused on Mexico. Its importance is contextual: it situates the conquest within a general history of the Indies, but should not displace specifically Mexican or Nahua sources.",
+      "nota_revision": "The Sumario is an independent work of 1526, not a mechanical extract of the Historia general; retain the group while allowing distinct work entities."
+    },
+    "CC-007": {
+      "nombre": "Anales de Tlatelolco",
+      "agente": "Anonymous Nahua authors; Tlatelolcan tradition",
+      "fecha": "Mid-sixteenth century; heterogeneous compilation",
+      "caracter": "Nahua annals in the Latin alphabet",
+      "descripcion": "Early Tlatelolcan memory of defeat, violence and the reorganisation of the Mexica world after 1521. Its structure is compilatory rather than a single linear narrative.",
+      "critica": "A crucial witness to the Tlatelolcan memory of 1521 and to the later construction of the so-called Indigenous vision of the conquest. It should be read first-hand precisely to understand how it was made a cornerstone of that vision.",
+      "nota_revision": "BnF Mexicain 22 and 22bis are distinct witnesses. Do not assign 1528 to the entire corpus. Distinguish inscribed date, composition and copy. BnF confirms Rafael Tena's edition (2004, 207 pp., ISBN 970-35-0507-4) containing both texts."
+    },
+    "CC-008": {
+      "nombre": "Gómara",
+      "agente": "Francisco López de Gómara",
+      "fecha": "1552; reprints in 1553 and 1554",
+      "caracter": "Second-hand history, widely disseminated in print",
+      "descripcion": "An extensive humanist account of the conquest constructed in Spain. Its information derives from interviews, travellers' reports and Cortés's entourage, notably Cortés himself.",
+      "critica": "It exerted enormous influence in Europe, but its author was not an eyewitness and did not travel to the Indies. It should be read as a key work in the dissemination and shaping of representations centred on Cortés, not as a first-hand account.",
+      "nota_revision": "The Grupo Salinas reproduction requires permission for reuse: link without republishing images."
+    },
+    "CC-009": {
+      "nombre": "Cervantes de Salazar",
+      "agente": "Francisco Cervantes de Salazar",
+      "fecha": "c. 1560–1575; printed in the twentieth century",
+      "caracter": "Humanist chronicle with extensive rhetorical elaboration",
+      "descripcion": "A learned, classicising recapitulation of the conquest, written in Castilian and rich in glosses, quotations and humanist frameworks. It recasts the event in learned and courtly terms.",
+      "critica": "Particularly useful for examining the recasting of conquest in Latinising and learned terms. Its prolonged manuscript circulation requires distinguishing composition from actual dissemination.",
+      "nota_revision": "No modification of the founding text; collation of sources and normalisation pending."
+    },
+    "CC-010": {
+      "nombre": "Bernal Díaz",
+      "agente": "Bernal Díaz del Castillo",
+      "fecha": "1568; printed in 1632",
+      "caracter": "Late eyewitness memoir",
+      "descripcion": "A soldier's memoir written decades after the events. It asserts the plurality of the conquerors and challenges the centrality of Cortés and Gómara from the experience of the expeditionary group.",
+      "critica": "An indispensable counterweight to Gómara, but not a contemporary diary. It is a record of merits and collective memory, with factual value and identifiable acts of correction, vindication and personal self-inscription.",
+      "nota_revision": "Distinguish manuscripts and Alonso Remón's edition (1632); critical engagement with Gómara is documented, dependence of individual passages remains to be established."
+    },
+    "CC-011": {
+      "nombre": "Sahagún, Book XII",
+      "agente": "Fray Bernardino de Sahagún and Nahua collaborators",
+      "fecha": "1555–1577, with successive revisions",
+      "caracter": "Collaborative Franciscan history",
+      "descripcion": "The result of a Franciscan enterprise of investigation, questioning, translation and scholarly organisation with decisive participation by Nahua intellectuals. Its value is immense, but it does not constitute a homogeneous or transparent Indigenous voice.",
+      "critica": "It must not be confused with a homogeneous Indigenous body of testimony. It resulted from questioning, translation, organisation and censorship within an evangelising and scholarly project. Nevertheless, it remains a major foundation for the Nahua history of the conquest.",
+      "nota_revision": "No modification of the founding text; collation of sources and normalisation pending."
+    },
+    "CC-012": {
+      "nombre": "Cantares mexicanos",
+      "agente": "Nahua compilers; MS 1628 bis, Biblioteca Nacional de México",
+      "fecha": "Late sixteenth century",
+      "caracter": "Poetic and commemorative manuscript",
+      "descripcion": "A poetic collection of considerable ritual, historical and cultural density. It is not a linear chronicle, but is one of the specifically Mexica witnesses used in constructing memory of the fall and conquest.",
+      "critica": "Integrate it carefully as a poetic and cultural document used to construct a Mexica voice of conquest, not as a simple narrative account. Alongside the Anales de Tlatelolco, it is key to discussing what has been called Mexica testimony.",
+      "nota_revision": "MS 1628 bis is a composite volume; distinguish textual units and dates."
+    },
+    "CC-013": {
+      "nombre": "Muñoz Camargo",
+      "agente": "Diego Muñoz Camargo",
+      "fecha": "c. 1576–1585",
+      "caracter": "Tlaxcalan history and memory",
+      "descripcion": "A mestizo and Tlaxcalan text concerned with articulating the services, merits and political antiquity of Tlaxcala. It reorders the conquest from the perspective of Cortés's Indigenous allies.",
+      "critica": "Read it alongside the Lienzo de Tlaxcala and the problem of the relationship between text, pictography and political petition. Citing Muñoz Camargo alone is insufficient without attending to the visual tradition underpinning and reshaping his account.",
+      "nota_revision": "Do not equate the Glasgow Descripción with the Historia de Tlaxcala; their versions and titles are not interchangeable. Shelfmark Hunter 242 [U.3.15] confirmed by the UNAM project record."
+    },
+    "CC-014": {
+      "nombre": "Lienzo de Tlaxcala",
+      "agente": "Tlaxcalan pictorial tradition",
+      "fecha": "Second half of the sixteenth century; complex internal dating",
+      "caracter": "Tlaxcalan pictorial history",
+      "descripcion": "A visual and historiographical programme presenting Tlaxcala as a principal ally in the conquest and bearer of merits before the Crown. Read it as a primary source, not as mere illustration.",
+      "critica": "One of the strongest formulations of allied memory. It is particularly useful as a counterpart to Muñoz Camargo and as a possible source or visual model for pictorial materials associated with his Historia.",
+      "nota_revision": "The UNAM project dates the commission to 1552; lost originals and later copies. Do not assert direct Glasgow–Lienzo dependence without collation."
+    },
+    "CC-015": {
+      "nombre": "Durán",
+      "agente": "Fray Diego Durán",
+      "fecha": "c. 1579–1581",
+      "caracter": "Mendicant history drawing on Indigenous materials",
+      "descripcion": "A Dominican work reorganising Indigenous materials and historical traditions within a framework distinct from Sahagún's. It is usually associated with the so-called Chronicle X.",
+      "critica": "Its text does not represent the same tradition as Sahagún and cannot be conflated with it. Keep it as a separate tradition associated with other networks of Indigenous materials and other historiographical intentions.",
+      "nota_revision": "No modification of the founding text; collation of sources and normalisation pending."
+    },
+    "CC-016": {
+      "nombre": "Codex Azcatitlan",
+      "agente": "Pictorial manuscript held at the BnF",
+      "fecha": "Second third of the seventeenth century according to one scholarly position; BnF catalogue dates it to 1601–1700; debate open",
+      "caracter": "Pictorial and historical manuscript of disputed date and authenticity",
+      "descripcion": "A visual document narrating migration, Mexica lordship, conquest and the early colonial period. Proposed dates range from the late sixteenth to the seventeenth century, including recent hypotheses of later manufacture with a colonial political agenda.",
+      "critica": "Retain it in the table with a strong warning. Even if it were a late colonial fabrication or imposture, it would remain pertinent to studying how memories of the conquest were produced, preserved, rewritten and disseminated. Its value does not depend solely on being contemporary testimony to 1521.",
+      "nota_revision": "Dating and authenticity remain open; avoid turning late manufacture into an established fact."
+    },
+    "CC-017": {
+      "nombre": "Crónica mexicana",
+      "agente": "Hernando Alvarado Tezozómoc",
+      "fecha": "1598",
+      "caracter": "Aristocratic history of Indigenous tradition",
+      "descripcion": "An aristocratic Tenochca history written in Castilian, centred on lineage memory, politics and retrospective legitimation. It does not represent the same tradition as the Tlatelolcan or Sahaguntine texts.",
+      "critica": "It is not equivalent to the Anales de Tlatelolco or Sahagún. It derives from another political and genealogical context; its voice is aristocratic, Tenochca and commemorative, with extensive retrospective elaboration.",
+      "nota_revision": "The conquest section is not preserved in the Crónica mexicana according to Peperstraete's review; do not use it as direct narrative testimony to 1521 without verification."
+    },
+    "CC-018": {
+      "nombre": "Herrera",
+      "agente": "Antonio de Herrera y Tordesillas",
+      "fecha": "1601–1615",
+      "caracter": "Official imperial synthesis",
+      "descripcion": "An official compilation of the Hispanic Monarchy produced by the chief chronicler of the Indies. It orders, archives and canonises an authorised version of events.",
+      "critica": "It matters less as immediate testimony than as a mechanism of canonisation. It establishes a widely circulated version from the perspective of an already consolidated monarchy.",
+      "nota_revision": "No modification of the founding text; collation of sources and normalisation pending."
+    },
+    "CC-019": {
+      "nombre": "Crónica mexicáyotl",
+      "agente": "Hernando Alvarado Tezozómoc",
+      "fecha": "c. 1609",
+      "caracter": "Genealogical and political history",
+      "descripcion": "A Nahua text with a strong genealogical and legitimating orientation. It fulfils a different function from the Crónica mexicana and should be treated separately.",
+      "critica": "Its focus is more genealogical and legitimating. Distinguish it from the Crónica mexicana and from the Tlatelolcan, Sahaguntine and Acolhua traditions.",
+      "nota_revision": "Incorporate layered composition and the agency of Chimalpáin and Alonso Franco according to Kruell's 2021 edition. Kruell (2013) identifies problems of attribution to Chimalpáhin and Tezozómoc and an insertion by Alonso Franco; retain this as an explicit problem without altering the original column."
+    },
+    "CC-020": {
+      "nombre": "Ixtlilxóchitl",
+      "agente": "Fernando de Alva Ixtlilxóchitl",
+      "fecha": "First decades of the seventeenth century",
+      "caracter": "Acolhua and Texcocan history",
+      "descripcion": "It reorders the conquest and regional past from the perspective of Acolhua political and genealogical claims. Its viewpoint is allied and Texcocan, distinct from that of Tlatelolco or Tenochtitlan.",
+      "critica": "Fundamental for the memory of the Acolhua allies. It cannot be grouped indiscriminately with Tlatelolcan or Tenochca texts: it responds to a different political agenda, lineage and appropriation of the event.",
+      "nota_revision": "No modification of the founding text; collation of sources and normalisation pending."
+    },
+    "CC-021": {
+      "nombre": "Tapia",
+      "agente": "Andrés de Tapia",
+      "fecha": "Sixteenth century; dating to be checked",
+      "caracter": "Candidate supplementary source",
+      "descripcion": "Account by a participant in the expedition. Compare agreements and divergences with Cortés and Bernal without assuming independence.",
+      "critica": "Preliminary entry: not part of the founding document; requires scholarly review and approval.",
+      "nota_revision": "Proposed and documented extension; do not count as a consolidated entry."
+    },
+    "CC-022": {
+      "nombre": "Aguilar",
+      "agente": "Francisco de Aguilar",
+      "fecha": "c. 1560s; to be verified",
+      "caracter": "Candidate supplementary source",
+      "descripcion": "Retrospective account by a participant who became a Dominican; compare genre and memory with Bernal.",
+      "critica": "Preliminary entry: not part of the founding document; requires scholarly review and approval.",
+      "nota_revision": "Proposed and documented extension; do not count as a consolidated entry."
+    },
+    "CC-023": {
+      "nombre": "Tovar",
+      "agente": "Juan de Tovar",
+      "fecha": "Second half of the sixteenth century; distinguish recensions",
+      "caracter": "Candidate supplementary source",
+      "descripcion": "Comparison of the tradition of Durán and Tezozómoc; examine recensions, Codex Ramírez and correspondence with Acosta.",
+      "critica": "Preliminary entry: not part of the founding document; requires scholarly review and approval.",
+      "nota_revision": "Proposed and documented extension; do not count as a consolidated entry."
+    },
+    "CC-024": {
+      "nombre": "Acosta",
+      "agente": "José de Acosta",
+      "fecha": "1590 (printing)",
+      "caracter": "Candidate supplementary source",
+      "descripcion": "Reworking of materials associated with Tovar. Supplementary source for reception and transmission, not an eyewitness to the conquest.",
+      "critica": "Preliminary entry: not part of the founding document; requires scholarly review and approval.",
+      "nota_revision": "Proposed and documented extension; do not count as a consolidated entry."
+    },
+    "CC-025": {
+      "nombre": "Relaciones geográficas",
+      "agente": "Local authorities and informants",
+      "fecha": "Second half of the sixteenth century",
+      "caracter": "Candidate supplementary source",
+      "descripcion": "Supplementary series, not a single document; identify individual accounts of Tlaxcala, Cholula and Veracruz and distinguish informants.",
+      "critica": "Preliminary entry: not part of the founding document; requires scholarly review and approval.",
+      "nota_revision": "Proposed and documented extension; do not count as a consolidated entry."
+    },
+    "CC-026": {
+      "nombre": "Cortés's power of attorney, 6 July 1519",
+      "agente": "Hernán Cortés; Seville notarial tradition",
+      "fecha": "6 July 1519; copy in bond of 9 December 1519",
+      "caracter": "Legal instrument of representation",
+      "descripcion": "According to the archival record, Cortés authorises the shipmaster to deliver gold and silver objects to the representatives Alonso Fernández Portocarrero and Francisco de Montejo in Seville.",
+      "critica": "An instrument of representation concerning delivery of goods to the representatives. It belongs to the legal and material context of the negotiations of 1519, not to the supposed First Account. No reference to a letter of relation has been identified in the archival record consulted. The original copy remains to be read.",
+      "nota_revision": "Independent candidate document. Do not establish descent from or identity with the First Account; inclusion in the thematic dossier is contextual."
+    },
+    "CC-027": {
+      "nombre": "Torquemada",
+      "agente": "Juan de Torquemada",
+      "fecha": "1615; UNAM edition, 1975",
+      "caracter": "Franciscan historiographical compilation",
+      "descripcion": "Reconstructs Indigenous history, conquest and evangelisation from earlier materials.",
+      "critica": "Distinguish the compiled traditions and the author's interventions. Rivas, pp. 19, 21 and 24, refers to Books VI, X and II (ch. LVIII); his attribution of specific sources requires collation.",
+      "nota_revision": "Added in v0.3.0: initial bibliographical identification; primary collation pending."
+    },
+    "CC-028": {
+      "nombre": "Motolinía",
+      "agente": "Toribio de Benavente Motolinía",
+      "fecha": "Sixteenth century, c. 1540s; dating and recension to be reviewed",
+      "caracter": "Franciscan history",
+      "descripcion": "Witness to evangelisation and social reorganisation after the conquest.",
+      "critica": "Distinguish the Historia and Memoriales: their textual relationship is disputed; do not assume a single work or independence without collation. Rivas, p. 19, identifies him among Torquemada's sources.",
+      "nota_revision": "Added in v0.3.0: initial bibliographical identification; primary collation pending."
+    },
+    "CC-029": {
+      "nombre": "Antonio de Ciudad Real",
+      "agente": "Antonio de Ciudad Real, secretary to Alonso Ponce",
+      "fecha": "1584–1589 (journey and account; precise composition to be reviewed)",
+      "caracter": "Account of Franciscan travels and visitation",
+      "descripcion": "Records information about Alonso Ponce's visitation and Indigenous cults.",
+      "critica": "Rivas, p. 16, refers to vol. I, ch. X, p. 68 of the 1976 edition for Ichpochtli. Attribution of the observation to Ponce does not establish his authorship. It does not prove direct continuity with Marian worship.",
+      "nota_revision": "Added in v0.3.0: initial bibliographical identification; primary collation pending."
+    },
+    "CC-030": {
+      "nombre": "Codex Borbonicus",
+      "agente": "Indigenous producers; attribution to be refined",
+      "fecha": "Around the contact period; dating disputed",
+      "caracter": "Ritual and calendrical pictorial manuscript",
+      "descripcion": "Records ritual cycles; Rivas compares plate 30, Ochpaniztli, with sculptures and ceremonial architecture.",
+      "critica": "Iconographic similarity does not establish identity of deities, provenance or textual descent.",
+      "nota_revision": "Added in v0.3.0: initial bibliographical identification; primary collation pending."
+    },
+    "CC-031": {
+      "nombre": "Telleriano-Remensis",
+      "agente": "Indigenous and colonial producers and annotators; to be identified individually",
+      "fecha": "Sixteenth century",
+      "caracter": "Annotated pictorial manuscript",
+      "descripcion": "Calendrical and historical collection cited in Carmen Aguilera's iconographic discussion, according to Rivas.",
+      "critica": "The relevant folio has not been identified. Distinguish history, calendar, glosses and layers of production.",
+      "nota_revision": "Added in v0.3.0: initial bibliographical identification; primary collation pending."
+    },
+    "CC-032": {
+      "nombre": "Codex of Huamantla",
+      "agente": "Otomí tradition",
+      "fecha": "Sixteenth century",
+      "caracter": "Pictorial manuscript",
+      "descripcion": "Allows investigation of Otomí historical memory and iconographic comparisons.",
+      "critica": "Rivas, p. 30, refers to Aguilera's use of the document; the passage has not been collated and a relationship to the Tepeyac cult has not been demonstrated.",
+      "nota_revision": "Added in v0.3.0: initial bibliographical identification; primary collation pending."
+    },
+    "CC-033": {
+      "nombre": "Uppsala map",
+      "agente": "Authorship and collaboration to be reviewed",
+      "fecha": "Mid-sixteenth century",
+      "caracter": "Cartographic document",
+      "descripcion": "Representation of the city and its surroundings, useful for studying communications, landscape and infrastructure.",
+      "critica": "Cited indirectly in Rivas, p. 19, n. 19, in connection with Aguilera's interpretation; do not treat cartographic signs as direct evidence of a divine pair.",
+      "nota_revision": "Added in v0.3.0: initial bibliographical identification; primary collation pending."
+    },
+    "CC-034": {
+      "nombre": "Jacinto de la Serna",
+      "agente": "Jacinto de la Serna",
+      "fecha": "c. 1656 according to Rivas's note; 1661 in his discussion",
+      "caracter": "Ecclesiastical manual for the extirpation of idolatry",
+      "descripcion": "Late witness to ecclesiastical interpretations of cults and pilgrimages.",
+      "critica": "Rivas, p. 16, refers to pp. 321 and 326–327 of the 1892 edition. Check the discrepancy in dates; distinguish observation, compilation and normative discourse.",
+      "nota_revision": "Added in v0.3.0: initial bibliographical identification; primary collation pending."
+    },
+    "CC-035": {
+      "nombre": "Codex Teotenantzin",
+      "agente": "Artist of European training; proposed association with Boturini",
+      "fecha": "First half of the eighteenth century; c. 1743 according to Rivas",
+      "caracter": "Retrospective drawing with Castilian caption",
+      "descripcion": "Depicts two sculptures attributed to pre-Hispanic cults at Tepeyac; the caption establishes a relationship with the Guadalupan shrine.",
+      "critica": "Not Indigenous pictography contemporary with the conquest. Identification of the deities, their location and relationship to archaeological remains are disputed. Its primary value also concerns late colonial memory.",
+      "nota_revision": "Added in v0.3.0: initial bibliographical identification; primary collation pending."
+    },
+    "CC-036": {
+      "nombre": "Map of Santa Isabel Tola",
+      "agente": "Authorship to be checked",
+      "fecha": "1795",
+      "caracter": "Territorial map",
+      "descripcion": "Late evidence of place-names in the mountain range.",
+      "critica": "Rivas, p. 26, cites the name Yohualtepetl from the map. Do not extrapolate the spatial organisation of 1795 back to 1521. Shelfmark and facsimile pending.",
+      "nota_revision": "Added in v0.3.0: initial bibliographical identification; primary collation pending."
+    },
+    "CC-037": {
+      "nombre": "Mexican calendar",
+      "agente": "Attributed to Bernardino de Sahagún",
+      "fecha": "Sixteenth century; date of unit and copy to be refined",
+      "caracter": "Calendrical textual unit",
+      "descripcion": "Text cited by Rivas in MS 1628 bis of the Biblioteca Nacional de México, f. 94.",
+      "critica": "Do not identify it with the Cantares mexicanos simply because they share a manuscript. Verify attribution, folio, boundaries of the textual unit and relationship to other calendars.",
+      "nota_revision": "Added in v0.3.0: initial bibliographical identification; primary collation pending."
+    },
+    "CC-038": {
+      "nombre": "Sahagún, Books I, VIII and XI",
+      "agente": "Bernardino de Sahagún and Nahua collaborators",
+      "fecha": "Sixteenth century; Florentine Codex completed around 1577",
+      "caracter": "Units of a collaborative compilation",
+      "descripcion": "Sources for cults, political organisation and religious landscape; Rivas refers in particular to Book XI, note, and Books I and VIII.",
+      "critica": "Recorded as a group of units distinct from Book XII, not as an independent witness to the entire Sahaguntine enterprise. Review locators and the Nahua and Castilian versions.",
+      "nota_revision": "Added in v0.3.0: initial bibliographical identification; primary collation pending."
+    },
+    "HX-001": {
+      "nombre": "Chronicle X",
+      "agente": "",
+      "fecha": "Sixteenth century (hypothesis)",
+      "caracter": "",
+      "descripcion": "Historiographical model of a common source or tradition; it is not a located manuscript. Unity, language, authorship and transmission remain disputed.",
+      "critica": ""
+    },
+    "HX-002": {
+      "nombre": "“First Account”",
+      "agente": "",
+      "fecha": "16 July 1519 (date of dispatch according to the Second Account, not an established date of composition)",
+      "caracter": "",
+      "descripcion": "In the Second Account, Cortés refers to an earlier communication dispatched on 16 July 1519. The reference is explicit; no surviving text is unequivocally identified as a separate personal letter. The council's letter, another lost item, or the dossier of communications are possibilities to examine. The power of attorney of 6 July is not part of this supposed account.",
+      "critica": ""
+    }
+  },
+  "rels": {
+    "R-002": {
+      "tipo": "Explicit retrospective reference (not textual descent)",
+      "evidencia": "Cortés states that he dispatched an earlier account on 16 July 1519. The reference is documented, but it does not establish the existence of a separate personal letter or the identity of its referent.",
+      "estado_cotejo": "Passage consulted in digital transcription; identity of referent pending."
+    },
+    "R-003": {
+      "tipo": "Possible identification of referent / editorial substitution (not textual descent)",
+      "evidencia": "The council's letter conventionally occupies the place of the First Account in some editions. Their identity is a hypothesis, not a division of the text or documentary dependence.",
+      "estado_cotejo": "Collation of variants pending"
+    },
+    "R-004": {
+      "tipo": "Information from Cortés",
+      "evidencia": "Scholarship identifies information from Cortés and his entourage in Gómara; this does not imply dependence of the entire text.",
+      "estado_cotejo": "Collation of variants pending"
+    },
+    "R-005": {
+      "tipo": "Explicit critical engagement",
+      "evidencia": "Bernal names and criticises Gómara. This establishes critical reception, not copying or absolute independence.",
+      "estado_cotejo": "Passages consulted in digital edition; not collated with all witnesses."
+    },
+    "R-006": {
+      "tipo": "Postulated common source",
+      "evidencia": "Hypothesis of a shared tradition, defended and debated in the literature.",
+      "estado_cotejo": "Collation of variants pending"
+    },
+    "R-007": {
+      "tipo": "Postulated common source",
+      "evidencia": "Hypothesis of a shared tradition; do not represent Durán → Tezozómoc as an established fact.",
+      "estado_cotejo": "Collation of variants pending"
+    },
+    "R-008": {
+      "tipo": "Proposed reworking",
+      "evidencia": "The literature proposes Tovar's use of Durán, with debate over sources and recensions.",
+      "estado_cotejo": "Collation of variants pending"
+    },
+    "R-009": {
+      "tipo": "Use of materials",
+      "evidencia": "Scholarship links Tovar with Acosta, especially Book VII; locate the passages and correspondence.",
+      "estado_cotejo": "Collation of variants pending"
+    },
+    "R-010": {
+      "tipo": "Relationship of tradition",
+      "evidencia": "Kruell proposes studying links between the Crónica mexicáyotl and the hypothetical tradition.",
+      "estado_cotejo": "Collation of variants pending"
+    },
+    "R-011": {
+      "tipo": "Shared pictorial tradition (non-directional)",
+      "evidencia": "The Glasgow paintings and Lienzo share a Tlaxcalan tradition; a common mural source is an alternative to direct copying.",
+      "estado_cotejo": "Collation of variants pending"
+    },
+    "R-012": {
+      "tipo": "Declared use according to scholarship",
+      "evidencia": "The literature identifies Durán's use of Cortés's accounts for the conquest; collate Durán's text before specifying passages.",
+      "estado_cotejo": "Collation of variants pending"
+    },
+    "R-013": {
+      "tipo": "Proposed textual descent",
+      "evidencia": "Rivas attributes to Motolinía, Sahagún and Muñoz Camargo materials used by Torquemada in his discussion of mountain cults. He does not identify each borrowing or the exact textual unit.",
+      "estado_cotejo": "Independent collation of originals pending; secondary reference"
+    },
+    "R-014": {
+      "tipo": "Proposed textual descent",
+      "evidencia": "Rivas attributes to Motolinía, Sahagún and Muñoz Camargo materials used by Torquemada in his discussion of mountain cults. He does not identify each borrowing or the exact textual unit.",
+      "estado_cotejo": "Independent collation of originals pending; secondary reference"
+    },
+    "R-015": {
+      "tipo": "Proposed textual descent",
+      "evidencia": "Rivas attributes to Motolinía, Sahagún and Muñoz Camargo materials used by Torquemada in his discussion of mountain cults. He does not identify each borrowing or the exact textual unit.",
+      "estado_cotejo": "Independent collation of originals pending; secondary reference"
+    },
+    "R-016": {
+      "tipo": "Shared manuscript support",
+      "evidencia": "Rivas cites the Calendario in BNM manuscript 1628 bis, which contains the Cantares mexicanos. Shared physical support does not establish authorship or textual descent.",
+      "estado_cotejo": "Independent collation of originals pending; secondary reference"
+    },
+    "R-017": {
+      "tipo": "Iconographic comparison",
+      "evidencia": "Rivas compares the attributes of the sculptures drawn in Teotenantzin with the ritual personifications in the Borbonicus. Similarity does not identify the sculptures or demonstrate dependence.",
+      "estado_cotejo": "Independent collation of originals pending; secondary reference"
+    },
+    "R-018": {
+      "tipo": "Units of a common historiographical project",
+      "evidencia": "These are different books of the Historia general de las cosas de Nueva España; they are not counted as independent witnesses by default.",
+      "estado_cotejo": "Independent collation of originals pending; secondary reference"
+    },
+    "R-019": {
+      "tipo": "Proposed iconographic correspondence",
+      "evidencia": "Rivas reports that Aguilera combines the Uppsala map and Teotenantzin to interpret the cults of Tepeyac. The reading of the signs has not been checked.",
+      "estado_cotejo": "Independent collation of originals pending; secondary reference"
+    }
+  },
+  "paragraphs": [
+    "Chronicles and documents of the conquest of Mexico",
+    "1. Defining the corpus",
+    "Chronological scope: In the strict sense, this dossier understands the conquest of Mexico as the process from the landing of Cortés's expedition in 1519 to the siege and fall of Mexico-Tenochtitlan and Mexico-Tlatelolco in 1521. In a broader sense, it includes immediate developments to 1524–1526, the legal and political reorganisation of New Spain, and the written, pictorial and editorial memory which remade the event during the sixteenth and early seventeenth centuries.",
+    "Geographical scope: The Gulf coast, Tlaxcala, Cholula, the Valley of Mexico and, more specifically, Mexico-Tlatelolco. Texts concerning the Hibueras, Tayasal or other extensions of Cortés's power are also included only when they help show how the conquest of Mexico was reinterpreted as a broader imperial expansion rather than solely the capture of a city.",
+    "Method of compilation: Not all the documents assembled here are chronicles in the strict sense. Alongside narrative accounts and large histories are cédulas, tribute registers, pictorial manuscripts, songs, Franciscan compilations and aristocratic memories. The criterion for inclusion is their capacity to illuminate the event, its structural conditions or its subsequent historiographical construction.",
+    "2. Philological and archival warning",
+    "Dating, identification and authenticity. Several of these sources have labyrinthine textual histories. Citing a title is insufficient. At least the probable date of composition, surviving manuscript witness, first printing, modern edition and narrative-political tradition from which the text emerged must be distinguished. Some documents are also heterogeneous compilations or incomplete manuscripts, making date ranges preferable to categorical dates.",
+    "The Cortés case. The so-called First Account cannot be treated as a surviving text by Cortés. The text is unknown; its manuscript is lost, and some scholars have even doubted whether Cortés wrote or dispatched it. The so-called Carta de la justicia y regimiento de la Rica Villa de la Veracruz, dated 10 July 1519, functions as a documentary substitute in modern editions.",
+    "The Azcatitlan case. The Codex Azcatitlan or Histoire mexicaine, held at the Bibliothèque nationale de France as Mexicain 59–64, should be included not because it is a convenient source, but because its problems are historiographically productive. Even if a hypothesis of late production or colonial fabrication with specific political interests were accepted, it would remain pertinent to the production, preservation, recomposition and circulation of Indigenous and colonial memories of conquest.",
+    "3. Tabulated compilation",
+    "Ordering criterion. The date column prioritises composition or initial circulation. Much later printing is explicitly identified. Six fields are distinguished: date, author or producer, work or collection, character, description, and relevance and critical observations, so that neither scope nor perspective is lost.",
+    "4. Indigenous traditions and subtraditions",
+    "Tlatelolcan tradition: Anales de Tlatelolco and some of the memory recorded in related texts. It emphasises defeat, suffering, local political concerns and the memory of Mexico-Tlatelolco itself.",
+    "Sahaguntine project: Not a single Indigenous voice. It is a Franciscan enterprise supported by highly literate Nahua collaborators and strongly mediated by questioning, translation and editorial activity.",
+    "Tradition associated with Durán and the so-called Chronicle X: It refers to other networks of Indigenous materials and a Dominican or clerical reorganisation distinct from Sahagún's. It must not be confused with the Tlatelolcan tradition.",
+    "Tlaxcalan tradition: Muñoz Camargo, the Lienzo de Tlaxcala and other conquest paintings elaborate an allied memory of merit and petition, directed towards establishing services to the Crown.",
+    "Aristocratic Tenochca tradition: Tezozómoc represents an aristocratic and genealogical memory of Mexico-Tenochtitlan, with a logic distinct from that of the Tlatelolcan world.",
+    "Acolhua or Texcocan tradition: Ixtlilxóchitl constructs a memory centred on Texcoco, its lineages and its status as an ally, with its own political agenda.",
+    "5. Minimum reading itinerary",
+    "Cortés, Anales de Tlatelolco and Bernal, to grasp three basic ways of narrating the event: political justification, Nahua memory of the fall and Castilian eyewitness memory.",
+    "Gómara and Herrera, to gauge how the conquest became a widely circulated narrative and an imperial canon.",
+    "Sahagún, Durán, Muñoz Camargo, Lienzo de Tlaxcala, Tezozómoc and Ixtlilxóchitl, distinguishing subtraditions and political agendas.",
+    "Matrícula de Tributos, royal cédula of 1522 and Codex Azcatitlan, so that narratives are never separated from their surrounding tributary, legal and visual order."
+  ],
+  "chron": [
+    "War between Tenochtitlan and Tlatelolco: ritual episode at Zacahuitzco narrated retrospectively by Torquemada (Rivas, pp. 21, 24).",
+    "Grijalva's expedition",
+    "Cortés's power of attorney (date of instrument according to archival record)",
+    "Letter from the Veracruz town council",
+    "Date of dispatch mentioned by Cortés",
+    "Fall of Mexico-Tenochtitlan and Mexico-Tlatelolco",
+    "Appointment of Cortés",
+    "Commission of the Lienzo according to the UNAM reconstruction",
+    "Alonso Ponce's passage through Tepeaquilla, according to Ciudad Real as cited by Rivas."
+  ],
+  "prints": [
+    "First printing indicated in founding document",
+    "Printings from this year, according to founding document",
+    "Sumario printed, according to founding document",
+    "First part of Historia general, according to founding document",
+    "First printing, according to founding document",
+    "Reprints, according to founding document",
+    "First printing of Monarquía indiana",
+    "Printing, according to founding document",
+    "Complete edition, according to founding document",
+    "Edition of the Manual de ministros de indios cited by Rivas",
+    "Tena's edition: BnF record consulted",
+    "UNAM edition identified in v0.2.0",
+    "Kruell edition, UNAM, identified in v0.2.0"
+  ],
+  "compar": {
+    "D01": {
+      "titulo": "Veracruz, 1519: independent documents and the problem of the ‘First Account’",
+      "pregunta": "Which communication does Cortés mention in the Second Account, and which independent instruments document the legal and political dossier of 1519?",
+      "estado": "One primary passage consulted and one indexed extract; remaining collation pending.",
+      "pasajes": {
+        "CC-003": "Corporate letter of the town council: distinguish institutional authorship and genre. Do not automatically identify it with Cortés's earlier communication.",
+        "CC-004": "Mentions the dispatch of an account on 16 July 1519 by the representatives.",
+        "CC-005": "Royal authority and appointment; compare with the other instruments of the same date.",
+        "CC-026": "Independent notarial power of attorney concerning goods sent to the representatives; neither a fragment of nor evidence for the so-called First Account.",
+        "CC-008": "Compare the retrospective account with contemporary documents, without inferring the identity of the First Account."
+      }
+    },
+    "D02": {
+      "titulo": "Gómara and eyewitness memory",
+      "pregunta": "How are merits and the authority of the witness constructed?",
+      "estado": "Explicit reception established in two passages; collation with Gómara and variants remains pending.",
+      "pasajes": {
+        "CC-010": "Explicit criticism of earlier chroniclers, including Gómara.",
+        "CC-008": "Compare the prominence of Cortés and reception; do not yet attribute a specific dependence."
+      }
+    },
+    "D03": {
+      "titulo": "Tlaxcalan memories",
+      "pregunta": "What survives of the visual tradition, and what function do the claims of service fulfil?",
+      "estado": "Initial dossier; no comprehensive collation.",
+      "pasajes": {
+        "CC-014": "Commission of 1552 and later copies; do not confuse copies with originals.",
+        "CC-013": "Look for image-to-image and text-to-image correspondences; a mural origin is an alternative."
+      }
+    },
+    "D04": {
+      "titulo": "Chronicle X: common tradition or network of materials",
+      "pregunta": "Which similarities and differences make it possible to propose a common source?",
+      "estado": "Historiographical hypothesis; passages have not been aligned. Distinguish pre-Hispanic chronology from the account of conquest.",
+      "pasajes": {}
+    },
+    "D05": {
+      "titulo": "Tepeyacac and the transformation of the ritual landscape",
+      "pregunta": "How did the ceremonial landscape change, and how were accounts of the cults transmitted, without conflating witnesses of different dates and kinds?",
+      "estado": "Contextual dossier. Rivas, pp. 20–32: ritual landscape of Tepeyacac, Zacahuitzco, Yohualtecatl, Yohualtepetl and Atzacoalco; sculptural remains, platform beneath the Capilla de Indios, ceramics, petroglyphs and sculpture associated with Tláloc. The reports of 1999–2000 and Urdapilleta (1991) are archival leads, not recovered witnesses. Direct continuity between pre-Hispanic cults and the Guadalupan cult has not been demonstrated. Astronomical and etymological hypotheses require independent verification. Archaeology is recorded as contextual evidence here, not as textual descent or an autonomous textual source.",
+      "pasajes": {
+        "CC-027": "The reference to Zacahuitzco and the war between Tenochtitlan and Tlatelolco in 1473 allows examination of the political dimension of ceremonial space. The proposed Tlatelolcan provenance is not demonstrated.",
+        "CC-029": "Ichpochtli as a designation of a cult: do not conflate Christian translation, dedication and the identity of a deity.",
+        "CC-035": "Eighteenth-century drawing and sculptural remains observed in 1999. Their identification with one another and their destruction by Zumárraga are hypotheses, not demonstrated results.",
+        "CC-038": "Collate traditions, designations and places with the relevant textual units; distinguish observation from editorial reworking."
+      }
+    }
+  },
+  "sources": {
+    "CC-001": {
+      "https://codices.inah.gob.mx/pc/contenido.php?id=54": {
+        "titulo": "INAH: record and images",
+        "nota": "Open; pre-Hispanic dating remains a possibility in the record."
+      },
+      "https://www.loc.gov/item/2021667610/": {
+        "titulo": "Library of Congress: Tribute Roll",
+        "nota": "Catalogue dating: 1522–1530."
+      },
+      "https://doi.org/10.1017/S0956536121000055": {
+        "titulo": "Gómez Tejada (2022): study of dating and material context",
+        "nota": "Hypothesis of heterogeneous strata; full article remains to be collated."
+      }
+    },
+    "CC-002": {
+      "https://www.letrasmexicanas.mx/portales/academia_mexicana_de_la_lengua/obra-visor/coleccion-de-documentos-para-la-historia-de-mexicotomo-primero--0/html/02e07d52-8798-420d-8e9a-af2027d3c251_63.html": {
+        "titulo": "García Icazbalceta: Itinerario",
+        "nota": "Open; begins on p. 281; verify ending and language of the edition."
+      }
+    },
+    "CC-003": {
+      "https://cdigital.cabu.uanl.mx/ffdr/2/1020001676/1020001676_007.pdf": {
+        "titulo": "Town council's letter: UANL",
+        "nota": "PDF identified in a search engine; not downloaded."
+      },
+      "https://amatl.com.mx/mestizaje/primera-carta-de-relacion-veracruz-1519": {
+        "titulo": "Letter: Amatl transcription",
+        "nota": "Text located; its editorial title does not establish identity with a personal account."
+      }
+    },
+    "CC-004": {
+      "https://www.loc.gov/item/02004935/": {
+        "titulo": "Gayangos, 1866: Library of Congress",
+        "nota": "Edition and digitised copies identified."
+      },
+      "https://ems.kcl.ac.uk/content/etext/e015.html": {
+        "titulo": "Second Account: King's College London",
+        "nota": "Proem read; establishes the reference to a communication of July 1519, not its identity."
+      }
+    },
+    "CC-005": {
+      "https://memoriapoliticademexico.org/Textos/1Independencia/1522CRC.html": {
+        "titulo": "Memoria Política de México: transcription",
+        "nota": "Distinguish several cédulas of the same date; archival collation pending."
+      }
+    },
+    "CC-006": {
+      "https://es.wikisource.org/wiki/Sumario_de_la_natural_y_general_historia_de_las_Indias": {
+        "titulo": "Sumario: Wikisource",
+        "nota": "Edition of 1526; verify transcription."
+      },
+      "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/bib/3766.do": {
+        "titulo": "Historia general: Biblioteca Digital de Madrid",
+        "nota": "Open: four volumes in PDF."
+      }
+    },
+    "CC-007": {
+      "https://iiif.biblissima.fr/collections/manifest/e66533f98edea3064ddb9f2466e4b1f2a3818763": {
+        "titulo": "Mexicain 22bis: IIIF Biblissima",
+        "nota": "Shelfmark and manifest identified."
+      },
+      "https://gallica.bnf.fr/ark:/12148/btv1b10092972b": {
+        "titulo": "Mexicain 22bis: Gallica",
+        "nota": "ARK retrieved via Amatl; not checked directly."
+      },
+      "https://catalogue.bnf.fr/ark:/12148/cb410615114": {
+        "titulo": "Rafael Tena, 2004 edition: BnF",
+        "nota": "207 pp.; Mexicain 22 in Nahuatl with Spanish translation, and Mexicain 22 bis in Nahuatl. Not the full text."
+      }
+    },
+    "CC-008": {
+      "https://www.cervantesvirtual.com/obra/la-conquista-de-mexico-953174/": {
+        "titulo": "Zaragoza 1552: Biblioteca Cervantes",
+        "nota": "Open; PDF announced. The record requires permission to reuse this reproduction."
+      },
+      "https://www.noticonquista.unam.mx/index.php/historica/925/1915": {
+        "titulo": "Noticonquista: dispatch of letters",
+        "nota": "Quotation from Gómara on collective communication; check context in historical edition."
+      }
+    },
+    "CC-009": {
+      "https://www.lluisvives.com/obra-visor/cronica-de-la-nueva-espana--0/html/29922ac8-e981-4372-adcc-8c3c6643fdaa_1.htm": {
+        "titulo": "Biblioteca Cervantes: HTML edition",
+        "nota": "Open, Book I; navigation through the edition."
+      }
+    },
+    "CC-010": {
+      "https://cervantesvirtual.com/obra/historia-verdadera-de-la-conquista-de-la-nueva-espana-953339/": {
+        "titulo": "Madrid 1632: Biblioteca Cervantes",
+        "nota": "Open; PDF of Remón's edition announced; collate other witnesses."
+      },
+      "https://artehistoria.com/index.php/contextos/hvne-i-hasta-el-capitulo-20?libro=88130": {
+        "titulo": "Prologue and chapters: Artehistoria",
+        "nota": "Reference to Gómara located; editorial variant to be collated."
+      },
+      "https://www.gutenberg.org/files/64945/64945-h/64945-h.htm": {
+        "titulo": "Verdadera historia, vol. I: Project Gutenberg",
+        "nota": "Chapter XVIII and conclusion of XVII; digital transcription of an old edition, not collated with autograph."
+      }
+    },
+    "CC-011": {
+      "https://florentinecodex.getty.edu/es": {
+        "titulo": "Digital Florentine Codex: Getty",
+        "nota": "Open; texts and images accessible. Locate folios and revised version separately."
+      }
+    },
+    "CC-012": {
+      "https://historicas.unam.mx/publicaciones/publicadigital/libros/cantares/cm01.html": {
+        "titulo": "Cantares mexicanos, volume I: UNAM",
+        "nota": "Electronic edition identified; volume I is not equivalent to all volumes or the complete manuscript."
+      }
+    },
+    "CC-013": {
+      "https://www.cervantesvirtual.com/obra/historia-de-tlaxcala--0/": {
+        "titulo": "Historia de Tlaxcala: Chavero 1892",
+        "nota": "Open; HTML edition."
+      },
+      "https://lienzodetlaxcala.unam.mx/manuscrito-de-glasgow/": {
+        "titulo": "Glasgow manuscript: UNAM",
+        "nota": "Hunter 242 [U.3.15]; reproduces pictorial materials; the complete text has not been verified here."
+      },
+      "https://www.si.edu/object/siris_sil_191440": {
+        "titulo": "Descripción: record of Acuña's 1981 facsimile",
+        "nota": "Edition identified."
+      }
+    },
+    "CC-014": {
+      "https://lienzodetlaxcala.unam.mx/el-lienzo-y-sus-versiones/": {
+        "titulo": "UNAM digital reconstruction: versions",
+        "nota": "Open. Distinguishes lost originals from later copies."
+      }
+    },
+    "CC-015": {
+      "https://www.cervantesvirtual.com/obra/historia-de-las-indias-de-nueva-espana-y-islas-de-tierra-firme-tomo-i--0/": {
+        "titulo": "Durán: vol. I, Biblioteca Cervantes",
+        "nota": "Open; 1867 edition."
+      },
+      "https://cervantesvirtual.com/portales/biblioteca_francisco_de_burgoa/obra/historia-de-las-indias-de-nueva-espana-y-islas-de-tierra-firme-tomo-ii--0/": {
+        "titulo": "Durán: vol. II, Biblioteca Cervantes",
+        "nota": "Inherited link; not checked in this review."
+      }
+    },
+    "CC-016": {
+      "https://www.loc.gov/item/2021668122/": {
+        "titulo": "Library of Congress: Azcatitlan",
+        "nota": "Result identified; direct access not confirmed."
+      },
+      "https://catalogue.bnf.fr/ark:/12148/cb36687283n": {
+        "titulo": "BnF: Barlow/Graulich facsimile edition",
+        "nota": "Mexicain 59–64; does not resolve authenticity."
+      },
+      "https://www.iifilologicas.unam.mx/wikfil/index.php/Azcatitlan%2C_C%C3%B3dice": {
+        "titulo": "UNAM: Wiki Filología",
+        "nota": "Shelfmark and scholarly traditions."
+      }
+    },
+    "CC-017": {
+      "https://historicas.unam.mx/publicaciones/publicadigital/libros/735/cronica_mexicana.html": {
+        "titulo": "Kraus 117: UNAM edition, 2021",
+        "nota": "Digital edition located; conquest episode not preserved according to specialist discussion."
+      }
+    },
+    "CC-018": {
+      "https://cervantesvirtual.com/obra/historia-general-de-los-hechos-de-los-castellanos-en-las-islas-i-tierra-firme-del-mar-oceano/": {
+        "titulo": "First decade: Biblioteca Cervantes",
+        "nota": "Record for the first decade."
+      },
+      "https://www.cervantesvirtual.com/portales/francisco_de_miranda/obra/historia-general-de-los-hechos-de-los-castellanos-en-las-islas-i-tierra-firme-del-mar-oceano-3/": {
+        "titulo": "Second decade: Biblioteca Cervantes",
+        "nota": "Record for the second decade; locate the third and relevant passages."
+      }
+    },
+    "CC-019": {
+      "https://historicas.unam.mx/publicaciones/publicadigital/libros/730/cronica_mexicayotl.html": {
+        "titulo": "Kruell 2021 edition: UNAM",
+        "nota": "Recognises Chimalpáin's intervention and fragments by Alonso Franco."
+      },
+      "https://www.scielo.org.mx/scielo.php?pid=S0071-16752013000100007&script=sci_arttext": {
+        "titulo": "Kruell 2013: textual tradition and authorship",
+        "nota": "Authorship disputed between Chimalpáhin and Tezozómoc; insertion by Alonso Franco; does not replace collation of the 2021 edition."
+      }
+    },
+    "CC-020": {
+      "https://www.cervantesvirtual.com/obra/obras-historicas-de-don-fernando-de-alva-ixtlilxochitl-tomo-1/": {
+        "titulo": "Obras históricas, vol. I: Chavero",
+        "nota": "Volume I located."
+      },
+      "https://bvpb.mcu.es/iberoamerica/es/consulta/registro.do?control=BVPB20110001452": {
+        "titulo": "Obras históricas, 1891–1892: BVPB",
+        "nota": "Digital copy indicated; direct access not confirmed."
+      }
+    },
+    "CC-021": {
+      "https://amatl.com.mx/cronista/tapia-relacion-conquista-de-mexico": {
+        "titulo": "Amatl: García Icazbalceta edition, 1866",
+        "nota": "Edition identified."
+      }
+    },
+    "CC-022": {
+      "https://historicas.unam.mx/publicaciones/catalogo/ficha?id=163": {
+        "titulo": "UNAM: critical edition record",
+        "nota": "Edition and editorial chronology located."
+      },
+      "https://www.loc.gov/item/hlas-bi78102450/": {
+        "titulo": "Library of Congress: bibliographical record",
+        "nota": "Approximate dating of the account in the record."
+      }
+    },
+    "CC-023": {
+      "https://www.loc.gov/resource/rbc.00399726840/": {
+        "titulo": "Library of Congress: nineteenth-century copy",
+        "nota": "Not the sixteenth-century original."
+      }
+    },
+    "CC-024": {
+      "https://www.scielo.org.mx/scielo.php?pid=S0071-16752013000100007&script=sci_arttext": {
+        "titulo": "Study of textual tradition: Kruell",
+        "nota": "Secondary source; locate primary edition."
+      },
+      "https://www.w.pueblosoriginarios.com/textos/acosta/2-1.html": {
+        "titulo": "Acosta: index by book and chapter",
+        "nota": "Identifies chapters XXIII–XXVIII of Book VII; edition and full text await verification."
+      },
+      "https://www.cervantesvirtual.com/obra/-historia-natural-y-moral-de-las-indias-tomo-segundo-1131464/": {
+        "titulo": "Acosta: Historia natural y moral de las Indias, volume II",
+        "nota": "Digital edition identified in the Biblioteca Virtual Miguel de Cervantes; collation of chapters pending."
+      }
+    },
+    "CC-025": {
+      "https://librosoa.unam.mx/handle/123456789/1612": {
+        "titulo": "UNAM: Tlaxcala I",
+        "nota": "Record identified."
+      },
+      "https://librosoa.unam.mx/handle/123456789/1613": {
+        "titulo": "UNAM: Tlaxcala II",
+        "nota": "Record identified."
+      }
+    },
+    "CC-026": {
+      "https://www.juntadeandalucia.es/cultura/archivos/web_es/contenido?id=7d663f75-2510-11ec-bec7-000ae4865a5f&idActivo=&idArchivo=d9f0f1ac-58a4-11dd-b44b-31450f5b9dd5&idContArch=82d41584-62db-11dd-92d8-31450f5b9dd5": {
+        "titulo": "Archivo Histórico Provincial de Sevilla: document record",
+        "nota": "Archival reference: Protocolos notariales de Sevilla, 2230P; verify folios and copy."
+      },
+      "https://www.juntadeandalucia.es/cultura/archivos_html/sites/default/contenidos/archivos/ahpsevilla/documentos/Poder_Hernan_Cortes.pdf": {
+        "titulo": "Reproduction announced in the record",
+        "nota": "The PDF failed to open; the document has not been recovered."
+      }
+    },
+    "CC-027": {
+      "https://historicas.unam.mx/publicaciones/publicadigital/monarquia/index.html": {
+        "titulo": "UNAM: edition of Monarquía indiana",
+        "nota": "Academic edition by volumes and chapters."
+      }
+    },
+    "CC-028": {
+      "https://www.cervantesvirtual.com/obra/historia-de-los-indios-de-la-nueva-espana/": {
+        "titulo": "Biblioteca Virtual Miguel de Cervantes: García Icazbalceta edition",
+        "nota": "Digital edition located."
+      }
+    },
+    "CC-029": {
+      "https://historicas.unam.mx/publicaciones/publicadigital/libros/156_01/tratado_curioso.html": {
+        "titulo": "UNAM: volume I",
+        "nota": "Digital edition of the work."
+      },
+      "https://historicas.unam.mx/publicaciones/publicadigital/libros/156_02/tratado_curioso.html": {
+        "titulo": "UNAM: volume II",
+        "nota": "Second volume."
+      }
+    },
+    "CC-030": {
+      "https://arca.irht.cnrs.fr/ark%3A/63955/md39x059fx6j": {
+        "titulo": "IRHT: record and reproduction of the Codex Borbonicus",
+        "nota": "Bibliothèque de l'Assemblée nationale; manuscript record."
+      }
+    },
+    "CC-031": {
+      "https://iiif.biblissima.fr/collections/manifest/8c1d12589b096f30a2c04fbd5646cd27eeea72d0": {
+        "titulo": "BnF, Mexicain 385: Codex Telleriano-Remensis (IIIF)",
+        "nota": "Manuscript manifest identified; folio collation pending."
+      },
+      "https://catalogue.bnf.fr/ark:/12148/cb370947619": {
+        "titulo": "Quiñones Keber (1995): facsimile and study",
+        "nota": "Facsimile edition and commentary in English; the volume has not been collated."
+      }
+    },
+    "CC-032": {
+      "https://codices.inah.gob.mx/pc/contenido.php?id=25": {
+        "titulo": "INAH: Codex of Huamantla",
+        "nota": "Document record."
+      }
+    },
+    "CC-033": {
+      "https://www.alvin-portal.org/alvin/view.jsf?pid=alvin-record:85478": {
+        "titulo": "Uppsala University Library: map of Mexico, c. 1550 (Alvin)",
+        "nota": "Record identified via Amatl and the Uppsala library description; direct access blocked during verification."
+      }
+    },
+    "CC-034": {
+      "https://revistas.inah.gob.mx/index.php/anales/article/view/6632": {
+        "titulo": "INAH: edition in Anales",
+        "nota": "Editorial record located."
+      }
+    },
+    "CC-035": {
+      "https://arqueologiamexicana.mx/node/1688": {
+        "titulo": "Xavier Noguez: De Tonantzin a la Virgen de Guadalupe",
+        "nota": "Secondary study on the origin and style of the document."
+      }
+    },
+    "CC-038": {
+      "https://florentinecodex.getty.edu/es": {
+        "titulo": "Getty: digital Florentine Codex",
+        "nota": "Access to the manuscript as a whole."
+      }
+    }
+  },
+  "passages": {
+    "E-001": "Explicit reference to earlier communication. Does not establish identity with the town council letter or a separate item.",
+    "E-002": "Explicit reception of Gómara, named in the following passage. Does not imply comprehensive dependence or automatic truth.",
+    "E-003": "Bernal declares knowledge of the work during composition.",
+    "E-004": "Retrospective narrative witness to multiple communications; does not replace the original dossier."
+  }
+}
