@@ -447,11 +447,11 @@
       "authority": "Fernando el Católico",
       "scope": {
         "es": "Antillas, con proyección indiana",
-        "en": "Antilles, with broader Indian projection"
+        "en": "Antilles, with implications for the wider Spanish Indies"
       },
       "sanction": {
         "es": "Cuerpo normativo regio",
-        "en": "Royal normative body"
+        "en": "Body of royal legislation"
       },
       "evidence": "A",
       "summary": {
@@ -497,7 +497,7 @@
       },
       "interpretation": {
         "es": "Este caso muestra una característica central del derecho indiano: la norma se corrige y declara poco después de su expedición, por lo que la fecha del texto inicial no basta para reconstruir el régimen vigente.",
-        "en": "This case illustrates a central feature of Indian law: a norm could be corrected and clarified soon after issue, so the date of the initial text alone is insufficient to reconstruct the regime in force."
+        "en": "This case illustrates a central feature of the law of the Indies: a norm could be corrected and clarified soon after issue, so the date of the initial text alone is insufficient to reconstruct the regime in force."
       },
       "sources": [
         "valladolid_pares",
@@ -680,7 +680,7 @@
       },
       "interpretation": {
         "es": "La secuencia 1530–1534 es un ejemplo especialmente claro de que el derecho indiano debe estudiarse como legislación móvil: promulgación, reacción, revisión y nueva regulación.",
-        "en": "The 1530–1534 sequence is a particularly clear example of why Indian law must be studied as moving legislation: enactment, reaction, revision, and renewed regulation."
+        "en": "The 1530–1534 sequence is a particularly clear example of why the law of the Indies must be studied as moving legislation: enactment, reaction, revision, and renewed regulation."
       },
       "sources": [
         "rah_docleg_10",
@@ -707,7 +707,7 @@
       },
       "sanction": {
         "es": "Cuerpo normativo regio",
-        "en": "Royal normative body"
+        "en": "Body of royal legislation"
       },
       "evidence": "A",
       "summary": {
@@ -818,7 +818,7 @@
       },
       "sanction": {
         "es": "Pieza híbrida: normativa territorial y repertorio",
-        "en": "Hybrid object: territorial legislation and repertory"
+        "en": "Hybrid document: territorial legislation and reference collection"
       },
       "evidence": "B",
       "summary": {
@@ -937,7 +937,7 @@
       "evidence": "A",
       "summary": {
         "es": "Felipe II ordenó en 1560 formar una recopilación de las disposiciones conservadas en el archivo virreinal; Puga concluyó e imprimió el repertorio en 1563. Las cédulas y provisiones reproducidas conservan su autoridad por su origen, no porque el libro las vuelva a promulgar.",
-        "en": "In 1560 Philip II ordered a compilation of provisions preserved in the viceregal archive; Puga completed and printed the repertory in 1563. The cédulas and provisions reproduced retained authority from their original enactment, not because the book enacted them again."
+        "en": "In 1560 Philip II ordered a compilation of provisions preserved in the viceregal archive; Puga completed and printed the reference collection in 1563. The cédulas and provisions reproduced retained authority from their original enactment, not because the book enacted them again."
       },
       "interpretation": {
         "es": "Ésta es una distinción central para todo el recurso: compilación oficial y recopilación promulgada no son equivalentes.",
@@ -1006,7 +1006,7 @@
       },
       "sanction": {
         "es": "Recopilación promulgada como cuerpo normativo",
-        "en": "Compilation enacted as a normative body"
+        "en": "Compilation enacted as a body of law"
       },
       "evidence": "A",
       "summary": {
@@ -1072,12 +1072,12 @@
       },
       "form": {
         "es": "Balance / repertorio preparatorio manuscrito",
-        "en": "Manuscript assessment / preparatory repertory"
+        "en": "Manuscript assessment / preparatory reference collection"
       },
       "authority": "Consejo de Indias",
       "scope": {
         "es": "Normativa indiana de 1508–1570",
-        "en": "Indian legislation from 1508 to 1570"
+        "en": "Legislation of the Indies from 1508 to 1570"
       },
       "sanction": {
         "es": "Instrumento oficial de trabajo; no promulgado como código",
@@ -1086,7 +1086,7 @@
       "evidence": "C",
       "summary": {
         "es": "La Copulata resume y organiza alrededor de 1.100 registros y funciona, según la revisión de Pérez Puente, como balance o estado de la cuestión indiana para apoyar la reforma de Felipe II.",
-        "en": "The Copulata summarises and organises roughly 1,100 records and, in Pérez Puente's reassessment, functions as a review of the state of Indian law in support of Philip II's reform programme."
+        "en": "The Copulata summarises and organises roughly 1,100 records and, in Pérez Puente's reassessment, functions as a review of the state of the law of the Indies in support of Philip II's reform programme."
       },
       "interpretation": {
         "es": "La autoridad de una cédula resumida en la Copulata proviene de la cédula, no del manuscrito recopilador. La oficialidad de la génesis no equivale a fuerza normativa autónoma del conjunto.",
@@ -1266,7 +1266,7 @@
       "authority": "Alonso de Zorita",
       "scope": {
         "es": "Derecho indiano",
-        "en": "Indian law"
+        "en": "the law of the Indies"
       },
       "sanction": {
         "es": "No promulgado como corpus",
@@ -1275,7 +1275,7 @@
       "evidence": "A",
       "summary": {
         "es": "El manuscrito de 1574 reúne y organiza derecho indiano y formula expresamente la relación subsidiaria con las leyes de Castilla. Su importancia documental no implica que el volumen se convirtiera por sí mismo en legislación.",
-        "en": "The 1574 manuscript gathers and organises Indian law and explicitly formulates its subsidiary relationship with Castilian law. Its documentary importance does not mean that the volume itself became legislation."
+        "en": "The 1574 manuscript gathers and organises the law of the Indies and explicitly formulates its subsidiary relationship with Castilian law. Its documentary importance does not mean that the volume itself became legislation."
       },
       "interpretation": {
         "es": "Zorita es especialmente útil para distinguir autoridad de los textos copiados y autoridad del acto recopilador: las normas pueden ser regias aunque la compilación no sea sancionada como código.",
@@ -1316,7 +1316,7 @@
       },
       "interpretation": {
         "es": "García-Gallo permite precisar la fórmula: el alto grado de oficialidad administrativa no equivale a una nueva promulgación. La fuerza jurídica reside en las provisiones, cédulas y ordenanzas reproducidas, no en el volumen como código sancionado.",
-        "en": "García-Gallo makes the distinction precise: a high degree of administrative officiality does not amount to a new enactment. Legal force resides in the provisions, cédulas, and ordinances reproduced, not in the volume as a sanctioned code."
+        "en": "García-Gallo makes the distinction precise: a high degree of official administrative provenance does not amount to a new enactment. Legal force resides in the provisions, cédulas, and ordinances reproduced, not in the volume as a sanctioned code."
       },
       "sources": [
         "encinas_boe",
@@ -1368,7 +1368,7 @@
       "theme": "Tierra y fiscalidad",
       "title": {
         "es": "Reales cédulas de composición de tierras y venta de baldíos",
-        "en": "Royal cédulas on land composition and sale of vacant lands"
+        "en": "Royal cédulas on regularisation of land titles (composición) and sale of vacant lands"
       },
       "form": {
         "es": "Conjunto de reales cédulas",
