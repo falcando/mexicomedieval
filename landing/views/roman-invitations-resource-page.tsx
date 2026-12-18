@@ -240,7 +240,7 @@ export function RomanInvitationsResourcePage() {
     }>
       <div className="mb-10 flex flex-wrap items-center justify-between gap-3 text-xs text-on-surface-variant">
         <Link href="/papers#research-resources" className="font-bold text-primary underline underline-offset-4">← {m.returnResources}</Link>
-        <span>{m.version}: 0.2.0 · {m.author}: Hervin Fernández Aceves · {m.affiliation}: El Colegio de Jalisco</span>
+        <span>{m.version}: 0.2.1 · {m.author}: Hervin Fernández Aceves · {m.affiliation}: El Colegio de Jalisco</span>
       </div>
       <section className="mb-12 max-w-5xl">
         <h2 className="font-headline mb-5 text-3xl font-bold text-primary">{m.introTitle}</h2>

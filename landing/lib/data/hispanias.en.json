@@ -1,0 +1,1168 @@
+{
+  "rows": {
+    "H-MA": {
+      "title": "Constitution addressed to Macrobius and Proclianus",
+      "scope": "The constitution identifies Macrobius and Proclianus and distinguishes sacrifices from the preservation of public ornaments."
+    },
+    "H-NV": {
+      "title": "Post-Theodosian Novels",
+      "scope": "The description of the compilation lists this unit or class of material and identifies the interpretations accompanying the text."
+    },
+    "H-EU": {
+      "title": "Codex Euricianus",
+      "scope": "The inventory identifies a fragmentary witness in Paris, lat. 12161."
+    },
+    "H-TH": {
+      "title": "Theodosian Code",
+      "scope": "The Visigothic selection incorporates extracts from the Theodosian Code. E32 identifies the publication of the Code, but does not suffice to establish the later selection."
+    },
+    "H-II2": {
+      "title": "Institutes of Justinian: natural law, civil law and the law of nations",
+      "scope": "The rubric of Inst. 1.2 distinguishes natural law, the law of nations and civil law."
+    },
+    "H-D9": {
+      "title": "Digest: fragment by Gaius",
+      "scope": "The transcription consulted identifies fragment 1.1.9 in the first title of the Digest. The concordance with the Digestum vetus derives from R18."
+    },
+    "H-D1": {
+      "title": "Digest: Ulpian, Institutiones I",
+      "scope": "The transcription consulted identifies fragment 1.1.1 in the first title of the Digest. The concordance with the Digestum vetus derives from R18."
+    },
+    "H-D2": {
+      "title": "Digest: Pomponius, Enchiridion",
+      "scope": "The transcription consulted identifies fragment 1.1.2 in the first title of the Digest. The concordance with the Digestum vetus derives from R18."
+    },
+    "H-D3": {
+      "title": "Digest: Florentinus, Institutiones I",
+      "scope": "The transcription consulted identifies fragment 1.1.3 in the first title of the Digest. The concordance with the Digestum vetus derives from R18."
+    },
+    "H-D4": {
+      "title": "Digest: Ulpian, Institutiones I",
+      "scope": "The transcription consulted identifies fragment 1.1.4 in the first title of the Digest. The concordance with the Digestum vetus derives from R18."
+    },
+    "H-D5": {
+      "title": "Digest: Hermogenianus, Iuris epitomae I",
+      "scope": "The transcription consulted identifies fragment 1.1.5 in the first title of the Digest. The concordance with the Digestum vetus derives from R18."
+    },
+    "H-D6": {
+      "title": "Digest: Ulpian, Institutiones I",
+      "scope": "The transcription consulted identifies fragment 1.1.6 in the first title of the Digest. The concordance with the Digestum vetus derives from R18."
+    },
+    "H-D7": {
+      "title": "Digest: Papinian, Definitiones II",
+      "scope": "The transcription consulted identifies fragment 1.1.7 in the first title of the Digest. The concordance with the Digestum vetus derives from R18."
+    },
+    "H-D8": {
+      "title": "Digest: Marcian, Institutiones I",
+      "scope": "The transcription consulted identifies fragment 1.1.8 in the first title of the Digest. The concordance with the Digestum vetus derives from R18."
+    },
+    "H-D10": {
+      "title": "Digest: Ulpian, Regulae II",
+      "scope": "The transcription consulted identifies fragment 1.1.10 in the first title of the Digest. The concordance with the Digestum vetus derives from R18."
+    },
+    "H-D11": {
+      "title": "Digest: Paul, Ad Sabinum XIV",
+      "scope": "The transcription consulted identifies fragment 1.1.11 in the first title of the Digest. The concordance with the Digestum vetus derives from R18."
+    },
+    "H-D12": {
+      "title": "Digest: Marcian, Institutiones I",
+      "scope": "The transcription consulted identifies fragment 1.1.12 in the first title of the Digest. The concordance with the Digestum vetus derives from R18."
+    },
+    "H-BR": {
+      "title": "Lex Romana Visigothorum",
+      "scope": "The reference work dates the promulgation of the Breviary to 506."
+    },
+    "H-IN": {
+      "title": "Interpretationes",
+      "scope": "The description of the compilation lists this unit or class of material and identifies the interpretations accompanying the text."
+    },
+    "H-LE": {
+      "title": "Revision attributed to Leovigild",
+      "scope": "The revision attributed to Leovigild is known through reconstruction of the textual tradition."
+    },
+    "H-IVT": {
+      "title": "Fourth Council of Toledo, canon 75",
+      "scope": "The study distinguishes canon 75 of the Fourth Council from canon 2 of the Thirteenth. A critical collation of the canons remains outstanding."
+    },
+    "H-LI": {
+      "title": "Liber Iudiciorum",
+      "scope": "The edition attributes the promulgation of the Liber to Recceswinth in 654."
+    },
+    "H-ER": {
+      "title": "Ervigian revision",
+      "scope": "Scholarship distinguishes Ervig's recension of 681. Variants have not been reconstructed."
+    },
+    "H-SI": {
+      "title": "Diploma of King Silo",
+      "scope": "The diploma is used in an explanation of place-names. Its diplomatic transmission requires further evidence."
+    },
+    "H-IS": {
+      "title": "Judicial cases of Ibn Sahl",
+      "scope": "Müller uses materials from Ibn Sahl to study jurisdiction in Córdoba. Distinguish the office under examination from the decision in each case."
+    },
+    "N-RET": {
+      "title": "Toledan consultation on pre-emption and leasing",
+      "scope": "Jurists in Toledo receive a question regarding the exercise of pre-emption over a share already leased out."
+    },
+    "H-BO": {
+      "title": "Bonushomo codex",
+      "scope": "García López attributes interventions in the text to the Barcelona judge Bonushomo."
+    },
+    "H-DL": {
+      "title": "Decreta of Alfonso V",
+      "scope": "The study identifies the decreta attributed to Alfonso V."
+    },
+    "H-FL": {
+      "title": "Fuero of León",
+      "scope": "The editor distinguishes the decreta from the municipal forum of León."
+    },
+    "N-FAT": {
+      "title": "Consultation on two adjoining houses and a cornice",
+      "scope": "Ibn Sahl consults three Islamic jurists in Córdoba. The city in which the property was located requires independent evidence."
+    },
+    "H-SH1": {
+      "title": "Fuero of Sahagún, Alfonso VI",
+      "scope": "Three milestones at Sahagún in 1085, 1152 and 1255 are identified, without presupposing textual dependence."
+    },
+    "H-US": {
+      "title": "Usatges of Barcelona",
+      "scope": "The scholarly dating to the late eleventh or first half of the twelfth century differs from the scene of promulgation portrayed in the text."
+    },
+    "H-CE": {
+      "title": "Cartulary of Celanova",
+      "scope": "The inventory identifies a cartulary of Celanova's privileges and donations. The dates of the individual acts require separate analysis."
+    },
+    "H-DG1": {
+      "title": "First distinction of the Decretum",
+      "scope": "The beginning of the first distinction addresses the forms of regulation of humankind."
+    },
+    "H-DG9": {
+      "title": "Quid sit ius gentium",
+      "scope": "The ninth canon characterises the law of nations and refers to Isidore."
+    },
+    "H-TN": {
+      "title": "Privilege for the settlers of Tudela",
+      "scope": "The study attributes the privilege for Tudela in 1119 to Alfonso I. It does not establish an original territorial text from Sobrarbe."
+    },
+    "H-DG": {
+      "title": "Gratian's Decretum",
+      "scope": "The reference work distinguishes the collections, chronology and nature of compilations within the Corpus iuris canonici."
+    },
+    "H-SH2": {
+      "title": "Fuero of Sahagún, Alfonso VII",
+      "scope": "Three milestones at Sahagún in 1085, 1152 and 1255 are identified, without presupposing textual dependence."
+    },
+    "H-B4": {
+      "title": "Fuero of Benavente",
+      "scope": "The study regards the fuero of 1164 as lost and distinguishes that of 1167. The former is recorded on the basis of an indirect reference."
+    },
+    "H-EN": {
+      "title": "Fuero of Estella",
+      "scope": "The account distinguishes the grant of 1090 from the extension approved in 1164. That distinction is retained."
+    },
+    "H-B7": {
+      "title": "Renewal of the fuero of Benavente",
+      "scope": "The study regards the fuero of 1164 as lost and distinguishes that of 1167. The former is recorded on the basis of an indirect reference."
+    },
+    "H-L1188": {
+      "title": "Decreta of the Leonese curia",
+      "scope": "The UNESCO record identifies the Leonese corpus of 1188."
+    },
+    "N-GAL1": {
+      "title": "Grant of a fuero to Milmanda, 1199",
+      "scope": "The study includes this locality in the diffusion of Leonese fueros. The diploma remains to be collated."
+    },
+    "H-FR": {
+      "title": "Fuero Real",
+      "scope": "The publisher's catalogue identifies the Fuero Real separately."
+    },
+    "H-ES": {
+      "title": "Espéculo",
+      "scope": "The editor's synthesis identifies four surviving manuscripts. The question of promulgation requires an independent argument."
+    },
+    "H-SP": {
+      "title": "Siete Partidas",
+      "scope": "The catalogue record distinguishes MSS/12793, 12794 and 12795 and includes information about their former binding."
+    },
+    "H-VM": {
+      "title": "Vidal Mayor",
+      "scope": "The BVDA associates Vidal de Canellas with the Vidal Mayor. Its formal sanction requires additional evidence."
+    },
+    "N-S102": {
+      "title": "Siurana 102. Settlement concerning debts and pledges",
+      "scope": "Ermessenda and her children formalise a settlement with Pasqual de Siurana and Valentina."
+    },
+    "N-S103": {
+      "title": "Siurana 103. Acknowledgement of debt",
+      "scope": "The typological index classifies the note as debitori. The text awaits examination."
+    },
+    "N-S104": {
+      "title": "Siurana 104. Donation by Ramon Ferrer",
+      "scope": "The table of grantors associates the donation with note 104. Examination of the entry is pending."
+    },
+    "N-S105": {
+      "title": "Siurana 105. Marriage gift (esponsalicio)",
+      "scope": "The table identifies note 105 as a marriage gift. Examination of the entry is pending."
+    },
+    "N-GAL2": {
+      "title": "Grant of a fuero to A Coruña, 1208",
+      "scope": "The study includes this locality in the diffusion of Leonese fueros. The diploma remains to be collated."
+    },
+    "H-IQ": {
+      "title": "Inquest concerning Fonte Má and Fão",
+      "scope": "The regest distinguishes one casal in Fonte Má and 33 in São Pelaio de Fão. It concerns an inquiry into property holdings."
+    },
+    "N-GAL3": {
+      "title": "Grant of a fuero to Parga, 1225",
+      "scope": "The study includes this locality in the diffusion of Leonese fueros. The diploma remains to be collated."
+    },
+    "N-GAL4": {
+      "title": "Grant of a fuero to Betanzos, 1225",
+      "scope": "The study includes this locality in the diffusion of Leonese fueros. The diploma remains to be collated."
+    },
+    "H-SA": {
+      "title": "Legatine constitutions of Salamanca",
+      "scope": "The study reconstructs the legatine constitutions of Salamanca and makes their indirect transmission explicit."
+    },
+    "N-SIU": {
+      "title": "Siurana notarial register, volume I",
+      "scope": "The volume edited by Baiges brings together entries from the register. The year 2021 refers to the edition."
+    },
+    "N-S96": {
+      "title": "Siurana 96. Marriage agreement and dowry",
+      "scope": "Bernat Roig promises Arnau 500 solidi in instalments on the occasion of his marriage to Ferrera."
+    },
+    "N-S97": {
+      "title": "Siurana 97. Marriage gift from Arnau to Ferrera",
+      "scope": "The editor restores 80 solidi and suggests discharge of the debt as a possible explanation for the marks."
+    },
+    "N-S98": {
+      "title": "Siurana 98. Agreement of Arnau and Ferrera with Bernat",
+      "scope": "The passage preserves, with lacunae, a condition concerning the remaining 400 solidi."
+    },
+    "N-S99": {
+      "title": "Siurana 99. Acknowledgement by Ferrera",
+      "scope": "Ferrera acknowledges receipt of 100 solidi from her father as her statutory inheritance share (legítima)."
+    },
+    "N-S101": {
+      "title": "Siurana 101. Will of Maria",
+      "scope": "Maria, wife of Pere Pellicer, makes bequests and appoints executors."
+    },
+    "N-S100": {
+      "title": "Siurana 100. Donation of a claim to wheat",
+      "scope": "Ramon de la Mussara disposes of thirteen fanegas of wheat owed by a third party."
+    },
+    "H-LX": {
+      "title": "Liber Extra",
+      "scope": "The teaching material dates Gregory IX's collection to 1234."
+    },
+    "H-CO": {
+      "title": "Mandate for Córdoba concerning the Liber",
+      "scope": "The order of 1241 to translate the text for Córdoba is transcribed. Derivative witnesses remain to be identified."
+    },
+    "H-HU": {
+      "title": "Compilation of Huesca",
+      "scope": "The BOE introduction distinguishes competing compilations and recensions within the Huesca tradition."
+    },
+    "H-J1": {
+      "title": "Restriction on authorities cited by James I",
+      "scope": "The edition describes restrictions on invoking authorities in secular proceedings."
+    },
+    "H-SH3": {
+      "title": "Fuero of Sahagún, Alfonso X",
+      "scope": "Three milestones at Sahagún in 1085, 1152 and 1255 are identified, without presupposing textual dependence."
+    },
+    "H-V6": {
+      "title": "Furs de València, phase of 1261",
+      "scope": "The study dates the transformation of the Costum into the Furs to 1261."
+    },
+    "H-RS": {
+      "title": "Responsa of Shlomo ibn Adret",
+      "scope": "The reference to Rashba is identified. The viewer did not provide the body of the responsum. No specific date, venue or subject matter is assigned."
+    },
+    "H-CT": {
+      "title": "Costums de Tortosa",
+      "scope": "Evidence of drafting in 1272. The arbitration of 1277 and later editions are distinguished from that phase."
+    },
+    "H-SX": {
+      "title": "Liber Sextus",
+      "scope": "The synthesis identifies the Liber Sextus of Boniface VIII."
+    },
+    "H-P1": {
+      "title": "Partidas, BNE MSS/12793",
+      "scope": "The catalogue record distinguishes MSS/12793, 12794 and 12795 and includes information about their former binding."
+    },
+    "H-SM": {
+      "title": "Ibn Salmūn, al-ʿIqd al-munaẓẓam",
+      "scope": "The CSIC identifies Ibn Salmūn's formulary and its subject matter."
+    },
+    "H-CL": {
+      "title": "Clementinae",
+      "scope": "The reference work distinguishes the collections, chronology and nature of compilations within the Corpus iuris canonici."
+    },
+    "H-EX": {
+      "title": "Extravagantes of John XXII",
+      "scope": "The reference work distinguishes the collections, chronology and nature of compilations within the Corpus iuris canonici."
+    },
+    "H-N3": {
+      "title": "First amejoramiento (revision)",
+      "scope": "The revision by Philip III in 1330 is distinguished from that of Charles III, sanctioned on 1 February 1418 with the approval of the Cortes. Inclusion in each codex is not inferred."
+    },
+    "H-LR": {
+      "title": "Llibre dels Reis",
+      "scope": "The archive attributes the cartulary to the reign of James III and makes the uncertainty of its terminal date explicit."
+    },
+    "H-P2": {
+      "title": "Partidas, BNE MSS/12794",
+      "scope": "The catalogue record distinguishes MSS/12793, 12794 and 12795 and includes information about their former binding."
+    },
+    "H-AL": {
+      "title": "Ordenamiento of Alcalá",
+      "scope": "The doctrinal reading links Alcalá XXVIII.1 and Toro 1. A textual collation of the two laws remains pending."
+    },
+    "H-GB": {
+      "title": "Agreement with the aljama of Gaibiel",
+      "scope": "On 25 July 1379 the description links the residence of the aljama to an annual payment. The currency has not been checked against the original."
+    },
+    "H-GI": {
+      "title": "Ordinances of the Hermandad of Guipúzcoa",
+      "scope": "The study identifies the assembly at Guetaria in 1397 and the drafting of a collection of ordinances."
+    },
+    "H-AF": {
+      "title": "Ordenações Afonsinas",
+      "scope": "The study refers to II.9, § 1 and begins its transcription. The recovered fragment does not establish the subsidiary rule in full."
+    },
+    "H-J8": {
+      "title": "Letter of John II concerning Jewish lessees",
+      "scope": "The description cites a letter from John II regarding Jewish lessees, Valladolid, 11 November 1408. It is not identified with the Leyes del Estilo."
+    },
+    "H-V2": {
+      "title": "Provision for residential segregation",
+      "scope": "The research links the demarcation of residential areas to the mandate of Catherine of Lancaster. It does not suffice to reconstruct its enforcement."
+    },
+    "H-N4": {
+      "title": "Second amejoramiento (revision)",
+      "scope": "The revision by Philip III in 1330 is distinguished from that of Charles III, sanctioned on 1 February 1418 with the approval of the Cortes. Inclusion in each codex is not inferred."
+    },
+    "H-Q2": {
+      "title": "Provision concerning the citation of authorities",
+      "scope": "The study distinguishes two stages in regulating the authorities that could be invoked. It does not measure their use in litigation."
+    },
+    "H-TE": {
+      "title": "Commission of the Cortes of Teruel",
+      "scope": "The introduction refers to the commission to collect observances and acts of the Cortes."
+    },
+    "H-TA": {
+      "title": "Taqqanot of Valladolid",
+      "scope": "The Biblioteca Virtual Miguel de Cervantes identifies the edition of the Valladolid ordinances of 1432."
+    },
+    "N-TA1": {
+      "title": "Valladolid, chapter 1. Religious matters",
+      "scope": "The editor attributes religious subject matter to the first chapter."
+    },
+    "N-TA2": {
+      "title": "Valladolid, chapter 2. Judges",
+      "scope": "The second chapter concerns judges."
+    },
+    "N-TA3": {
+      "title": "Valladolid, chapter 3. Entregas",
+      "scope": "The editor calls the subject matter of the third chapter entregas. Its technical meaning remains to be established."
+    },
+    "N-TA4": {
+      "title": "Valladolid, chapter 4. Taxes",
+      "scope": "The fourth chapter concerns taxation."
+    },
+    "N-TA5": {
+      "title": "Valladolid, chapter 5. Dress",
+      "scope": "The last chapter concerns clothing."
+    },
+    "H-BI": {
+      "title": "Fuero Viejo of Biscay",
+      "scope": "The editorial rubric distinguishes approval in 1452 from a possible revision in 1463."
+    },
+    "H-AV": {
+      "title": "Provincial Hermandad of Álava",
+      "scope": "The drafting of the Ribavellosa ordinances in 54 chapters, five declarations and supplement 60 is described. Check the discrepancy between 1463 and 1473 in the indexed passage."
+    },
+    "H-AVC": {
+      "title": "Collection of ordinances of Álava",
+      "scope": "The drafting of the Ribavellosa ordinances in 54 chapters, five declarations and supplement 60 is described. Check the discrepancy between 1463 and 1473 in the indexed passage."
+    },
+    "N-SIN": {
+      "title": "Synod of Aguilafuente",
+      "scope": "Juan Arias Dávila convened the synod of the diocese of Segovia held in June 1472."
+    },
+    "H-FV": {
+      "title": "Furs e ordinacions del Regne de València",
+      "scope": "The record brings together copies of the edition. Their present locations document preservation. Retain the rc1 shelfmark for each copy."
+    },
+    "H-F1": {
+      "title": "Madrid copy",
+      "scope": "The record brings together copies of the edition. Their present locations document preservation. Retain the rc1 shelfmark for each copy."
+    },
+    "H-F2": {
+      "title": "Barcelona copy",
+      "scope": "The record brings together copies of the edition. Their present locations document preservation. Retain the rc1 shelfmark for each copy."
+    },
+    "H-F3": {
+      "title": "Cagliari copy",
+      "scope": "The record brings together copies of the edition. Their present locations document preservation. Retain the rc1 shelfmark for each copy."
+    },
+    "H-F4": {
+      "title": "Complutense copy",
+      "scope": "The record brings together copies of the edition. Their present locations document preservation. Retain the rc1 shelfmark for each copy."
+    },
+    "H-MO": {
+      "title": "Montalvo's royal ordinances of Castile",
+      "scope": "The copy's record identifies Huete, 1484. The reference to 1485 in search 63 is retained separately. It does not establish formal sanction."
+    },
+    "H-ZC": {
+      "title": "Confirmation of shoemakers' ordinances",
+      "scope": "The Valladolid record of 13 October 1484 identifies a confirmation of shoemakers' ordinances. The wording and date of the earlier ordinances remain pending."
+    },
+    "H-CG": {
+      "title": "Grant of a fuero to Gran Canaria",
+      "scope": "The introduction lists Gran Canaria in 1485. Keep the new fuero of 1494 separate."
+    },
+    "H-OR": {
+      "title": "Chapters of the court of Orihuela",
+      "scope": "The record distinguishes the court of 31 July 1488 from the edition printed by Hagembach and Hutz on 6 September 1493. Compare the differing description of Spindeler's edition."
+    },
+    "H-GN": {
+      "title": "Capitulation for the surrender of Granada",
+      "scope": "The regest distinguishes the instrument of 25 November 1491 from the confirmatory charter which PARES dates to 30 December 1492 at Santa Fe."
+    },
+    "H-GPN": {
+      "title": "Granada privilege: interpretation of the date",
+      "scope": "The publication interprets 1492 in terms of the Christmas dating style and proposes 1491. Retain this interpretation alongside PARES."
+    },
+    "H-GP": {
+      "title": "Solemn confirmatory privilege (privilegio rodado) of Granada",
+      "scope": "The regest distinguishes the instrument of 25 November 1491 from the confirmatory charter which PARES dates to 30 December 1492 at Santa Fe."
+    },
+    "H-DE": {
+      "title": "Decree expelling the Jews",
+      "scope": "The archive identifies the decree of Granada of 31 March 1492. It is a royal provision and is distinguished from internal communal norms."
+    },
+    "H-GPF": {
+      "title": "Granada privilege: archival unit",
+      "scope": "The regest distinguishes the instrument of 25 November 1491 from the confirmatory charter which PARES dates to 30 December 1492 at Santa Fe."
+    },
+    "H-FN9": {
+      "title": "Furs nous del regne de València",
+      "scope": "The record distinguishes the court of 31 July 1488 from the edition printed by Hagembach and Hutz on 6 September 1493. Compare the differing description of Spindeler's edition."
+    },
+    "N-OR2": {
+      "title": "Furs of Orihuela: description of Spindeler's edition",
+      "scope": "The Valencian catalogue identifies an edition printed by Nicolás Spindeler. Compare the copy and colophon with IBE 2528."
+    },
+    "H-GC": {
+      "title": "New fuero of Gran Canaria",
+      "scope": "The study associates the issuance of the new fueros of Gran Canaria and Baza."
+    },
+    "H-BA": {
+      "title": "New fuero of Baza",
+      "scope": "The study associates the issuance of the new fueros of Gran Canaria and Baza."
+    },
+    "H-MI": {
+      "title": "Al-Wansharīsī, Miʿyār",
+      "scope": "The study dates completion to 1496 and additions to the period up to 1508. The exact day attributed to Powers remains unverified."
+    },
+    "H-EC": {
+      "title": "Extravagantes communes",
+      "scope": "The reference work distinguishes the collections, chronology and nature of compilations within the Corpus iuris canonici."
+    },
+    "H-Q9": {
+      "title": "Pragmatic sanction on citation of authorities",
+      "scope": "The study distinguishes two stages in regulating the authorities that could be invoked. It does not measure their use in litigation."
+    },
+    "H-TO": {
+      "title": "Leyes de Toro",
+      "scope": "The record gives Salamanca, 1505, and the Seville copy. The authority field assigning it to Alfonso XII is anachronistic and must remain quarantined."
+    },
+    "H-T1": {
+      "title": "First law of Toro",
+      "scope": "The doctrinal reading links Alcalá XXVIII.1 and Toro 1. A textual collation of the two laws remains pending."
+    },
+    "H-M1": {
+      "title": "Ordenações Manuelinas, first printed phase",
+      "scope": "The inventory distinguishes Fernandes, 1512–1513, from Cremona, 1514. X21 supplies the comparison with 1521. Collation of each book is pending."
+    },
+    "H-AE": {
+      "title": "Epitome Aegidii",
+      "scope": "The reference work distinguishes the epitomes of the tradition. Dating each copy requires its individual catalogue record."
+    },
+    "H-M2": {
+      "title": "Ordenações Manuelinas, later recension",
+      "scope": "The publisher's portal identifies 1521 as the end of the validity of the Afonsinas and a point of comparison for the later compilation."
+    },
+    "H-GL": {
+      "title": "Partidas glossed by Gregorio López",
+      "scope": "The editorial study dates the glossed edition to 1555, after the chronological cut-off."
+    },
+    "H-IR": {
+      "title": "Partidas, Imprenta Real",
+      "scope": "The 1807 edition of the Imprenta Real is identified."
+    },
+    "H-AC": {
+      "title": "Fuero Juzgo of the Real Academia Española",
+      "scope": "The RAE distinguishes the basis of the Latin text from its preference for the Murcia codex for the Romance version."
+    },
+    "H-NE": {
+      "title": "Fuero General, Ilarregui and Lapuerta",
+      "scope": "The MARC record identifies the Pamplona edition of 1869. Preserve the chronology of its witnesses separately."
+    },
+    "H-ZE": {
+      "title": "Latin edition by Karl Zeumer",
+      "scope": "The bilingual edition reproduces the text edited by Zeumer."
+    },
+    "H-BE": {
+      "title": "Llibre dels Judicis, Joan Bellés",
+      "scope": "The introduction identifies Bellés's translation as the starting point for Ramis's version."
+    },
+    "H-RA": {
+      "title": "Castilian version by Rafael Ramis",
+      "scope": "The introduction identifies Bellés's translation as the starting point for Ramis's version."
+    },
+    "H-SY": {
+      "title": "Synodicon Hispanum",
+      "scope": "Synods are documented both with and without a surviving text. The editorial count includes units after the chronological cut-off."
+    },
+    "H-GE": {
+      "title": "Gai Epitome",
+      "scope": "The description of the compilation lists this unit or class of material and identifies the interpretations accompanying the text."
+    },
+    "H-PS": {
+      "title": "Sententiae attributed to Paul",
+      "scope": "The description of the compilation lists this unit or class of material and identifies the interpretations accompanying the text."
+    },
+    "H-GR": {
+      "title": "Codex Gregorianus",
+      "scope": "The description of the compilation lists this unit or class of material and identifies the interpretations accompanying the text."
+    },
+    "H-HE": {
+      "title": "Codex Hermogenianus",
+      "scope": "The description of the compilation lists this unit or class of material and identifies the interpretations accompanying the text."
+    },
+    "H-PA": {
+      "title": "Responsum of Papinian",
+      "scope": "The description of the compilation lists this unit or class of material and identifies the interpretations accompanying the text."
+    },
+    "H-GU": {
+      "title": "Epitome Guelferbytana",
+      "scope": "The reference work distinguishes the epitomes of the tradition. Dating each copy requires its individual catalogue record."
+    },
+    "H-LU": {
+      "title": "Epitome Lugdunensis",
+      "scope": "The reference work distinguishes the epitomes of the tradition. Dating each copy requires its individual catalogue record."
+    },
+    "H-SE": {
+      "title": "Epitome codicis Seldeni",
+      "scope": "The reference work distinguishes the epitomes of the tradition. Dating each copy requires its individual catalogue record."
+    },
+    "H-JU": {
+      "title": "Fuero Juzgo",
+      "scope": "The academic edition distinguishes the Latin and Castilian texts. R11 explains the selection of codices. No single medieval translation is postulated."
+    },
+    "H-VI": {
+      "title": "Vigilanus or Albeldensis codex",
+      "scope": "The RAE distinguishes the basis of the Latin text from its preference for the Murcia codex for the Romance version."
+    },
+    "H-MU": {
+      "title": "Murcia codex",
+      "scope": "The RAE distinguishes the basis of the Latin text from its preference for the Murcia codex for the Romance version."
+    },
+    "H-GA": {
+      "title": "Gaius, Institutiones",
+      "scope": "The Latin passage contrasts a people's own law with the law common to peoples based on natural reason. Reference text without a critical apparatus."
+    },
+    "H-CI": {
+      "title": "Corpus iuris civilis, vulgate tradition",
+      "scope": "The editorial table identifies the Digestum vetus, beginning with D.1.1."
+    },
+    "H-DV": {
+      "title": "Digestum vetus",
+      "scope": "The editorial table identifies the Digestum vetus, beginning with D.1.1."
+    },
+    "H-IF": {
+      "title": "Infortiatum",
+      "scope": "The central section comprises D.24.3–38.17 in the concordance consulted."
+    },
+    "H-DN": {
+      "title": "Digestum novum",
+      "scope": "The concordance places the beginning of the Digestum novum at D.39."
+    },
+    "H-CJ": {
+      "title": "Codex, first nine books",
+      "scope": "The fourth volume extends to CJ.9.51."
+    },
+    "H-VP": {
+      "title": "Volumen parvum",
+      "scope": "The fifth volume brings together materials of different origins, including Novels, feudal law books and the Institutes."
+    },
+    "H-AU": {
+      "title": "Authenticum or Novellae",
+      "scope": "The fifth volume brings together materials of different origins, including Novels, feudal law books and the Institutes."
+    },
+    "H-LF": {
+      "title": "Libri feudorum",
+      "scope": "The fifth volume brings together materials of different origins, including Novels, feudal law books and the Institutes."
+    },
+    "H-IJ": {
+      "title": "Institutes of Justinian",
+      "scope": "The fifth volume brings together materials of different origins, including Novels, feudal law books and the Institutes."
+    },
+    "H-HI": {
+      "title": "Collectio Hispana",
+      "scope": "The edition is located. Distinguish it from the Arabic version documented at El Escorial, ár. 1623."
+    },
+    "H-FS": {
+      "title": "Fuero of Sepúlveda",
+      "scope": "The study lists Sepúlveda, Logroño and Cuenca as examples of fuero families. It does not establish individual dependencies."
+    },
+    "H-FO": {
+      "title": "Fuero of Logroño",
+      "scope": "The study lists Sepúlveda, Logroño and Cuenca as examples of fuero families. It does not establish individual dependencies."
+    },
+    "H-FC": {
+      "title": "Fuero of Cuenca",
+      "scope": "The study lists Sepúlveda, Logroño and Cuenca as examples of fuero families. It does not establish individual dependencies."
+    },
+    "H-P3": {
+      "title": "Partidas, BNE MSS/12795",
+      "scope": "The catalogue record distinguishes MSS/12793, 12794 and 12795 and includes information about their former binding."
+    },
+    "H-ET": {
+      "title": "Leyes del Estilo",
+      "scope": "The publisher's record distinguishes the Leyes del Estilo."
+    },
+    "H-FN": {
+      "title": "Fuero General of Navarre",
+      "scope": "The MARC record identifies the Pamplona edition of 1869. Preserve the chronology of its witnesses separately."
+    },
+    "H-JA": {
+      "title": "Fuero of Jaca",
+      "scope": "The reference work identifies two entries for Jaca and one for the Privilegio General. The act is not dated on the basis of the publisher's record."
+    },
+    "H-PG": {
+      "title": "Privilegio General of Aragon",
+      "scope": "The reference work identifies two entries for Jaca and one for the Privilegio General. The act is not dated on the basis of the publisher's record."
+    },
+    "H-CM": {
+      "title": "Compilatio maior",
+      "scope": "The BOE introduction distinguishes competing compilations and recensions within the Huesca tradition."
+    },
+    "H-CN": {
+      "title": "Compilatio minor",
+      "scope": "The BOE introduction distinguishes competing compilations and recensions within the Huesca tradition."
+    },
+    "H-OB": {
+      "title": "Observances of Aragon",
+      "scope": "The introduction refers to the commission to collect observances and acts of the Cortes."
+    },
+    "H-BZ": {
+      "title": "Burgues-Zaforteza codex",
+      "scope": "The notice identifies the codex and its place of custody."
+    },
+    "H-FOA": {
+      "title": "Medieval Portuguese forais",
+      "scope": "The project defines the corpus of royal charter grants. This collection is not counted as an individual charter."
+    },
+    "H-MN": {
+      "title": "Ordenações Manuelinas",
+      "scope": "The inventory distinguishes Fernandes, 1512–1513, from Cremona, 1514. X21 supplies the comparison with 1521. Collation of each book is pending."
+    },
+    "H-CA": {
+      "title": "Normative texts of the chapter of Segovia",
+      "scope": "The study identifies statutes and chapter ordinances from the thirteenth to fifteenth centuries. They are not assumed to be synodal constitutions."
+    },
+    "H-ZA": {
+      "title": "Ordinances of the Valladolid shoemakers' confraternity",
+      "scope": "The Valladolid record of 13 October 1484 identifies a confirmation of shoemakers' ordinances. The wording and date of the earlier ordinances remain pending."
+    },
+    "H-CS": {
+      "title": "Llibre del Consolat de Mar",
+      "scope": "The edition of the maritime compilation is recognised. The extent of observance depends on port records and litigation."
+    },
+    "H-EI": {
+      "title": "Isidore, Etymologiae V",
+      "scope": "Book V of the Etymologies addresses the law of nations."
+    },
+    "H-RB": {
+      "title": "Ordinances of the Barcelona waterfront (Ribera)",
+      "scope": "The review mentions the grant by James I. Its provisions are not reconstructed on that basis."
+    },
+    "H-G1": {
+      "title": "Gaius: a people's own law and the law common to peoples",
+      "scope": "The Latin transcription presents the distinction between a people's own law and the law common to peoples."
+    },
+    "H-CV": {
+      "title": "Costum de València",
+      "scope": "The study dates the transformation of the Costum into the Furs to 1261."
+    },
+    "H-LL": {
+      "title": "Livro das Leis e Posturas",
+      "scope": "A study published online locates the regulations on folios 82–90. The manuscript remains to be collated."
+    },
+    "H-RG": {
+      "title": "Regulations of the Portuguese chancery",
+      "scope": "A study published online locates the regulations on folios 82–90. The manuscript remains to be collated."
+    },
+    "N-ARAB": {
+      "title": "Collectio Hispana in Arabic, Escorial ár. 1623",
+      "scope": "The study identifies the Arabic-Christian witness and analyses its legal vocabulary."
+    }
+  },
+  "relations": {
+    "V001": {
+      "scope": "The rubric and inscriptio identify the individual act."
+    },
+    "V002": {
+      "scope": "The reference work lists the composition of the collection and distinguishes the interpretations."
+    },
+    "V003": {
+      "scope": "The reference work lists the composition of the collection and distinguishes the interpretations."
+    },
+    "V004": {
+      "scope": "The reference work lists the composition of the collection and distinguishes the interpretations."
+    },
+    "V005": {
+      "scope": "The reference work lists the composition of the collection and distinguishes the interpretations."
+    },
+    "V006": {
+      "scope": "The reference work lists the composition of the collection and distinguishes the interpretations."
+    },
+    "V007": {
+      "scope": "The reference work lists the composition of the collection and distinguishes the interpretations."
+    },
+    "V008": {
+      "scope": "The reference work lists the composition of the collection and distinguishes the interpretations."
+    },
+    "V009": {
+      "scope": "The reference work lists the composition of the collection and distinguishes the interpretations."
+    },
+    "V010": {
+      "scope": "The reference work describes the epitome as a version of Gaius's Institutiones."
+    },
+    "V011": {
+      "scope": "The list identifies the abbreviation by its own name."
+    },
+    "V012": {
+      "scope": "The list identifies the abbreviation by its own name."
+    },
+    "V013": {
+      "scope": "The list identifies the abbreviation by its own name."
+    },
+    "V014": {
+      "scope": "The list identifies the abbreviation by its own name."
+    },
+    "V015": {
+      "scope": "The literature attributes a recension in 681 to Ervig."
+    },
+    "V016": {
+      "scope": "The edition distinguishes Zeumer's text and the relationship between the versions of Bellés and Ramis."
+    },
+    "V017": {
+      "scope": "The edition distinguishes Zeumer's text and the relationship between the versions of Bellés and Ramis."
+    },
+    "V018": {
+      "scope": "The edition distinguishes Zeumer's text and the relationship between the versions of Bellés and Ramis."
+    },
+    "V019": {
+      "scope": "The 1815 edition is identified. The selection of witnesses is explained in R11."
+    },
+    "V020": {
+      "scope": "The Academy specifies different reference witnesses for the Latin and Romance texts."
+    },
+    "V021": {
+      "scope": "The Academy specifies different reference witnesses for the Latin and Romance texts."
+    },
+    "V022": {
+      "scope": "The mandate for Córdoba prescribes translation into the Romance vernacular."
+    },
+    "V023": {
+      "scope": "The material organisation of the edition and the concordances make the inclusion explicit."
+    },
+    "V024": {
+      "scope": "The material organisation of the edition and the concordances make the inclusion explicit."
+    },
+    "V025": {
+      "scope": "The material organisation of the edition and the concordances make the inclusion explicit."
+    },
+    "V026": {
+      "scope": "The material organisation of the edition and the concordances make the inclusion explicit."
+    },
+    "V027": {
+      "scope": "The material organisation of the edition and the concordances make the inclusion explicit."
+    },
+    "V028": {
+      "scope": "The material organisation of the edition and the concordances make the inclusion explicit."
+    },
+    "V029": {
+      "scope": "The material organisation of the edition and the concordances make the inclusion explicit."
+    },
+    "V030": {
+      "scope": "The material organisation of the edition and the concordances make the inclusion explicit."
+    },
+    "V031": {
+      "scope": "The edition places the passage at the beginning of the first distinction."
+    },
+    "V032": {
+      "scope": "The unit is numbered as the ninth canon and refers to Isidore."
+    },
+    "V033": {
+      "scope": "The editor distinguishes the lost charter from its revision of 1167."
+    },
+    "V034": {
+      "scope": "The record links the volumes and documents their former binding."
+    },
+    "V035": {
+      "scope": "The record links the volumes and documents their former binding."
+    },
+    "V036": {
+      "scope": "The record links the volumes and documents their former binding."
+    },
+    "V037": {
+      "scope": "The introduction identifies the gloss and the edition of 1555."
+    },
+    "V038": {
+      "scope": "The record refers to publication of the Partidas by the Imprenta Real."
+    },
+    "V039": {
+      "scope": "The contribution explicitly identifies the first law of Toro."
+    },
+    "V040": {
+      "scope": "The author interprets Toro 1 as updating the order of precedence of Alcalá XXVIII.1."
+    },
+    "V041": {
+      "scope": "The account attributes the first amejoramiento to Philip III in 1330."
+    },
+    "V042": {
+      "scope": "The institutional notice documents the second amejoramiento and its formal sanction."
+    },
+    "V043": {
+      "scope": "The title and publication fields distinguish the work and the edition."
+    },
+    "V044": {
+      "scope": "The longer and shorter traditions are associated with Huesca at the level of editorial classification."
+    },
+    "V045": {
+      "scope": "The longer and shorter traditions are associated with Huesca at the level of editorial classification."
+    },
+    "V046": {
+      "scope": "The commission to a committee chaired by the Justicia is identified."
+    },
+    "V047": {
+      "scope": "The list identifies INC-1312, *2-V-17(1), Inc. 71 and INC I-49 individually."
+    },
+    "V048": {
+      "scope": "The list identifies INC-1312, *2-V-17(1), Inc. 71 and INC I-49 individually."
+    },
+    "V049": {
+      "scope": "The list identifies INC-1312, *2-V-17(1), Inc. 71 and INC I-49 individually."
+    },
+    "V050": {
+      "scope": "The list identifies INC-1312, *2-V-17(1), Inc. 71 and INC I-49 individually."
+    },
+    "V051": {
+      "scope": "The edition described in September 1493 prints chapters of the court of 1488."
+    },
+    "V052": {
+      "scope": "The regest identifies confirmation of the pact of November 1491."
+    },
+    "V053": {
+      "scope": "The archive describes the confirmation of shoemakers' ordinances."
+    },
+    "V054": {
+      "scope": "The rubric defines the title and the categories summoned."
+    },
+    "V055": {
+      "scope": "The unit is numbered as the ninth canon and refers to Isidore."
+    },
+    "V056": {
+      "scope": "The edition presents the passage as the beginning of the first commentary."
+    },
+    "V057": {
+      "scope": "The attribution to Gaius appears at the beginning of the fragment."
+    },
+    "V058": {
+      "scope": "Inclusion is inferred from the editorial concordance and fragment numbering. Consult X20 for the Latin text."
+    },
+    "V059": {
+      "scope": "An interpretation of the transition from the Costum to the Furs is recorded."
+    },
+    "V060": {
+      "scope": "The location of the item on ff. 82–90 derives from secondary literature."
+    },
+    "V061": {
+      "scope": "The description distinguishes the printed editions of 1512–1513 and 1514."
+    },
+    "V062": {
+      "scope": "1521 serves as a comparative reference after the chronological cut-off."
+    },
+    "V063": {
+      "scope": "The regest identifies the archival unit and the act it contains."
+    },
+    "V064": {
+      "scope": "The interpretation of 1864 attributes the discrepancy in year to the Christmas dating style."
+    },
+    "V065": {
+      "scope": "The author links the two new fueros through their issuance."
+    },
+    "V066": {
+      "scope": "Inclusion is inferred from the editorial concordance and fragment numbering. Consult X20 for the Latin text."
+    },
+    "V067": {
+      "scope": "Inclusion is inferred from the editorial concordance and fragment numbering. Consult X20 for the Latin text."
+    },
+    "V068": {
+      "scope": "Inclusion is inferred from the editorial concordance and fragment numbering. Consult X20 for the Latin text."
+    },
+    "V069": {
+      "scope": "Inclusion is inferred from the editorial concordance and fragment numbering. Consult X20 for the Latin text."
+    },
+    "V070": {
+      "scope": "Inclusion is inferred from the editorial concordance and fragment numbering. Consult X20 for the Latin text."
+    },
+    "V071": {
+      "scope": "Inclusion is inferred from the editorial concordance and fragment numbering. Consult X20 for the Latin text."
+    },
+    "V072": {
+      "scope": "Inclusion is inferred from the editorial concordance and fragment numbering. Consult X20 for the Latin text."
+    },
+    "V073": {
+      "scope": "Inclusion is inferred from the editorial concordance and fragment numbering. Consult X20 for the Latin text."
+    },
+    "V074": {
+      "scope": "Inclusion is inferred from the editorial concordance and fragment numbering. Consult X20 for the Latin text."
+    },
+    "V075": {
+      "scope": "Inclusion is inferred from the editorial concordance and fragment numbering. Consult X20 for the Latin text."
+    },
+    "V076": {
+      "scope": "Inclusion is inferred from the editorial concordance and fragment numbering. Consult X20 for the Latin text."
+    },
+    "R-N-S96": {
+      "scope": "Bernat Roig promises Arnau 500 solidi in instalments on the occasion of his marriage to Ferrera."
+    },
+    "R-N-S97": {
+      "scope": "The editor restores 80 solidi and suggests discharge of the debt as a possible explanation for the marks."
+    },
+    "R-N-S98": {
+      "scope": "The passage preserves, with lacunae, a condition concerning the remaining 400 solidi."
+    },
+    "R-N-S99": {
+      "scope": "Ferrera acknowledges receipt of 100 solidi from her father as her statutory inheritance share (legítima)."
+    },
+    "R-N-S100": {
+      "scope": "Ramon de la Mussara disposes of thirteen fanegas of wheat owed by a third party."
+    },
+    "R-N-S101": {
+      "scope": "Maria, wife of Pere Pellicer, makes bequests and appoints executors."
+    },
+    "R-N-S102": {
+      "scope": "Ermessenda and her children formalise a settlement with Pasqual de Siurana and Valentina."
+    },
+    "R-N-S103": {
+      "scope": "The typological index classifies the note as debitori. The text awaits examination."
+    },
+    "R-N-S104": {
+      "scope": "The table of grantors associates the donation with note 104. Examination of the entry is pending."
+    },
+    "R-N-S105": {
+      "scope": "The table identifies note 105 as a marriage gift. Examination of the entry is pending."
+    },
+    "R-N-TA1": {
+      "scope": "The editor attributes religious subject matter to the first chapter."
+    },
+    "R-N-TA2": {
+      "scope": "The second chapter concerns judges."
+    },
+    "R-N-TA3": {
+      "scope": "The editor calls the subject matter of the third chapter entregas. Its technical meaning remains to be established."
+    },
+    "R-N-TA4": {
+      "scope": "The fourth chapter concerns taxation."
+    },
+    "R-N-TA5": {
+      "scope": "The last chapter concerns clothing."
+    },
+    "R-N-SIN": {
+      "scope": "Juan Arias Dávila convened the synod of the diocese of Segovia held in June 1472."
+    },
+    "R-N-ARAB": {
+      "scope": "The study identifies the Arabic-Christian witness and analyses its legal vocabulary."
+    },
+    "R-N-FAT": {
+      "scope": "Ibn Sahl consults three Islamic jurists in Córdoba. The city in which the property was located requires independent evidence."
+    },
+    "R-N-OR2": {
+      "scope": "The Valencian catalogue identifies an edition printed by Nicolás Spindeler. Compare the copy and colophon with IBE 2528."
+    }
+  },
+  "program": "<article><h2>Research programme</h2><p>This project studies how norms acquired authority in the Hispanic worlds between c. 350 and 1516. Its unit of comparison is a historically situated operation: selecting a constitution, copying a book, translating a provision, granting a fuero, resolving a consultation or recording an obligation. For each operation, we ask who intervened, before whom, concerning what matter and through which written evidence we can know it.</p>\n<h3>From Roman text to Gothic law book</h3><p>The starting point is a specific provision: the <a href=\"#H-MA\">constitution addressed to Macrobius and Proclianus</a> identifies addressees and distinguishes sacrifices from public ornaments. Turning to the <a href=\"#H-BR\">Breviary of Alaric</a> changes the question. Which parts of the Roman legal corpus did the compilation select, and what interpretative work accompanied that selection? The date of the act, the date of its inclusion in a collection and the date of the surviving witness must be distinguished.</p>\n<h3>Following a book across jurisdictions</h3><p>The trajectory of the <a href=\"#H-LI\"><i>Liber Iudiciorum</i></a> structures the first comparative inquiry. The <a href=\"#H-BO\">Bonushomo codex</a> allows us to study the copying of the text. The <a href=\"#H-CO\">mandate for Córdoba</a> raises a different question: which authority ordered its translation, and for which community? The <a href=\"#H-JU\">Fuero Juzgo</a> entry introduces the problem of transmission in Romance. Copy, mandate and edition are three distinct forms of evidence. Demonstrating judicial use requires locating proceedings in which it can be observed.</p>\n<h3>Comparing territories, powers and scales</h3><p>The programme distinguishes Asturias, León, Galicia and Castile, Navarre, Aragon, the Catalan counties and their Carolingian context, Valencia, Majorca and Portugal. Each comparison must specify the period, territory and competent authority. The grants to <a href=\"#N-GAL1\">Milmanda</a> and <a href=\"#N-GAL2\">A Coruña</a> provide starting points for studying local negotiation. Expansion of the corpus should enable comparisons of grants, confirmations and litigation, including lordships and ecclesiastical institutions.</p>\n<h3>Observing norms in use</h3><p>A <a href=\"#N-FAT\">consultation concerning a cornice</a> allows us to study how a legal problem was formulated in al-Andalus. The <a href=\"#N-TA2\">Valladolid chapter on judges</a> opens an inquiry into Jewish communal jurisdiction. In the Siurana notarial register, the <a href=\"#N-S96\">marriage and dowry agreement</a> can be read alongside <a href=\"#N-S99\">Ferrera’s acknowledgement</a>. The comparison concerns the parties' positions, the mediation of the jurist or scribe, and the difference between obligation, claim and performance.</p>\n<h3>How to read and cite an entry</h3><p>Each entry retains an identifier, a locator where known, and a statement of the scope of the evidence. Five independent checks address identification, documentary assertion, historiographical attribution, relationships and reuse. A pending response leaves that question open. To cite an entry, provide its title, identifier, version rc2, permanent link within this edition and access date.</p><p>The count includes acts, compilations, witnesses, editions and concepts. Areas have different densities of documentation. Collation of indirect references, a second independent reading and expansion of the six series remain open. The resource links third-party materials and records the extent of consultation. Reproduction of an image or edition requires checking its particular terms.</p><p>Related resource on México Medieval: <a href=\"/recursos/legislacion-indiana.html\">Legislation and normative culture in the Spanish Indies</a>.</p></article>\n",
+  "periods": [
+    {
+      "title": "From imperial legislation to Visigothic compilations",
+      "change": "The selection of Roman laws in the Breviary of 506 and the promulgation of the Liber in 654 allow us to trace two interventions by Visigothic kings.",
+      "branches": [
+        {
+          "space": "Hispania in the Roman Empire",
+          "note": null,
+          "source": null
+        },
+        {
+          "space": "Visigothic monarchy",
+          "note": "The Breviary selects Roman law. The Liber permits examination of a different royal intervention in the compilation of laws.",
+          "source": null
+        },
+        {
+          "space": "Eastern Roman law",
+          "note": "The Justinianic compilation represents a contemporary line of transmission whose medieval reception can be traced separately.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Al-Andalus and the Christian powers of the north",
+      "change": "The conquest of 711 reshaped the Iberian Peninsula. The Umayyad emirate of Córdoba and the Asturian kingdom represent two scales of authority documented unevenly.",
+      "branches": [
+        {
+          "space": "Al-Andalus",
+          "note": "Following the conquest of 711, provincial government gave way to the independent Umayyad emirate in 756 and the caliphate in 929.",
+          "source": "Umayyad political context"
+        },
+        {
+          "space": "Asturian kingdom",
+          "note": "Silo's diploma provides an entry point into eighth-century royal practice. Its diplomatic tradition remains an open question in the entry.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Local jurisdictions and new dynastic unions",
+      "change": "In 1137 Aragon and the House of Barcelona were linked. In 1157 Alfonso VII's succession separated León and Castile.",
+      "branches": [
+        {
+          "space": "León and Castile",
+          "note": "The succession of 1157 separated the kingdoms. The fuero of Benavente situates a local grant under Ferdinand II of León.",
+          "source": "Local fueros of the kingdom of León"
+        },
+        {
+          "space": "County of Barcelona and kingdom of Aragon",
+          "note": "The Bonushomo codex belongs to the comital sphere before the dynastic agreement of 1137, which linked the king of Aragon and the House of Barcelona.",
+          "source": "Archive of the Crown of Aragon: document of 1137"
+        },
+        {
+          "space": "Al-Andalus",
+          "note": "Following the dissolution of the caliphate in 1031, surviving consultations allow us to move from the dynastic scale to the activity of jurists.",
+          "source": "Umayyad Córdoba up to 1031"
+        },
+        {
+          "space": "Navarre and the local sphere",
+          "note": null,
+          "source": null
+        },
+        {
+          "space": "Canon law circulating across territories",
+          "note": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Composite crowns and territorial laws",
+      "change": "León and Castile shared a sovereign from 1230. Distinct territorial laws coexisted in the Aragonese sphere, and Majorca had its own dynasty from 1276 until the islands were reincorporated in 1343.",
+      "branches": [
+        {
+          "space": "Galicia, León and Castile",
+          "note": "The grant to A Coruña precedes the union of León and Castile under Ferdinand III in 1230. The later mandate for Córdoba documents a specific decision to translate.",
+          "source": "Ferdinand III and the union of the kingdoms"
+        },
+        {
+          "space": "Crown of Aragon: Aragon, Catalonia and Valencia",
+          "note": "The compilations and customs belong to distinct jurisdictions. The statute of 1319 documents the political link between Aragon, Valencia and the county of Barcelona.",
+          "source": "Archive of the Crown of Aragon: statute of 1319"
+        },
+        {
+          "space": "Sphere of the Crown of Aragon: kingdom of Majorca",
+          "note": "The partition of the succession in 1276 gave rise to the separate Majorcan dynasty. The Llibre dels Reis predates the reincorporation of the islands in 1343.",
+          "source": "Historical legislation of Majorca"
+        },
+        {
+          "space": "Kingdom of Portugal",
+          "note": null,
+          "source": null
+        },
+        {
+          "space": "Kingdom of Navarre",
+          "note": null,
+          "source": null
+        },
+        {
+          "space": "Jewish communities: circulation of consultations",
+          "note": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Territorial legal orders and the union of the crowns",
+      "change": "The dynastic union of Castile and Aragon in 1479 and the surrender of Granada in 1492 changed political power in different ways.",
+      "branches": [
+        {
+          "space": "Crown of Aragon: kingdom of Valencia",
+          "note": null,
+          "source": null
+        },
+        {
+          "space": "Kingdom of Navarre",
+          "note": null,
+          "source": null
+        },
+        {
+          "space": "Crown of Castile: Jewish aljamas",
+          "note": null,
+          "source": null
+        },
+        {
+          "space": "Kingdom of Portugal",
+          "note": null,
+          "source": null
+        },
+        {
+          "space": "Castile and Aragon: dynastic union",
+          "note": "In 1479 Ferdinand's succession in Aragon united both crowns under the Catholic Monarchs. Each retained its own laws and institutions.",
+          "source": "Studies in legal history"
+        },
+        {
+          "space": "Granada and Castile",
+          "note": "The capitulation for the surrender of Granada in 1491 and its royal confirmation survive as distinct acts. The date of confirmation is discussed in the catalogue.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Legal orders in force under distinct or shared sovereignties",
+      "change": "The incorporation of Navarre into the Crown of Castile in 1515 preserved its legal order. Portugal undertook its own royal compilation.",
+      "branches": [
+        {
+          "space": "Crown of Castile",
+          "note": null,
+          "source": null
+        },
+        {
+          "space": "Kingdom of Portugal",
+          "note": null,
+          "source": null
+        },
+        {
+          "space": "Navarre and the Crown of Castile",
+          "note": "The conquest of 1512 and incorporation agreed in the Castilian Cortes in 1515 were different acts. Navarre retained its fueros and institutions.",
+          "source": "History of Navarre: incorporation"
+        }
+      ]
+    }
+  ],
+  "debates": "<h2>Historiographical debates</h2><details><summary>For whom did the Visigothic kings legislate?</summary><article><p>The controversy over the personality and territoriality of law concerns the identification of its addressees. In 1941 García-Gallo defended a territorial reading against the personalist interpretation. To reconstruct the disagreement, return to the surviving object. The code attributed to Euric is known from fragments of a palimpsest and from reconstructions. The composition of the Breviary and the stated addressees of a constitution provide different kinds of evidence. Edorta Córcoles Olaitz (2025) enables examination of how royal legislation and canons addressed magical practices. Simona Tarozzi&#x27;s entry (2026) provides bibliographical orientation. Its public abstract permits little more than identification of the Liber.</p><p>Read the introduction to the edition and the Cologne inventory first. For each law, record the issuer, explicit addressee, recension, transmission and any attested subsequent use.</p><p><a href=\"#H-EU\">Codex Euricianus</a>, <a href=\"#H-BR\">Lex Romana Visigothorum</a>, <a href=\"#H-LI\">Liber Iudiciorum</a>, <a href=\"#H-ER\">Ervigian revision</a>, <a href=\"#H-IVT\">Fourth Council of Toledo, canon 75</a></p><ul><li><a href=\"https://www.uned.es/universidad/dam/docente/derecho/documentos/javier-alvarado/J-Alvarado-germanismo-siglos-V-XI.pdf#page=9\">JAVIER ALVARADO PLANASEL PROBLEMA DEL GERMANISMO</a> · Indexed extract or discovery record</li><li><a href=\"https://boe.es/biblioteca_juridica/pdf/PUB-LH-2014-1.pdf#page=8\">EL CÓDIGO DE EURICO</a> · Indexed extract or discovery record</li><li><a href=\"https://www.leges.uni-koeln.de/en/lex/leges-visigothorum/\">Leges Visigothorum – Bibliotheca legum</a> · Open page, passages or metadata consulted</li><li><a href=\"https://eciencia.consorciomadrono.es/eciencia/single_page.jsp?id=oai%3Aojs.revistas.uned.es%3Aarticle%2F43445\">The Response to Magical Practices in the Lex Visigothorum | La respuesta a las prácticas mágicas en la Lex Visigothorum</a> · Open page, passages or metadata consulted</li><li><a href=\"https://onlinelibrary.wiley.com/doi/10.1002/9781444338386.wbeah55212\">Lex Visigothorum</a> · Indexed extract or discovery record</li></ul></article></details>\n<details><summary>What survived of the Liber after 711?</summary><article><p>Wendy Davies (2010) reconstructs judges&#x27; functions from northern Iberian evidence, excluding Catalonia from the scope of her study. Stefan Esders (2022) permits comparison of Catalan law books with those of northern Italy around the year 1000. Analía Godoy (2018) brings the scale closer to scribes and Leonese formulae. Julio Escalona and Álvaro Carvajal Castro (2025) situate oath-taking in specific churches and attend to the status of the assemblies. These are four different units of observation. In Córdoba in 1241, the order to translate the Liber attests a specific royal intervention. Identification of the copy used requires further investigation.</p><p>Trace a passage from its codex to citation in a diploma. Record who invokes it, before whom and with what effect. Compare it with a contemporary act in which a different form of proof is employed.</p><p><a href=\"#H-LI\">Liber Iudiciorum</a>, <a href=\"#H-BO\">Bonushomo codex</a>, <a href=\"#H-CO\">Mandate for Córdoba concerning the Liber</a>, <a href=\"#H-JU\">Fuero Juzgo</a>, <a href=\"#H-DL\">Decreta of Alfonso V</a></p><ul><li><a href=\"https://onlinelibrary.wiley.com/doi/full/10.1111/emed.12576\">Law-books, concomitant texts and ethnically framed legal pluralism on the fringes of post-Carolingian Europe: northern Italy and Catalonia around 1000</a> · Open page, passages or metadata consulted</li><li><a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0304418110000254\">Judges and judging: truth and justice in northern Iberia on the eve of the millennium</a> · Indexed extract or discovery record</li><li><a href=\"https://revistas.ucm.es/index.php/ELEM/es/article/download/60004/4564456547047#page=20\">“Et relegendo cognovimus”: los escribientes y la palabra escrita en los contextos locales de la región de León. Siglos X y XI</a> · Open page, passages or metadata consulted</li><li><a href=\"https://gredos.usal.es/handle/10366/167833\">Las iglesias locales como escenario de juramentos judiciales en el noroeste de la península ibérica altomedieval</a> · Open page, passages or metadata consulted</li><li><a href=\"https://www.letrasmexicanas.mx/portales/biblioteca_nacional_de_mexico/obra/fuero-juzgo-en-latin-y-castellano-849980/\">Fuero Juzgo en latín y castellano / cotejado con los más antiguos y preciosos códices por la Real Academia Española | Biblioteca Virtual Miguel de Cervantes</a> · Open page, passages or metadata consulted</li><li><a href=\"https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2015-5.pdf#page=27\">Fuero Juzgo por la Real Academia Española 1815</a> · Indexed extract or discovery record</li></ul></article></details>\n<details><summary>How can a family of fueros be recognised?</summary><article><p>The introductory study of the fuero of Benavente distinguishes the lost text of 1164 from the corrected one of 1167. The reference to the first grant retains value even while the witness is missing. Analía Godoy (2023) studies the written formulation of Leonese fueros through the activity of local groups. Gonzalo Oliva Manso (2025) uses monetary clauses to propose earlier or later strata. An archaic clause can survive in a later recension. For Estella, the Navarrese account distinguishes the grant of 1090 and the text approved in 1164. Family relationships require an explicit reference, discriminating similarities or an attributed philological investigation.</p><p>Begin with the date pertaining to each unit. Compare preambles, referral clauses, omissions and additional privileges. In Galicia, use the León reference work to locate each charter and compare it with its edition.</p><p><a href=\"#H-B4\">Fuero of Benavente</a>, <a href=\"#H-B7\">Renewal of the fuero of Benavente</a>, <a href=\"#H-FO\">Fuero of Logroño</a>, <a href=\"#H-FS\">Fuero of Sepúlveda</a>, <a href=\"#H-FC\">Fuero of Cuenca</a>, <a href=\"#H-JA\">Fuero of Jaca</a>, <a href=\"#H-EN\">Fuero of Estella</a></p><ul><li><a href=\"https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-61.pdf#page=125\">Fueros Locales del Reino de León (910-1230)</a> · Open page, passages or metadata consulted</li><li><a href=\"https://dialnet.unirioja.es/servlet/articulo?codigo=9736421\">Fueros locales y diferenciación social en las villas y comunidades de León, 1017-1230</a> · Open page, passages or metadata consulted</li><li><a href=\"https://portalcientifico.uned.es/documentos/69a73506a311962d46ffcadf?lang=en_US\">Moneda y fueros. Interpretación y propuestas de datación</a> · Open page, passages or metadata consulted</li><li><a href=\"https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2020-165.pdf#page=178\">FUEROS LOCALES DE LA VIEJA CASTILLA (Siglos IX-XIV)</a> · Indexed extract or discovery record</li><li><a href=\"https://www.unav.edu/web/catedra-patrimonio/aula-abierta/exposiciones/el-derecho-navarro\">El Derecho Navarro en sus textos fundamentales. Exposición virtual. Cátedra de Patrimonio y Arte Navarro. Facultad de Filosofía y Letras. Universidad de Navarra.</a> · Indexed extract or discovery record</li><li><a href=\"https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-61.pdf#page=32\">Fueros Locales del Reino de León (910-1230)</a> · Indexed extract or discovery record</li></ul></article></details>\n<details><summary>Through which channels did the ius commune circulate?</summary><article><p>Gaius I.1 offers a starting point for distinguishing a people&#x27;s own law from the law common to peoples. In the Digest, the compiler&#x27;s attribution and selection must also be recognised. In the medieval context, Juan Alfredo Obarrio Moreno (2013) identifies several channels of reception of the ius commune, including universities, jurists, notaries and procedure. José Domingues (2016) reconstructs the problem from Portuguese codices. A library attests local availability; proving forensic use requires pleadings and procedural acts. The distinction between subsidiary law and judicial practice is particularly visible in Book II, Title IX of the Afonsinas.</p><p>Consult Gaius I.1, Digest 1.1.9, Justinian&#x27;s Institutes 1.2 and Gratian D.1 c.9 separately. For subsidiary law, compare clause, gloss and judicial decision.</p><p><a href=\"#H-GA\">Gaius, Institutiones</a>, <a href=\"#H-G1\">Gaius: a people&#x27;s own law and common law</a>, <a href=\"#H-D9\">Digest: fragment by Gaius</a>, <a href=\"#H-DG9\">Quid sit ius gentium</a>, <a href=\"#H-AF\">Ordenações Afonsinas</a>, <a href=\"#H-J1\">Restriction on authorities cited by James I</a></p><ul><li><a href=\"https://www.thelatinlibrary.com/gaius1.html\">Gaius: Commentary I</a> · Open page, passages or metadata consulted</li><li><a href=\"https://dialnet.unirioja.es/servlet/articulo?codigo=4521487\">El ius commune y sus vías de recepción</a> · Indexed extract or discovery record</li><li><a href=\"https://estudiosmedievales.revistas.csic.es/index.php/estudiosmedievales/article/view/814\">Códices medievais de &lt;em&gt;ius commune&lt;/em&gt; em Portugal: &lt;em&gt;status quaestionis&lt;/em&gt;</a> · Indexed extract or discovery record</li><li><a href=\"https://ap1.sib.uc.pt/bitstream/10316.2/46682/1/o_direito_subsidiario_na_historia_do_direito_portugues.pdf#page=44\">O direito subsidiário na história</a> · Indexed extract or discovery record</li><li><a href=\"https://www.cambridge.org/core/books/abs/new-global-law/ius-commune-a-medieval-concept/C73A5020BB6E44EBDCD046FEE324C12E\">The &lt;em class=&quot;italic&quot;&gt;Ius Commune&lt;/em&gt;, a Medieval Concept</a> · Indexed extract or discovery record</li></ul></article></details>\n<details><summary>Who drafted the Alfonsine legislation and what authority did it acquire?</summary><article><p>Álvaro J. Sanz Martín (2020) reconstructs the controversy concerning the recensions of the Partidas. José Manuel Fradejas Rueda (2024) addresses their composition using stylometry and finds indications of multiple interventions. Dating a recension, identifying hands and establishing legal efficacy require distinct operations. The incomplete condition of the surviving Espéculo does not in itself establish whether an act of promulgation existed. The first law of Toro refers to the problem of precedence in Alcalá. The relationship is documented in located secondary literature, but a collation of both texts is needed to establish which words and exceptions changed.</p><p>For each Partida identify the recension and witness before citing the law and rubric. In BNE MSS/12793–12795 record relationships between volumes and bindings. For Toro and Alcalá, retain a table of parallel readings.</p><p><a href=\"#H-ES\">Espéculo</a>, <a href=\"#H-FR\">Fuero Real</a>, <a href=\"#H-SP\">Siete Partidas</a>, <a href=\"#H-P1\">Partidas, BNE MSS/12793</a>, <a href=\"#H-AL\">Ordenamiento of Alcalá</a>, <a href=\"#H-T1\">First law of Toro</a></p><ul><li><a href=\"https://7partidas.hypotheses.org/files/2020/03/Sanz_Martin_2020.pdf#page=3\">*Las redacciones de las Siete Partidas durante el reinado de Alfonso X. Una revisión historiográfica*</a> · Open page, passages or metadata consulted</li><li><a href=\"https://portaldelaciencia.uva.es/documentos/677715d3fa130f1602c34eb1?lang=es\">Los autores de las Siete Partidas: una visión desde la estilometría</a> · Indexed extract or discovery record</li><li><a href=\"https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-92.pdf#page=21\">OPÚSCULOS DEL REY SABIO: EL ESPÉCULO</a> · Indexed extract or discovery record</li><li><a href=\"https://www.boe.es/biblioteca_juridica/anuarios_derecho/pdf/C/2025/ANU-C-2025-10023700276.pdf#page=13\">*La tensión consensual y real en las relaciones contractuales (siglos XIV-XIX)* – 249</a> · Indexed extract or discovery record</li></ul></article></details>\n<details><summary>What do the Portuguese archives reveal about royal action?</summary><article><p>The iForal project, presented by Filipa Roldão in 2025, takes royal charters as its corpus and attends to their transmission. The inquests of 1220 offer another scale. The Torre do Tombo inventory identifies royal rights in Fonte Má and Fão. Its description allows a question about knowledge of royal holdings and local officials to be formulated. On the doctrinal level, Guilherme Braga da Cruz (1975) discusses subsidiary law and reproduces part of the Afonsine provision II.9. For the sixteenth century, the PAPIR catalogue distinguishes printed editions of 1512–1513 and 1514. The 1521 revision serves as a point of comparison beyond the chronological cut-off.</p><p>Begin with Gavetas, Gav. 8, mç. 5, n.º 10 and Afonsinas II.9 § 1. Record separately the inquiry, a witness&#x27;s declaration, the archival summary and the royal decision.</p><p><a href=\"#H-IQ\">Inquest concerning Fonte Má and Fão</a>, <a href=\"#H-FOA\">Medieval Portuguese forais</a>, <a href=\"#H-AF\">Ordenações Afonsinas</a>, <a href=\"#H-LL\">Livro das Leis e Posturas</a>, <a href=\"#H-M1\">Ordenações Manuelinas, first printed phase</a>, <a href=\"#H-M2\">Ordenações Manuelinas, later recension</a></p><ul><li><a href=\"https://iem.fcsh.unl.pt/evento/1-sessao-medieval-2025-filipa-roldao/\">1ª Sessão Medieval 2025 | Filipa Roldão | Instituto de Estudos Medievais</a> · Open page, passages or metadata consulted</li><li><a href=\"https://antt.dglab.gov.pt/wp-content/uploads/sites/17/2020/10/Inquiricoes-1220-v3.pdf#page=29\">Outras inquirições de D. Afonso II</a> · Indexed extract or discovery record</li><li><a href=\"https://gulbenkian.pt/publications/ordenacoes-afonsinas-livro-ii/\">Ordenações Afonsinas. Livro II – Fundação Calouste Gulbenkian</a> · Open page, passages or metadata consulted</li><li><a href=\"https://ap1.sib.uc.pt/bitstream/10316.2/46682/1/o_direito_subsidiario_na_historia_do_direito_portugues.pdf#page=44\">O direito subsidiário na história</a> · Indexed extract or discovery record</li><li><a href=\"https://catalogobib.uportu.pt/cgi-bin/koha/opac-MARCdetail.pl?biblionumber=18491\">MARC details for record no. 18491 › Universidade Portucalense I.D.H. catalog</a> · Indexed extract or discovery record</li><li><a href=\"https://papir.cehr.ft.ucp.pt/index.php/ordenacoes-manuelinas-edicao-de-valentim-fernandes-1512-1513-e-edicao-de-joao-pedro-de-cremona-1514%3Bisad?sf_culture=pt\">Ordenações Manuelinas. Edição de Valentim Fernandes (1512-1513) e Edição de João Pedro de Cremona (1514) - PAPIR - Plataforma de Arquivos Pessoais e de Instituições Religiosas</a> · Indexed extract or discovery record</li><li><a href=\"https://novaresearch.unl.pt/files/3552566/Inquirir_na_Idade_M_dia.PDF#page=101\">Inquirir na Idade Média:</a> · Indexed extract or discovery record</li></ul></article></details>\n<details><summary>What authority did councils, synods and chapters possess?</summary><article><p>Volume VI of the Synodicon Hispanum provides a verifiable denominator for Segovia: twelve documented synods, seven with texts and five known from references. Check their chronology individually to calculate the subset before 1517. Espinar Gil (2019) studies another series, the chapter ordinances. Galende Díaz and Espinar Gil (2022) situate clerical education in the cathedral context. For the Iberian kingdoms, Cintrón Mattei (2024) examines the vocabulary of the Arabic Hispana. Ortego Rico and Perea Moreno (2026) examine how the jurisdiction of the Crusade bull and royal revenue collection overlapped between 1482 and c. 1520. The period after 1516 requires a separate label.</p><p>In Segovia, distinguish notice, text, convocation, chapter statute and act of compliance. Compare a mandate for education with evidence of teaching or visitation. For the Arabic Hispana, consult Escorial, ár. 1623.</p><p><a href=\"#H-SY\">Synodicon Hispanum</a>, <a href=\"#H-CA\">Normative texts of the chapter of Segovia</a>, <a href=\"#H-HI\">Collectio Hispana</a>, <a href=\"#H-IVT\">Fourth Council of Toledo, canon 75</a></p><ul><li><a href=\"https://bac-editorial.es/fuera-de-coleccion/387-synodicon-hispanum-vi-avila-y-segovia.html\">Synodicon Hispanum. VI: Ávila y Segovia - Biblioteca de Autores Cristianos - BAC Editorial</a> · Indexed extract or discovery record</li><li><a href=\"https://www.bne.es/sites/default/files/repositorio-archivos/incunabula-hoja-sala.pdf#page=5\">Exposición Incunábula: 550 años de la imprenta en España</a> · Indexed extract or discovery record</li><li><a href=\"https://revistas.ucm.es/index.php/DMAE/es/article/download/81471/4564456561875/4564456656300#page=9\">Escuelas y enseñanza en la catedral de Segovia a finales de la Edad Media: una revisión y nuevas aportaciones</a> · Open page, passages or metadata consulted</li><li><a href=\"https://hispaniasacra.revistas.csic.es/index.php/hispaniasacra/article/download/804/804/801#page=1\">La normativa del cabildo catedral de Segovia y sus documentos en la Edad Media; Rules of the cathedral chapter of Segovia and its documents in the Middle Ages</a> · Indexed extract or discovery record</li><li><a href=\"https://hispaniasacra.revistas.csic.es/index.php/hispaniasacra/article/view/1095\">Siguiendo la sunna de los cánones: colecciones canónicas árabes y el vocabulario jurídico cristiano en el Mediterráneo islámico</a> · Indexed extract or discovery record</li><li><a href=\"https://estudiosmedievales.revistas.csic.es/index.php/estudiosmedievales/article/view/1592\">La jurisdicción de la bula de Cruzada en Castilla: un problema de gobernanza (1482 - ca. 1520)</a> · Indexed extract or discovery record</li></ul></article></details>\n<details><summary>What can a Mālikī consultation reconstruct?</summary><article><p>Christian Müller (2000) reconstructs judicial jurisdiction in Córdoba by cross-referencing Ibn Sahl with other sources. Delfina Serrano Ruano (1998) follows consultations transmitted in the Miʿyār. In her case 12, dated 456/1064, two adjoining houses give rise to litigation about a wall and the projection of a cornice. Ibn Sahl&#x27;s consultation of jurists in Córdoba attests a network of consultation. The location of the jurists consulted and the property must be recorded separately. Janina Safran (2026) offers a recent intervention on the transmission and comparison of masāʾil. It is an academic essay on a specialist blog. The date of compilation of the Miʿyār likewise does not determine the date of each fatwa.</p><p>Record the formulation of the question, enquirer, mufti, compiler, version, location and subsequent decision if present. Retain Arabic terminology. The Arabic witness and its variants require collation.</p><p><a href=\"#H-IS\">Judicial cases of Ibn Sahl</a>, <a href=\"#H-SM\">Ibn Salmūn, al-ʿIqd al-munaẓẓam</a>, <a href=\"#H-MI\">Al-Wansharīsī, Miʿyār</a></p><ul><li><a href=\"https://al-qantara.revistas.csic.es/index.php/al-qantara/article/view/429\">Administrative tradition and civil jurisdiction of the Cordobán ṣāḥib al-aḥkām (II)</a> · Indexed extract or discovery record</li><li><a href=\"https://www.institutoegipcio.es/wp-content/uploads/2020/12/Vol.-XXX-Revista-del-Instituto-Egipcio-de-Estudios-Islamicos-1998.pdf#page=145\">144 DELFINA SERRANO RUANO</a> · Indexed extract or discovery record</li><li><a href=\"https://dialnet.unirioja.es/servlet/autor?codigo=187549\">Delfina Serrano Ruano - Dialnet</a> · Indexed extract or discovery record</li><li><a href=\"https://islamiclaw.blog/2026/07/17/tenth-century-approaches-to-andalusi-maliki-legal-opinions-masa%CA%BEil/\">Tenth-Century Approaches to Andalusī-Mālikī Legal Opinions (Masāʾil) – Islamic Law Blog</a> · Open page, passages or metadata consulted</li><li><a href=\"https://escholarship.org/uc/item/6px5817r\">Trade and Religious Boundaries in the Medieval Maghrib: Genoese Merchants, their Products, and Islamic Law</a> · Indexed extract or discovery record</li></ul></article></details>\n<details><summary>How were the norms of the aljamas produced and financed?</summary><article><p>The edition of Fernández y González (1885) organises the Valladolid taqqanot into five chapters and notes deficiencies in the witness. George K. Zucker (1988–1989) provides an avenue for linguistic criticism. For the actual administration of justice, the regests by María Antonia Varona (1994) identify ejecutorias of Valladolid between 1486 and 1495. Asunción Blasco Martínez&#x27;s research on the excise duties (sisas) of Calatayud combines notarial and chancery documentation and provides a documentary appendix. Comparison between Castile and Aragon must preserve local jurisdictions and distinguish ordinances, taxation and litigation.</p><p>In the 1432 edition record chapter and addressees. For litigation, add the selected court, parties, type of proceedings and judgement. Examine the royal mandates of 1408, 1412 and 1492 as external acts.</p><p><a href=\"#H-TA\">Taqqanot of Valladolid</a>, <a href=\"#H-RS\">Responsa of Shlomo ibn Adret</a>, <a href=\"#H-J8\">Letter of John II concerning Jewish lessees</a>, <a href=\"#H-V2\">Provision for residential segregation</a>, <a href=\"#H-DE\">Decree expelling the Jews</a></p><ul><li><a href=\"https://cervantesvirtual.com/portales/miguel_hernandez/obra-visor/boletin-de-la-real-academia-de-la-historia--58/html/02580418-82b2-11df-acc7-002185ce6064_70.html\">Boletín de la Real Academia de la Historia. Tomo 7, Año 1885 | Biblioteca Virtual Miguel de Cervantes</a> · Indexed extract or discovery record</li><li><a href=\"https://revistaseug.ugr.es/index.php/meahhebreo/es/article/view/12984\">The Valladolid Taqqanot of 1432: a linguistic study</a> · Indexed extract or discovery record</li><li><a href=\"https://sefarad.revistas.csic.es/index.php/sefarad/article/view/1089\">Pleitos de judios en la Real Chancillería de Valladolid. Regesta de sus cartas ejecutorias (1486-1495)</a> · Indexed extract or discovery record</li><li><a href=\"https://sefarad.revistas.csic.es/index.php/sefarad/article/view/1266\">La aparición e incidencia de las sisas en las aljamas de judíos aragonesas: el caso de Calatayud (siglo XIV)</a> · Indexed extract or discovery record</li></ul></article></details>\n<details><summary>How did litigants choose and use courts?</summary><article><p>Isabel O’Connor documents that from 1269 the Mudéjars of Cocentaina appeared before the Christian justicia as plaintiffs and defendants, including in disputes between Muslims. Enrique Cantera Montenegro (1992) limits his study of Castilian aljamas to the eastern frontier of the kingdom. A difference in forum may reflect subject-matter jurisdiction, litigants&#x27; strategies or differences in coercive capacity. Rodrigo García-Velasco (2025) situates the formation of the customs of Tortosa on the twelfth-century conquest frontier. Comparing these situations requires attention to the power that rendered a decision effective.</p><p>Cross-reference internal norms, external mandates, litigation and enforcement. Code voluntary choice only where the source allows it to be distinguished from compulsory jurisdiction.</p><p><a href=\"#H-GB\">Agreement with the aljama of Gaibiel</a>, <a href=\"#H-TA\">Taqqanot of Valladolid</a>, <a href=\"#H-V2\">Provision for residential segregation</a>, <a href=\"#H-CT\">Costums de Tortosa</a></p><ul><li><a href=\"https://academic.oup.com/jis/article-abstract/16/3/332/796000\">The Mudejars and the Local Courts: Justice in Action</a> · Indexed extract or discovery record</li><li><a href=\"https://sefarad.revistas.csic.es/index.php/sefarad/article/view/1035\">La justicia en las aljamas castellanas a fines del siglo XV: la frontera oriental del reino de Castilla</a> · Indexed extract or discovery record</li><li><a href=\"https://sefarad.revistas.csic.es/index.php/sefarad/article/view/1089\">Pleitos de judios en la Real Chancillería de Valladolid. Regesta de sus cartas ejecutorias (1486-1495)</a> · Indexed extract or discovery record</li><li><a href=\"https://www.tandfonline.com/doi/pdf/10.1080/01440365.2025.2456284?needAccess=true#page=1\">The Custom of Conquest: Twelfth-Century Tortosa and the Frontiers of Iberian Law</a> · Indexed extract or discovery record</li></ul></article></details>\n<details><summary>How can we contribute to the social history of lordships?</summary><article><p>In Gaibiel, the regest of 25 July 1379 links authorisation to reside with an annual payment. Its wording allows identification of the parties and obligation. Establishing actual payment requires accounts, claims or receipts. Galán Sánchez and García Ayoso (2022) relate taxation, settlements and municipal autonomy. Carvajal de la Vega (2025) studies rural debt litigation, which illuminates the capacity of creditors and debtors to mobilise courts. Applying these mechanisms to Gaibiel requires an independent local document.</p><p>Begin with AHNOB, PRIEGO,CP.326,D.1. Follow the record creator and jurisdiction before filtering by religious affiliation. Index the lord and the aljama as parties to the same act.</p><p><a href=\"#H-GB\">Agreement with the aljama of Gaibiel</a>, <a href=\"#H-CE\">Cartulary of Celanova</a>, <a href=\"#H-ZA\">Ordinances of the Valladolid shoemakers&#x27; confraternity</a></p><ul><li><a href=\"https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4033125\">PARES | Archivos Españoles</a> · Indexed extract or discovery record</li><li><a href=\"https://revistas.usal.es/uno/index.php/Studia_H_Historia_Medieval/es/article/view/29789\">Pleitos y concordias en los señoríos castellanos: Pacto fiscal y autonomía concejil</a> · Open page, passages or metadata consulted</li><li><a href=\"https://revistas.usal.es/uno/index.php/Studia_H_Historia_Medieval/article/view/31919\">En defensa de sus derechos: justicia y mundo rural en Castilla a fines de la Edad Media</a> · Open page, passages or metadata consulted</li><li><a href=\"https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-61.pdf#page=125\">Fueros Locales del Reino de León (910-1230)</a> · Open page, passages or metadata consulted</li></ul></article></details>\n<details><summary>What changes when working with notarial registers and corporate ordinances?</summary><article><p>The Siurana register, edited by Ignasi J. Baiges i Jardí in 2021, allows us to follow several acts pertaining to a single marriage. In entry 96 Bernat Roig promises 500 solidi in instalments; in 97 Arnau establishes the marriage gift; in 99 Ferrera acknowledges receipt of 100 solidi. Cancellation of entry 97 prompts an editorial hypothesis concerning payment. The sequence distinguishes obligation, acknowledgement and possible discharge. For the shoemakers&#x27; confraternity of Valladolid, by contrast, the point of entry is a royal confirmation of 1484. The compilation of the Consolat de Mar also requires tracing litigation in specific ports.</p><p>Begin with Siurana, pp. 118–120, and check restorations in square brackets. For Valladolid follow AGS, RGS,LEG,148410,15 to the confirmed ordinance. For ports, look for consular records.</p><p><a href=\"#H-ZA\">Ordinances of the Valladolid shoemakers&#x27; confraternity</a>, <a href=\"#H-ZC\">Confirmation of shoemakers&#x27; ordinances</a>, <a href=\"#H-CS\">Llibre del Consolat de Mar</a>, <a href=\"#H-RB\">Ordinances of the Barcelona waterfront (Ribera)</a></p><ul><li><a href=\"https://www.fundacionoguera.com/wp-content/uploads/29-MANUAL-DE-SIURANA.pdf#page=4\">ftJNDAaó NOCUEDA</a> · Indexed extract or discovery record</li><li><a href=\"https://www.fundacionoguera.com/wp-content/uploads/29-MANUAL-DE-SIURANA.pdf#page=119\">ftJNDAaó NOCUEDA</a> · Indexed extract or discovery record</li><li><a href=\"https://www.fundacionoguera.com/wp-content/uploads/29-MANUAL-DE-SIURANA.pdf#page=120\">ftJNDAaó NOCUEDA</a> · Indexed extract or discovery record</li><li><a href=\"https://www.fundacionoguera.com/wp-content/uploads/29-MANUAL-DE-SIURANA.pdf#page=121\">ftJNDAaó NOCUEDA</a> · Indexed extract or discovery record</li><li><a href=\"https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1607002\">PARES | Archivos Españoles</a> · Indexed extract or discovery record</li><li><a href=\"https://revistas.mjusticia.gob.es/index.php/AHDE/article/download/4181/4181/4016#page=1\">El &quot;Llibre del Consolat de Mar&quot; y el ordenamiento jurídico del mar.</a> · Indexed extract or discovery record</li></ul></article></details>\n<details><summary>How did drafting, agreement and printing interact in the eastern Iberian legal orders?</summary><article><p>In Navarre, distinguish the sanction of the amejoramiento of 1418, approval by the Cortes and material inclusion in codices of the Fuero General. The institutional account documents the first two operations. In Aragon, compare the Vidal Mayor tradition with compilations, observances and explanations by jurists. In the kingdom of Valencia, the title of the item described by the Biblioteca Valenciana refers to the court of Orihuela of 1488, and its colophon dates printing to September 1493. The Parnaseo entry identifies another description in October 1493. Treating both printed editions separately allows investigation of editorial differences without automatically duplicating the legislative act.</p><p>For each unit record court, language, manuscript, version, printer, colophon and copy. In the Usatges, distinguish the attributional prologue from the chronology proposed by the editor.</p><p><a href=\"#H-FN\">Fuero General of Navarre</a>, <a href=\"#H-N4\">Second amejoramiento (revision)</a>, <a href=\"#H-VM\">Vidal Mayor</a>, <a href=\"#H-US\">Usatges of Barcelona</a>, <a href=\"#H-OR\">Chapters of the court of Orihuela</a>, <a href=\"#H-FN9\">Furs nous del regne de València</a>, <a href=\"#H-FV\">Furs e ordinacions del Regne de València</a></p><ul><li><a href=\"https://www.unav.edu/web/catedra-patrimonio/aula-abierta/exposiciones/el-derecho-navarro\">El Derecho Navarro en sus textos fundamentales. Exposición virtual. Cátedra de Patrimonio y Arte Navarro. Facultad de Filosofía y Letras. Universidad de Navarra.</a> · Open page, passages or metadata consulted</li><li><a href=\"https://www.navarra.es/NR/rdonlyres/68C5392E-44C5-4528-BEE5-87F3E1F19E79/407875/MuestrasextocentenarioAmejoramientodelFuero.pdf#page=2\">NOTA DE PRENSA</a> · Indexed extract or discovery record</li><li><a href=\"https://www.navarra.es/NR/rdonlyres/68C5392E-44C5-4528-BEE5-87F3E1F19E79/407875/MuestrasextocentenarioAmejoramientodelFuero.pdf#page=1\">NOTA DE PRENSA</a> · Indexed extract or discovery record</li><li><a href=\"https://bivaldi.gva.es/es/consulta/registro.cmd?id=240\">Biblioteca Valenciana Digital</a> · Indexed extract or discovery record</li><li><a href=\"https://parnaseo.uv.es/imprenta/Textos/273_Descripcion.pdf#page=1\">40. FURS NOUS FETS EN LES CORTS D’ORIOLA.</a> · Indexed extract or discovery record</li><li><a href=\"https://derechoaragones.aragon.es/bvda/es/contenido/Introduccion_Derecho_Aragones.do\">Biblioteca Virtual de Derecho Aragonés</a> · Open page, passages or metadata consulted</li><li><a href=\"https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2024-314_1.pdf#page=194\">Leyes Históricas de Cataluna. Volumen I</a> · Indexed extract or discovery record</li><li><a href=\"https://xac.gencat.cat/ca/llista_arxius_comarcals/baix_ebre/els_documents_escollits/\">Els documents escollits. Xarxa d&#x27;Arxius Comarcals (XAC)</a> · Indexed extract or discovery record</li></ul></article></details>"
+}
