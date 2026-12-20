@@ -472,7 +472,8 @@ export default function SilkiAtlasPage(){
  const proofFilter=(value:string,change:(v:string)=>void)=><label className="text-sm">{t("Evidencia de copresencia","Evidence of co-presence")}<select className={cls+" mt-1 w-full"} value={value} onChange={e=>change(e.target.value)}><option value="">{t("Todas","All")}</option>{Object.keys(catalog?.evidence44||{}).map(k=><option key={k} value={k}>{proofName(k)}</option>)}</select></label>;
  const modes=[["network",t("Relaciones directas","Direct relationships")],["affiliation",t("Relaciones indirectas por afiliación","Indirect ties through affiliation")],["genealogy",t("Genealogías","Genealogies")],["occurrence",t("Coocurrencia documental","Documentary co-occurrence")]];
  const activeNetwork=modes.some(([id])=>id===tab),gene=tab==="genealogy",aff=tab==="affiliation",occ=tab==="occurrence";
- const [lastMode,remember]=useState("network"),[netEntry,setNetEntry]=useState(""),[period,setPeriod]=useState(""),[dating,setDating]=useState(""),[branch,setBranch]=useState(""),[freq,setFreq]=useState(1),[projection,project]=useState(false),[query,search]=useState("");
+ const [lastMode,remember]=useState("network"),[netEntry,setNetEntry]=useState(""),[period,setPeriod]=useState(""),[dating,setDating]=useState(""),[branch,setBranch]=useState(""),[freq,setFreq]=useState(1),[showIncidence,setIncidence]=useState(false),[docProjection,setDocProjection]=useState(false),[query,search]=useState("");
+ const projection=aff?!showIncidence:docProjection;
  useEffect(()=>{if(activeNetwork&&!occ)remember(tab)},[activeNetwork,tab,occ]);
  const clearNet=()=>{setNetEntry("");setPeriod("");setDating("");setBranch("");setFreq(1);setProof("");setLayer("");setNetworkFamily("");setClaim("");search("");setScale(1);setDepth(1)};
  const phases=[["fragment",t("San Pedro · antepuesto, primera mitad del XIII","St Peter · prefixed, first half of 13th c.")],["CSP1",t("San Pedro · renovación iniciada en 1147–54 y continuaciones","St Peter · renewal begun in 1147–54 and additions")],["CSM","Santa Maria di Cotronianu · c. 1147–54"],["CSQ","San Quirico di Sauren · 1154–70"],["CSP2",t("San Pedro · nuevo registro desde 1180","St Peter · new register from 1180")]];
@@ -552,8 +553,17 @@ export default function SilkiAtlasPage(){
  }
  const order=[...bands.keys()].sort((a,b)=>a-b);
  const longest=Math.max(1,...[...bands.values()].map(g=>g.length));
- const W=gene?Math.max(620,longest*188):Math.max(590,order.length*215),Ht=gene?Math.max(220,order.length*105):Math.max(255,longest*57);
+ const projected=aff&&!bip;
+ const ring=[...visible],half=Math.ceil(ring.length/2);
+ const W=projected?Math.max(630,460+half*34):gene?Math.max(620,longest*188):Math.max(590,order.length*215);
+ const Ht=projected?Math.max(340,half*62+52):gene?Math.max(220,order.length*105):Math.max(255,longest*57);
  const point=(id:string)=>{
+  if(projected){
+   const index=ring.indexOf(id),left=index<half,count=left?half:ring.length-half;
+   const rank=left?(index+Math.floor(count/2))%count:index-half;
+   const dy=(2*rank+1)/count-1;
+   return {x:W/2+(left?-1:1)*(W/2-160)*Math.sqrt(1-dy*dy),y:Ht/2+dy*(Ht/2-10)};
+  }
   const i=order.findIndex(k=>bands.get(k)!.includes(id)),row=bands.get(order[i])!;
   const j=row.indexOf(id),f=(j+.5)/row.length,g=(i+.5)/order.length;
   return {x:W*(gene?f:g),y:Ht*(gene?g:f)};
@@ -600,7 +610,7 @@ export default function SilkiAtlasPage(){
  {gene&&selectNet("branch",t("Rama genealógica","Genealogical branch"),branch,setBranch,[["up",t("Ascendientes","Ancestors")],["down",t("Descendientes","Descendants")],["side",t("Colaterales explícitos","Explicit collateral kin")]])}
  {occ&&selectNet("frequency",t("Entradas compartidas como mínimo","Minimum shared entries"),String(freq),s=>setFreq(+s),[1,2,3,4,5].map(n=>[String(n),String(n)]),"")}
  {aff&&proofFilter(proof,setProof)}
- {(aff||occ)&&selectNet("view",t("Visualización","View"),projection?"pairs":"two",v=>project(v==="pairs"),[["two",aff?t("Actantes y episodios","Actors and episodes"):t("Actantes y entradas","Actors and entries")],["pairs",t("Proyección entre actantes","Actor projection")]],"")}
+ {(aff||occ)&&selectNet("view",t("Visualización","View"),projection?"pairs":"two",v=>aff?setIncidence(v==="two"):setDocProjection(v==="pairs"),aff?[["pairs",t("Red no dirigida entre actantes","Undirected actor network")],["two",t("Vista bipartita · actantes y episodios","Bipartite view · actors and episodes")]]:[["two",t("Actantes y entradas","Actors and entries")],["pairs",t("Proyección entre actantes","Actor projection")]],"")}
  <label className="text-sm">{t("Buscar actante","Find an actor")}<input data-net="find" className={cls+" mt-1 w-full"} value={query} onChange={e=>search(e.target.value)}/></label>
  {selectNet("actor",t("Actante central","Focal actor")+" ("+candidates.length+")",selected,pick,(selected&&!candidates.includes(selected)?[selected,...candidates]:candidates).map(a=>[a,name(a)+" · §"+byId.get(a)?.[2]]),t("Seleccionar expediente","Select dossier"))}
  {selectNet("entry",t("Entrada","Entry"),netEntry,setNetEntry,docs.filter(d=>scope.has(d[0])).map(d=>[d[0],source(d[0])]))}
@@ -610,27 +620,31 @@ export default function SilkiAtlasPage(){
  </div>
  <button className={btn} onClick={()=>{clearNet();chooseSection("")}}>{t("Quitar filtros","Clear filters")}</button>
  {unitFilter&&<p>{materialLabel(netEntry)||unitLabel(manuscriptUnits.find(u=>u.id===unitFilter)!,en)}</p>}
- <p className="my-3 text-sm">{occ?t("Coincidir en una entrada no demuestra contacto ni copresencia. Cada par cuenta una vez por entrada.","Sharing an entry does not establish contact or co-presence. Each pair counts once per entry."):aff?t("Cada par cuenta una vez por episodio. La proyección muestra solo los pares respaldados. La copresencia se evalúa por separado.","Each pair counts once per episode. The projection shows only supported pairs. Co-presence is assessed separately."):gene?t("Esta vista de parentesco ordena los vínculos directos por generación. Se incluyen filiaciones y parentescos de generación identificable. Cada paso sigue un vínculo explícito.","This kinship view arranges direct ties by generation. Only ties with identifiable generations are shown. Each step follows an explicit tie."):t("Seleccione un vínculo para consultar su dirección, formulación y fuente.","Select a tie to see its direction, wording and source.")}</p>
+ <p className="my-3 text-sm">{occ?t("Coincidir en una entrada no demuestra contacto ni copresencia. Cada par cuenta una vez por entrada.","Sharing an entry does not establish contact or co-presence. Each pair counts once per entry."):aff&&projection?t("Cada línea une a dos actantes que comparten una actuación. Su grosor indica cuántos episodios comparten. La afiliación por sí sola no demuestra presencia física simultánea.","Each line joins two actors who took part in the same activity. Its width shows how many episodes they share. Affiliation alone does not establish physical co-presence."):aff?t("Cada par cuenta una vez por episodio. La proyección muestra solo los pares respaldados. La copresencia se evalúa por separado.","Each pair counts once per episode. The projection shows only supported pairs. Co-presence is assessed separately."):gene?t("Esta vista de parentesco ordena los vínculos directos por generación. Se incluyen filiaciones y parentescos de generación identificable. Cada paso sigue un vínculo explícito.","This kinship view arranges direct ties by generation. Only ties with identifiable generations are shown. Each step follows an explicit tie."):t("Seleccione un vínculo para consultar su dirección, formulación y fuente.","Select a tie to see its direction, wording and source.")}</p>
  {selected&&<h3 className="text-lg font-bold text-primary">{name(selected)}</h3>}
  {!visible.size?<p role="status" className="my-4">{selected?t("Este actante no tiene vínculos con la selección actual. Su expediente sigue seleccionado.","This actor has no links in the current selection. The dossier remains selected."):t("Elija un actante para explorar su red.","Select an actor to explore their network.")}</p>:<>
- <div className="my-3 flex flex-wrap items-center gap-2 text-sm"><span data-net="summary">{visible.size} / {hops.size} {t("expedientes visibles","visible dossiers")} · {links.length} {occ?t("coocurrencias","co-occurrences"):aff?t("pares por episodio","pair–episode records"):t("aserciones","assertions")}</span>
+ <div className="my-3 flex flex-wrap items-center gap-2 text-sm"><span data-net="summary">{visible.size} / {hops.size} {t("expedientes visibles","visible dossiers")}{projected&&<> · {segments.size} {t("vínculos no dirigidos","undirected ties")} · {hubs.length} {hubs.length===1?t("episodio","episode"):t("episodios","episodes")}</>}{!projected&&<> · {links.length} {occ?t("coocurrencias","co-occurrences"):aff?t("pares por episodio","pair–episode records"):t("aserciones","assertions")}</>}</span>
  <button className={btn} onClick={()=>setScale(x=>Math.max(.4,x-.2))}>−</button><button className={btn} onClick={()=>setScale(x=>Math.min(2,x+.2))}>+</button><button className={btn} onClick={()=>setScale(1)}>{t("Ajustar","Fit")}</button></div>
  {hops.size>visible.size&&<p>{t("Se muestran hasta 90 expedientes. Acote la selección para ver más detalle.","Up to 90 dossiers are shown. Narrow the scope for more detail.")}</p>}
- <div className="max-h-[550px] overflow-auto border border-outline-variant/40" key={tab+selected+projection+depth+W+Ht} ref={el=>{if(el&&el.dataset.ready!=="1"){el.dataset.ready="1";const p=point(selected);el.scrollTop=p.y*scale-el.clientHeight/2;el.scrollLeft=p.x*scale-el.clientWidth/2}}}>
- <svg data-net="graph" aria-label={modes.find(m=>m[0]===tab)?.[1]} width={W*scale} height={Ht*scale} style={{maxWidth:"none"}} viewBox={"0 0 "+W+" "+Ht}>
+ <div className="max-h-[550px] overflow-auto border border-outline-variant/40" key={tab+selected+projection+depth+W+Ht} ref={el=>{if(el&&el.dataset.ready!=="1"){el.dataset.ready="1";if(projected)return;const p=point(selected);el.scrollTop=p.y*scale-el.clientHeight/2;el.scrollLeft=p.x*scale-el.clientWidth/2}}}>
+ <svg data-net="graph" aria-label={modes.find(m=>m[0]===tab)?.[1]} width={W*scale} height={Ht*scale} style={projected?{width:scale*100+"%",maxWidth:"none",height:"auto",minWidth:0}:{maxWidth:"none"}} viewBox={"0 0 "+W+" "+Ht}>
  {[...segments].map(([k,{a,b,items}])=>{
   const p=point(a),z=point(b),weight=weightOf(items);
-  const path="M"+p.x+","+p.y+(p.y===z.y&&gene?" q"+(z.x-p.x)/2+",-88 "+(z.x-p.x)+",0":p.x===z.x&&!gene?" q-185,"+(z.y-p.y)/2+" 0,"+(z.y-p.y):" L"+z.x+","+z.y);
+  const path="M"+p.x+","+p.y+(projected?" L"+z.x+","+z.y:p.y===z.y&&gene?" q"+(z.x-p.x)/2+",-88 "+(z.x-p.x)+",0":p.x===z.x&&!gene?" q-185,"+(z.y-p.y)/2+" 0,"+(z.y-p.y):" L"+z.x+","+z.y);
   const parent=items.find(r=>r.edge&&["parentOf","parentOfGroup","silki23_P","grandfatherOf","relGrandfatherof"].includes(r.edge[2])||r.edge&&/^B43\.kin(1|4|15|16|17|18)$/.test(r.edge[2]));
   const child=parent?.edge?.[2].startsWith("B43.kin")?parent.edge[3]:parent?.edge?.[4];
   const side=child===b ? .66 : .34;
-  return <g key={k} data-weight={weight} role="button" tabIndex={0} aria-label={labelNode(a)+" / "+labelNode(b)+" · "+weight} onKeyDown={e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();setClaim(k)}}} className="cursor-pointer outline-none focus-visible:outline-2 focus-visible:outline-primary" onClick={()=>setClaim(k)}><title>{labelNode(a)+" / "+labelNode(b)+" · "+weight}</title><path d={path} stroke="transparent" strokeWidth={10} fill="none"/><path d={path} stroke={claim===k?"#bd4a1a":occ?"#69768c":aff?"#337970":"#65365c"} strokeWidth={lineWidth(weight)} opacity={claim===k?1:.62} strokeDasharray={occ||items.some(r=>r.edge&&unionPredicates.has(r.edge[2]))?"5 4":undefined} fill="none"/>{parent&&(gene||p.x!==z.x)&&<circle cx={p.x+(z.x-p.x)*side} cy={p.y+(z.y-p.y)*side} r="4" fill="#65365c"/>}</g>
+  return <g key={k} data-weight={weight} data-pair={k} role="button" tabIndex={0} aria-label={labelNode(a)+" / "+labelNode(b)+" · "+weight} onKeyDown={e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();setClaim(k)}}} className="cursor-pointer outline-none focus-visible:outline-2 focus-visible:outline-primary" onClick={()=>setClaim(k)}><title>{labelNode(a)+" / "+labelNode(b)+" · "+weight}</title><path d={path} stroke="transparent" strokeWidth={10} fill="none"/><path d={path} stroke={claim===k?"#bd4a1a":occ?"#69768c":aff?"#337970":"#65365c"} strokeWidth={lineWidth(weight)} opacity={claim===k?1:projected?(segments.has(claim) ? 0.24 : visible.size>16 ? .35 : .66):.62} strokeDasharray={occ||items.some(r=>r.edge&&unionPredicates.has(r.edge[2]))?"5 4":undefined} fill="none"/>{parent&&(gene||p.x!==z.x)&&<circle cx={p.x+(z.x-p.x)*side} cy={p.y+(z.y-p.y)*side} r="4" fill="#65365c"/>}</g>
  })}
  {[...visible,...(bip?hubs:[])].map(id=>{
   const {x,y}=point(id),actor=visible.has(id),label=labelNode(id),action=()=>actor?pick(id):setClaim(id);
   return <g key={id} data-node={actor?"actor":"hub"} transform={"translate("+x+" "+y+")"} role="button" aria-label={label} tabIndex={0} className="cursor-pointer" onClick={action} onKeyDown={e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();action()}}}><title>{label}</title>
+  {projected?<><circle r={id===selected?10:7} fill={id===selected?"#390f36":"#23695f"} stroke="white" strokeWidth="2"/>
+  <g transform={"translate("+(x<W/2?-15:15)+" 0)"} textAnchor={x<W/2?"end":"start"} fill="#390f36">
+  <text y="-2" fontSize="13" fontWeight={id===selected?700:500}>{label.length>19?label.slice(0,18)+"…":label}</text>
+  <text y="13" fontSize="11">§{byId.get(id)?.[2].split(",")[0]}</text></g></>:<>
   <rect x="-82" y="-18" width="164" height="36" rx={actor?18:3} fill={id===selected?"#390f36":actor?"#fff":occ?"#e3ebf6":"#d8ede7"} stroke="#65495e"/>
-  <text textAnchor="middle" y={actor?-2:4} fontSize="12" fill={id===selected?"white":"#31122e"}>{label.length>23?label.slice(0,21)+"…":label}</text>{actor&&<text textAnchor="middle" y="11" fontSize="10" fill={id===selected?"white":"#65495e"}>§{byId.get(id)?.[2].split(",")[0]}</text>}</g>
+  <text textAnchor="middle" y={actor?-2:4} fontSize="12" fill={id===selected?"white":"#31122e"}>{label.length>23?label.slice(0,21)+"…":label}</text>{actor&&<text textAnchor="middle" y="11" fontSize="10" fill={id===selected?"white":"#65495e"}>§{byId.get(id)?.[2].split(",")[0]}</text>}</>}</g>
  })}
  </svg></div>
  {!bip&&<div className="my-3 flex flex-wrap items-center gap-3 text-xs" data-net="legend"><span>{t("Grosor según el número de ","Line width by number of ")}{unitOfWeight}</span>
