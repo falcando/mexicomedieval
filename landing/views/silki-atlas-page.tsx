@@ -232,6 +232,29 @@ type Update44 = {
  documentary:Record<string,string[]>; types44:Data["V"];evidence44:Data["V"];
 };
 const unionPredicates = new Set(["unionAsIndexed", "negotiatedUnion", "reportedSexualUnion","spouseOf"]);
+const readings54:Record<string,string[]> = {
+ "47": [
+  "Bittoria de Cannas es la mujer que Iorgi Maiule solicita para Istefane Solina. Sus señores conceden la petición. La entrada no relata la boda. La traducción inglesa entiende que el obispo pide una mujer a Bittoria.",
+  "Iorgi Maiule requests Bittoria de Cannas as a wife for Istefane Solina. Her lords grant the request. The entry does not record a wedding. The English translation instead reads Bittoria as the person from whom a wife was requested.",
+  "pettilila a Bittoria de Cannas",
+  "requesting her from Bittoria de Cannas",
+  "§§22, 29"
+ ],
+ "243": [
+  "La parte narradora vence a Gosantine de Thori de Terre y a Petru de Roma. Gosantine de Thori Manutha representa a Sanctu Petru. El inglés presenta a Terre como vencedor. Se conserva pupillu sin atribuirle la presidencia de la audiencia.",
+  "The narrator prevails against Gosantine de Thori de Terre and Petru de Roma. Gosantine de Thori Manutha represents Sanctu Petru. The English translation identifies Terre as the winner. The term pupillu is retained without assuming that it denotes the presiding officer.",
+  "vinkendelu a Gosantine",
+  "the winning party was Gosantine",
+  "§100"
+ ],
+ "313": [
+  "Petru, Jorgia, Justa y Bittoria venden derechos sobre tierras y cultivos en Labrea. Ithoccor es un posible vendedor. El inglés presenta a los cinco como personas compradas. El pago es colectivo. Queda abierta la identificación de Ithoccor con el hijo de Dorgotori.",
+  "Petru, Jorgia, Justa and Bittoria sell rights in land and crops at Labrea. Ithoccor is a possible seller. The English translation describes all five as people purchased. Payment is collective. Whether Ithoccor is Dorgotori’s son remains uncertain.",
+  "sa parte issoro canta vi avian",
+  "I bought Petru, Jorgia, Justa, and Bittoria",
+  "§§114, 147"
+ ]
+};
 function integrate(d:Data,u:Update44){
  d.F.encuentro=["Encuentro personal","Personal encounter"];
  Object.assign(d.M,{visit43:"encuentro",appearance43:"encuentro",will43:"encuentro"});
@@ -264,6 +287,37 @@ function integrate(d:Data,u:Update44){
   if(dest){dest[4].push(...p[4].filter(f=>f[0]==="A"));dest[2]=[dest[2],p[2]].filter(Boolean).join(",");}
  }
  d.P=d.P.filter(p=>!u.omit47.includes(p[0]));
+ // Resolve the anonymous mention before building dossier and graph indexes.
+ const resolve54=(a:string)=>a==="SP-47.u1"?"SX-47.3":a;
+ const bittoria=d.P.find(p=>p[0]==="SX-47.3")!;
+ bittoria[4].push(...d.P.find(p=>p[0]==="SP-47.u1")![4]);
+ d.P=d.P.filter(p=>p[0]!=="SP-47.u1");
+ for(const r of d.R){r[3]=resolve54(r[3]);r[4]=resolve54(r[4]);}
+ for(const r of u.add){r[2]=resolve54(r[2]);r[3]=resolve54(r[3]);}
+ u.documentary["47"]=Array.from(new Set(u.documentary["47"].map(resolve54)));
+ u.situations=u.situations.filter(([e,,,k])=>e!=="47"||k!=="ep13");
+ for(const r of u.situations){
+  if(r[2]==="SP-47.u1")r[5]="adopted54";
+  r[2]=resolve54(r[2]);
+ }
+ for(const e of ["243","313"]){
+  d.P.push(["V"+e,"Voz del acto · §"+e,e,0,[]]);
+  u.documentary[e].push("V"+e);
+ }
+ Object.assign(d.M,{petition54:"union",victory54:"court",purchase54:"goods"});
+ Object.assign(d.V,{petition54:["Es solicitada como esposa para","Is requested as a wife for"],victory54:["Vence en juicio a","Prevails in court against"],purchase54:["Compra derechos sobre bienes a","Buys property rights from"]});
+ d.R.push(["petition54","47","petition54","SX-47.3","SP-47.2","adopted54","+"]);
+ for(const id of ["SX-243.14","SX-243.1"])d.R.push(["victory54."+id,"243","victory54","V243",id,"adopted54","+"]);
+ const sellers=["SP-313.2","SP-313.3","SP-313.4","SP-313.5"];
+ const purchaseRef=Math.max(...u.groupRefs,...u.situations.map(x=>x[1]))+1;
+ for(const a of [...sellers,"SK313-x2"]){
+  d.R.push(["purchase54."+a,"313","purchase54","V313",a,"adopted54","+"]);
+  u.situations.push(["313",purchaseRef,a,"ep16","","adopted54","",""]);
+ }
+ u.roles.possible54=["Posible parte vendedora","Possible seller"];
+ u.situations.push(["313",purchaseRef,"V313","ep15","","adopted54","",""],["313",purchaseRef,"SP-313.7","possible54","","adopted54","",""]);
+ u.groups.push(["313","goods",sellers,"uncertain",[[0,1],[0,2],[0,3],[1,2],[1,3],[2,3]],""]);
+ u.groupRefs.push(purchaseRef);
  const people=new Map(d.P.map(p=>[p[0],p]));
  for(const p of d.P)p[4]=p[4].filter(f=>f[0]==="A");
  d.V.status107=['Condición alegada','Alleged status'];
@@ -275,6 +329,7 @@ function integrate(d:Data,u:Update44){
   people.get(b)![4].push(["R",e,k,a,m,id]);
  }
  for(const [e,a] of u.attributes)people.get(a)![4].push(["A",e,"withoutIssue","","reading","A36."+a]);
+ people.get("SX-47.3")![4].push(["A","47","condición","ancilla","adopted54","A:8389"]);
  const local=new Map<string,Map<number,number>>();
  const episode=(e:string,j:number)=>{
   const r=local.get(e)??new Map<number,number>();
@@ -303,7 +358,7 @@ function integrate(d:Data,u:Update44){
   p[2]=Array.from(new Set([...p[2].split(","),...p[4].map(f=>f[1])].filter(Boolean))).sort(sortDoc).join(",");
   p[3]=new Set(p[4].filter(f=>!f[2].startsWith("i:")).map(f=>f[5])).size;
  }
- d.version="R50";return d;
+ d.version="R54";return d;
 }
 const labels: Record<string, [string, string]> = {
   "acquiresWith": ["Adquisición conjunta con", "Acquires jointly with"], "adscritoA": ["Adscripción a", "Affiliated to"], "affinity": ["Parentesco por afinidad", "Kinship by marriage"], "connatuOf": ["Parentesco por afinidad (connatu)", "Kinship by marriage (connatu)"], "consentsToMarriage": ["Consiente en la unión de", "Consents to the marriage of"], "consentsToRelease": ["Consiente en la liberación de", "Consents to the release of"], "consentsToSale": ["Consiente en la venta", "Consents to the sale"], "ejerceCargoEn": ["Ejerce un cargo en", "Holds office at"], "exchangesWith": ["Permuta con", "Exchanges with"], "formerAuthority": ["Autoridad anterior", "Former authority"], "grandfatherOf": ["Abuelo de", "Grandfather of"], "grantsLandTo": ["Concede tierras a", "Grants land to"], "lendsTo": ["Presta a", "Lends to"], "litigatesAgainst": ["Litiga contra", "Litigates against"], "lordsOf": ["Señores de", "Lords of"], "nectasOf": ["Parentesco (nectas)", "Kinship (nectas)"], "nepoteOf": ["Parentesco (nepote)", "Kinship (nepote)"], "parentalServiceClaim": ["Reclamación de servicio por ascendencia", "Service claimed by descent"], "purchasesFrom": ["Compra a", "Purchases from"], "recoversBound": ["Trae de vuelta a una persona atada", "Brings a person back tied up"], "representedBy": ["Representación a cargo de", "Represented by"], "spouseOf": ["Cónyuge de", "Spouse of"], "summons": ["Cita a comparecer a", "Summons"], "swearsFor": ["Jura por", "Swears for"], "describedAsLoverOf": ["Amante según el relato", "Lover according to the account"], "condición": ["Condición personal", "Personal status"], "tratamiento": ["Tratamiento", "Form of address"], "cargo": ["Cargo", "Office"], "oficio": ["Oficio", "Occupation"], "negative": ["Negación", "Negated"], "claim": ["Alegación", "Allegation"], "cancel": ["Texto cancelado", "Cancelled text"], "former": ["Cargo previo", "Former office"], "context": ["Lectura contextual", "Contextual reading"], "qualified": ["Atribución con reservas", "Qualified attribution"], "reported": ["Según el relato", "Reported"], "recital": ["Evocación", "Recalled event"], "Reported judgement": ["Sentencia referida", "Reported judgement"], "Clause reading": ["Lectura de cláusula", "Clause reading"], "designación": ["Designación", "Designation"], "attributed motive": ["Motivo atribuido por la voz narrativa", "Motive attributed by the narrator"], "Textual": ["Lectura textual", "Textual reading"], "lectura textual": ["Lectura textual", "Textual reading"], "Textual reading": ["Lectura textual", "Textual reading"],
@@ -412,7 +467,7 @@ export default function SilkiAtlasPage(){
  const {locale}=useTranslations();const en=locale==="en";const t=(es:string,eng:string)=>en?eng:es;
  const relationLabel=(p:string)=>(data?.V[p]??labels[p])?.[en?1:0]??t("Relación pendiente de clasificación","Relation awaiting classification");
  const groupTitle=(g:string)=>g==="A"?t("Factoides atribucionales","Attributional factoids"):t("Factoides relacionales","Relational factoids");
- const qualifier=(m:string)=>m==="claim"?t("Alegación","Claim"):m==="context"?t("Lectura contextual","Contextual reading"):m==="reading"?t("Según el registro","As recorded"):labels[m]?.[en?1:0]||"";
+ const qualifier=(m:string)=>m==="adopted54"?t("Lectura adoptada","Adopted reading"):m==="claim"?t("Alegación","Claim"):m==="context"?t("Lectura contextual","Contextual reading"):m==="reading"?t("Según el registro","As recorded"):labels[m]?.[en?1:0]||"";
  const [via,setVia]=useState("");
  const [family,setFamily]=useState(""),[networkFamily,setNetworkFamily]=useState("");
  const [manuscriptOrder,setManuscriptOrder]=useState<"current"|"reconstructed">("current"),[unitFilter,setUnitFilter]=useState("");
@@ -449,6 +504,9 @@ export default function SilkiAtlasPage(){
  const sectionEntries=useMemo(()=>new Set(docs.filter(d=>(!section||d[2]===section)&&(!unitFilter||data?.U[d[0]]?.includes(unitFilter))).map(d=>d[0])),[data,docs,section,unitFilter]);
  const sectionEdges=useMemo(()=>edges.filter(e=>sectionEntries.has(e[1])),[edges,sectionEntries]);
  const name=(id:string)=>{
+ if(id==="SK313-x2")return t("Hijo de Dorgotori de Campu","Son of Dorgotori de Campu");
+ if(id==="SK313-x1")return t("Hijos de Comita de Campu","Children of Comita de Campu");
+ if(id==="V243"||id==="V313")return t("Voz del acto","Narrative voice")+" · §"+id.slice(1);
  const en49:Record<string,string>={"SP-205.u1": "Claimants to freedom", "SP-205.u2": "Parents of the claimants", "R-243.1": "Frates · proof of freedom", "R-220.1": "Possible challenger · frate", "R-317.1": "Frates · foundation", "R-429.1": "Parties to the division"};if(en&&en49[id])return en49[id];if(en&&id==="SP-205.u1")return "Claimants to freedom";
  if(en&&id==="SP-205.u2")return "Parents of the claimants";
  if(id==="R-262.1")return t("Hermanos en la donación anterior","Brothers in the earlier gift");const s=byId.get(id)?.[1]||id;return en?s.replace(/^Hijo anónimo de /,"Unnamed son of ").replace(/^Plevanu de Thathari sin nombre$/,"Unnamed plevanu of Thathari").replace(/^Reclamantes de /,"Claimants from ").replace("Liios y Vosove","Liios and Vosove").replace(/^Primera persona del acto$/,"First-person speaker").replace(/^Yernos de /,"Sons-in-law of ").replace(/^Yerno de /,"Son-in-law of ").replace(/^Hijos de /,"Children of ").replace(/^Hija de /,"Daughter of ").replace(/^Interlocutor$/,"Addressee").replace(/^Voz del acto/,"Documentary voice").replace(/^Madre de /,"Mother of ").replace(/^Mujer que huye con /,"Woman fleeing with ").replace(/^Iglesia sin nombre$/,"Unnamed church").replace(/^Grupo d’Athen$/,"D’Athen group"):s.replace(/^Mother of /,"Madre de ").replace(/^Father of /,"Padre de ").replace(/^Children of /,"Descendencia de ").replace(/^Sons of /,"Hijos de ").replace(/^Daughters of /,"Hijas de ").replace(/^Brother of /,"Hermano de ").replace(/^Sister of /,"Hermana de ").replace(/^Wife of /,"Esposa de ").replace(/^Husband of /,"Esposo de ")};
@@ -764,6 +822,7 @@ export default function SilkiAtlasPage(){
  {tab==="stats"&&<><h2 className={title}>{t("Relaciones indirectas por afiliación","Indirect ties through affiliation")}</h2><p className="mt-3 text-sm">{t("Una pareja puede figurar en varias categorías del mismo episodio. El total la cuenta una sola vez.","A pair can appear in several categories within one episode. The total counts it once.")}</p><details className="my-4 text-sm"><summary className="cursor-pointer font-bold">{t("Concordancia de entradas paralelas","Concordance of parallel entries")}</summary><p className="mt-2">{t("La concordancia identifica actos o pasajes comunes. Solo las parejas documentadas en la misma actuación pueden cambiar de peso. Los casos en reserva se cuentan por separado.","The concordance identifies shared acts or passages. Only pairs recorded in the same activity can change weight. Unresolved cases count separately.")}</p>{Object.entries(catalog?.matches46||{}).filter(([,m])=>m[0].some(e=>sectionEntries.has(e))).map(([id,[entries,grade,es,eng]])=><p key={id} className="my-2 border-t pt-2"><strong>§§{entries.join(", ")} · {grade==="alta"?t("Confianza alta","High confidence"):grade==="probable"?t("Probable","Probable"):t("En reserva","Unresolved")}</strong> · {en?eng:es}</p>)}</details><p className="my-3 font-bold">{t("Pares por acontecimiento","Pair–event records")} · {historyCount()} · {t("Solo coincidencias de alta confianza","High-confidence matches only")} · {historyCount("","strict")}</p><p>{total44(scoped44)} {t("pares por episodio","pair–episode records")} · {total44(scoped44.filter(g=>g[1].includes("+")))} {t("con varias afiliaciones","with multiple affiliations")} · {scoped44.reduce((n,g)=>n+g[4].length*g[1].split("+").length,0)} {t("al sumar las categorías","when summed across categories")}</p><div className="my-5 grid gap-3 sm:grid-cols-2">{Object.entries(layers).map(([k,v])=>{const sets=groups44.filter(([e,l])=>sectionEntries.has(e)&&l.split("+").includes(k));return <button key={k} className={btn} onClick={()=>{clearNet();setLayer(k);setProof("");setEventEntry("");setTab("affiliation")}}>{v} · {historyCount(k)} {t("pares por acontecimiento","pair–event records")} · {total44(sets)} {t("pares por episodio","pair–episode records")}</button>})}</div><h3 className="font-bold">{t("Evidencia de copresencia","Evidence of co-presence")} · {total44(scoped44)} {t("pares por episodio","pair–episode records")}</h3><div className="my-4 flex flex-wrap gap-2">{Object.keys(catalog?.evidence44||{}).map(k=><button key={k} className={btn} onClick={()=>{clearNet();setProof(k);setLayer("");setEventEntry("");setTab("affiliation")}}>{proofName(k)} · {total44(scoped44.filter(g=>g[3]===k))}</button>)}</div><h2 className={title}>{t("Relaciones directas por categoría","Direct ties by category")}</h2><p className="mt-3 text-sm text-on-surface-variant">{t("Recuento de relaciones directas entre referentes de la selección, incluidas lecturas contextuales y alegaciones, no de vínculos únicos ni de personas. Se conservan los términos sardos cuando su equivalencia moderna no es inequívoca; las uniones no implican necesariamente matrimonio.","Count of selected direct relationships between referents, including contextual readings and claims, not unique ties or people. Sardinian terms are retained when their modern equivalents are ambiguous; unions do not necessarily imply marriage.")}</p><p className="my-3 text-sm">{t("Cada afirmación se cuenta una vez en su categoría principal. Selecciona una categoría para explorar su red.","Each assertion counts once in its main category. Select a category to explore its network.")}</p>
  {families.map(k=>{const n=sectionEdges.filter(e=>data.M[e[2]]===k).length;return <button type="button" disabled={!n} key={k} className="block w-full border-b py-3 text-left text-primary hover:bg-primary/5 disabled:opacity-60" onClick={()=>{clearNet();setNetworkFamily(k);setClaim("");setTab("network")}}><span className="flex items-baseline justify-between gap-4 text-sm"><span>{familyLabel(k)}</span><span className="shrink-0 tabular-nums">{n}</span></span><span className="mt-1 block h-3 bg-primary/10"><span className="block h-full bg-primary" style={{width:n/Math.max(1,sectionEdges.length)*100+"%"}}/></span></button>})}</>}
  </section><aside className={panel}><h2 className={title}>{t("Ficha prosopográfica","Prosopographic dossier")}</h2>{current?<><p className="mt-3 font-headline text-xl text-primary">{name(current[0])}</p>
+ {current[2].split(",").filter(e=>readings54[e]).map(e=>{const note=readings54[e];return <details key={e} data-reading={e} className="my-3 rounded border border-outline-variant/50 p-3 text-sm"><summary className="cursor-pointer font-semibold">§{e} · {t("Lectura del pasaje","Reading of the passage")}</summary><p className="mt-2">{note[en?1:0]}</p><p className="mt-2">{t("Sardo","Sardinian")} · <i lang="sc">{note[2]}</i></p><p>{t("Traducción inglesa","English translation")} · <i lang="en">{note[3]}</i></p><p>{t("Comparar con","Compare with")} {note[4]}</p></details>})}
  {readings50[current[0]]&&<details className="my-3 rounded border border-outline-variant/50 p-3 text-sm"><summary className="cursor-pointer font-semibold">{t("Forma del nombre","Name form")}</summary><p className="mt-2">{readings50[current[0]][en?3:2]}</p></details>}
  {identity&&<details className="my-3 rounded border border-outline-variant/50 p-3 text-sm"><summary className="cursor-pointer font-semibold">{identity[2]==="alta"?t("Identificación bien sustentada","Well-supported identification"):identity[2]==="contextual"?t("Identificación probable por contexto","Probable identification from context"):t("Identificación abierta","Unresolved identification")}</summary><p className="mt-2">{identity[en?1:0]}</p>{identity[2]==="contextual"&&<p className="mt-2">{t("La red reúne estas menciones bajo una hipótesis de identidad. El criterio de ponderación distingue acontecimientos.","The network groups these mentions under a proposed identification. The weighting criterion distinguishes events.")}</p>}</details>}
  {catalog?.review47.map(key=>{
