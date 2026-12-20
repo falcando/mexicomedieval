@@ -219,7 +219,8 @@ const temporalDictionary: Record<string,[string,string]> = {
 const temporalGroups = [["dated","Fecha del acto","Date of act"],["register","Fecha de registro","Date of recording"],["sync","Sincronismos y horizontes","Synchronisms and horizons"],["relative","Secuencias y referencias relativas","Relative sequences and references"],["generation","Generaciones y etapas de vida","Generations and life stages"],["limits","Límites y casos abiertos","Limits and open cases"],["unknown","Sin datación resoluble","No resolvable date"]];
 const temporalGroup=(h:H|undefined)=>h?temporalDictionary[h[1]]?.[0]??"limits":"unknown";
 
-type Data={F:Record<string,[string,string]>;M:Record<string,string>;L:[string,string];V:Record<string,[string,string]>;U:Record<string,string[]>;P:P[];R:R[];D:D[];H:H[];version:string;scope:string};
+type Pair55=[string,string];
+type Data={episodes:Record<string,string>; blocked:string[]; Q:Record<string,Pair55>; X:Record<string,Pair55[]>; T:Record<string,Pair55>; N:Record<string,Pair55>; Z:Record<string,[string,string,string,Pair55,Pair55,Pair55[]][]>;F:Record<string,[string,string]>;M:Record<string,string>;L:[string,string];V:Record<string,[string,string]>;U:Record<string,string[]>;P:P[];R:R[];D:D[];H:H[];version:string;scope:string};
 type Update44 = {
  identity48:Record<string,string>;notes48:Record<string,[string,string,string,string[]]>; review47:string[]; labels47:Record<string,string>; redirect47:Record<string,string>; omit47:string[];
  matches46:Record<string,[string[],string,string,string]>;
@@ -255,111 +256,6 @@ const readings54:Record<string,string[]> = {
   "§§114, 147"
  ]
 };
-function integrate(d:Data,u:Update44){
- d.F.encuentro=["Encuentro personal","Personal encounter"];
- Object.assign(d.M,{visit43:"encuentro",appearance43:"encuentro",will43:"encuentro"});
- Object.assign(d.V,{visit43:["Acude a ver a","Visits"],appearance43:["Comparece con","Appears alongside"],will43:["Comunica su voluntad testamentaria a","Expresses an intention to make a will to"]});
- d.R.push(["visit43","314bis","visit43","SX-314bis.2","SX-314bis.1","reported","+"],["appearance43","72","appearance43","SP-72.1","SX-72.8","reported","+"]);
- for(const e of ["314bis","383"])d.R.push(["will43."+e,e,"will43","SX-314bis.1","SX-314bis.2","reported","+"]);
- const removed=new Set(u.remove);
- d.R=d.R.filter(r=>!removed.has(r[0]));
- d.M={...d.M,...u.families};
- d.V={...d.V,...u.terms,withoutIssue:["Sin descendencia en el pasaje","Childless in this passage"]};
- for(const [k,n] of Object.entries(u.names))d.P.push([k,n,"",0,[]]);
- d.U['367']=['F100'];
- d.P=d.P.filter(p=>!['SX-98.9','SX-201.10'].includes(p[0]));
- const repairedNames:Record<string,string>={'SX-98.8':'Gosantine Thipircu','SX-201.9':'Ianu Petru Cosellu','SX-387.12':'Furatu Marcu','SX-306.6':'Mariane Furca Porkellu','SX-189.5':'Gosantine Pacu-mi-restat'};
- for(const p of d.P){
-  if(repairedNames[p[0]])p[1]=repairedNames[p[0]];
-  if(/^SX-198\.[1234]$/.test(p[0])){p[2]='196';for(const f of p[4])if(f[1]==='198')f[1]='196';}
- }
- const resolve47=(e:string,id:string)=>{const a=u.redirect47[e+"|"+id]||id;return u.identity48[a]||a;};
- for(const r of d.R){r[3]=resolve47(r[1],r[3]);r[4]=resolve47(r[1],r[4]);}
- for(const p of d.P){
-  p[1]=readings50[p[0]]?.[0]||u.labels47[p[0]]||p[1];
-  if(p[0]==="SP-21.7")p[2]="21";
-  if(p[0]==="SP-362.5")p[2]="362";
-  if(p[0]==="SX-408.3")p[4].push(...(d.P.find(a=>a[0]==="SX-408.8")?.[4]||[]));
- }
- const targets=new Map(d.P.map(p=>[p[0],p]));
- for(const p of d.P){
-  const dest=targets.get(u.identity48[p[0]]);
-  if(dest){dest[4].push(...p[4].filter(f=>f[0]==="A"));dest[2]=[dest[2],p[2]].filter(Boolean).join(",");}
- }
- d.P=d.P.filter(p=>!u.omit47.includes(p[0]));
- // Resolve the anonymous mention before building dossier and graph indexes.
- const resolve54=(a:string)=>a==="SP-47.u1"?"SX-47.3":a;
- const bittoria=d.P.find(p=>p[0]==="SX-47.3")!;
- bittoria[4].push(...d.P.find(p=>p[0]==="SP-47.u1")![4]);
- d.P=d.P.filter(p=>p[0]!=="SP-47.u1");
- for(const r of d.R){r[3]=resolve54(r[3]);r[4]=resolve54(r[4]);}
- for(const r of u.add){r[2]=resolve54(r[2]);r[3]=resolve54(r[3]);}
- u.documentary["47"]=Array.from(new Set(u.documentary["47"].map(resolve54)));
- u.situations=u.situations.filter(([e,,,k])=>e!=="47"||k!=="ep13");
- for(const r of u.situations){
-  if(r[2]==="SP-47.u1")r[5]="adopted54";
-  r[2]=resolve54(r[2]);
- }
- for(const e of ["243","313"]){
-  d.P.push(["V"+e,"Voz del acto · §"+e,e,0,[]]);
-  u.documentary[e].push("V"+e);
- }
- Object.assign(d.M,{petition54:"union",victory54:"court",purchase54:"goods"});
- Object.assign(d.V,{petition54:["Es solicitada como esposa para","Is requested as a wife for"],victory54:["Vence en juicio a","Prevails in court against"],purchase54:["Compra derechos sobre bienes a","Buys property rights from"]});
- d.R.push(["petition54","47","petition54","SX-47.3","SP-47.2","adopted54","+"]);
- for(const id of ["SX-243.14","SX-243.1"])d.R.push(["victory54."+id,"243","victory54","V243",id,"adopted54","+"]);
- const sellers=["SP-313.2","SP-313.3","SP-313.4","SP-313.5"];
- const purchaseRef=Math.max(...u.groupRefs,...u.situations.map(x=>x[1]))+1;
- for(const a of [...sellers,"SK313-x2"]){
-  d.R.push(["purchase54."+a,"313","purchase54","V313",a,"adopted54","+"]);
-  u.situations.push(["313",purchaseRef,a,"ep16","","adopted54","",""]);
- }
- u.roles.possible54=["Posible parte vendedora","Possible seller"];
- u.situations.push(["313",purchaseRef,"V313","ep15","","adopted54","",""],["313",purchaseRef,"SP-313.7","possible54","","adopted54","",""]);
- u.groups.push(["313","goods",sellers,"uncertain",[[0,1],[0,2],[0,3],[1,2],[1,3],[2,3]],""]);
- u.groupRefs.push(purchaseRef);
- const people=new Map(d.P.map(p=>[p[0],p]));
- for(const p of d.P)p[4]=p[4].filter(f=>f[0]==="A");
- d.V.status107=['Condición alegada','Alleged status'];
- people.get('SP-107.4')![4].push(['A','107','status107','intregu','claim','A43.107']);
- u.add.forEach(([e,k,a,b,m],i)=>d.R.push(["D36."+i,e,k,a,b,m,"+"]));
- for(const [id,e,k,a,b,m] of d.R){
-  if(!people.has(a)||!people.has(b))throw Error("Silki · "+id);
-  people.get(a)![4].push(["R",e,k,b,m,id]);
-  people.get(b)![4].push(["R",e,k,a,m,id]);
- }
- for(const [e,a] of u.attributes)people.get(a)![4].push(["A",e,"withoutIssue","","reading","A36."+a]);
- people.get("SX-47.3")![4].push(["A","47","condición","ancilla","adopted54","A:8389"]);
- const local=new Map<string,Map<number,number>>();
- const episode=(e:string,j:number)=>{
-  const r=local.get(e)??new Map<number,number>();
-  local.set(e,r);
-  if(!r.has(j))r.set(j,r.size+1);
-  return String(r.get(j));
- };
- for(const [k,[es,en]] of Object.entries(u.roles)){
-  d.V["a:"+k]=["Papel en el acto · "+es,"Role in the event · "+en];
-
- }
- u.situations.forEach(([e,j,a,k,l,m,h,part],i)=>{
-  const ref=[episode(e,j),l,h,part].join("|"), source="ev."+i;
-  const facts=people.get(a)![4];
-  facts.push(["A",e,"a:"+k,ref,m,source]);
- });
- const layerNames=u.types44;
- for(const [single,labels] of Object.entries(layerNames)){d.M["i:"+single]="affiliation";d.V["i:"+single]=labels}
- u.groups.forEach(([e,l,aa],i)=>{
-  const key="i:"+l;
-  d.M[key]="affiliation";d.V[key]=[l.split("+").map(k=>layerNames[k][0]).join(" · "),l.split("+").map(k=>layerNames[k][1]).join(" · ")];
-  const ref=episode(e,u.groupRefs[i]);u.groups[i][5]=ref;
-  for(const a of aa)people.get(a)![4].push(["R",e,key,ref,"derived","group."+i]);
- });
- for(const p of d.P){
-  p[2]=Array.from(new Set([...p[2].split(","),...p[4].map(f=>f[1])].filter(Boolean))).sort(sortDoc).join(",");
-  p[3]=new Set(p[4].filter(f=>!f[2].startsWith("i:")).map(f=>f[5])).size;
- }
- d.version="R54";return d;
-}
 const labels: Record<string, [string, string]> = {
   "acquiresWith": ["Adquisición conjunta con", "Acquires jointly with"], "adscritoA": ["Adscripción a", "Affiliated to"], "affinity": ["Parentesco por afinidad", "Kinship by marriage"], "connatuOf": ["Parentesco por afinidad (connatu)", "Kinship by marriage (connatu)"], "consentsToMarriage": ["Consiente en la unión de", "Consents to the marriage of"], "consentsToRelease": ["Consiente en la liberación de", "Consents to the release of"], "consentsToSale": ["Consiente en la venta", "Consents to the sale"], "ejerceCargoEn": ["Ejerce un cargo en", "Holds office at"], "exchangesWith": ["Permuta con", "Exchanges with"], "formerAuthority": ["Autoridad anterior", "Former authority"], "grandfatherOf": ["Abuelo de", "Grandfather of"], "grantsLandTo": ["Concede tierras a", "Grants land to"], "lendsTo": ["Presta a", "Lends to"], "litigatesAgainst": ["Litiga contra", "Litigates against"], "lordsOf": ["Señores de", "Lords of"], "nectasOf": ["Parentesco (nectas)", "Kinship (nectas)"], "nepoteOf": ["Parentesco (nepote)", "Kinship (nepote)"], "parentalServiceClaim": ["Reclamación de servicio por ascendencia", "Service claimed by descent"], "purchasesFrom": ["Compra a", "Purchases from"], "recoversBound": ["Trae de vuelta a una persona atada", "Brings a person back tied up"], "representedBy": ["Representación a cargo de", "Represented by"], "spouseOf": ["Cónyuge de", "Spouse of"], "summons": ["Cita a comparecer a", "Summons"], "swearsFor": ["Jura por", "Swears for"], "describedAsLoverOf": ["Amante según el relato", "Lover according to the account"], "condición": ["Condición personal", "Personal status"], "tratamiento": ["Tratamiento", "Form of address"], "cargo": ["Cargo", "Office"], "oficio": ["Oficio", "Occupation"], "negative": ["Negación", "Negated"], "claim": ["Alegación", "Allegation"], "cancel": ["Texto cancelado", "Cancelled text"], "former": ["Cargo previo", "Former office"], "context": ["Lectura contextual", "Contextual reading"], "qualified": ["Atribución con reservas", "Qualified attribution"], "reported": ["Según el relato", "Reported"], "recital": ["Evocación", "Recalled event"], "Reported judgement": ["Sentencia referida", "Reported judgement"], "Clause reading": ["Lectura de cláusula", "Clause reading"], "designación": ["Designación", "Designation"], "attributed motive": ["Motivo atribuido por la voz narrativa", "Motive attributed by the narrator"], "Textual": ["Lectura textual", "Textual reading"], "lectura textual": ["Lectura textual", "Textual reading"], "Textual reading": ["Lectura textual", "Textual reading"],
   "parentOf": [
@@ -467,7 +363,7 @@ export default function SilkiAtlasPage(){
  const {locale}=useTranslations();const en=locale==="en";const t=(es:string,eng:string)=>en?eng:es;
  const relationLabel=(p:string)=>(data?.V[p]??labels[p])?.[en?1:0]??t("Relación pendiente de clasificación","Relation awaiting classification");
  const groupTitle=(g:string)=>g==="A"?t("Factoides atribucionales","Attributional factoids"):t("Factoides relacionales","Relational factoids");
- const qualifier=(m:string)=>m==="adopted54"?t("Lectura adoptada","Adopted reading"):m==="claim"?t("Alegación","Claim"):m==="context"?t("Lectura contextual","Contextual reading"):m==="reading"?t("Según el registro","As recorded"):labels[m]?.[en?1:0]||"";
+ const qualifier=(m:string)=>data?.Q[m]?.[en?1:0]??(m==="adopted54"?t("Lectura adoptada","Adopted reading"):m==="claim"?t("Alegación","Claim"):m==="context"?t("Lectura contextual","Contextual reading"):m==="reading"?t("Según el registro","As recorded"):labels[m]?.[en?1:0]||"");
  const [via,setVia]=useState("");
  const [family,setFamily]=useState(""),[networkFamily,setNetworkFamily]=useState("");
  const [manuscriptOrder,setManuscriptOrder]=useState<"current"|"reconstructed">("current"),[unitFilter,setUnitFilter]=useState("");
@@ -487,10 +383,17 @@ export default function SilkiAtlasPage(){
  useEffect(()=>{
   let active=true;
   const load=async(path:string)=>{const r=await fetch("/atlas/silki/"+path);if(!r.ok)throw Error("HTTP "+r.status);return r.json()};
-  Promise.all([load("r22/consultation.json"),load("consulta49.json")]).then(([d,u])=>{if(active){setData(integrate(d,u));setGroups44(u.groups);setCatalog(u)}}).catch(e=>{if(active)setErr(String(e))});
+  const files=["atlas","catalog","R","X","N","Q","Z","T",...Array.from({length:8},(_,i)=>"p"+i)];
+  Promise.all(files.map(k=>load("r55/"+k+".json"))).then(([core,u,R,X,N,Q,Z,T,...parts])=>{
+   if(!active)return;
+   const d:Data={...core,R,X,N,Q,Z,T,P:parts.flat()};
+   if(d.version!=="R55"||d.D.length!==445||d.R.length!==3005||d.P.length!==3989)throw Error("Silki · R55");
+   setData(d);setGroups44(u.groups);setCatalog(u);
+  }).catch(e=>{if(active)setErr(String(e))});
   return ()=>{active=false};
  },[]);
- const people=useMemo(()=>data?.P||[],[data]);const edges=useMemo(()=>data?.R||[],[data]);const docs=useMemo(()=>[...(data?.D||[])].sort((a,b)=>sortDoc(a[0],b[0])),[data]);
+ const people=useMemo(()=>data?.P||[],[data]);const edges=useMemo(()=>{const excluded=new Set(data?.blocked);return (data?.R||[]).filter(r=>!excluded.has(r[0]))},[data]);
+ const edgeIndex=useMemo(()=>new Map(data?.R.map(r=>[r[0],r])),[data]);const docs=useMemo(()=>[...(data?.D||[])].sort((a,b)=>sortDoc(a[0],b[0])),[data]);
  const families=Object.keys(data?.F||{});
  const familyLabel=(key:string)=>key==="affiliation"?t("Indirectas por afiliación","Indirect by affiliation"):data?.F[key]?.[en?1:0]||"";
  const domain=(key:string)=>familyLabel(data?.M[key]||"");
@@ -504,6 +407,7 @@ export default function SilkiAtlasPage(){
  const sectionEntries=useMemo(()=>new Set(docs.filter(d=>(!section||d[2]===section)&&(!unitFilter||data?.U[d[0]]?.includes(unitFilter))).map(d=>d[0])),[data,docs,section,unitFilter]);
  const sectionEdges=useMemo(()=>edges.filter(e=>sectionEntries.has(e[1])),[edges,sectionEntries]);
  const name=(id:string)=>{
+ if(data?.N[id])return data.N[id][en?1:0];
  if(id==="SK313-x2")return t("Hijo de Dorgotori de Campu","Son of Dorgotori de Campu");
  if(id==="SK313-x1")return t("Hijos de Comita de Campu","Children of Comita de Campu");
  if(id==="V243"||id==="V313")return t("Voz del acto","Narrative voice")+" · §"+id.slice(1);
@@ -546,8 +450,8 @@ export default function SilkiAtlasPage(){
    const scope=(part==="Ardar"||part==="Kitarone")?" · "+part:part?(part==="siblings"?t(" · cuota de Comita y Bera"," · share of Comita and Bera"):t(" · cuota de Dorgotori"," · Dorgotori’s share")):"";
    return ref+scope+" · "+roleLabel(k)+(place?" · "+place:"")+(horizon?t(" · marco temporal "," · time frame ")+horizon:"")+note;
   }
-  const edge=g==="R"?edges.find(edge=>edge[0]===id):undefined;
-  return "§"+e+" · "+(edge?t("Directa · ","Direct · ")+relationText(edge):roleLabel(k)+(v?" · "+v:""))+note;
+  const edge=g==="R"?edgeIndex.get(id):undefined;
+  return (data?.episodes[id]?"§"+e+" · "+t("Episodio ","Episode ")+data.episodes[id]:"§"+e)+" · "+(edge?t("Directa · ","Direct · ")+relationText(edge):roleLabel(k)+(v?" · "+(data?.T[v]?.[en?1:0]||v):""))+note;
  };
  const source=(id:string)=>{const d=byDoc.get(id);return d?d[0]+" · "+d[1]:id};
  const proofFilter=(value:string,change:(v:string)=>void)=><label className="text-sm">{t("Evidencia de copresencia","Evidence of co-presence")}<select className={cls+" mt-1 w-full"} value={value} onChange={e=>change(e.target.value)}><option value="">{t("Todas","All")}</option>{Object.keys(catalog?.evidence44||{}).map(k=><option key={k} value={k}>{proofName(k)}</option>)}</select></label>;
@@ -598,10 +502,10 @@ export default function SilkiAtlasPage(){
    const [,e,k,a,b]=edge;
    if(!matchesEntry(e))continue;
    if(!gene){if(!networkFamily||data?.M[k]===networkFamily)add(a,b,e,"",0,edge);continue}
-   if(["parentOf","parentOfGroup","silki23_P"].includes(k))add(a,b,e,"",1,edge);
-   else if(/^B43\.kin(1|4|15|16|17|18)$/.test(k))add(b,a,e,"",1,edge);
+   if(["parentOf","parentOfGroup","silki23_P","progenitor de","motherOfGroup","silki24_o","Paternidad del grupo de hijos"].includes(k))add(a,b,e,"",1,edge);
+   else if(["hijo de","hija de","hijos de"].includes(k)||/^B43\.kin(1|4|15|16|17|18)$/.test(k))add(b,a,e,"",1,edge);
    else if(["grandfatherOf","relGrandfatherof"].includes(k))add(a,b,e,"",2,edge);
-   else if(["siblingOf","siblingGroup","silki24_K","B43.kin12","B43.kin13","B43.kin14"].includes(k))add(a,b,e,"",0,edge);
+   else if(["hermano de","hermanos de","siblingOf","siblingGroup","silki24_K","B43.kin12","B43.kin13","B43.kin14"].includes(k))add(a,b,e,"",0,edge);
    else if(["relAuntof","uncleOf"].includes(k))add(a,b,e,"",1,edge);
   }
   return rows;
@@ -660,7 +564,7 @@ export default function SilkiAtlasPage(){
   const j=row.indexOf(id),f=(j+.5)/row.length,g=(i+.5)/order.length;
   return {x:W*(gene?f:g),y:Ht*(gene?g:f)};
  };
- const describe=(r:LinkRow)=>r.edge?relationText(r.edge)+" · "+qualifier(r.edge[5]):aff?name(r.a)+" / "+name(r.b)+" · "+layerLabel(r.kind!)+" · "+proofName(r.proof!)+" · "+r.hub+reconciliation(r.ref!):name(r.a)+" / "+name(r.b);
+ const describe=(r:LinkRow)=>r.edge?relationText(r.edge)+(data?.episodes[r.edge[0]]?" · "+t("Episodio ","Episode ")+data.episodes[r.edge[0]]:"")+" · "+qualifier(r.edge[5]):aff?name(r.a)+" / "+name(r.b)+" · "+layerLabel(r.kind!)+" · "+proofName(r.proof!)+" · "+r.hub+reconciliation(r.ref!):name(r.a)+" / "+name(r.b);
  const labelNode=(id:string)=>visible.has(id)?name(id):aff?id.replace(" · ",t(" · episodio "," · episode ")):id;
  const pick=(id:string)=>{search("");choose(id)};
  const selectNet=(key:string,label:string,value:string,update:(v:string)=>void,opts:string[][],all=t("Todas","All"))=><label className="min-w-0 text-sm">{label}<select data-net={key} className={cls+" mt-1 w-full min-w-0"} value={value} onChange={e=>{update(e.target.value);setClaim("")}}>{all&&<option value="">{all}</option>}{opts.map(([v,l])=><option key={v} value={v}>{l}</option>)}</select></label>;
@@ -695,8 +599,8 @@ export default function SilkiAtlasPage(){
  <Link href="/papers#research-resources" className="text-sm text-primary underline">{t("Papers y recursos","Papers and resources")}</Link>
  <header className="mt-5 border-b border-outline-variant/40 pb-6"><p className="font-label text-xs font-bold uppercase tracking-widest text-tertiary-fixed-dim">{t("Prosopografía relacional basada en factoides · Cerdeña medieval","Relational factoid prosopography · Medieval Sardinia")}</p><h1 className="mt-3 max-w-5xl font-headline text-3xl font-bold leading-tight text-primary sm:text-4xl">{t("Atlas prosopográfico de la servidumbre y la sujeción personal en Silki","Prosopographical Atlas of Servitude and Personal Bondage in Silki")}</h1><p className="mt-2 text-xl italic">Condaghe di San Pietro di Silki</p><p className="mt-3 text-sm">Hervin Fernández Aceves · 2026</p><p className="mt-4 max-w-4xl">{t("Explora la servidumbre y las relaciones de sujeción personal en la Cerdeña medieval a través de los cuatro registros del Condaghe di San Pietro di Silki. El modelo de prosopografía relacional basada en factoides permite estudiar las actuaciones, los vínculos familiares y sociales, y los márgenes de agencia de las personas en situaciones de autonomía limitada.","Explore servitude and relations of personal bondage in medieval Sardinia through the four registers of the Condaghe di San Pietro di Silki. Relational factoid prosopography offers a way to study actions, familial and social ties, and the scope for agency under conditions of constrained autonomy.")}</p></header>
  {!data?<p className="my-8" role="status">{err?t("No se pudo cargar el atlas: ","Unable to load the atlas: ")+err:t("Cargando prosopografía…","Loading prosopography…")}</p>:<>
- <div className="my-6 grid grid-cols-2 gap-3 md:grid-cols-4">{[[people.length,t("Expedientes y referencias","Dossiers and references")],[docs.length,t("Entradas documentales","Documentary entries")],[edges.length,t("Relaciones directas","Direct ties")],[componentCount,t("Componentes con vínculos","Linked components")]].map(([n,l])=><div key={String(l)} className={panel}><strong className="font-headline text-3xl text-primary">{Number(n).toLocaleString(en?"en-GB":"es-MX")}</strong><p className="text-sm">{l}</p></div>)}</div>
- <p className="mb-4 text-xs text-on-surface-variant">{t("Selección en revisión filológica. Los expedientes comprenden personas, colectivos y referencias documentales; no equivalen necesariamente a individuos distintos.","Selected records under philological review. Dossiers comprise people, groups and documentary references; they do not necessarily correspond to distinct individuals.")}</p>
+ <div className="my-6 grid grid-cols-2 gap-3 md:grid-cols-4">{[[people.length,t("Expedientes y referencias","Dossiers and references")],[docs.length,t("Entradas documentales","Documentary entries")],[edges.length,t("Aserciones directas en red","Direct assertions in networks")],[componentCount,t("Componentes con vínculos","Linked components")]].map(([n,l])=><div key={String(l)} className={panel}><strong className="font-headline text-3xl text-primary">{Number(n).toLocaleString(en?"en-GB":"es-MX")}</strong><p className="text-sm">{l}</p></div>)}</div>
+ <p className="mb-4 text-xs text-on-surface-variant">{t("Los expedientes incluyen personas, colectivos y referencias documentales. Las redes excluyen las lecturas en reserva, las negaciones y las permutas anuladas de §§386 y 387.","Dossiers include people, groups and documentary references. Networks exclude readings under review, negated claims and the annulled exchanges in §§386 and 387.")}</p>
  <nav className="mb-5 flex flex-wrap gap-2" aria-label={t("Herramientas","Tools")}>{tabs.map(([id,l])=><button key={id} type="button" onClick={()=>{setTab(id==="network"?lastMode:id);setClaim("");if(id==="timeline"){setUnitFilter("");setTimeOnlySelected(false);setTimeGroup("");setTimeQuery("");setTimeEntry("");setTimePage(0)}}} aria-pressed={(id==="network"?activeNetwork&&!occ:id==="documents"?tab==="documents"||occ:tab===id)} className={btn+((id==="network"?activeNetwork&&!occ:id==="documents"?tab==="documents"||occ:tab===id)?" !bg-primary !text-on-primary":"")}>{l}</button>)}</nav>
  <div className="mb-5 flex flex-wrap items-center gap-3"><label className="min-w-0 max-w-full text-sm font-medium">{t("Grupo documental","Documentary group")} <select className={cls} value={section} onChange={e=>chooseSection(e.target.value)}><option value="">{t("Todas las secciones","All sections")}</option>{manuscriptSections.map(s=><option key={s[0]} value={s[0]}>{s[en?2:1]} · {s[3]}</option>)}</select></label><span className="text-xs text-on-surface-variant">{sectionEntries.size} {t("entradas en el ámbito seleccionado","entries in the selected scope")}</span></div>
  <div className="grid grid-cols-1 gap-5 xl:grid-cols-[minmax(0,1fr)_340px]"><section className={panel}>
@@ -782,7 +686,7 @@ export default function SilkiAtlasPage(){
  <div className="flex flex-wrap gap-2">{pairs.length===members.length*(members.length-1)/2?members.map(a=><button type="button" key={a} className={btn} onClick={()=>open44(a)}>{name(a)}</button>):pairs.map(([a,b])=><div key={a+"."+b} className="flex items-center gap-2 text-sm"><button className={btn} onClick={()=>open44(members[a])}>{name(members[a])}</button>·<button className={btn} onClick={()=>open44(members[b])}>{name(members[b])}</button></div>)}</div></article>})}
 </details></section>}
  {tab==="people"&&<><h2 className={title}>{t("Buscar personas y expedientes","Search people and dossiers")}</h2>
- <p className="mt-3 text-sm">{t("Ser testigo es un atributo de la persona en un acto. Para encontrar a quienes atestiguaron juntos, elija Factoides relacionales, Relaciones indirectas por afiliación y Testimonio conjunto. Para consultar parentesco, intercambios u otros vínculos expresados en la fuente, elija Relaciones directas.","Acting as a witness is an attribute of a person in a particular event. To find people who witnessed an act together, select Relational factoids, Indirect ties through affiliation and Co-witnessing. For kinship, exchanges and other ties stated in the source, select Direct ties.")}</p><div className="mt-4 grid gap-2 sm:grid-cols-2"><label className="text-sm">{t("Nombre o referencia","Name or reference")}<input className={cls+" mt-1 w-full min-w-0"} value={q} onChange={e=>{setQ(e.target.value);setPage(0)}} placeholder="Maria, Susanna, Mabrikellu"/></label><label className="text-sm">{t("Clase de factoide","Factoid class")}<select className={cls+" mt-1 w-full min-w-0"} value={kind} onChange={e=>{setKind(e.target.value);setVia("");setPersonProof("");setFamily("");setTerm("");setRole("");setPage(0)}}><option value="">{t("Todos","All")}</option>{categories.map(g=><option key={g} value={g}>{groupTitle(g)}</option>)}</select></label><label className="text-sm">{t("Entrada","Entry")}<select className={cls+" mt-1 w-full min-w-0"} value={entry} onChange={e=>{setEntry(e.target.value);setPage(0)}}><option value="">{t("Todas las entradas","All entries")}</option>{docs.map(d=><option key={d[0]} value={d[0]}>{d[0]} · {d[1]}</option>)}</select></label>{kind==="R"&&<label className="text-sm">{t("Tipo de vínculo","Type of tie")}<select className={cls+" mt-1 w-full"} value={via} onChange={e=>{setVia(e.target.value);setPersonProof("");setFamily("");setRole("");setPage(0)}}><option value="">{t("Todos","All")}</option><option value="direct">{t("Relaciones directas","Direct ties")}</option><option value="indirect">{t("Relaciones indirectas por afiliación","Indirect ties through affiliation")}</option></select></label>}{kind==="R"&&via==="direct"&&<label className="text-sm">{t("Categoría de relación directa","Direct relationship category")}<select className={cls+" mt-1 w-full"} value={family} onChange={e=>{setFamily(e.target.value);setRole("");setPage(0)}}><option value="">{t("Todas las categorías","All categories")}</option>{families.filter(k=>relationalOptions.some(p=>data.M[p]===k)).map(k=><option key={k} value={k}>{familyLabel(k)}</option>)}</select></label>}{(kind==="A"||(kind==="R"&&via==="indirect"))&&<label className="text-sm">{kind==="A"?t("Atributo","Attribute"):t("Tipo de afiliación","Affiliation type")}<select className={cls+" mt-1 w-full min-w-0"} value={role} onChange={e=>{setRole(e.target.value);setTerm("");setPage(0)}}><option value="">{t("Todos","All")}</option>{(kind==="R"?Object.keys(layers).map(k=>"i:"+k).sort((a,b)=>roleLabel(a).localeCompare(roleLabel(b))):options(kind)).filter(p=>!family||data.M[p]===family).map(x=><option key={x} value={x}>{roleLabel(x)}</option>)}</select></label>}{kind==="R"&&via==="indirect"&&proofFilter(personProof,v=>{setPersonProof(v);setPage(0)})}{kind==="A"&&role&&!role.startsWith("a:")&&terms.some(Boolean)&&<label className="text-sm">{t("Término en la fuente","Term in the source")}<select className={cls+" mt-1 w-full min-w-0"} value={term} onChange={e=>{setTerm(e.target.value);setPage(0)}}><option value="">{t("Todos","All")}</option>{terms.map(x=><option key={x}>{x}</option>)}</select></label>}</div><div className="my-4 flex flex-wrap items-center justify-between gap-2"><span className="text-sm">{filtered.length} {filtered.length===1?t("resultado","result"):t("resultados","results")}</span><button className={btn} onClick={reset}>{t("Restablecer","Reset")}</button></div><div className="overflow-x-auto"><table className="w-full text-left text-sm"><thead className="border-b"><tr><th className="p-2">{t("Nombre o referencia","Name or reference")}</th><th className="p-2">{t("Entradas","Entries")}</th><th className="p-2">{t("Evidencias","Evidence items")}</th></tr></thead><tbody>{matches.map(p=><tr key={p[0]} className={"border-b border-outline-variant/20 "+(selected===p[0]?"bg-primary/10":"")}><td className="p-2"><button className="text-left font-medium text-primary underline underline-offset-2" onClick={()=>choose(p[0])}>{name(p[0])}</button></td><td className="p-2">{p[2]}</td><td className="p-2">{p[3]}</td></tr>)}</tbody></table></div><div className="mt-4 flex items-center gap-3 text-sm"><button className={btn} disabled={!page} onClick={()=>setPage(x=>x-1)}>←</button><span>{page+1} / {Math.max(1,Math.ceil(filtered.length/30))}</span><button className={btn} disabled={(page+1)*30>=filtered.length} onClick={()=>setPage(x=>x+1)}>→</button></div></>}
+ <p className="mt-3 text-sm">{t("Ser testigo es un atributo de la persona en un acto. Para encontrar a quienes atestiguaron juntos, elija Factoides relacionales, Relaciones indirectas por afiliación y Testimonio conjunto. Para consultar parentesco, intercambios u otros vínculos expresados en la fuente, elija Relaciones directas.","Acting as a witness is an attribute of a person in a particular event. To find people who witnessed an act together, select Relational factoids, Indirect ties through affiliation and Co-witnessing. For kinship, exchanges and other ties stated in the source, select Direct ties.")}</p><div className="mt-4 grid gap-2 sm:grid-cols-2"><label className="text-sm">{t("Nombre o referencia","Name or reference")}<input className={cls+" mt-1 w-full min-w-0"} value={q} onChange={e=>{setQ(e.target.value);setPage(0)}} placeholder="Maria, Susanna, Mabrikellu"/></label><label className="text-sm">{t("Clase de factoide","Factoid class")}<select className={cls+" mt-1 w-full min-w-0"} value={kind} onChange={e=>{setKind(e.target.value);setVia("");setPersonProof("");setFamily("");setTerm("");setRole("");setPage(0)}}><option value="">{t("Todos","All")}</option>{categories.map(g=><option key={g} value={g}>{groupTitle(g)}</option>)}</select></label><label className="text-sm">{t("Entrada","Entry")}<select className={cls+" mt-1 w-full min-w-0"} value={entry} onChange={e=>{setEntry(e.target.value);setPage(0)}}><option value="">{t("Todas las entradas","All entries")}</option>{docs.map(d=><option key={d[0]} value={d[0]}>{d[0]} · {d[1]}</option>)}</select></label>{kind==="R"&&<label className="text-sm">{t("Tipo de vínculo","Type of tie")}<select className={cls+" mt-1 w-full"} value={via} onChange={e=>{setVia(e.target.value);setPersonProof("");setFamily("");setRole("");setPage(0)}}><option value="">{t("Todos","All")}</option><option value="direct">{t("Relaciones directas","Direct ties")}</option><option value="indirect">{t("Relaciones indirectas por afiliación","Indirect ties through affiliation")}</option></select></label>}{kind==="R"&&via==="direct"&&<label className="text-sm">{t("Categoría de relación directa","Direct relationship category")}<select className={cls+" mt-1 w-full"} value={family} onChange={e=>{setFamily(e.target.value);setRole("");setPage(0)}}><option value="">{t("Todas las categorías","All categories")}</option>{families.filter(k=>relationalOptions.some(p=>data.M[p]===k)).map(k=><option key={k} value={k}>{familyLabel(k)}</option>)}</select></label>}{(kind==="A"||(kind==="R"&&via==="indirect"))&&<label className="text-sm">{kind==="A"?t("Atributo","Attribute"):t("Tipo de afiliación","Affiliation type")}<select className={cls+" mt-1 w-full min-w-0"} value={role} onChange={e=>{setRole(e.target.value);setTerm("");setPage(0)}}><option value="">{t("Todos","All")}</option>{(kind==="R"?Object.keys(layers).map(k=>"i:"+k).sort((a,b)=>roleLabel(a).localeCompare(roleLabel(b))):options(kind)).filter(p=>!family||data.M[p]===family).map(x=><option key={x} value={x}>{roleLabel(x)}</option>)}</select></label>}{kind==="R"&&via==="indirect"&&proofFilter(personProof,v=>{setPersonProof(v);setPage(0)})}{kind==="A"&&role&&!role.startsWith("a:")&&terms.some(Boolean)&&<label className="text-sm">{t("Término o valor","Term or value")}<select className={cls+" mt-1 w-full min-w-0"} value={term} onChange={e=>{setTerm(e.target.value);setPage(0)}}><option value="">{t("Todos","All")}</option>{terms.map(x=><option key={x} value={x}>{data.T[x]?.[en?1:0]||x}</option>)}</select></label>}</div><div className="my-4 flex flex-wrap items-center justify-between gap-2"><span className="text-sm">{filtered.length} {filtered.length===1?t("resultado","result"):t("resultados","results")}</span><button className={btn} onClick={reset}>{t("Restablecer","Reset")}</button></div><div className="overflow-x-auto"><table className="w-full text-left text-sm"><thead className="border-b"><tr><th className="p-2">{t("Nombre o referencia","Name or reference")}</th><th className="p-2">{t("Entradas","Entries")}</th><th className="p-2">{t("Evidencias","Evidence items")}</th></tr></thead><tbody>{matches.map(p=><tr key={p[0]} className={"border-b border-outline-variant/20 "+(selected===p[0]?"bg-primary/10":"")}><td className="p-2"><button className="text-left font-medium text-primary underline underline-offset-2" onClick={()=>choose(p[0])}>{name(p[0])}</button></td><td className="p-2">{p[2]}</td><td className="p-2">{p[3]}</td></tr>)}</tbody></table></div><div className="mt-4 flex items-center gap-3 text-sm"><button className={btn} disabled={!page} onClick={()=>setPage(x=>x-1)}>←</button><span>{page+1} / {Math.max(1,Math.ceil(filtered.length/30))}</span><button className={btn} disabled={(page+1)*30>=filtered.length} onClick={()=>setPage(x=>x+1)}>→</button></div></>}
 
  {tab==="timeline"&&<>
  <h2 className={title}>{t("Cronología y composición documental","Chronology and documentary composition")}</h2>
@@ -830,12 +734,26 @@ export default function SilkiAtlasPage(){
  if(!ee.some(e=>current[2].split(",").includes(e)))return null;
  return <details key={key} className="my-3 text-sm leading-relaxed"><summary className="cursor-pointer font-bold">{t("Entradas paralelas","Parallel entries")} · §§{ee.join(", ")} · {grade==="alta"?t("Confianza alta","High confidence"):grade==="probable"?t("Probable","Probable"):t("En reserva","Unresolved")}</summary><p className="pt-2">{en?eng:es}</p></details>
  })}<details className="mb-3 text-xs"><summary>{t("Referencia para citar la ficha","Dossier citation reference")}</summary>Silki · {current[0]}</details>
- {categories.map(g=>{const rows=Array.from(new Set(current[4].filter(f=>f[0]===g).map(renderFact))).sort((a,b)=>sortDoc(a.slice(1),b.slice(1)));return rows.length?<div className="my-4 text-sm" key={g}><h3 className="font-bold">{groupTitle(g)}</h3>{rows.map(row=><p className="py-1" key={row}>{row}</p>)}</div>:null})}
+ {categories.map(g=>{
+  const facts=current[4].filter(f=>f[0]===g).sort((a,b)=>sortDoc(a[1],b[1]));
+  const grouped=new Map<string,Fact[]>();
+  for(const f of facts){const key=JSON.stringify([renderFact(f),data.X[f[5]]]);const list=grouped.get(key)||[];list.push(f);grouped.set(key,list)}
+  return facts.length?<div className="my-4 text-sm" key={g}><h3 className="font-bold">{groupTitle(g)}</h3>
+  {Array.from(grouped.values()).map(([f,...rest])=><div key={f[5]} data-fact={[f,...rest].map(x=>x[5]).join(" ")} className="py-1">
+   <p>{renderFact(f)}{rest.length>0&&<span className="ml-1 text-xs">({1+rest.length} {t("registros","records")})</span>}</p>
+   {data.X[f[5]]&&<details className="my-1 pl-2 border-l"><summary className="cursor-pointer text-primary">{t("Precisiones del pasaje","Passage details")}</summary>
+    {Array.from(new Set(data.X[f[5]].map(v=>v[en?1:0]))).map(x=><p key={x}>{x}</p>)}</details>}
+  </div>)}</div>:null})}
+ {data.Z[selected]&&<details data-reserves className="my-4 rounded border border-outline-variant/50 p-3 text-sm">
+ <summary className="cursor-pointer font-semibold">{t("Lecturas en reserva","Readings under review")} ({data.Z[selected].length})</summary>
+ <p className="my-2">{t("Estas interpretaciones quedan fuera de los recuentos y las redes sociales.","These interpretations are excluded from counts and social networks.")}</p>
+ {data.Z[selected].map(([e,a,b,k,reason,extra],i)=><div key={i} className="border-t py-2">§{e} · {name(a)} · {k[en?1:0]}{b?" · "+name(b):""}<p>{reason[en?1:0]}</p>{extra.map((x,j)=><p key={j}>{x[en?1:0]}</p>)}</div>)}</details>}
+
  <div className="flex flex-wrap gap-2">{[...modes.slice(0,2),["timeline",t("Temporalidades del expediente","Dossier temporalities")]].map(([id,l])=><button className={btn} key={id} onClick={()=>{setTab(id);clearNet();if(id==="network"&&family==="kin")setNetworkFamily("kin");if(id==="timeline"){setTimeOnlySelected(true);setTimeGroup("");setTimeQuery("");setTimeEntry("");setTimePage(0)}}}>{l}</button>)}</div><h3 className="mt-5 font-bold">{t("Evidencia documental","Documentary evidence")}</h3>{current[2].split(",").sort(sortDoc).map(id=><div key={id} className="mt-2 border-b border-outline-variant/20 pb-2 text-sm"><button className="text-left text-primary underline" onClick={()=>{setTab("timeline");setUnitFilter("");setSection(byDoc.get(id)?.[2]??"");setTimeOnlySelected(true);setTimeGroup("");setTimeQuery("");setTimeEntry(id);setTimePage(0)}}>{source(id)}</button><p className="mt-1 text-xs text-on-surface-variant">{materialLabel(id)||sectionLabel(id)}{chronLabel(id)&&<span className="mt-1 block">{chronLabel(id)}</span>}</p></div>)}{current[4].filter(f=>f[2].startsWith("i:")).map(f=><div className="mt-3 text-sm" key={f[5]}><h3 className="font-bold">{t("Afiliación indirecta","Indirect affiliation")} · §{f[1]} · {roleLabel(f[2])} · {proofName(groups44[Number(f[5].slice(6))][3])}</h3>{linked(f[5],selected).map(a=><button key={a} className="mr-3 text-primary underline" onClick={()=>choose(a)}>{name(a)}</button>)}</div>)}<h3 className="mt-5 font-bold">{t("Vínculos directos entre expedientes","Direct ties between dossiers")} ({currentEdges.length})</h3>{currentEdges.length?currentEdges.map(e=><div key={e[0]} className="border-b py-2 text-sm"><button onClick={()=>setClaim(e[0])} className="text-left text-primary underline">{domain(e[2])} · {relationLabel(e[2])} · §{e[1]}</button><button onClick={()=>choose(e[3]===selected?e[4]:e[3])} className="block text-left font-medium text-primary">{name(e[3]===selected?e[4]:e[3])}</button></div>):<p className="text-sm mt-2">{t("Sin vínculos directos entre expedientes en esta selección.","No direct ties between dossiers in this selection.")}</p>}</>:<p className="mt-3 text-sm">{t("Seleccione un resultado para consultar su ficha, red, genealogía o trayectoria.","Select a result to inspect its dossier, network, genealogy or trajectory.")}</p>}{claim&&(()=>{const e=edges.find(x=>x[0]===claim);return e?<div className="mt-5 border-t pt-4"><h3 className="font-bold">{t("Afirmación","Assertion")}</h3><p className="mt-2 text-sm">{relationText(e)}</p><p className="text-sm">{qualifier(e[5])} · {source(e[1])}</p><details className="mt-2 text-xs text-on-surface-variant"><summary>{t("Identificador técnico","Technical identifier")}</summary><code>{e[0]}</code></details><button className={btn+" mt-2"} onClick={()=>setClaim("")}>{t("Cerrar","Close")}</button></div>:null})()}</aside></div></>}
  <section className="mt-8 grid gap-4 md:grid-cols-2"><article className={panel}><h2 className={title}>{t("Metodología","Methodology")}</h2><p className="mt-3 text-sm">{t("Las categorías agrupan los vínculos por su significado histórico. El parentesco incluye tanto la filiación como los vínculos entre hermanos. La ficha conserva la formulación y las reservas de cada testimonio. En §146, Bera es tía de Mabrikellu y se hace cargo de él. Parentesco y cuidado se registran por separado. Una alegación conserva su carácter de alegación. La red recoge una selección de afirmaciones y las fichas pueden incluir testimonios adicionales.","Categories group ties by their historical meaning. Kinship includes both parentage and sibling ties. Each dossier retains the wording and qualifications of individual assertions. In §146, Bera is Mabrikellu’s aunt and takes charge of him. Kinship and care are recorded separately. Allegations remain marked as such. The network shows selected assertions and dossiers may include further testimony.")}</p><p className="mt-3 text-sm">{t("La base de datos se construye conforme al modelo de prosopografía relacional basada en factoides desarrollado por Hervin Fernández Aceves a partir de la prosopografía de factoides de John Bradley y formalizado en la Relational Factoid Prosopography Ontology (RFPO).","The database is built on the relational factoid prosopographical model developed by Hervin Fernández Aceves from John Bradley’s factoid-based prosopography and formalised in the Relational Factoid Prosopography Ontology (RFPO).")}</p><p className="mt-3 text-sm">{t("Los factoides atribucionales recogen lo que la fuente atribuye a un referente. Los relacionales identifican a los participantes y el vínculo que la fuente establece entre ellos. La unidad de análisis es la afirmación documental, vinculada a su fuente, a sus participantes y a los papeles que desempeñan en la relación o el acontecimiento. El modelo distingue las menciones documentales de las identificaciones prosopográficas y las afirmaciones de las interpretaciones históricas. Las redes, genealogías y cronologías permiten explorar estas relaciones y sus contextos sin confundir la fecha de registro con la de los actos.","Attributional factoids record what a source ascribes to a referent. Relational factoids identify the participants and the link the source asserts between them. The unit of analysis is the documentary assertion, linked to its source, participants and their roles in the relationship or event. The model distinguishes documentary mentions from prosopographical identifications, and assertions from historical interpretations. Networks, genealogies and chronologies allow these relationships and their contexts to be explored without conflating the date of recording with that of the acts.")}</p><p className="mt-4 text-sm"><Link href="/recursos/ontologia-relacional-factoids" className="font-medium text-primary underline underline-offset-4">{t("Consultar el modelo de prosopografía relacional basada en factoides (RFPO)","Explore the relational factoid prosopographical model (RFPO)")}</Link></p></article><article className={panel}><h2 className={title}>{t("Citación y procedencia","Citation and provenance")}</h2><p className="mt-3 text-sm">Fernández Aceves, Hervin (2026). <em>{t("Atlas prosopográfico de la servidumbre y la sujeción personal en Silki","Prosopographical Atlas of Servitude and Personal Bondage in Silki")}.</em> México Medieval.</p><p className="mt-3 text-sm">{t("Edición de referencia:","Source edition:")} <a className="text-primary underline" href="https://doi.org/10.1163/9789004750951_004">Vernacular Documents of Medieval Sardinia</a>.</p></article></section></main>
 }
 
-// Public name readings only. Retain the R49 network data and dossier IDs.
+// Public name readings only. Keep the earlier dossier identifiers searchable.
 const readings50:Record<string,[string,string,string,string]> = {
   "SX-79.18": [
     "Gosantine de Laccon",
