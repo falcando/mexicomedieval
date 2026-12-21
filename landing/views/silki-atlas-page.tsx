@@ -594,7 +594,7 @@ export default function SilkiAtlasPage(){
 
 
 
- const directCategories=tab==="network"||tab==="genealogy"||tab==="method"?families.filter(k=>edges.some(e=>data.M[e[2]]===k)).map(k=>[k,familyLabel(k)]):[];
+ const directCategories=tab==="network"||tab==="genealogy"||tab==="method"?families.filter(k=>edges.some(e=>data?.M[e[2]]===k)).map(k=>[k,familyLabel(k)]):[];
  const affiliationTypes=Object.entries(layers);
  const matches=filtered.slice(page*30,page*30+30);
  return <main className="mx-auto w-full max-w-[1600px] px-4 py-10 sm:px-8 lg:px-12">
