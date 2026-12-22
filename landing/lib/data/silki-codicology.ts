@@ -22,7 +22,7 @@ export function unitsForLocator(locator:string):ManuscriptUnit[]{
   return [...new Set(folios.map(f=>manuscriptUnits.find(u=>f>=u.from&&f<=u.to)).filter((u):u is ManuscriptUnit=>!!u))];
 }
 export function registerName(r:string,en:boolean){
-  const names:Record<string,[string,string]>={CSP1:["CSP1 · San Pietro, registro antiguo","CSP1 · San Pietro, old register"],CSQ:["CSQ · San Quirico de Sauren","CSQ · San Quirico of Sauren"],CSM:["CSM · Santa Maria de Cotronianu","CSM · Santa Maria of Cotronianu"],CSP2:["CSP2 · San Pietro, registro nuevo","CSP2 · San Pietro, new register"]};
+  const names:Record<string,[string,string]>={CSP1:["CSP1 · Sanctu Petru, registro antiguo","CSP1 · Sanctu Petru, old register"],CSQ:["CSQ · Sanctu Imbiricu de Sauren","CSQ · Sanctu Imbiricu de Sauren"],CSM:["CSM · Sancta Maria de Cotronianu","CSM · Sancta Maria de Cotronianu"],CSP2:["CSP2 · Sanctu Petru, registro nuevo","CSP2 · Sanctu Petru, new register"]};
   return names[r]?.[en?1:0]??r;
 }
 export function unitLabel(u:ManuscriptUnit,en:boolean){
@@ -38,7 +38,7 @@ export function unitContext(u:ManuscriptUnit,en:boolean){
 export const silkiHighlights: Record<string,[string,string]> = {
   "2":["Donación anterior de Mariano I y litigio posterior de Massimilla.","Earlier donation by Mariano I and subsequent litigation under Massimilla."],
   "19":["Delimitación de Arave, continuación desplazada en 115v según Strinna (p. 51); véase §412.","Boundary description of Arave, displaced continuation at 115v according to Strinna (p. 51); see §412."],
-  "83":["Préstamo de Sarra, reclamación ante Costantino I (ca. 1082–1127), entrega de Dorgotori de Rosa en pago y donación posterior a San Pietro. Véase Soddu, p. 25, n. 90.","Sarra’s loan, claim before Costantino I (c. 1082–1127), Dorgotori de Rosa delivered in payment and subsequently donated to San Pietro. See Soddu, p. 25, n. 90."],
+  "83":["Préstamo de Sarra, reclamación ante Costantino I (ca. 1082–1127), entrega de Dorgotori de Rosa en pago y donación posterior a Sanctu Petru. Véase Soddu, p. 25, n. 90.","Sarra’s loan, claim before Costantino I (c. 1082–1127), Dorgotori de Rosa delivered in payment and subsequently donated to Sanctu Petru. See Soddu, p. 25, n. 90."],
   "243":["Libertad por carta en la corona de Gunnari; prueba posterior en la corona de Barusone.","Freedom by charter in Gunnari’s court; subsequent proof in Barusone’s court."],
   "275":["Misma audiencia ante Gunnari; el localizador pasa de 71v al binión de 96–99.","Same hearing before Gunnari; the locator moves from 71v to the binion at 96–99."],
   "322":["Teodora I bajo Costantino I según las tablas editoriales (p. 43); renovación de CSM posterior.","Teodora I under Costantino I according to the editorial tables (p. 43); later renewal of CSM."],
