@@ -355,6 +355,16 @@ export default function BonarcadoAtlasPage(){
  const matches=filtered.slice(page*30,page*30+30);
  return <main data-bonarcado="" className="mx-auto w-full max-w-[1600px] px-4 py-10 sm:px-8 lg:px-12">
  <style>{`
+ @media(max-width:1100px){
+ body:has(main[data-bonarcado]) nav.sticky>div>div:has(>details){display:flex}
+ body:has(main[data-bonarcado]) nav.sticky>div>div:not(:has(>details)){display:none}
+ body:has(main[data-bonarcado]) nav.sticky details>div{max-height:calc(100dvh - 85px);overflow:auto}
+ body:has(main[data-bonarcado]) nav.sticky details :is(button,a){min-height:44px;min-width:44px}
+ }
+ @media(max-width:480px){
+ body:has(main[data-bonarcado]) nav.sticky>div>a{font-size:18px;letter-spacing:0}
+ body:has(main[data-bonarcado]) nav.sticky>div{padding-inline:8px}
+ }
  @media(max-width:1024px),(pointer:coarse){
  main[data-bonarcado]{overflow-wrap:anywhere}
  main[data-bonarcado] :is(button,summary,select,input:not([type=checkbox])){min-height:44px;max-width:100%;touch-action:manipulation}
