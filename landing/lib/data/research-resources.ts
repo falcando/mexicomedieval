@@ -21,8 +21,8 @@ export const RESEARCH_RESOURCES: ResearchResource[] = [
     kicker: { es: "Base de datos de investigación", en: "Research database" },
     title: { es: "Atlas prosopográfico de la servidumbre y la sujeción personal en Silki", en: "Prosopographical Atlas of Servitude and Personal Bondage in Silki" },
     description: {
-      es: "Exploración de la servidumbre, la sujeción personal y los márgenes de agencia en condiciones de autonomía limitada mediante prosopografía relacional basada en factoides. Expedientes, redes, genealogías, cronologías y composición del Condaghe di San Pietro di Silki.",
-      en: "Explore servitude, personal bondage and the scope for agency under conditions of constrained autonomy through relational factoid prosopography. Dossiers, networks, genealogies, chronologies and the composition of the Condaghe di San Pietro di Silki.",
+      es: "Exploración de la servidumbre, la sujeción personal y los márgenes de agencia en condiciones de autonomía limitada mediante prosopografía relacional basada en factoides. Expedientes, redes, genealogías, cronologías y composición del Condaghe de Sanctu Petru de Silki (Condaghe di San Pietro di Silki).",
+      en: "Explore servitude, personal bondage and the scope for agency under conditions of constrained autonomy through relational factoid prosopography. Dossiers, networks, genealogies, chronologies and the composition of the Condaghe de Sanctu Petru de Silki (Condaghe di San Pietro di Silki).",
     },
   },
   {
@@ -30,10 +30,10 @@ export const RESEARCH_RESOURCES: ResearchResource[] = [
     href: "/recursos/bonarcado-prosopografia",
     icon: "hub",
     kicker: { es: "Base de datos de investigación", en: "Research database" },
-    title: { es: "Atlas prosopográfico de la servidumbre y la sujeción personal en Bonarcado", en: "Prosopographical Atlas of Servitude and Personal Bondage in Bonarcado" },
+    title: { es: "Atlas prosopográfico de la servidumbre y la sujeción personal en Bonárcado", en: "Prosopographical Atlas of Servitude and Personal Bondage in Bonarcado" },
     description: {
-      es: "Exploración de la servidumbre, la sujeción personal y los márgenes de agencia en condiciones de autonomía limitada mediante prosopografía relacional basada en factoides. Expedientes, redes, genealogías, cronologías y composición del Condaghe di Santa Maria di Bonarcado.",
-      en: "Explore servitude, personal bondage and the scope for agency under conditions of constrained autonomy through relational factoid prosopography. Dossiers, networks, genealogies, chronologies and the composition of the Condaghe di Santa Maria di Bonarcado.",
+      es: "Exploración de la servidumbre, la sujeción personal y los márgenes de agencia en condiciones de autonomía limitada mediante prosopografía relacional basada en factoides. Expedientes, redes, genealogías, cronologías y composición del Condaghe de Sancta Maria de Bonárcado (Condaghe di Santa Maria di Bonarcado).",
+      en: "Explore servitude, personal bondage and the scope for agency under conditions of constrained autonomy through relational factoid prosopography. Dossiers, networks, genealogies, chronologies and the composition of the Condaghe de Sancta Maria de Bonarcado (Condaghe di Santa Maria di Bonarcado).",
     },
   },
   {
