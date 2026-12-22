@@ -9,7 +9,10 @@ import {
   cardAltKeys,
   groupBySeries,
 } from "@/lib/data/podcast-page-static";
-import type { SpotifyGuestSpot } from "@/lib/data/podcast-spotify-guests";
+import {
+  DIAS_CON_LA_GARRA_Y_ALE_GARIBAY_SERIES_EPISODES,
+  type SpotifyGuestSpot,
+} from "@/lib/data/podcast-spotify-guests";
 import { usePodcastCatalogSectionsQueries } from "@/lib/queries/podcasts";
 import { ARDEMAC_FACEBOOK_URL } from "@/lib/site-partners";
 import Image from "next/image";
@@ -232,8 +235,16 @@ export function PodcastIndexPage() {
     });
   }, [mmQuery.data?.appleEpisodes, t]);
 
-  const anyFetching =
-    mmQuery.isFetching || diasQuery.isFetching || othersQuery.isFetching;
+  const anyFetching = mmQuery.isFetching || othersQuery.isFetching;
+
+  // The static API may briefly serve the previous release from the CDN.
+  // Keep the archive coherent with the bundled catalogue in that interval.
+  const fetchedDias = diasQuery.data?.spotifyGuests;
+  const diasEpisodes = fetchedDias &&
+    fetchedDias.length >= DIAS_CON_LA_GARRA_Y_ALE_GARIBAY_SERIES_EPISODES.length &&
+    fetchedDias.every((item) => item.publishedDate && item.episodeNumber && typeof item.durationSeconds === "number")
+    ? fetchedDias
+    : DIAS_CON_LA_GARRA_Y_ALE_GARIBAY_SERIES_EPISODES;
 
   return (
     <PageContainer pretitle={t("podcastPage.pretitle")} title={t("podcastPage.titleLine")} subtitle={t("podcastPage.subtitle")}>
@@ -326,19 +337,7 @@ export function PodcastIndexPage() {
                 {t("podcastPage.sectionDiasGarraBody")}
               </p>
           </div>
-          {diasQuery.isPending && !diasQuery.data && (
-            <p className="mb-8 text-center text-on-surface-variant">
-              {t("podcastPage.listLoading")}
-            </p>
-          )}
-          {diasQuery.isError && (
-            <p className="mb-8 text-center text-primary" role="alert">
-              {t("podcastPage.listLoadError")}
-            </p>
-          )}
-          <div aria-busy={anyFetching}>
-            {diasQuery.data && <DiasGarraArchive episodes={diasQuery.data.spotifyGuests} />}
-          </div>
+          <DiasGarraArchive episodes={diasEpisodes} />
         </div>
       </section>
 
