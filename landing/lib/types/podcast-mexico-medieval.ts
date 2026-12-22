@@ -8,6 +8,9 @@ export type MexicoMedievalEpisode = {
   listenHref: string;
   documentType: MexicoMedievalDocumentType;
   highlighted?: boolean;
+  episodeNumber?: string;
+  publishedDate?: string;
+  durationMinutes?: number;
   series: string;
 };
 

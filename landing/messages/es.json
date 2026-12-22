@@ -258,7 +258,10 @@
     "diasYear": "Año de publicación",
     "diasNoMatches": "No hay episodios que coincidan con la búsqueda.",
     "diasResults": "episodios encontrados",
-    "diasShow": "Ver programa completo en Spotify"
+    "diasShow": "Ver programa completo en Spotify",
+    "mmPublicationDates": "Fechas y duraciones publicadas en Apple Podcasts (al minuto).",
+    "mmShow": "Ver serie completa en Apple Podcasts",
+    "mmTrailer": "Escuchar tráiler"
   },
   "papers": {
     "pretitle": "Portal de investigación",

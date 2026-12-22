@@ -262,7 +262,10 @@
     "diasYear": "Year of publication",
     "diasNoMatches": "No episodes match your search.",
     "diasResults": "episodes found",
-    "diasShow": "View the full show on Spotify"
+    "diasShow": "View the full show on Spotify",
+    "mmPublicationDates": "Publication dates and durations on Apple Podcasts (to the minute).",
+    "mmShow": "View the full series on Apple Podcasts",
+    "mmTrailer": "Listen to trailer"
   },
   "papers": {
     "pretitle": "Research portal",

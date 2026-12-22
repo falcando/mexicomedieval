@@ -3,7 +3,12 @@
 import { useTranslations } from "@/components/i18n/LocaleProvider";
 import { NewsletterSubscribeCard } from "@/components/sections/NewsletterSubscribeCard";
 import { DiasGarraArchive } from "@/components/sections/DiasGarraArchive";
-import { APPLE_SHOW_URL } from "@/lib/data/podcast-mexico-medieval";
+import { PodcastEpisodeArchive } from "@/components/sections/PodcastEpisodeArchive";
+import {
+  APPLE_SHOW_URL,
+  MEXICO_MEDIEVAL_EPISODES,
+  MEXICO_MEDIEVAL_TRAILER,
+} from "@/lib/data/podcast-mexico-medieval";
 import {
   CARD_IMAGES,
   cardAltKeys,
@@ -206,34 +211,13 @@ export function PodcastIndexPage() {
   const { t } = useTranslations();
   const [mmQuery, diasQuery, othersQuery] = usePodcastCatalogSectionsQueries();
 
-  const mexicoMedievalAudioCards = useMemo(() => {
-    const alts = cardAltKeys.map((k) => t(k));
-    const items = mmQuery.data?.appleEpisodes ?? [];
-    return items.map((item, i) => {
-      const image = CARD_IMAGES['mexico-medieval'];
-      const alt = alts[i % alts.length] ?? "";
-      const isShow = item.documentType === "appleShow";
-      return {
-        ...item,
-        image,
-        alt,
-        volume: isShow
-          ? t("podcastPage.volumeShow")
-          : t("podcastPage.volumeEpisode"),
-        date: t("podcastPage.applePodcasts"),
-        duration: isShow
-          ? t("podcastPage.seriesComplete")
-          : t("podcastPage.episode"),
-        progress: 0,
-        current: "0:00",
-        total: "—",
-        playIcon: "play_arrow" as const,
-        detailLabel: isShow
-          ? t("podcastPage.openApple")
-          : t("podcastPage.listenEpisode"),
-      };
-    });
-  }, [mmQuery.data?.appleEpisodes, t]);
+  // The bundled catalogue avoids a temporarily stale static API response.
+  const fetchedMM = mmQuery.data?.appleEpisodes.filter((item) => item.documentType === "appleEpisode");
+  const mmEpisodes = fetchedMM &&
+    fetchedMM.length >= MEXICO_MEDIEVAL_EPISODES.length &&
+    fetchedMM.every((item) => item.publishedDate && item.episodeNumber && typeof item.durationMinutes === "number")
+    ? fetchedMM
+    : MEXICO_MEDIEVAL_EPISODES;
 
   const anyFetching = mmQuery.isFetching || othersQuery.isFetching;
 
@@ -250,7 +234,7 @@ export function PodcastIndexPage() {
     <PageContainer pretitle={t("podcastPage.pretitle")} title={t("podcastPage.titleLine")} subtitle={t("podcastPage.subtitle")}>
       <section id="podcast-mexico-medieval" className="mb-32 scroll-mt-24">
         <div className="mx-auto max-w-screen-2xl px-8">
-          <div className="mb-16 flex flex-col items-end justify-between gap-6 md:flex-row">
+          <div className="mb-12">
             <div>
               <h2 className="font-headline text-4xl font-bold text-primary">
                 {t("podcastPage.sectionMexicoMedievalTitle")}
@@ -274,50 +258,15 @@ export function PodcastIndexPage() {
                 {t("podcastPage.sectionMexicoMedievalBody")}
               </p>
             </div>
-            <div className="flex gap-2">
-              <a
-                href={APPLE_SHOW_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-md bg-surface-container-highest px-4 py-2 font-label text-xs font-bold tracking-widest text-primary uppercase transition-colors hover:bg-tertiary-fixed-dim"
-              >
-                {t("podcastPage.viewSeries")}
-              </a>
-            </div>
           </div>
-          {mmQuery.isPending && !mmQuery.data && (
-            <p className="mb-8 text-center text-on-surface-variant">
-              {t("podcastPage.listLoading")}
-            </p>
-          )}
-          {mmQuery.isError && (
-            <p className="mb-8 text-center text-primary" role="alert">
-              {t("podcastPage.listLoadError")}
-            </p>
-          )}
-          <div
-            className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-3"
-            aria-busy={mmQuery.isFetching}
-          >
-            {mexicoMedievalAudioCards.map((ep, idx) => (
-              <PodcastEpisodeCard
-                key={`mm-${idx}-${ep.listenHref}`}
-                image={ep.image}
-                alt={ep.alt}
-                title={ep.title}
-                volume={ep.volume}
-                date={ep.date}
-                duration={ep.duration}
-                progress={ep.progress}
-                current={ep.current}
-                total={ep.total}
-                playIcon={ep.playIcon}
-                listenHref={ep.listenHref}
-                detailLabel={ep.detailLabel}
-                listenAria={t("podcastPage.listenAria")}
-              />
-            ))}
-          </div>
+          <PodcastEpisodeArchive
+            episodes={mmEpisodes}
+            image={CARD_IMAGES["mexico-medieval"]}
+            coverAlt={t("podcastPage.sectionMexicoMedievalTitle")}
+            showUrl={APPLE_SHOW_URL}
+            platform="apple"
+            trailer={MEXICO_MEDIEVAL_TRAILER}
+          />
         </div>
       </section>
 
