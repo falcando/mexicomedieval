@@ -248,7 +248,17 @@
     "folio": "Folio",
     "of": "de",
     "sectionDiasGarraSubtitle": "Colaboraciones recurrentes",
-    "sectionDiasGarraBody": "Conversaciones de Dr. Jabón / Hervin Fernández en Días con La Garra y Ale Garibay sobre historia, cultura, curiosidades de México y, ya entrados en gastos, de toda la humanidad."
+    "sectionDiasGarraBody": "Conversaciones de Dr. Jabón / Hervin Fernández en Días con La Garra y Ale Garibay sobre historia, cultura, curiosidades de México y, ya entrados en gastos, de toda la humanidad.",
+    "diasEpisodeCount": "episodios",
+    "diasDuration": "de audio",
+    "diasPublicationDates": "Fechas de publicación en Spotify.",
+    "diasSearch": "Buscar episodios",
+    "diasSearchPlaceholder": "Título, número o fecha",
+    "diasAllYears": "Todos los años",
+    "diasYear": "Año de publicación",
+    "diasNoMatches": "No hay episodios que coincidan con la búsqueda.",
+    "diasResults": "episodios encontrados",
+    "diasShow": "Ver programa completo en Spotify"
   },
   "papers": {
     "pretitle": "Portal de investigación",

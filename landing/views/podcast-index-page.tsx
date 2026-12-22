@@ -2,6 +2,7 @@
 
 import { useTranslations } from "@/components/i18n/LocaleProvider";
 import { NewsletterSubscribeCard } from "@/components/sections/NewsletterSubscribeCard";
+import { DiasGarraArchive } from "@/components/sections/DiasGarraArchive";
 import { APPLE_SHOW_URL } from "@/lib/data/podcast-mexico-medieval";
 import {
   CARD_IMAGES,
@@ -336,7 +337,7 @@ export function PodcastIndexPage() {
             </p>
           )}
           <div aria-busy={anyFetching}>
-            <SpotifyEpisodeGroups guests={diasQuery.data?.spotifyGuests ?? []} showTitle={false} />
+            {diasQuery.data && <DiasGarraArchive episodes={diasQuery.data.spotifyGuests} />}
           </div>
         </div>
       </section>

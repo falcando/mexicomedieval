@@ -252,7 +252,17 @@
     "folio": "Folio",
     "of": "of",
     "sectionDiasGarraSubtitle": "Recurring collaborations",
-    "sectionDiasGarraBody": "Conversations with Dr Jabón / Hervin Fernández on Días con La Garra y Ale Garibay about history, culture, curiosities from Mexico and, since we are already here, the rest of humanity."
+    "sectionDiasGarraBody": "Conversations with Dr Jabón / Hervin Fernández on Días con La Garra y Ale Garibay about history, culture, curiosities from Mexico and, since we are already here, the rest of humanity.",
+    "diasEpisodeCount": "episodes",
+    "diasDuration": "of audio",
+    "diasPublicationDates": "Publication dates on Spotify.",
+    "diasSearch": "Search episodes",
+    "diasSearchPlaceholder": "Title, number or date",
+    "diasAllYears": "All years",
+    "diasYear": "Year of publication",
+    "diasNoMatches": "No episodes match your search.",
+    "diasResults": "episodes found",
+    "diasShow": "View the full show on Spotify"
   },
   "papers": {
     "pretitle": "Research portal",
