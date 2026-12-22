@@ -2,5 +2,5 @@
 2:I[60544,["/_next/static/chunks/15sf92t8uwp8j.js","/_next/static/chunks/0dax~60-xquvb.js","/_next/static/chunks/0rrer_~ugnq9u.js","/_next/static/chunks/0mgk43ek70.2c.js"],"default"]
 3:I[90774,["/_next/static/chunks/15sf92t8uwp8j.js","/_next/static/chunks/0dax~60-xquvb.js","/_next/static/chunks/0rrer_~ugnq9u.js"],"OutletBoundary"]
 4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/0mgk43ek70.2c.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"XwO1zro-APkCuPgaRQD4d"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/0mgk43ek70.2c.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"yWELk_S2Lftz5bbxeEkj0"}
 5:null
