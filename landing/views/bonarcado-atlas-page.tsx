@@ -90,6 +90,13 @@ type Delta43=Pick<Raw,"actors"|"en"|"alias"|"types">&{
  add:string[][];provisional:string[];fields:Record<string,Record<string,string>>;
  tem:Record<string,string[]>;pairChanges:Record<number,Raw["pairs"][number]|null>
 };
+// R43: only one-to-one parallels still present in the direct projection.
+const parallel43:Record<string,string>={
+ "B7.208.5316":"B7.2.106", "B7.208.5318":"B7.2.108",
+ "B7.208.5320":"B7.2.110", "B7.208.5324":"B7.2.114",
+ "B7.208.5349":"B7.2.143", "B7.81.1645":"B7.80.1606",
+ "B7.161.4122":"B7.92.2013"
+};
 function adapt(raw:Raw,update:Delta43){
  for(const f of raw.facts){const v=changes23[f[0]];if(v){f[4]=v[0]||f[4];f[5]=v[1]||f[5];f[7]=v[2]||f[7];f[8]=v[3]||f[8]}}
  raw.facts=raw.facts.map(f=>(critica28[f[0]]||patch27[f[0]]||patch26[f[0]]||patch25[f[0]]||patch24[f[0]]||f).slice()).concat(add24.map(f=>f.slice()),add27.map(f=>f.slice()));
@@ -334,10 +341,11 @@ export default function BonarcadoAtlasPage(){
  const modes=[["network",t("Relaciones directas","Direct ties")],["affiliation",t("Relaciones indirectas por afiliación","Indirect ties through affiliation")],["genealogy",t("Genealogías","Genealogies")],["occurrence",t("Coocurrencia documental","Documentary co-occurrence")]];
  const activeNetwork=modes.some(([id])=>id===tab),gene=tab==="genealogy",aff=tab==="affiliation",occ=tab==="occurrence";
  const [weightMode,setWeightMode]=useState("history");
+ const [directWeight,setDirectWeight]=useState("source");
  const [lastMode,remember]=useState("network"),[netEntry,setNetEntry]=useState(""),[dating,setDating]=useState(""),[branch,setBranch]=useState(""),[freq,setFreq]=useState(1),[showIncidence,setIncidence]=useState(false),[docProjection,setDocProjection]=useState(false),[query,search]=useState("");
  const projection=aff?!showIncidence:docProjection;
  useEffect(()=>{if(activeNetwork&&!occ)remember(tab)},[activeNetwork,tab,occ]);
- const clearNet=()=>{setWeightMode("history");setNetEntry("");setDating("");setBranch("");setFreq(1);setProof("");setLayer("");setNetworkFamily("");setClaim("");search("");setScale(1);setDepth(1)};
+ const clearNet=()=>{setDirectWeight("source");setWeightMode("history");setNetEntry("");setDating("");setBranch("");setFreq(1);setProof("");setLayer("");setNetworkFamily("");setClaim("");search("");setScale(1);setDepth(1)};
 
  const phases=manuscriptUnits.map(u=>[u.id,unitLabel(u,en)]);
  const scope=useMemo(()=>new Set([...sectionEntries].filter(e=>(!dating||temporalGroup(byTime.get(e))===dating))),[sectionEntries,dating,byTime]);
@@ -370,6 +378,7 @@ export default function BonarcadoAtlasPage(){
     for(const [x,y] of pairs)add(ids[x],ids[y],e,"§"+e+" · "+num,0,undefined,k,v,catalog?.groupRefs[i]);
    }
   }else for(const edge of sectionEdges){
+   if(directWeight==="positive"&&edge[5]!=="afirma")continue;
    const [,e,k,a,b]=edge;
    if(!matchesEntry(e))continue;
    if(!gene){if(!networkFamily||data?.M[k]===networkFamily)add(a,b,e,"",0,edge);continue}
@@ -380,7 +389,7 @@ export default function BonarcadoAtlasPage(){
    else if(avuncular(k))add(a,b,e,"",1,edge);
   }
   return rows;
- },[tab,scope,netEntry,byId,catalog,groups44,layer,proof,freq,sectionEdges,networkFamily,data]);
+ },[directWeight,tab,scope,netEntry,byId,catalog,groups44,layer,proof,freq,sectionEdges,networkFamily,data]);
 
  const collateral=(r:LinkRow)=>!r.step||avuncular(r.edge?.[2]||"");
  const adj=useMemo(()=>{
@@ -455,8 +464,9 @@ export default function BonarcadoAtlasPage(){
  const entries36=Array.from(new Set(links36.map(x=>x[0])));
  const chosen36=entries36.includes(eventEntry)?eventEntry:entries36[0];
  const lineWidth=(n:number)=>1.5+2.1*Math.log2(Math.max(n,1));
- const unitOfWeight=occ?t("entradas compartidas","shared entries"):aff?(weightMode==="document"?t("episodios documentales","documentary episodes"):t("acontecimientos compartidos","shared events")):t("afirmaciones entre ambos actantes","assertions between the two actors");
- const weightOf=(items:LinkRow[])=>new Set(items.map(r=>projected?historical(r.ref!,weightMode):r.hub||r.edge?.[0])).size;
+ const unitOfWeight=occ?t("entradas compartidas","shared entries"):aff?(weightMode==="document"?t("episodios documentales","documentary episodes"):t("acontecimientos compartidos","shared events")):directWeight==="unique"?t("vínculos sin reiteraciones verificadas","ties excluding verified repetitions"):directWeight==="positive"?t("testimonios positivos revisados","reviewed positive statements"):t("afirmaciones entre ambos actantes","assertions between the two actors");
+ const directKey=(id:string)=>directWeight==="unique"?(parallel43[id]||id):id;
+ const weightOf=(items:LinkRow[])=>new Set(items.map(r=>projected?historical(r.ref!,weightMode):r.hub||directKey(r.edge![0]))).size;
  const historyCount=(layerCode="",mode="history")=>{
   const unique=new Set<string>();
   groups44.forEach(([e,c,ids,,ps],i)=>{
@@ -510,6 +520,16 @@ export default function BonarcadoAtlasPage(){
  <nav className="mb-5 flex flex-wrap gap-2" aria-label={t("Herramientas","Tools")}>{tabs.map(([id,l])=><button key={id} type="button" onClick={()=>{setTab(id==="network"?lastMode:id);if(id!=="method"&&id!=="sources")setClaim("");if(id==="timeline"){setTimeOnlySelected(false);setTimeGroup("");setTimeQuery("");setTimeEntry("");setTimePage(0)}}} aria-pressed={(id==="network"?activeNetwork&&!occ:id==="documents"?tab==="documents"||occ:tab===id)} className={btn+((id==="network"?activeNetwork&&!occ:id==="documents"?tab==="documents"||occ:tab===id)?" !bg-primary !text-on-primary":"")}>{l}</button>)}</nav>
  {tab==="method"?<section className={panel}><div className="mx-auto max-w-3xl">
 <h2 className={title}>{t("Metodología","Methodology")}</h2>
+<section className="mt-5 border-t border-outline-variant/50 pt-4 leading-7" data-method="direct-weight">
+<h3 className="font-headline text-lg font-bold text-primary">{t("Cómo contar los vínculos","How to count ties")}</h3>
+<p className="mt-2">{t("En Redes, el grosor de la línea depende de la unidad elegida para la red directa o la genealogía. Estas cifras corresponden a la red directa completa de R43, antes de aplicar filtros.","In Networks, line width depends on the unit selected for the direct network or genealogy. The figures below refer to the full R43 direct network before filtering.")}</p>
+<ul className="my-3 list-disc space-y-2 pl-6">
+<li><strong>{t("Afirmaciones en red","Network assertions")}</strong> · {t("2.909. Cada afirmación activa aporta una unidad. Se incluyen 2.761 testimonios positivos y 148 inferencias. Los paralelos que R43 ya excluyó del cómputo permanecen en los expedientes.","2,909. Each active assertion contributes one unit. These include 2,761 positive statements and 148 inferences. Parallel accounts already excluded from the R43 count remain in the dossiers.")}</li>
+<li><strong>{t("Vínculos sin reiteraciones verificadas","Ties excluding verified repetitions")}</strong> · {t("2.902. Cinco relaciones judiciales de los §§2 y 208 se cuentan una vez cada una, al igual que la filiación de Natalia en los §§80 y 81 y la relación de hermandad en los §§92 y 161. Si el filtro deja un solo testimonio, conserva su peso. Se mantienen separadas las relaciones de distinta naturaleza y las entregas de bienes distintos entre las mismas partes. Una entrega global y el desglose de sus componentes carecen de correspondencia uno a uno.","2,902. Five judicial ties in §§2 and 208 each count once, as do Natalia’s parentage in §§80 and 81 and the sibling tie in §§92 and 161. If a filter retains only one account, it keeps its weight. Different relationships and transfers of distinct assets between the same parties remain separate. An aggregate transfer and its itemised components have no one-to-one correspondence.")}</li>
+<li><strong>{t("Solo testimonios positivos revisados","Reviewed positive statements only")}</strong> · {t("2.761. Se seleccionan las afirmaciones que la revisión de R43 clasificó como expresas. Se excluyen las 148 inferencias. Positivo indica lo que el documento afirma. La veracidad de lo afirmado requiere crítica histórica. Este filtro conserva las reiteraciones activas.","2,761. This selects statements classified as explicit in the R43 review and excludes the 148 inferences. Positive describes what the document asserts. Its accuracy requires historical assessment. This filter retains active repetitions.")}</li>
+</ul>
+<p>{t("Las tres opciones son alternativas. Una línea puede reunir varias relaciones. Pulse la línea para contrastar los pasajes. La afiliación se pondera por episodios o acontecimientos y la coocurrencia por entradas compartidas.","The three options are alternatives. One line may represent several relationships. Select it to compare passages. Affiliation is weighted by episodes or events and co-occurrence by shared entries.")}</p>
+</section>
 
 <p className="mt-4 leading-7">{t("El condaghe conserva la memoria de los derechos y litigios del monasterio. La condición de una persona, su adscripción y su intervención en un reparto son preguntas distintas. En §86, por ejemplo, es posible reconstruir el destino de los dos lotes aunque siga en discusión quién solicitó a los varones.","The condaghe records the monastery’s rights and disputes. Personal status, institutional affiliation and participation in a division require separate consideration. In §86 the destination of each share can be established even though the identity of the person who requested the men remains disputed.")}</p>
 <details className="mt-5 border-t border-outline-variant/50 pt-4"><summary className="cursor-pointer font-headline text-lg font-bold leading-7 text-primary">{t("De la lectura del asiento al registro de una relación","From reading an entry to recording a relationship")}</summary>
@@ -555,6 +575,7 @@ export default function BonarcadoAtlasPage(){
  {occ&&<button className={btn+" mt-3"} onClick={()=>setTab("documents")}>{t("Volver a documentos","Back to documents")}</button>}
  <div className="my-4 grid gap-3 sm:grid-cols-2">
  {!occ&&selectNet("mode",t("Tipo de relación","Relationship type"),gene?"network":tab,k=>{setTab(k);search("");setScale(1)},modes.slice(0,2),"")}
+ {!aff&&!occ&&selectNet("directWeight",t("Cómo contar los vínculos","How to count ties"),directWeight,setDirectWeight,[["source",t("Afirmaciones en red","Network assertions")],["unique",t("Vínculos sin reiteraciones verificadas","Ties excluding verified repetitions")],["positive",t("Solo testimonios positivos revisados","Reviewed positive statements only")]],"")}
  {(gene||tab==="network")&&selectNet("category",t("Categoría de relación directa","Direct relationship category"),gene?"kin":networkFamily,v=>{setNetworkFamily(v);if(gene&&v!=="kin")setTab("network")},directCategories)}
  {(gene||(tab==="network"&&networkFamily==="kin"))&&selectNet("kinView",t("Vista de parentesco","Kinship view"),tab,v=>{setNetworkFamily("kin");setTab(v);setScale(1)},[["network",t("Red de parentesco","Kinship network")],["genealogy",t("Genealogía por generaciones","Genealogy by generation")]],"")}
  {aff&&selectNet("type",t("Tipo de afiliación","Affiliation type"),layer,setLayer,affiliationTypes,t("Todos","All"))}
@@ -573,9 +594,10 @@ export default function BonarcadoAtlasPage(){
  <button className={btn} onClick={()=>{clearNet();chooseSection("")}}>{t("Quitar filtros","Clear filters")}</button>
  
  <p className="my-3 text-sm">{occ?t("Coincidir en una entrada no demuestra contacto ni copresencia. Cada par cuenta una vez por entrada.","Sharing an entry does not establish contact or co-presence. Each pair counts once per entry."):aff&&projection?(weightMode==="document"?t("Cada episodio documental cuenta una vez por pareja, aunque el acto se repita en otra entrada.","Each documentary episode counts once per pair, even if another entry repeats the act."):t("El grosor cuenta acontecimientos compartidos. Las versiones paralelas del mismo acto cuentan una vez según el criterio elegido. Seleccione una línea para comparar las fuentes. La afiliación por sí sola no demuestra copresencia física.","Line width counts shared events. Parallel accounts of the same act count once under the selected criterion. Select a line to compare sources. Affiliation alone does not establish physical co-presence.")):aff?t("Cada línea conecta a un actante con un episodio. Al proyectar la red se conservan solo las parejas respaldadas por sus papeles. La copresencia se evalúa por separado.","Each line connects an actor to an episode. The projection retains only pairs supported by their roles. Co-presence is assessed separately."):gene?t("Esta vista ordena por generación las filiaciones, los vínculos entre abuelos y nietos, entre hermanos y entre tíos y sobrinos que se pueden situar. Para consultar la afinidad o los grados inciertos, vuelva a la red de parentesco.","This view arranges identifiable parent–child, grandparent–grandchild, sibling and aunt or uncle relationships by generation. Return to the kinship network for affinity or uncertain degrees of kinship."):t("Seleccione un vínculo para consultar su dirección, formulación y fuente.","Select a tie to see its direction, wording and source.")}</p>
+ {!aff&&!occ&&<p className="mb-3 text-sm" data-net="direct-count" aria-live="polite">{directWeight==="unique"?t("Cada reiteración verificada comparte peso con su paralelo. Al pulsar la línea se ven ambos testimonios si están incluidos en la selección.","Verified repetitions share a single weight. Select the line to see both statements when both fall within the selection."):directWeight==="positive"?t("Solo se cuentan afirmaciones documentales. Se excluyen las inferencias.","Only documentary statements count. Inferences are excluded."):t("Cada afirmación activa cuenta una vez, incluidas las inferencias.","Each active assertion counts once, including inferences.")} <strong>{t("Antes de centrar la red","Before centring the network")} · {weightOf(pool.filter(r=>!gene||!branch||(branch==="side")===collateral(r)))}</strong></p>}
  {selected&&<h3 className="text-lg font-bold text-primary">{name(selected)}</h3>}
  {!visible.size?<p role="status" className="my-4">{selected?t("Este actante no tiene vínculos con la selección actual. Su expediente sigue seleccionado.","This actor has no links in the current selection. The dossier remains selected."):t("Elija un actante para explorar su red.","Select an actor to explore their network.")}</p>:<>
- <div className="my-3 flex flex-wrap items-center gap-2 text-sm"><span data-net="summary">{visible.size} / {hops.size} {t("expedientes visibles","visible dossiers")}{projected&&<> · {segments.size} {t("vínculos no dirigidos","undirected ties")}{weightMode!=="document"&&<> · {eventCount} {eventCount===1?t("acontecimiento","event"):t("acontecimientos","events")}</>} · {hubs.length} {hubs.length===1?t("episodio registrado","recorded episode"):t("episodios registrados","recorded episodes")}</>}{!projected&&<> · {links.length} {occ?t("registros de pareja por entrada","pair–entry records"):aff?t("pares por episodio","pair–episode records"):t("afirmaciones","assertions")}</>}</span>
+ <div className="my-3 flex flex-wrap items-center gap-2 text-sm"><span data-net="summary">{visible.size} / {hops.size} {t("expedientes visibles","visible dossiers")}{projected&&<> · {segments.size} {t("vínculos no dirigidos","undirected ties")}{weightMode!=="document"&&<> · {eventCount} {eventCount===1?t("acontecimiento","event"):t("acontecimientos","events")}</>} · {hubs.length} {hubs.length===1?t("episodio registrado","recorded episode"):t("episodios registrados","recorded episodes")}</>}{!projected&&<> · {!aff&&!occ&&directWeight==="unique"&&<>{weightOf(links)} {t("vínculos ponderados","weighted ties")} · </>}{links.length} {occ?t("registros de pareja por entrada","pair–entry records"):aff?t("pares por episodio","pair–episode records"):t("afirmaciones","assertions")}</>}</span>
  <button className={btn} aria-label={t("Alejar","Zoom out")} onClick={()=>setScale(x=>Math.max(.001,x/1.25))}>−</button><button className={btn} aria-label={t("Acercar","Zoom in")} onClick={()=>setScale(x=>Math.min(2,x*1.25))}>+</button><button className={btn} onClick={e=>{const frame=e.currentTarget.closest("section")?.querySelector("[data-net=graph]")?.parentElement;if(frame)setScale(Math.min(1,(frame.clientWidth-1)/W,540/Ht))}}>{t("Ajustar","Fit")}</button><button className={btn} onClick={()=>setScale(1)}>{t("Escala inicial","Reset zoom")}</button></div>
  {hops.size>visible.size&&<p>{t("El gráfico y su tabla se limitan a 90 expedientes. Los recuentos de Estadísticas abarcan el grupo o la unidad elegidos.","The graph and its table show up to 90 dossiers. Statistics covers the selected group or unit.")}</p>}
  <div className="max-h-[550px] overflow-auto border border-outline-variant/40" key={[tab,selected,projection,depth,W,Ht,scale].join(":")} ref={el=>{if(el&&el.dataset.ready!=="1"){el.dataset.ready="1";const p=point(selected);const factor=(el.querySelector("svg")?.getBoundingClientRect().width||W*scale)/W;el.scrollTop=p.y*factor-el.clientHeight/2;el.scrollLeft=p.x*factor-el.clientWidth/2}}}>
