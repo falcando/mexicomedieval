@@ -1,4 +1,7 @@
 "use client";
+import projection from "./silki.json";
+import {engine,Guide,type Projection} from "./ponderacion";
+const meta=projection as unknown as Projection;
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { manuscriptUnits, unitLabel, unitContext, silkiHighlights, registerName } from "@/lib/data/silki-codicology";
@@ -362,6 +365,7 @@ const norm=(s:string)=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLower
 const sortDoc=(a:string,b:string)=>parseInt(a)-parseInt(b)||a.localeCompare(b);
 export default function SilkiAtlasPage(){
  const {locale}=useTranslations();const en=locale==="en";const t=(es:string,eng:string)=>en?eng:es;
+ const weights=useMemo(()=>engine(meta,en),[en]);
  const relationLabel=(p:string)=>(data?.V[p]??labels[p])?.[en?1:0]??t("Relación pendiente de clasificación","Relation awaiting classification");
  const groupTitle=(g:string)=>g==="A"?t("Factoides atribucionales","Attributional factoids"):t("Factoides relacionales","Relational factoids");
  const qualifier=(m:string)=>data?.Q[m]?.[en?1:0]??(m==="adopted54"?t("Lectura adoptada","Adopted reading"):m==="claim"?t("Alegación","Claim"):m==="context"?t("Lectura contextual","Contextual reading"):m==="reading"?t("Según el registro","As recorded"):labels[m]?.[en?1:0]||"");
@@ -389,6 +393,7 @@ export default function SilkiAtlasPage(){
    if(!active)return;
    const d:Data={...core,R,X,N,Q,Z,T,P:parts.flat()};
    if(d.version!=="R57"||d.D.length!==445||Object.keys(d.review).length!==22||d.blocked.length!==191||d.R.length!==3020||d.P.length!==3988)throw Error("Silki");
+   d.version="R58";d.blocked=d.R.filter(r=>!meta.rows[r[0]]).map(r=>r[0]);
    setData(d);setGroups44(u.groups);setCatalog(u);
   }).catch(e=>{if(active)setErr(String(e))});
   return ()=>{active=false};
@@ -407,6 +412,7 @@ export default function SilkiAtlasPage(){
  const terms=Array.from(new Set(people.flatMap(p=>p[4].filter(f=>f[0]==="A"&&f[2]===role).map(f=>f[3])))).sort();
  const sectionEntries=useMemo(()=>new Set(docs.filter(d=>(!section||d[2]===section)&&(!unitFilter||data?.U[d[0]]?.includes(unitFilter))).map(d=>d[0])),[data,docs,section,unitFilter]);
  const [directWeight,setDirectWeight]=useState("source"); const sectionEdges=useMemo(()=>edges.filter(e=>sectionEntries.has(e[1])),[edges,sectionEntries]);
+ const [evidenceGrade,setGrade]=useState(""),[effect,setEffect]=useState("");
  const name=(id:string)=>{
  if(data?.N[id])return data.N[id][en?1:0];
  if(id==="SK313-x2")return t("Hijo de Dorgotori de Campu","Son of Dorgotori de Campu");
@@ -435,7 +441,7 @@ export default function SilkiAtlasPage(){
 
 
 
- const componentCount=useMemo(()=>{const adj=new Map<string,string[]>();for(const e of edges){adj.set(e[3],[...(adj.get(e[3])||[]),e[4]]);adj.set(e[4],[...(adj.get(e[4])||[]),e[3]])}let n=0;const seen=new Set<string>();for(const key of adj.keys()){if(seen.has(key))continue;n++;const stack=[key];seen.add(key);while(stack.length){for(const v of adj.get(stack.pop()!)||[]){if(!seen.has(v)){seen.add(v);stack.push(v)}}}}return n},[edges]);
+ const componentCount=useMemo(()=>{const adj=new Map<string,string[]>();for(const rawEdge of edges){const e=rawEdge.map((x,i)=>i===3||i===4?weights.node(x):x);adj.set(e[3],[...(adj.get(e[3])||[]),e[4]]);adj.set(e[4],[...(adj.get(e[4])||[]),e[3]])}let n=0;const seen=new Set<string>();for(const key of adj.keys()){if(seen.has(key))continue;n++;const stack=[key];seen.add(key);while(stack.length){for(const v of adj.get(stack.pop()!)||[]){if(!seen.has(v)){seen.add(v);stack.push(v)}}}}return n},[edges]);
  const choose=(id:string)=>{setSelected(id);setClaim("");};const reset=()=>{setQ("");setTerm("");setRole("");setEntry("");setKind("");setVia("");setPersonProof("");setFamily("");setPage(0);};
  const relationText=(e:R)=>domain(e[2])+" · "+name(e[3])+" · "+relationLabel(e[2])+" · "+name(e[4]);
  const cls="max-w-full min-w-0 rounded-md border border-outline-variant/50 bg-white px-3 py-2 text-sm text-on-surface";const btn="rounded-md border border-primary/40 px-3 py-2 text-sm font-medium text-primary hover:bg-primary/10";const title="font-headline text-2xl font-bold text-primary";const panel="min-w-0 break-words border border-outline-variant/30 bg-white p-4 sm:p-5";
@@ -446,7 +452,7 @@ export default function SilkiAtlasPage(){
  const renderFact=([g,e,k,v,m,id]:Fact)=>{
   const [num,place,horizon,part]=v.split("|");
   const ref="§"+e+" · "+t("Episodio ","Episode ")+num+(e==="196"?t(" · continuación en §198, f. 52r"," · continued in §198, f. 52r"):"");
-  const note=(assessment(id)?" · "+assessment(id):qualifier(m)?" ("+qualifier(m)+")":"")+(data?.blocked.includes(id)?t(" · Solo en ficha, fuera de la red directa"," · dossier only, excluded from the direct network"):"");
+  const note=(edgeIndex.has(id)&&meta.rows[id]?" · "+weights.detail(edgeIndex.get(id)!):"")+(assessment(id)?" · "+assessment(id):qualifier(m)?" ("+qualifier(m)+")":"")+(data?.blocked.includes(id)?t(" · Solo en ficha, fuera de la red directa"," · dossier only, excluded from the direct network"):"");
   if(k.startsWith("i:")){
    const others=linked(id,selected).map(name);
    return ref+" · "+familyLabel("affiliation")+" · "+roleLabel(k)+" · "+proofName(groups44[Number(id.slice(6))][3])+" · "+others.join(", ")+reconciliation(catalog!.groupRefs[Number(id.slice(6))]);
@@ -462,11 +468,12 @@ export default function SilkiAtlasPage(){
  const proofFilter=(value:string,change:(v:string)=>void)=><label className="text-sm">{t("Evidencia de copresencia","Evidence of co-presence")}<select className={cls+" mt-1 w-full"} value={value} onChange={e=>change(e.target.value)}><option value="">{t("Todas","All")}</option>{Object.keys(catalog?.evidence44||{}).map(k=><option key={k} value={k}>{proofName(k)}</option>)}</select></label>;
  const modes=[["network",t("Relaciones directas","Direct ties")],["affiliation",t("Relaciones indirectas por afiliación","Indirect ties through affiliation")],["genealogy",t("Genealogías","Genealogies")],["occurrence",t("Coocurrencia documental","Documentary co-occurrence")]];
  const activeNetwork=modes.some(([id])=>id===tab),gene=tab==="genealogy",aff=tab==="affiliation",occ=tab==="occurrence";
+ const focusId=aff||occ?selected:weights.node(selected);
  const [weightMode,setWeightMode]=useState("history");
  const [lastMode,remember]=useState("network"),[netEntry,setNetEntry]=useState(""),[period,setPeriod]=useState(""),[dating,setDating]=useState(""),[branch,setBranch]=useState(""),[freq,setFreq]=useState(1),[showIncidence,setIncidence]=useState(false),[docProjection,setDocProjection]=useState(false),[query,search]=useState("");
  const projection=aff?!showIncidence:docProjection;
  useEffect(()=>{if(activeNetwork&&!occ)remember(tab)},[activeNetwork,tab,occ]);
- const clearNet=()=>{setDirectWeight("source");setWeightMode("history");setNetEntry("");setPeriod("");setDating("");setBranch("");setFreq(1);setProof("");setLayer("");setNetworkFamily("");setClaim("");search("");setScale(1);setDepth(1)};
+ const clearNet=()=>{setDirectWeight("source");setGrade("");setEffect("");setWeightMode("history");setNetEntry("");setPeriod("");setDating("");setBranch("");setFreq(1);setProof("");setLayer("");setNetworkFamily("");setClaim("");search("");setScale(1);setDepth(1)};
  const phases=[["fragment",t("San Pedro · antepuesto, primera mitad del XIII","St Peter · prefixed, first half of 13th c.")],["CSP1",t("San Pedro · renovación iniciada en 1147–54 y continuaciones","St Peter · renewal begun in 1147–54 and additions")],["CSM","Sancta Maria de Cotronianu · c. 1147–54"],["CSQ","Sanctu Imbiricu de Sauren · 1154–70"],["CSP2",t("San Pedro · nuevo registro desde 1180","St Peter · new register from 1180")]];
  const scope=useMemo(()=>new Set([...sectionEntries].filter(e=>(!dating||temporalGroup(byTime.get(e))===dating)&&(!period||data?.U[e]?.some(id=>(id==="F1"?"fragment":manuscriptUnits.find(u=>u.id===id)?.register)===period)))),[sectionEntries,dating,period,byTime,data]);
  const matchesEntry=(e:string)=>scope.has(e)&&(!netEntry||e===netEntry);
@@ -503,16 +510,11 @@ export default function SilkiAtlasPage(){
     if(!matchesEntry(e)||(layer&&!k.split("+").includes(layer))||(proof&&v!==proof))continue;
     for(const [x,y] of pairs)add(ids[x],ids[y],e,"§"+e+" · "+num,0,undefined,k,v,catalog?.groupRefs[i]);
    }
-  }else {const seen57=new Set<string>(); for(const edge of sectionEdges){
-   const [,e,k,a,b]=edge;
+  }else { for(const edge of sectionEdges){
+   if(!weights.accepts(edge,directWeight,evidenceGrade,effect))continue;
+   const [,e,k]=edge,a=weights.node(edge[3]),b=weights.node(edge[4]);
    if(!matchesEntry(e))continue;
    if(!gene && networkFamily && data?.M[k]!==networkFamily)continue;
-   if(directWeight==="positive" && data?.grade57[edge[0]]!=="T")continue;
-   if(directWeight==="unique"){
-    const id=data?.weight57[edge[0]]||edge[0];
-    if(seen57.has(id))continue;
-    seen57.add(id);
-   }
    if(!gene){if(!networkFamily||data?.M[k]===networkFamily)add(a,b,e,"",0,edge);continue}
    if(["parentOf","parentOfGroup","silki23_P","progenitor de","motherOfGroup","silki24_o","Paternidad del grupo de hijos"].includes(k))add(a,b,e,"",1,edge);
    else if(reverseDescent(k))add(b,a,e,"",1,edge);
@@ -522,7 +524,7 @@ export default function SilkiAtlasPage(){
   }
   }
   return rows;
- },[directWeight,tab,scope,netEntry,byId,catalog,groups44,layer,proof,freq,sectionEdges,networkFamily,data]);
+ },[weights,directWeight,evidenceGrade,effect,tab,scope,netEntry,byId,catalog,groups44,layer,proof,freq,sectionEdges,networkFamily,data]);
  const collateral=(r:LinkRow)=>!r.step||["relAuntof","uncleOf"].includes(r.edge?.[2]||"");
  const adj=useMemo(()=>{
   const index=new Map<string,LinkRow[]>();
@@ -536,7 +538,7 @@ export default function SilkiAtlasPage(){
  },[pool,gene,branch]);
  const candidates=useMemo(()=>[...adj.keys()].filter(a=>!query||norm(name(a)+" "+a+" "+(readings50[a]?.[1]||"")).includes(norm(query))).sort((a,b)=>name(a).localeCompare(name(b),en?"en":"es")||a.localeCompare(b)),[adj,query,en]);
  const levels=new Map<string,number>(),hops=new Map<string,number>();
- if(adj.has(selected)){levels.set(selected,0);hops.set(selected,0)}
+ if(adj.has(focusId)){levels.set(focusId,0);hops.set(focusId,0)}
  for(const [a,n] of hops){
   if(n>=depth)continue;
   for(const r of adj.get(a)||[]){
@@ -556,7 +558,7 @@ export default function SilkiAtlasPage(){
  for(const r of links){if(bip){segment(r.a,r.hub,r);segment(r.b,r.hub,r)}else segment(r.a,r.b,r)}
  const bands=new Map<number,string[]>();
  for(const id of [...visible,...(bip?hubs:[])]){
-  const band=gene?levels.get(id)!:bip?(id===selected?0:visible.has(id)?2:1):hops.get(id)!;
+  const band=gene?levels.get(id)!:bip?(id===focusId?0:visible.has(id)?2:1):hops.get(id)!;
   bands.set(band,[...(bands.get(band)||[]),id]);
  }
  const order=[...bands.keys()].sort((a,b)=>a-b);
@@ -577,7 +579,7 @@ export default function SilkiAtlasPage(){
   const j=row.indexOf(id),f=(j+.5)/row.length,g=(i+.5)/order.length;
   return {x:W*(gene?f:g),y:Ht*(gene?g:f)};
  };
- const describe=(r:LinkRow)=>r.edge?relationText(r.edge)+(data?.episodes[r.edge[0]]?" · "+t("Episodio ","Episode ")+data.episodes[r.edge[0]]:"")+" · "+(assessment(r.edge[0])||qualifier(r.edge[5])):aff?name(r.a)+" / "+name(r.b)+" · "+layerLabel(r.kind!)+" · "+proofName(r.proof!)+" · "+r.hub+reconciliation(r.ref!):name(r.a)+" / "+name(r.b);
+ const describe=(r:LinkRow)=>r.edge?relationText(r.edge)+" · "+weights.detail(r.edge)+(data?.episodes[r.edge[0]]?" · "+t("Episodio ","Episode ")+data.episodes[r.edge[0]]:"")+" · "+(assessment(r.edge[0])||qualifier(r.edge[5])):aff?name(r.a)+" / "+name(r.b)+" · "+layerLabel(r.kind!)+" · "+proofName(r.proof!)+" · "+r.hub+reconciliation(r.ref!):name(r.a)+" / "+name(r.b);
  const labelNode=(id:string)=>visible.has(id)?name(id):aff?id.replace(" · ",t(" · episodio "," · episode ")):id;
  const pick=(id:string)=>{search("");choose(id)};
  const selectNet=(key:string,label:string,value:string,update:(v:string)=>void,opts:string[][],all=t("Todas","All"))=><label className="min-w-0 text-sm">{label}<select data-net={key} className={cls+" mt-1 w-full min-w-0"} value={value} onChange={e=>{update(e.target.value);setClaim("")}}>{all&&<option value="">{all}</option>}{opts.map(([v,l])=><option key={v} value={v}>{l}</option>)}</select></label>;
@@ -591,8 +593,8 @@ export default function SilkiAtlasPage(){
  const entries36=Array.from(new Set(links36.map(x=>x[0])));
  const chosen36=entries36.includes(eventEntry)?eventEntry:entries36[0];
  const lineWidth=(n:number)=>1.5+2.1*Math.log2(Math.max(n,1));
- const unitOfWeight=occ?t("entradas compartidas","shared entries"):aff?(weightMode==="document"?t("episodios documentales","documentary episodes"):t("acontecimientos compartidos","shared events")):t("afirmaciones entre ambos actantes","assertions between the two actors");
- const weightOf=(items:LinkRow[])=>new Set(items.map(r=>projected?historical(r.ref!,weightMode):r.hub||r.edge?.[0])).size;
+ const unitOfWeight=occ?t("entradas compartidas","shared entries"):aff?(weightMode==="document"?t("episodios documentales","documentary episodes"):t("acontecimientos compartidos","shared events")):weights.unit(directWeight);
+ const weightOf=(items:LinkRow[])=>aff||occ?new Set(items.map(r=>projected?historical(r.ref!,weightMode):r.hub)).size:weights.count(items,directWeight);
  const historyCount=(layerCode="",mode="history")=>{
   const unique=new Set<string>();
   groups44.forEach(([e,c,ids,,ps],i)=>{
@@ -615,10 +617,11 @@ export default function SilkiAtlasPage(){
  <header className="mt-5 border-b border-outline-variant/40 pb-6"><p className="font-label text-xs font-bold uppercase tracking-widest text-tertiary-fixed-dim">{t("Prosopografía relacional basada en factoides · Cerdeña medieval","Relational factoid prosopography · Medieval Sardinia")}</p><h1 className="mt-3 max-w-5xl font-headline text-3xl font-bold leading-tight text-primary sm:text-4xl">{t("Atlas prosopográfico de la servidumbre y la sujeción personal en Silki","Prosopographical Atlas of Servitude and Personal Bondage in Silki")}</h1><p className="mt-2 text-xl italic">Condaghe de Sanctu Petru de Silki <span className="text-base">(Condaghe di San Pietro di Silki)</span></p><p className="mt-3 text-sm">Hervin Fernández Aceves · 2026</p><p className="mt-4 max-w-4xl">{t("Explora la servidumbre y las relaciones de sujeción personal en la Cerdeña medieval a través de los cuatro registros del Condaghe de Sanctu Petru de Silki. El modelo de prosopografía relacional basada en factoides permite estudiar las actuaciones, los vínculos familiares y sociales, y los márgenes de agencia de las personas en situaciones de autonomía limitada.","Explore servitude and relations of personal bondage in medieval Sardinia through the four registers of the Condaghe de Sanctu Petru de Silki. Relational factoid prosopography offers a way to study actions, familial and social ties, and the scope for agency under conditions of constrained autonomy.")}</p></header>
  {!data?<p className="my-8" role="status">{err?t("No se pudo cargar el atlas. Vuelva a cargar la página.","Unable to load the atlas. Please reload the page."):t("Cargando prosopografía…","Loading prosopography…")}</p>:<>
  <p className="mt-5 text-sm font-semibold">{t("Conjunto del atlas · cifras sin filtros","Entire atlas · unfiltered totals")}</p><div className="my-6 grid grid-cols-2 gap-3 md:grid-cols-4">{[[people.length,t("Expedientes y referencias","Dossiers and references")],[docs.length,t("Entradas documentales","Documentary entries")],[edges.length,t("Afirmaciones directas en red","Direct assertions in networks")],[componentCount,t("Componentes de la red directa","Direct network components")]].map(([n,l])=><div key={String(l)} className={panel}><strong className="font-headline text-3xl text-primary">{Number(n).toLocaleString(en?"en-GB":"es-MX")}</strong><p className="text-sm">{l}</p></div>)}</div>
- <p className="mb-4 text-xs text-on-surface-variant">{t("R57 · Las fichas incluyen personas, colectivos y referencias. Fuera del cómputo directo se conservan 180 relaciones de contexto y 11 de consulta exclusiva en ficha.","R57 · Dossiers include people, groups and references. The direct count excludes 180 contextual ties and 11 dossier-only records.")}</p>
+ <p className="mb-4 text-xs text-on-surface-variant">{t("R58 · La red conserva 2.826 afirmaciones y 2.702 vínculos reconstruidos. Las fichas conservan otras 194 menciones relacionales.","R58 · The network retains 2,826 assertions and 2,702 reconstructed ties. Dossiers preserve 194 further relational statements.")}</p>
  <nav className="mb-5 flex flex-wrap gap-2" aria-label={t("Herramientas","Tools")}>{tabs.map(([id,l])=><button key={id} type="button" onClick={()=>{setTab(id==="network"?lastMode:id);if(id!=="method"&&id!=="sources")setClaim("");if(id==="timeline"){setTimeOnlySelected(false);setTimeGroup("");setTimeQuery("");setTimeEntry("");setTimePage(0)}}} aria-pressed={(id==="network"?activeNetwork&&!occ:id==="documents"?tab==="documents"||occ:tab===id)} className={btn+((id==="network"?activeNetwork&&!occ:id==="documents"?tab==="documents"||occ:tab===id)?" !bg-primary !text-on-primary":"")}>{l}</button>)}</nav>
  {tab==="method"?<section className={panel}><div className="mx-auto max-w-3xl">
 <h2 className={title}>{t("Metodología","Methodology")}</h2>
+<Guide en={en} bon={false}/>
 <h3 className="mt-6 font-headline text-xl font-bold text-primary">{t("Qué permite reconstruir el condaghe","What the condaghe allows us to reconstruct")}</h3><p className="mt-3 text-base leading-7">{en ? <>The <i>Condaghe de Sanctu Petru de Silki</i> brings together accounts of gifts, sales, exchanges, divisions of property and disputes of concern to several religious houses in Sardinia. For some of the people who appear in these records we know little more than their name, their mother’s name and the share of their labour that someone claimed. How can such uneven evidence help us reconstruct the relationships on which their social standing depended?</> : <>El <i>Condaghe de Sanctu Petru de Silki</i> reúne testimonios sobre donaciones, compraventas, permutas, particiones y pleitos que interesaban a varias casas religiosas de Cerdeña. En ellos aparecen personas de las que, en ocasiones, solo conocemos el nombre, el de su madre y la parte de su trabajo que alguien reclamaba. ¿Cómo reconstruir, con noticias tan desiguales, las relaciones de las que dependía su posición social?</>}</p>
 <p className="mt-3 text-base leading-7">{t("Desde la perspectiva de la historia social relacional, la pregunta por la condición de una persona exige averiguar quién podía disponer de su trabajo, en virtud de qué derecho, frente a quién podía hacerlo valer y en qué circunstancias se impugnaba. La prosopografía permite reunir las noticias dispersas sobre una misma persona y comparar su trayectoria con las de otras. El punto de partida es cada intervención documentada. Que el monasterio reclamara un derecho, que la otra parte lo reconociera y que llegara a ejercerlo son cuestiones que requieren pruebas distintas.","A relational approach to social history asks who could lay claim to a person’s labour, on what grounds, against whom the claim could be upheld and under what circumstances it was challenged. Prosopography brings together scattered references to an individual and allows us to compare their experience with that of others. Each recorded action provides a starting point. A monastery’s claim to a right, its acknowledgement by another party and its eventual exercise each require evidence of their own.")}</p>
 
@@ -665,10 +668,9 @@ export default function SilkiAtlasPage(){
 <p className="mt-3 text-base leading-7">{t("¿Qué permite vincular a dos personas? En Redes y en los factoides relacionales de Personas y expedientes, la distinción depende de dónde procede el vínculo. El texto puede expresar una relación entre ambas o puede documentar la participación de cada una en un mismo episodio. En este segundo caso, el atlas establece la asociación al comparar sus respectivas intervenciones.","What warrants linking two individuals? In Networks and in the relational factoids under People and dossiers, the distinction turns on the evidence for the tie. The text may describe a relationship between two people or record each person’s participation in the same episode. In the latter case, the atlas derives the association by comparing their respective roles.")}</p>
 <h3 className="mt-6 font-headline text-lg font-bold text-primary">1. {modes[0][1]}</h3>
 <p className="mt-2 leading-7">{t("El testimonio atribuye a un actante una relación con otro. Cuando el relato identifica a Bera como tía de Mabrikellu y dice que se hizo cargo de él, permite registrar dos relaciones directas entre las mismas personas (§146). La primera corresponde a Parentesco y la segunda a Crianza, cuidado y protección. Cada afirmación se consulta desde ambos expedientes y se cuenta una vez.","The record attributes a relationship to one actor in respect of another. The account identifies Bera as Mabrikellu’s aunt and states that she took charge of him (§146). This gives two direct ties between the same people. The first falls under Kinship and the second under Care, fostering and protection. Each statement can be consulted from either dossier and counts once.")}</p>
-<p className="mt-2 leading-7">{t("R57 conserva 2.829 afirmaciones en la red. El filtro de testimonios positivos revisados aísla 262. La opción sin reiteraciones reúne 2.709 vínculos según el parentesco, los participantes y los paralelos comprobados. El recuento distingue afirmaciones y vínculos, sin equipararlos a personas ni a actos únicos.","R57 retains 2,829 network assertions. The reviewed positive filter selects 262. Excluding verified repetitions yields 2,709 ties based on kinship, participants and parallel accounts. Counts of assertions and ties differ from counts of individuals or distinct events.")}</p>
 <p className="mt-3 leading-7">{t("En §93 se transfieren dos mitades personales. La cláusula de servicio se registra aparte. En §282, en cambio, seis personas suman cuatro unidades de servicio. En §291 la obligación semanal de Bonose y Albina se enuncia conjuntamente. Una jornada compartida se contabiliza una vez.","Entry 93 transfers two personal half shares. The service clause is recorded separately. In §282 six people account for four units of service. In §291 Bonose and Albina share a single weekly obligation, counted once.")}</p>
 <p className="mt-3 leading-7">{t("La genealogía conserva las dos líneas anónimas de §109. La identificación con Martina y Balsamu es alternativa. En §380 sa mama admite dos antecedentes. En §§285 y 323 una misma madre sin nombre tiene dos menciones. La condición de los hijos no se atribuye automáticamente a sus progenitores.","Genealogy retains two anonymous lines in §109. Martina and Balsamu are alternative identifications. In §380 sa mama has two possible antecedents. In §§285 and 323 one unnamed mother appears twice. Children’s status is not automatically attributed to their parents.")}</p>
-<p className="mt-3 leading-7">{t("De las 2.829 afirmaciones de la red, 68 llevan marca de inferencia y 2.499 conservan la lectura anterior. En §§51 y 53 el ejercicio del cargo sitúa la donación sin probar asistencia. La proyección por afiliación conserva 3.338 pares documentales.","Of the 2,829 network assertions, 68 are marked as inferences and 2,499 retain the earlier reading. In §§51 and 53 office-holding contextualises a gift without establishing attendance. The affiliation projection retains 3,338 documentary pairs.")}</p>
+<p className="mt-3 leading-7">{t("En §§51 y 53 el ejercicio del cargo sitúa la donación sin probar asistencia. La proyección por afiliación conserva 3.338 pares documentales.","In §§51 and 53 office-holding contextualises a gift without establishing attendance. The affiliation projection retains 3,338 documentary pairs.")}</p>
 <h4 className="mt-4 font-semibold">{t("Qué se cuenta cuando se niega una relación o se anula un acto","How denials and annulments affect the count")}</h4>
 <p className="mt-2 leading-7">{t("En el §271, Petru Pinna sostuvo que Vosoveckesu Gattu estuvo presente en la muerte de Janne de Campiiolu. Istefane Unkinu juró lo contrario. La red permite estudiar quién hizo la acusación y quién la contradijo. La presencia queda calificada como alegación. El juramento se registra como actuación de Istefane, sin sumar otra presencia de Vosoveckesu. El mismo criterio se aplica a las negaciones de los §§25, 42, 43 y 83.","In §271 Petru Pinna alleged that Vosoveckesu Gattu was present at Janne de Campiiolu’s death. Istefane Unkinu swore otherwise. The network records who made the allegation and who disputed it. Presence remains an allegation. The oath counts as an act by Istefane without adding a second instance of Vosoveckesu’s presence. The same principle applies to denials in §§25, 42, 43 and 83.")}</p>
 <p className="mt-2 leading-7">{t("El iudike Comita revocó la permuta de Tedora y Petru (§§387–388). La extensión al §386 es menos segura. Ambas permutas se conservan en contexto y las seis asignaciones quedan en ficha. Los consentimientos y los parentescos se evalúan por separado.","Iudike Comita revoked the exchange between Tedora and Petru (§§387–388). Its extension to §386 is less certain. Both exchanges remain contextual and six allocations remain in dossiers. Expressions of consent and kinship are assessed separately.")}</p>
@@ -699,7 +701,7 @@ export default function SilkiAtlasPage(){
 </div></section>:tab==="sources"?<section className={panel}><div className="mx-auto max-w-3xl">
 <h2 className={title}>{t("Fuentes y datos","Sources and data")}</h2>
 <h3 className="mt-6 font-headline text-xl font-bold text-primary">{t("Cómo citar el atlas","How to cite the atlas")}</h3>
-<p className="mt-3 leading-7">Fernández Aceves, Hervin (2026). <em>{t("Atlas prosopográfico de la servidumbre y la sujeción personal en Silki","Prosopographical Atlas of Servitude and Personal Bondage in Silki")}</em>. México Medieval · R57. <a className="break-words text-primary underline" href="https://www.mexicomedieval.org/recursos/silki-prosopografia">https://www.mexicomedieval.org/recursos/silki-prosopografia</a></p>
+<p className="mt-3 leading-7">Fernández Aceves, Hervin (2026). <em>{t("Atlas prosopográfico de la servidumbre y la sujeción personal en Silki","Prosopographical Atlas of Servitude and Personal Bondage in Silki")}</em>. México Medieval · R58. <a className="break-words text-primary underline" href="https://www.mexicomedieval.org/recursos/silki-prosopografia">https://www.mexicomedieval.org/recursos/silki-prosopografia</a></p>
 <p className="mt-3 text-base leading-7">{t("Para citar una ficha, copie su referencia de citación e indique el asiento (§) y el folio. Para un vínculo directo, precise qué se afirma, acerca de quién y con qué reservas. Para una afiliación, identifique el episodio y el papel que comparten los participantes. Al citar un recuento, indique la fecha de consulta, la pestaña, el ámbito, los filtros y la unidad de cómputo. En una red especifique además el actante central, la profundidad y el criterio de recuento utilizado.","To cite a dossier, copy its citation reference and give the entry (§) and folio. For a direct tie, specify the statement, whom it concerns and any qualifications. For an affiliation, give the episode and the participants’ shared role. When citing a count, state the access date, tab, scope, filters and counting unit. For a network, also give the focal actor, depth and counting criterion used.")}</p><h3 className="mt-6 font-headline text-xl font-bold text-primary">{t("Texto, traducción y estudios del manuscrito","Text, translation and manuscript studies")}</h3><p className="mt-3 leading-7"><a className="text-primary underline" href="https://doi.org/10.1163/9789004750951_004">“The Condaghe of San Pietro di Silki”</a>, <em>Vernacular Documents of Medieval Sardinia</em> (Brill, 2026).</p>
 <p className="mt-3 leading-7">Alessandro Soddu {t("y","and")} Giovanni Strinna (eds.), <a className="text-primary underline" href="https://www.ilisso.it/prodotti/libri/il-condaghe-di-san-pietro-silki-36927"><em>Il condaghe di San Pietro di Silki</em></a> (Ilisso, 2013).</p><p className="mt-3 text-base leading-7">{t("Para contrastar las identificaciones y situar las actuaciones se consultaron las tablas de titulares de cargos y la discusión cronológica de la edición de Soddu y Strinna (pp. 43–45). La distribución de los asientos por cuadernos y la distinción entre las etapas de escritura siguen el estudio de Strinna (pp. 49–51 y 66–69).","The lists of officeholders and the discussion of chronology in Soddu and Strinna’s edition (pp. 43–45) inform the assessment of identities and dates. The assignment of entries to quires and the distinction between stages of writing follow Strinna’s study (pp. 49–51 and 66–69).")}</p></div></section>:<>
 <details key={tab} className="mb-4 text-sm"><summary className="cursor-pointer font-bold text-primary">{t("Cómo leer esta vista","How to read this view")}</summary>{tab==="people"&&<p className="mt-3 text-sm leading-6">{t("La ficha distingue actuaciones, atributos y lecturas en reserva. Compruebe quién formula cada pretensión.","The dossier distinguishes actions, attributes and readings under review. Check who makes each claim.")}</p>}{tab==="timeline"&&<p className="mt-3 text-sm leading-6">{t("Compruebe si el intervalo corresponde al acto, al registro o a la composición del manuscrito.","Check whether the interval concerns the act, the record or the compilation of the manuscript.")}</p>}{(tab==="documents"||occ)&&<p className="mt-3 text-sm leading-6">{t("Compartir un asiento no demuestra contacto. Compruebe si las menciones pertenecen al mismo episodio.","Sharing an entry does not establish contact. Check whether the mentions concern the same episode.")}</p>}{tab==="stats"&&<p className="mt-3 text-sm leading-6">{t("Una pareja puede aparecer en varias capas. La vista agregada cuenta cada unidad una vez por pareja.","A pair may appear in several layers. The aggregate view counts each unit once per pair.")}</p>}{activeNetwork&&!occ&&<p className="mt-3 text-sm leading-6">{t("Elija Relaciones directas para consultar lo que el texto afirma de un actante respecto de otro. Elija Relaciones indirectas por afiliación para explorar la participación en episodios compartidos. La distancia gráfica no mide cercanía social.","Choose Direct ties for statements about one actor in relation to another. Choose Indirect ties through affiliation to explore participation in shared episodes. Graphical distance does not measure social proximity.")}</p>}<button type="button" className={btn+" mt-3"} onClick={()=>setTab("method")}> {t("Metodología","Methodology")}</button></details>
@@ -710,7 +712,11 @@ export default function SilkiAtlasPage(){
  <h2 className={title}>{occ?modes[3][1]:t("Redes","Networks")}</h2>
  {occ&&<button className={btn+" mt-3"} onClick={()=>setTab("documents")}>{t("Volver a documentos","Back to documents")}</button>}
  <div className="my-4 grid gap-3 sm:grid-cols-2">
- {!aff&&!occ&&selectNet("directWeight",t("Cómo contar los vínculos","How to count ties"),directWeight,setDirectWeight,[["source",t("Afirmaciones en red","Network assertions")],["unique",t("Vínculos sin reiteraciones verificadas","Ties excluding verified repetitions")],["positive",t("Solo testimonios positivos revisados","Reviewed positive statements only")]],"")}
+ {!aff&&!occ&&<>
+ {selectNet("directWeight",t("Unidad de ponderación","Weighting unit"),directWeight,setDirectWeight,weights.units,"")}
+ {selectNet("grade",t("Fundamento de la afirmación","Evidential basis"),evidenceGrade,setGrade,weights.grades)}
+ {selectNet("effect",t("Alcance documental","Documentary scope"),effect,setEffect,weights.effects)}
+ </>}
  {!occ&&selectNet("mode",t("Tipo de relación","Relationship type"),gene?"network":tab,k=>{setTab(k);search("");setScale(1)},modes.slice(0,2),"")}
  {(gene||tab==="network")&&selectNet("category",t("Categoría de relación directa","Direct relationship category"),gene?"kin":networkFamily,v=>{setNetworkFamily(v);if(gene&&v!=="kin")setTab("network")},directCategories)}
  {(gene||(tab==="network"&&networkFamily==="kin"))&&selectNet("kinView",t("Vista de parentesco","Kinship view"),tab,v=>{setNetworkFamily("kin");setTab(v);setScale(1)},[["network",t("Red de parentesco","Kinship network")],["genealogy",t("Genealogía por generaciones","Genealogy by generation")]],"")}
@@ -721,7 +727,7 @@ export default function SilkiAtlasPage(){
  {projected&&selectNet("weight",t("Cómo contar los vínculos","How to count ties"),weightMode,setWeightMode,[["history",t("Acontecimientos · coincidencias altas y probables","Events · high-confidence and probable matches")],["strict",t("Acontecimientos · solo coincidencias de alta confianza","Events · high-confidence matches only")],["document",t("Episodios documentales · cada registro por separado","Documentary episodes · count each record separately")]],"")}
  {(aff||occ)&&selectNet("view",t("Visualización","View"),projection?"pairs":"two",v=>aff?setIncidence(v==="two"):setDocProjection(v==="pairs"),aff?[["pairs",t("Red no dirigida entre actantes","Undirected actor network")],["two",t("Vista bipartita · actantes y episodios","Bipartite view · actors and episodes")]]:[["two",t("Actantes y entradas","Actors and entries")],["pairs",t("Proyección entre actantes","Actor projection")]],"")}
  <label className="text-sm">{t("Buscar actante","Find an actor")}<input data-net="find" className={cls+" mt-1 w-full"} value={query} onChange={e=>search(e.target.value)}/></label>
- {selectNet("actor",t("Actante central","Focal actor")+" ("+candidates.length+")",selected,pick,(selected&&!candidates.includes(selected)?[selected,...candidates]:candidates).map(a=>[a,name(a)+" · §"+byId.get(a)?.[2]]),t("Seleccionar expediente","Select dossier"))}
+ {selectNet("actor",t("Actante central","Focal actor")+" ("+candidates.length+")",focusId,pick,(focusId&&!candidates.includes(focusId)?[focusId,...candidates]:candidates).map(a=>[a,name(a)+" · §"+byId.get(a)?.[2]]),t("Seleccionar expediente","Select dossier"))}
  {selectNet("entry",t("Entrada","Entry"),netEntry,setNetEntry,docs.filter(d=>scope.has(d[0])).map(d=>[d[0],source(d[0])]))}
  {selectNet("depth",gene?t("Pasos de parentesco","Kinship steps"):t("Grados de separación","Degrees of separation"),String(depth),v=>setDepth(+v),[1,2,3,4,5].map(n=>[String(n),String(n)]),"")}
  {selectNet("register",t("Registro y fase de escritura","Register and writing phase"),period,v=>{setPeriod(v);setNetEntry("")},phases,t("Todos","All"))}
@@ -730,7 +736,13 @@ export default function SilkiAtlasPage(){
  <button className={btn} onClick={()=>{clearNet();chooseSection("")}}>{t("Quitar filtros","Clear filters")}</button>
  
  <p className="my-3 text-sm">{occ?t("Coincidir en una entrada no demuestra contacto ni copresencia. Cada par cuenta una vez por entrada.","Sharing an entry does not establish contact or co-presence. Each pair counts once per entry."):aff&&projection?(weightMode==="document"?t("Cada episodio documental cuenta una vez por pareja, aunque el acto se repita en otra entrada.","Each documentary episode counts once per pair, even if another entry repeats the act."):t("El grosor cuenta acontecimientos compartidos. Las versiones paralelas del mismo acto cuentan una vez según el criterio elegido. Seleccione una línea para comparar las fuentes. La afiliación por sí sola no demuestra copresencia física.","Line width counts shared events. Parallel accounts of the same act count once under the selected criterion. Select a line to compare sources. Affiliation alone does not establish physical co-presence.")):aff?t("Cada línea conecta a un actante con un episodio. Al proyectar la red se conservan solo las parejas respaldadas por sus papeles. La copresencia se evalúa por separado.","Each line connects an actor to an episode. The projection retains only pairs supported by their roles. Co-presence is assessed separately."):gene?t("Esta vista ordena por generación las filiaciones, los vínculos entre abuelos y nietos, entre hermanos y entre tíos y sobrinos que se pueden situar. Para consultar la afinidad o los grados inciertos, vuelva a la red de parentesco.","This view arranges identifiable parent–child, grandparent–grandchild, sibling and aunt or uncle relationships by generation. Return to the kinship network for affinity or uncertain degrees of kinship."):t("Seleccione un vínculo para consultar su dirección, formulación y fuente.","Select a tie to see its direction, wording and source.")}</p>
- {selected&&<h3 className="text-lg font-bold text-primary">{name(selected)}</h3>}
+ {!aff&&!occ&&<div className="mb-3 rounded border border-outline-variant/40 p-3 text-sm" data-net="direct-count" aria-live="polite">
+ <strong>{weights.unit(directWeight)} · {weightOf(pool.filter(r=>!gene||!branch||(branch==="side")===collateral(r)))}</strong>
+ <p>{t("Total del ámbito filtrado antes de centrar la red. Pulse una línea para ver sus testimonios.","Filtered total before centring the network. Select a line to inspect its evidence.")}</p>
+ {directWeight==="family"&&<p>{t("Los asientos sin paralelo conocido cuentan provisionalmente por separado. La independencia no está demostrada.","Entries without a known parallel count separately on a provisional basis. Independence is not established.")}</p>}
+ {directWeight==="event"&&<p>{t("Se muestran solo los vínculos con episodio identificado. La genealogía puede quedar vacía.","Only ties with an identified episode are shown. The genealogy may be empty.")}</p>}
+ </div>}
+ {focusId&&<h3 className="text-lg font-bold text-primary">{name(focusId)}</h3>}
  {!visible.size?<p role="status" className="my-4">{selected?t("Este actante no tiene vínculos con la selección actual. Su expediente sigue seleccionado.","This actor has no links in the current selection. The dossier remains selected."):t("Elija un actante para explorar su red.","Select an actor to explore their network.")}</p>:<>
  <div className="my-3 flex flex-wrap items-center gap-2 text-sm"><span data-net="summary">{visible.size} / {hops.size} {t("expedientes visibles","visible dossiers")}{projected&&<> · {segments.size} {t("vínculos no dirigidos","undirected ties")}{weightMode!=="document"&&<> · {eventCount} {eventCount===1?t("acontecimiento","event"):t("acontecimientos","events")}</>} · {hubs.length} {hubs.length===1?t("episodio registrado","recorded episode"):t("episodios registrados","recorded episodes")}</>}{!projected&&<> · {links.length} {occ?t("registros de pareja por entrada","pair–entry records"):aff?t("pares por episodio","pair–episode records"):t("afirmaciones","assertions")}</>}</span>
  <button className={btn} onClick={()=>setScale(x=>Math.max(.4,x-.2))}>−</button><button className={btn} onClick={()=>setScale(x=>Math.min(2,x+.2))}>+</button><button className={btn} onClick={()=>setScale(1)}>{t("Ajustar","Fit")}</button></div>
@@ -740,7 +752,7 @@ export default function SilkiAtlasPage(){
  {[...segments].map(([k,{a,b,items}])=>{
   const p=point(a),z=point(b),weight=weightOf(items);
   const path="M"+p.x+","+p.y+(projected?" L"+z.x+","+z.y:p.y===z.y&&gene?" q"+(z.x-p.x)/2+",-88 "+(z.x-p.x)+",0":p.x===z.x&&!gene?" q-185,"+(z.y-p.y)/2+" 0,"+(z.y-p.y):" L"+z.x+","+z.y);
-  const descendants=new Set(items.flatMap(({edge})=>edge?(forwardDescent.has(edge[2])?[edge[4]]:reverseDescent(edge[2])?[edge[3]]:[]):[]));
+  const descendants=new Set(items.flatMap(({edge})=>edge?(forwardDescent.has(edge[2])?[edge[4]]:reverseDescent(edge[2])?[weights.node(edge[3])]:[]):[]));
   const parent=descendants.size===1;
   const child=parent?[...descendants][0]:"";
   const side=child===b ? .66 : .34;
@@ -749,12 +761,12 @@ export default function SilkiAtlasPage(){
  {[...visible,...(bip?hubs:[])].map(id=>{
   const {x,y}=point(id),actor=visible.has(id),label=labelNode(id),action=()=>actor?pick(id):setClaim(id);
   return <g key={id} data-node={actor?"actor":"hub"} transform={"translate("+x+" "+y+")"} role="button" aria-label={label} tabIndex={0} className="cursor-pointer" onClick={action} onKeyDown={e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();action()}}}><title>{label}</title>
-  {projected?<><circle r={id===selected?10:7} fill={id===selected?"#390f36":"#23695f"} stroke="white" strokeWidth="2"/>
+  {projected?<><circle r={id===focusId?10:7} fill={id===focusId?"#390f36":"#23695f"} stroke="white" strokeWidth="2"/>
   <g transform={"translate("+(x<W/2?-15:15)+" 0)"} textAnchor={x<W/2?"end":"start"} fill="#390f36">
-  <text y="-2" fontSize="13" fontWeight={id===selected?700:500}>{label.length>19?label.slice(0,18)+"…":label}</text>
+  <text y="-2" fontSize="13" fontWeight={id===focusId?700:500}>{label.length>19?label.slice(0,18)+"…":label}</text>
   <text y="13" fontSize="11">§{byId.get(id)?.[2].split(",")[0]}</text></g></>:<>
-  <rect x="-82" y="-18" width="164" height="36" rx={actor?18:3} fill={id===selected?"#390f36":actor?"#fff":occ?"#e3ebf6":"#d8ede7"} stroke="#65495e"/>
-  <text textAnchor="middle" y={actor?-2:4} fontSize="12" fill={id===selected?"white":"#31122e"}>{label.length>23?label.slice(0,21)+"…":label}</text>{actor&&<text textAnchor="middle" y="11" fontSize="10" fill={id===selected?"white":"#65495e"}>§{byId.get(id)?.[2].split(",")[0]}</text>}</>}</g>
+  <rect x="-82" y="-18" width="164" height="36" rx={actor?18:3} fill={id===focusId?"#390f36":actor?"#fff":occ?"#e3ebf6":"#d8ede7"} stroke="#65495e"/>
+  <text textAnchor="middle" y={actor?-2:4} fontSize="12" fill={id===focusId?"white":"#31122e"}>{label.length>23?label.slice(0,21)+"…":label}</text>{actor&&<text textAnchor="middle" y="11" fontSize="10" fill={id===focusId?"white":"#65495e"}>§{byId.get(id)?.[2].split(",")[0]}</text>}</>}</g>
  })}
  </svg></div>
  {!bip&&<div className="my-3 flex flex-wrap items-center gap-3 text-xs" data-net="legend"><span>{t("Grosor según el número de ","Line width by number of ")}{unitOfWeight}</span>
