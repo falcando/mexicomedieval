@@ -45,7 +45,8 @@ export const EVENTS: EventSource[] = [
     active: false,
     ctaIcon: "arrow",
     ctaKey: "",
-    href: "/presentations/programa-laboratorio-microhistorias-2027.pdf",
+    href: "https://coljal.mx/wp-content/uploads/2026/12/Laboratorio-de-microhistorias-1.pdf",
+    images: ["/images/laboratorio-microhistorias-2027.webp"],
     information: {
       es: {
         title: "Laboratorio de Microhistorias – primer ciclo 2027",
