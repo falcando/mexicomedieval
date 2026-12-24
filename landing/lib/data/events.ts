@@ -50,7 +50,7 @@ export const EVENTS: EventSource[] = [
         category: "Masterclass · Evento recomendado",
         format: "En línea por Zoom · modalidad grabada",
         institution: "Prof. Carlos Acosta",
-        description: "Una actividad que recomiendo de mi colega y amigo Carlos Acosta: una masterclass sobre los libros de horas medievales a partir de uno de sus ejemplos más célebres, Las muy ricas horas del duque de Berry. Informes: 55 71 82 78 11.",
+        description: "Una actividad de nuestro amigo, el profesor Carlos Acosta: una masterclass sobre los libros de horas medievales a partir de uno de sus ejemplos más célebres, Las muy ricas horas del duque de Berry. Informes: 55 71 82 78 11.",
         footerNote: "Miércoles 20 de enero de 2027 · 18:00 h (hora del centro de México)",
       },
       en: {
@@ -58,7 +58,7 @@ export const EVENTS: EventSource[] = [
         category: "Masterclass · Recommended event",
         format: "Online via Zoom · recorded option",
         institution: "Prof. Carlos Acosta",
-        description: "A recommended event by my colleague and friend Carlos Acosta: a masterclass on medieval books of hours through one of their most celebrated examples, the Très Riches Heures of the Duke of Berry. Enquiries: +52 55 71 82 78 11.",
+        description: "An event by our friend Professor Carlos Acosta: a masterclass on medieval books of hours through one of their most celebrated examples, the Très Riches Heures of the Duke of Berry. Enquiries: +52 55 71 82 78 11.",
         footerNote: "Wednesday 20 January 2027 · 18:00 (Central Mexico time)",
       },
     },
