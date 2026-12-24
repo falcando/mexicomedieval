@@ -36,6 +36,34 @@ type EventSource = {
 
 export const EVENTS: EventSource[] = [
   {
+    catalogId: "carlos-acosta-libro-de-horas-2027",
+    date: "2027-01-20",
+    startsAt: "2027-01-20T18:00:00-06:00",
+    confirmed: true,
+    active: false,
+    images: ["/images/carlos-acosta-libro-de-horas-2027.webp"],
+    originalImages: ["/images/carlos-acosta-libro-de-horas-2027.webp"],
+    ctaKey: "",
+    information: {
+      es: {
+        title: "Las muy ricas horas del duque de Berry: ¿Cómo era un libro de horas medieval?",
+        category: "Masterclass · Evento recomendado",
+        format: "En línea por Zoom · modalidad grabada",
+        institution: "Prof. Carlos Acosta",
+        description: "Una actividad que recomiendo de mi colega y amigo Carlos Acosta: una masterclass sobre los libros de horas medievales a partir de uno de sus ejemplos más célebres, Las muy ricas horas del duque de Berry. Informes: 55 71 82 78 11.",
+        footerNote: "Miércoles 20 de enero de 2027 · 18:00 h (hora del centro de México)",
+      },
+      en: {
+        title: "The Very Rich Hours of the Duke of Berry: What was a medieval book of hours like?",
+        category: "Masterclass · Recommended event",
+        format: "Online via Zoom · recorded option",
+        institution: "Prof. Carlos Acosta",
+        description: "A recommended event by my colleague and friend Carlos Acosta: a masterclass on medieval books of hours through one of their most celebrated examples, the Très Riches Heures of the Duke of Berry. Enquiries: +52 55 71 82 78 11.",
+        footerNote: "Wednesday 20 January 2027 · 18:00 (Central Mexico time)",
+      },
+    },
+  },
+  {
     catalogId: "laboratorio-microhistorias-2027",
     date: "2027-02-17",
     endDate: "2027-06-09",
