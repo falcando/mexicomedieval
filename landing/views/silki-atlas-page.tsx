@@ -394,7 +394,7 @@ function revise61(d:Data){
  d.X.f8533=[["Lu tenni, lu fusticai, ’nde lu iettai. La corona pide el juramento del servu de clesia. Petru responde en primera persona, lo que sugiere que era ese servu.","Lu tenni, lu fusticai, ’nde lu iettai. The corona calls for the oath of the servu de clesia. Petru answers in the first person, suggesting that he was that servu."]]
  d.X.f8212=[["Parthone de Maria Flaca. Véase §318. La adquisición de bienes por Maria no determina si era libre o serva.","Parthone de Maria Flaca. See §318. Maria’s acquisition of property does not establish whether she was free or a serva."]]
  d.X.f8793=[["El §85 distingue cuotas y jornadas. Menciona dos días en Iusta de Vare y dos en su hijo Ianne.","§85 distinguishes shares from days. It specifies two days in Iusta de Vare and two in her son Ianne."]]
- if(d.R.length!==3028||d.R.filter(r=>meta.rows[r[0]]).length!==2832)throw Error("Silki R61")
+ if(d.R.length!==3028||d.R.filter(r=>meta.rows[r[0]]).length!==2834)throw Error("Silki R61")
  const bonus="s6e184",key="share184",giver="SP-184.2",elene="SP-184.5"
  d.N["SP-184.u2"]=["Ankilla de la promesa · probablemente Elene Thinnogesa","Ankilla in the promise · probably Elene Thinnogesa"]
  d.V[key]=["promete una cuota equivalente a la de un hijo a","promises a share equivalent to that of a son to"]
@@ -445,12 +445,34 @@ function revise61(d:Data){
  for(const id of ["f8938","f7642"])annotate7(id,n25)
  annotate7("f10117",["Frates suos se refiere probablemente a los hermanos de Iusta. El juramento niega que se les pidiera autorización. Cf. §§25 y 34.","Frates suos probably refers to Iusta’s siblings. The oath denies that they were asked for permission. See §§25 and 34."])
  for(const id of ["f10885","f10886","f10887"])annotate7(id,["§388 anula la permuta. La mención de la esposa y las dos hijas de Gosantine Zinga conserva valor genealógico.","§388 annuls the exchange. The reference to Gosantine Zinga’s wife and two daughters retains its genealogical value."])
- for(const id of ["f10927","f10929","f8393"])annotate7(id,["La identidad del último hijo sigue abierta. El recuento mínimo evita duplicar al segundo varón.","The identity of the last child remains open. The minimum count avoids duplicating the second male child."])
  annotate7("f7762",["La sintaxis de ki li deviat sa domo y la tenencia de la prenda apuntan a Gosantine como acreedor. La traducción inglesa invierte la dirección.","Ki li deviat sa domo and possession of the pledge suggest that Gosantine was the creditor. The English translation reverses this direction."])
  add7("s7421","421","SX-421.2","I421.691",["Los testigos juran sobre la disposición para después de la muerte de Justa. El prior vence. No se fecha la entrega material.","Witnesses swear to Justa’s grant taking effect after her death. The prior wins. The date of physical delivery is unknown."])
  add7("s7424","424","SX-387.1","LOC24.424.Parte_de_Comita_y_Susanna",["La gratificación corresponde a Tetti. Para Urcone, compárense §§425 y 443.","This return gift concerns Tetti. For Urcone compare §§425 and 443."])
  for(const id of ["f8892","f8893","f10984"])annotate7(id,["Thia nostra, nuestra tía, precisa aquí el sentido de nepotes y nectas.","Thia nostra, our aunt, clarifies the meaning of nepotes and nectas here."])
  annotate7("f10034",["Alegación inicial. Véase la decisión favorable en esta misma entrada.","Initial claim. See the favourable ruling in this entry."])
+ const equiv397:Record<string,string>={"LOC23.397.E":"SX-387.1","LOC23.397.X":"SX-396.2","L397.329":"SX-396.2"}
+ const note397:Pair55=["Parthivimus insara enlaza el acuerdo con §396. Probablemente Tedora recibe a Victoria y Susanna, e Istefane de Guthule a Iuvanne y al segundo varón. Comparten al quinto descendiente, sin indicación de sexo ni de cuotas.","Parthivimus insara links this agreement to §396. Tedora probably receives Victoria and Susanna, and Istefane of Guthule receives Iuvanne and the second boy. They share the fifth child. Neither sex nor shares are specified."]
+ d.N["SP-397.u3"]=["Quinto descendiente de Ithoccor Varitho","Fifth child of Ithoccor Varitho"]
+ d.N["SP-397.u2"]=["Segundo varón de Ithoccor Varitho","Second son of Ithoccor Varitho"]
+ d.N["SP-397.u1"]=["Ankilla del prior de Guthule","Ankilla of the prior of Guthule"]
+ for(const r of d.R)if(r[1]==="397"){
+   r[3]=equiv397[r[3]]||r[3];r[4]=equiv397[r[4]]||r[4]
+   annotate7(r[0],note397)
+ }
+ for(const p of d.P){
+   if(p[0].startsWith("SP-397.u"))p[1]=d.N[p[0]][1]
+   for(const f of p[4])if(f[1]==="397"){
+     if(f[0]==="R")f[3]=equiv397[f[3]]||f[3]
+     if(f[0]==="A")annotate7(f[5],note397)
+   }
+ }
+ for(const [alias,id] of Object.entries(equiv397)){
+   const target=people.get(id)!,local=people.get(alias)!
+   target[4].push(...local[4])
+   target[3]=target[4].length
+   target[2]=Array.from(new Set([...target[2].split(","),"397"])).sort((a,b)=>Number(a)-Number(b)).join(",")
+ }
+ d.P=d.P.filter(p=>!equiv397[p[0]])
 
 }
 export default function SilkiAtlasPage(){
