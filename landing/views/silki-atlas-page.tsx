@@ -417,7 +417,7 @@ function revise61(d:Data){
  const add7=(id:string,e:string,a:string,b:string,note:Pair55)=>{
   const k="r7"+id
   d.V[k]=[meta.override[id][0],meta.override[id][1]]
-  d.M[k]="depend"
+  d.M[k]=meta.rows[id][4]
   d.R.push([id,e,k,a,b,"reading","+"])
   for(const [s,o] of [[a,b],[b,a]]){
    const p=people.get(s)!
@@ -447,6 +447,10 @@ function revise61(d:Data){
  for(const id of ["f10885","f10886","f10887"])annotate7(id,["§388 anula la permuta. La mención de la esposa y las dos hijas de Gosantine Zinga conserva valor genealógico.","§388 annuls the exchange. The reference to Gosantine Zinga’s wife and two daughters retains its genealogical value."])
  for(const id of ["f10927","f10929","f8393"])annotate7(id,["La identidad del último hijo sigue abierta. El recuento mínimo evita duplicar al segundo varón.","The identity of the last child remains open. The minimum count avoids duplicating the second male child."])
  annotate7("f7762",["La sintaxis de ki li deviat sa domo y la tenencia de la prenda apuntan a Gosantine como acreedor. La traducción inglesa invierte la dirección.","Ki li deviat sa domo and possession of the pledge suggest that Gosantine was the creditor. The English translation reverses this direction."])
+ add7("s7421","421","SX-421.2","I421.691",["Los testigos juran sobre la disposición para después de la muerte de Justa. El prior vence. No se fecha la entrega material.","Witnesses swear to Justa’s grant taking effect after her death. The prior wins. The date of physical delivery is unknown."])
+ add7("s7424","424","SX-387.1","LOC24.424.Parte_de_Comita_y_Susanna",["La gratificación corresponde a Tetti. Para Urcone, compárense §§425 y 443.","This return gift concerns Tetti. For Urcone compare §§425 and 443."])
+ for(const id of ["f8892","f8893","f10984"])annotate7(id,["Thia nostra, nuestra tía, precisa aquí el sentido de nepotes y nectas.","Thia nostra, our aunt, clarifies the meaning of nepotes and nectas here."])
+ annotate7("f10034",["Alegación inicial. Véase la decisión favorable en esta misma entrada.","Initial claim. See the favourable ruling in this entry."])
 
 }
 export default function SilkiAtlasPage(){
