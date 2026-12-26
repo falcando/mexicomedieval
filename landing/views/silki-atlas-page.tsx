@@ -395,6 +395,20 @@ function revise61(d:Data){
  d.X.f8212=[["Parthone de Maria Flaca. Véase §318. La adquisición de bienes por Maria no determina si era libre o serva.","Parthone de Maria Flaca. See §318. Maria’s acquisition of property does not establish whether she was free or a serva."]]
  d.X.f8793=[["El §85 distingue cuotas y jornadas. Menciona dos días en Iusta de Vare y dos en su hijo Ianne.","§85 distinguishes shares from days. It specifies two days in Iusta de Vare and two in her son Ianne."]]
  if(d.R.length!==3028||d.R.filter(r=>meta.rows[r[0]]).length!==2832)throw Error("Silki R61")
+ const bonus="s6e184",key="share184",giver="SP-184.2",elene="SP-184.5"
+ d.N["SP-184.u2"]=["Ankilla de la promesa · probablemente Elene Thinnogesa","Ankilla in the promise · probably Elene Thinnogesa"]
+ d.V[key]=["promete una cuota equivalente a la de un hijo a","promises a share equivalent to that of a son to"]
+ d.M[key]="goods"
+ d.R.push([bonus,"184",key,giver,elene,"reading","+"])
+ for(const [s,o] of [[giver,elene],[elene,giver]]){
+   const p=people.get(s)!
+   p[4].push(["R","184",key,o,"reading",bonus])
+   p[3]=p[4].length
+ }
+ const expl:Pair55=["La ankilla beneficiaria de la promesa es probablemente Elene Thinnogesa, entregada por Gispina junto con cuatro libras de plata. La petición de libertad concierne a la hija de Gosantine. Se desconoce si Elene recibió la cuota.","The ankilla who stood to benefit from the promise was probably Elene Thinnogesa, handed over by Gispina with four pounds of silver. The request for freedom concerned Gosantine’s daughter. Whether Elene received the share is unknown."]
+ d.notes57[bonus]=expl
+ for(const id of [bonus,"f9834","f9833","f5167","f876"])d.X[id]=[...(d.X[id]||[]),expl]
+
 }
 export default function SilkiAtlasPage(){
  const {locale}=useTranslations();const en=locale==="en";const t=(es:string,eng:string)=>en?eng:es;
