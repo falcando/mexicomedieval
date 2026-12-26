@@ -394,7 +394,7 @@ function revise61(d:Data){
  d.X.f8533=[["Lu tenni, lu fusticai, ’nde lu iettai. La corona pide el juramento del servu de clesia. Petru responde en primera persona, lo que sugiere que era ese servu.","Lu tenni, lu fusticai, ’nde lu iettai. The corona calls for the oath of the servu de clesia. Petru answers in the first person, suggesting that he was that servu."]]
  d.X.f8212=[["Parthone de Maria Flaca. Véase §318. La adquisición de bienes por Maria no determina si era libre o serva.","Parthone de Maria Flaca. See §318. Maria’s acquisition of property does not establish whether she was free or a serva."]]
  d.X.f8793=[["El §85 distingue cuotas y jornadas. Menciona dos días en Iusta de Vare y dos en su hijo Ianne.","§85 distinguishes shares from days. It specifies two days in Iusta de Vare and two in her son Ianne."]]
- if(d.R.length!==3028||d.R.filter(r=>meta.rows[r[0]]).length!==2839)throw Error("Silki R61")
+ if(d.R.length!==3028||d.R.filter(r=>meta.rows[r[0]]).length!==2840)throw Error("Silki R61")
  const bonus="s6e184",key="share184",giver="SP-184.2",elene="SP-184.5"
  d.N["SP-184.u2"]=["Ankilla de la promesa · probablemente Elene Thinnogesa","Ankilla in the promise · probably Elene Thinnogesa"]
  d.V[key]=["promete una cuota equivalente a la de un hijo a","promises a share equivalent to that of a son to"]
@@ -486,6 +486,31 @@ function revise61(d:Data){
  annotate7("f9292",["Turiu adelanta media libra. La obligación de Frevari no acredita un segundo pago en plata.","Turiu advances half a pound. Frevari’s obligation does not establish a second payment in silver."])
  annotate7("f8875",["La libertad de Iorgia figura como alegato. La dispensa del juramento precede a la victoria sobre la condición de los hijos.","Iorgia’s freedom is asserted in a plea. The oath is waived before the victory concerning the children’s status."])
  add7("s942","42","SX-42.6","SX-42.1",["Mi los torrait indica restitución tras el primer litigio. Antes se había negado la entrega. La segunda devolución incluye a la prole.","Mi los torrait records restitution following the first dispute. An initial request had been refused. The second return includes the children."])
+ const child42:Pair55=["§42 da tres nombres tras duos fiios. §44 confirma a Petru e Iusta como hijos de Muscu. Por las dos parejas de §89 se propone que Ianne sea hijo de Lukia y Simione. Cabe también un error de copia.","§42 lists three names after duos fiios. §44 confirms Petru and Iusta as Muscu’s children. The two couples in §89 suggest that Ianne was the child of Lukia and Simione. A copying error is also possible."]
+ d.N["SP-42.22"]=["Ianne · filiación probable","Ianne · probable parentage"]
+ annotate7("f4023",child42)
+ add7("s10420","42","SP-42.3","SP-42.22",child42)
+ add7("s10421","42","SP-42.16","SP-42.22",child42)
+ const varda10:Pair55=["Identificación probable de los tres hermanos de Varda por §§102, 158, 159, 189, 254, 259 y 279. Frate suo de parthone (§159) expresa coparticipación patrimonial. La germanidad se documenta por separado.","The three de Varda siblings are probably the same people in §§102, 158, 159, 189, 254, 259 and 279. Frate suo de parthone (§159) denotes a share in property. Sibling ties are independently attested."]
+ const bio10:Pair55=["La abadesa Massimilla se identifica en §§8 y 202. Se reconstruye una sola compra en §§9, 10 y 202 por la concordancia de vendedores, precio y testigos. §202 incluye la parte de su hermano Mariane.","Abbess Massimilla names herself in §§8 and 202. The sellers, price and witnesses point to one purchase in §§9, 10 and 202. §202 includes the share of their brother Mariane."]
+ const aliases10:Record<string,string>={"V9":"SX-2.1","V10":"SX-2.1","Ath202":"Ath9","G31.202.p":"G29.9"}
+ for(const [id,name,mentions] of [["SX-158.3","Gosantine","102.12 189.6 254.3 279.5"],["SX-158.4","Mariane","102.13 159.6 189.8 259.3 279.4"],["SX-159.5","Ithoccor","189.7 254.2 259.4 279.6"]]){
+  d.N[id]=[name+" de Varda",name+" de Varda"]
+  people.get(id)![1]=name+" de Varda"
+  for(const u of mentions.split(" "))aliases10["SX-"+u]=id
+ }
+ for(const r of d.R){
+  r[3]=aliases10[r[3]]||r[3];r[4]=aliases10[r[4]]||r[4]
+  if([r[3],r[4]].some(i=>["SX-158.3","SX-158.4","SX-159.5"].includes(i))&&r[0]!=="f8714")annotate7(r[0],varda10)
+  if(["f9742","f9743","f8700","f8720","f8298","f8299","f9016","f9183","f9184"].includes(r[0]))annotate7(r[0],bio10)
+ }
+ for(const p of d.P)for(const f of p[4])if(f[0]==="R")f[3]=aliases10[f[3]]||f[3]
+ for(const [old,id] of Object.entries(aliases10)){
+  const dest=people.get(id)!,local=people.get(old)!
+  dest[4].push(...local[4]);dest[3]=dest[4].length
+  dest[2]=Array.from(new Set([...dest[2].split(","),...local[2].split(",")])).sort((a,b)=>Number(a)-Number(b)).join(",")
+ }
+ d.P=d.P.filter(p=>!aliases10[p[0]])
 
 }
 export default function SilkiAtlasPage(){
