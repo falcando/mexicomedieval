@@ -37,6 +37,17 @@ export const RESEARCH_RESOURCES: ResearchResource[] = [
     },
   },
   {
+    slug: "trullas-prosopografia",
+    href: "/recursos/trullas-prosopografia",
+    icon: "hub",
+    kicker: { es: "Base de datos de investigación", en: "Research database" },
+    title: { es: "Atlas prosopográfico de la servidumbre y la sujeción personal en Trullas", en: "Prosopographical Atlas of Servitude and Personal Bondage in Trullas" },
+    description: {
+      es: "Exploración de la servidumbre, la sujeción personal y los márgenes de agencia en condiciones de autonomía limitada mediante prosopografía relacional basada en factoides. Expedientes, redes, genealogías, cronologías y composición del Condaghe de Sanctu Nicola de Trullas (Condaghe di San Nicola di Trullas).",
+      en: "Explore servitude, personal bondage and the scope for agency under conditions of constrained autonomy through relational factoid prosopography. Dossiers, networks, genealogies, chronologies and the composition of the Condaghe de Sanctu Nicola de Trullas (Condaghe di San Nicola di Trullas).",
+    },
+  },
+  {
     slug: "cronicas-conquista",
     href: "/recursos/cronicas-conquista",
     icon: "account_tree",
