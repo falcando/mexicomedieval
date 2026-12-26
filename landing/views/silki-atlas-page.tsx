@@ -408,6 +408,45 @@ function revise61(d:Data){
  const expl:Pair55=["La ankilla beneficiaria de la promesa es probablemente Elene Thinnogesa, entregada por Gispina junto con cuatro libras de plata. La petición de libertad concierne a la hija de Gosantine. Se desconoce si Elene recibió la cuota.","The ankilla who stood to benefit from the promise was probably Elene Thinnogesa, handed over by Gispina with four pounds of silver. The request for freedom concerned Gosantine’s daughter. Whether Elene received the share is unknown."]
  d.notes57[bonus]=expl
  for(const id of [bonus,"f9834","f9833","f5167","f876"])d.X[id]=[...(d.X[id]||[]),expl]
+ const paper="G7.25"
+ add(paper,"25","Paperos de §25","Paperos in §25")
+ people.set(paper,d.P[d.P.length-1])
+ d.N["R-98.1"]=["Hermanos probables de Iusta Calfone","Probable siblings of Iusta Calfone"]
+ const n25:Pair55=["Iuste es probablemente servu de paperos. Non fuit servu de Sanctu Petru niega su adscripción a Silki. Cf. §§37 y 38.","Iuste was probably a servu de paperos. Non fuit servu de Sanctu Petru denies that he belonged to Silki. See §§37 and 38."]
+ const n405:Pair55=["Elene, hija de Susanna, permanece en común entre las dos casas. No se precisan cuotas.","Elene, Susanna’s daughter, remains jointly held by the two houses. The shares are unspecified."]
+ const add7=(id:string,e:string,a:string,b:string,note:Pair55)=>{
+  const k="r7"+id
+  d.V[k]=[meta.override[id][0],meta.override[id][1]]
+  d.M[k]="depend"
+  d.R.push([id,e,k,a,b,"reading","+"])
+  for(const [s,o] of [[a,b],[b,a]]){
+   const p=people.get(s)!
+   p[4].push(["R",e,k,o,"reading",id])
+   p[3]=p[4].length
+  }
+  d.notes57[id]=note
+  d.X[id]=[note]
+ }
+ add7("s725","25","SX-25.4",paper,n25)
+ add7("s7405a","405","SP-405.8","I405.114",n405)
+ add7("s7405b","405","SP-405.8","I405.137",n405)
+ d.V["negative25"]=["no es servu de","is not a servu of"]
+ d.M["negative25"]="depend"
+ for(const r of d.R)if(r[0]==="f8938")r[2]="negative25"
+ for(const p of d.P)for(const f of p[4]){
+  if(f[5]==="f8938")f[2]="negative25"
+  if(f[5]==="f7642")f[3]="servu de paperos"
+ }
+ const annotate7=(id:string,note:Pair55)=>{
+   if(d.review[id])d.review[id]=note
+   d.notes57[id]=note
+   d.X[id]=[note]
+ }
+ for(const id of ["f8938","f7642"])annotate7(id,n25)
+ annotate7("f10117",["Frates suos se refiere probablemente a los hermanos de Iusta. El juramento niega que se les pidiera autorización. Cf. §§25 y 34.","Frates suos probably refers to Iusta’s siblings. The oath denies that they were asked for permission. See §§25 and 34."])
+ for(const id of ["f10885","f10886","f10887"])annotate7(id,["§388 anula la permuta. La mención de la esposa y las dos hijas de Gosantine Zinga conserva valor genealógico.","§388 annuls the exchange. The reference to Gosantine Zinga’s wife and two daughters retains its genealogical value."])
+ for(const id of ["f10927","f10929","f8393"])annotate7(id,["La identidad del último hijo sigue abierta. El recuento mínimo evita duplicar al segundo varón.","The identity of the last child remains open. The minimum count avoids duplicating the second male child."])
+ annotate7("f7762",["La sintaxis de ki li deviat sa domo y la tenencia de la prenda apuntan a Gosantine como acreedor. La traducción inglesa invierte la dirección.","Ki li deviat sa domo and possession of the pledge suggest that Gosantine was the creditor. The English translation reverses this direction."])
 
 }
 export default function SilkiAtlasPage(){
