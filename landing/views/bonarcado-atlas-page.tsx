@@ -329,7 +329,7 @@ export default function BonarcadoAtlasPage(){
  const renderFact=([g,e,k,v,m,id]:Fact)=>{
   const num=v;
   const ref="§"+e+" · "+t("Episodio ","Episode ")+num;
-  const note=(assessment(id)?" · "+assessment(id):qualifier(m)?" ("+qualifier(m)+")":"")+(data?.blocked.includes(id)?t(" · Solo en ficha, fuera de la red directa"," · dossier only, excluded from the direct network"):"");
+  const note=(assessment(id)?" · "+assessment(id):qualifier(m)?" ("+qualifier(m)+")":"")+((data?.blocked.includes(id)||meta.hidden.includes(id))?t(" · Solo en ficha, fuera de la red directa"," · dossier only, excluded from the direct network"):"");
   if(k.startsWith("i:")){
    const others=linked(id,selected).map(name);
    return ref+" · "+familyLabel("affiliation")+" · "+roleLabel(k)+" · "+proofName(groups44[Number(id.slice(6))][3])+" · "+others.join(", ")+reconciliation(catalog!.groupRefs[Number(id.slice(6))]);

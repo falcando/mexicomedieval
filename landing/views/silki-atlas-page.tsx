@@ -490,7 +490,7 @@ export default function SilkiAtlasPage(){
  const renderFact=([g,e,k,v,m,id]:Fact)=>{
   const [num,place,horizon,part]=v.split("|");
   const ref="§"+e+" · "+t("Episodio ","Episode ")+num+(e==="196"?t(" · continuación en §198, f. 52r"," · continued in §198, f. 52r"):"");
-  const note=(edgeIndex.has(id)&&meta.rows[id]?" · "+weights.detail(edgeIndex.get(id)!):"")+(assessment(id)?" · "+assessment(id):qualifier(m)?" ("+qualifier(m)+")":"")+(data?.blocked.includes(id)?t(" · Solo en ficha, fuera de la red directa"," · dossier only, excluded from the direct network"):"");
+  const note=(edgeIndex.has(id)&&meta.rows[id]?" · "+weights.detail(edgeIndex.get(id)!):"")+(assessment(id)?" · "+assessment(id):qualifier(m)?" ("+qualifier(m)+")":"")+((data?.blocked.includes(id)||meta.hidden.includes(id))?t(" · Solo en ficha, fuera de la red directa"," · dossier only, excluded from the direct network"):"");
   if(k.startsWith("i:")){
    const others=linked(id,selected).map(name);
    return ref+" · "+familyLabel("affiliation")+" · "+roleLabel(k)+" · "+proofName(groups44[Number(id.slice(6))][3])+" · "+others.join(", ")+reconciliation(catalog!.groupRefs[Number(id.slice(6))]);
@@ -500,7 +500,7 @@ export default function SilkiAtlasPage(){
    return ref+scope+" · "+roleLabel(k)+(place?" · "+place:"")+(horizon?t(" · marco temporal "," · time frame ")+horizon:"")+note;
   }
   const edge=g==="R"?edgeIndex.get(id):undefined;
-  return (data?.episodes[id]?"§"+e+" · "+t("Episodio ","Episode ")+data.episodes[id]:"§"+e)+" · "+(edge?(data?.blocked.includes(id)?t("Contexto · ","Context · "):t("Directa · ","Direct · "))+relationText(edge):roleLabel(k)+(v?" · "+(data?.T[v]?.[en?1:0]||v):""))+note;
+  return (data?.episodes[id]?"§"+e+" · "+t("Episodio ","Episode ")+data.episodes[id]:"§"+e)+" · "+(edge?((data?.blocked.includes(id)||meta.hidden.includes(id))?t("Contexto · ","Context · "):t("Directa · ","Direct · "))+relationText(edge):roleLabel(k)+(v?" · "+(data?.T[v]?.[en?1:0]||v):""))+note;
  };
  const source=(id:string)=>{const d=byDoc.get(id);return d?d[0]+" · "+d[1]:id};
  const proofFilter=(value:string,change:(v:string)=>void)=><label className="text-sm">{t("Evidencia de copresencia","Evidence of co-presence")}<select className={cls+" mt-1 w-full"} value={value} onChange={e=>change(e.target.value)}><option value="">{t("Todas","All")}</option>{Object.keys(catalog?.evidence44||{}).map(k=><option key={k} value={k}>{proofName(k)}</option>)}</select></label>;

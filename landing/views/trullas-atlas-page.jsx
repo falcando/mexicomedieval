@@ -13,7 +13,7 @@ import u from "./trullas-r7/catalog.json";
 import meta from "./trullas-r7/projection.json";
 import Link from "next/link";
 import {engine,familiesRF} from "./ponderacion";
-const raw={...core,P,R,N,T,times};
+const raw={...core,P:P.map(p=>p[0]==="T299.7"?[p[0],"Sorrastra · Pretiosa de Martis (?)",...p.slice(2)]:p),R,N:{...N,"T299.7":["Prima · probablemente Pretiosa de Martis","Cousin · probably Pretiosa de Martis"]},T,times};
 const labels={},readings50={},readings54={};
 const manuscriptSections=[["base","Registro de base e intervenciones","Base register and interventions","1–247"],["middle","Continuaciones","Continuations","248–275"],["lost","Reintegración y texto perdido","Reinstatement and lost text","276–300"],["end","Sección final del registro primitivo","End of original register","301–325"],["added","Entradas añadidas","Added entries","326–332"]];
 const manuscriptUnits="ABCDEFGHILMNOPQRSTUVWXYZ".split("").filter(id=>Object.values(raw.U).some(x=>x.includes(id))).map(id=>({id}));
@@ -123,8 +123,9 @@ return <details className="my-2 text-xs"><summary>{t("Seis temporalidades","Six 
    return ref+" · "+familyLabel("affiliation")+" · "+roleLabel(k)+" · "+proofName(groups44[Number(id.slice(6))][3])+" · "+others.join(", ")+reconciliation(catalog.groupRefs[Number(id.slice(6))]);
   }
 
+  if(id==="N259.1")return t("§259 · Iorgia figura como sorrastra. El referente queda abierto y se excluye del cómputo directo.","§259 · Iorgia is described as sorrastra. The referent remains unresolved and is excluded from the direct count.")
   const edge=edgeIndex.get(id);
-  return "§"+e+" · "+(edge?(data.blocked.includes(id)?t("Contexto · ","Context · "):t("Directa · ","Direct · "))+relationText(edge)+" · "+weights.detail(edge):roleLabel(k)+" · "+(data.T[v]?.[en?1:0]||v)+" · "+qualifier(m)+" · "+id);
+  return "§"+e+" · "+(edge?((data.blocked.includes(id)||meta.hidden.includes(id))?t("Contexto · ","Context · "):t("Directa · ","Direct · "))+relationText(edge)+" · "+weights.detail(edge):roleLabel(k)+" · "+(data.T[v]?.[en?1:0]||v)+" · "+qualifier(m)+" · "+id);
  };
  const source=(id)=>{const d=byDoc.get(id);return d?d[0]+" · "+d[1]:id};
  const proofFilter=(value,change)=><label className="text-sm">{t("Evidencia de copresencia","Evidence of co-presence")}<select className={cls+" mt-1 w-full"} value={value} onChange={e=>change(e.target.value)}><option value="">{t("Todas","All")}</option>{Object.keys(catalog?.evidence44||{}).map(k=><option key={k} value={k}>{proofName(k)}</option>)}</select></label>;
