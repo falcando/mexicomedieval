@@ -1,12 +1,13 @@
 "use client";
 import {useMemo,useEffect,useState} from "react";
-import {weightLevels,weightInfo} from "./ponderacion";
+import {defaultWeight,integralWeightLabel,weightLevels,weightInfo} from "./ponderacion";
 import Link from "next/link";
 export default function AtlasView({model,slots}){
  const {edges,multipleCount,cases,section,scoped44,layers,historyCount,families,familyLabel,byId,activeNetwork,occ,catalog,matchesEntry,freq,pairKey,aff,groups44,layer,proof,sectionEdges,weights,directWeight,evidenceGrade,effect,gene,networkFamily,meta,kinshipStep,tab,scope,netEntry,data,strictMode,branch,collateral,query,norm,name,searchAlias,en,focusId,depth,projection,historical,weightMode,t,search,choose,cls,setClaim,err,people,docs,directTotal,componentCount,panel,setTab,lastMode,setTimeOnlySelected,setTimeGroup,setTimeQuery,setTimeEntry,setTimePage,btn,documentGroup,chooseSection,manuscriptSections,sectionEntries,unitFilter,unitLabel,manuscriptUnits,title,modes,setScale,setDirectWeight,setGrade,setEffect,setNetworkFamily,directCategories,setLayer,affiliationTypes,setBranch,setFreq,proofFilter,setProof,setWeightMode,setIncidence,setDocProjection,setNetEntry,source,setDepth,registerTitle,registerValue,changeRegister,phases,dating,setDating,temporalGroups,setStrictMode,example,clearNet,reset,selected,scale,descendantsOf,claim,describe,materialLabel,chronLabel,shownDoc,setDoc44,docList,docMembers,open44,total44,links36,entries36,chosen36,setEventEntry,layerLabel,reconciliation,proofName,q,setQ,setPage,searchHint,kind,setKind,setStatus,setVia,setPersonProof,setFamily,setTerm,setRole,categories,groupTitle,entry,setEntry,via,family,role,options,roleLabel,personProof,terms,term,referent,setReferent,referentOptions,status,modalityOptions,filtered,matches,page,setUnitFilter,sectionLabel,current,corpusName,sortDoc,renderFact,showTime}=model;
  const isSide=r=>meta.sub[r.edge?.[0]]==="collateral"||collateral(r)
  const [domainKey,subKey=""]=networkFamily.split(":")
  const subOptions=!domainKey?[]:Object.entries(meta.labels).filter(([key])=>edges.some(e=>meta.rows[e[0]]?.[4]===domainKey&&meta.sub[e[0]]===key)).map(([key,label])=>[key,label[en?1:0]])
+ const integral=!aff&&!occ&&directWeight===defaultWeight;
  const networkRows=useMemo(()=>{
   const rows=[];
   const add=(a,b,e,hub="",step=0,edge,kind,proof,ref)=>{
@@ -30,7 +31,7 @@ export default function AtlasView({model,slots}){
     for(const [x,y] of pairs)add(ids[x],ids[y],e,"§"+e+" · "+num,0,undefined,k,v,catalog?.groupRefs[i]);
    }
   }else { for(const edge of sectionEdges){
-   if(!weights.accepts(edge,directWeight,evidenceGrade,effect))continue;
+   if(!weights.accepts(edge,defaultWeight,evidenceGrade,effect))continue;
    const [,e,k]=edge,a=weights.node(edge[3]),b=weights.node(edge[4]);
    if(!matchesEntry(e))continue;
    if(!gene&&domainKey&&meta.rows[edge[0]]?.[4]!==domainKey)continue;
@@ -43,11 +44,12 @@ export default function AtlasView({model,slots}){
   }
   }
   return rows;
- },[weights,directWeight,evidenceGrade,effect,tab,scope,netEntry,byId,catalog,groups44,layer,proof,freq,sectionEdges,networkFamily,data]);
- const pool=useMemo(()=>strictMode&&!aff&&!occ?networkRows.filter(({edge})=>{
+ },[weights,evidenceGrade,effect,tab,scope,netEntry,byId,catalog,groups44,layer,proof,freq,sectionEdges,networkFamily,data]);
+ const eligiblePool=useMemo(()=>strictMode&&!aff&&!occ?networkRows.filter(({edge})=>{
    const row=edge&&meta.rows[edge[0]];
    return row?.[0]==="E"&&!["alegación","negado","eventual","cancelado","anulacion","revocado"].includes(row[5])
- }):networkRows,[strictMode,aff,occ,networkRows,meta])
+ }):networkRows,[strictMode,aff,occ,networkRows,meta]);
+ const pool=useMemo(()=>!aff&&!occ&&directWeight==="event"?eligiblePool.filter(({edge})=>edge&&weights.accepts(edge,"event","","")):eligiblePool,[aff,occ,directWeight,eligiblePool,weights]);
  const adj=useMemo(()=>{
   const index=new Map();
   function indexRow(id,row){if(!index.has(id))index.set(id,[]);index.get(id).push(row)}
@@ -105,8 +107,19 @@ export default function AtlasView({model,slots}){
  const pick=(id)=>{search("");choose(id)};
  const selectNet=(key,label,value,update,opts,all=t("Todas","All"))=><label className="min-w-0 text-sm">{label}<select data-net={key} className={cls+" mt-1 w-full min-w-0"} value={value} onChange={e=>{update(e.target.value);setClaim("")}}>{all&&<option value="">{all}</option>}{opts.map(([v,l])=><option key={v} value={v}>{l}</option>)}</select></label>;
  const lineWidth=(n)=>1.5+2.1*Math.log2(Math.max(n,1));
- const unitOfWeight=occ?t("entradas compartidas","shared entries"):aff?(weightMode==="document"?t("episodios documentales","documentary episodes"):t("acontecimientos compartidos","shared events")):weights.unit(directWeight);
- const weightOf=(items)=>aff||occ?new Set(items.map(r=>projected?historical(r.ref,weightMode):r.hub)).size:weights.count(items,directWeight);
+ const unitOfWeight=occ?t("entradas compartidas","shared entries"):aff?(weightMode==="document"?t("episodios documentales","documentary episodes"):t("acontecimientos compartidos","shared events")):integral?integralWeightLabel[en?1:0]:weights.unit(directWeight);
+ const weightOf=(items)=>aff||occ?new Set(items.map(r=>projected?historical(r.ref,weightMode):r.hub)).size:integral?null:weights.count(items,directWeight);
+ const inBranch=r=>!gene||!branch||(branch==="side")===isSide(r);
+ const allScopedRows=eligiblePool.filter(inBranch);
+ // All six measures use the same admissible evidence, even when event weighting hides a pair.
+ // Do not calculate a seventh measure or add the six totals.
+ const selectedDirectRows=!aff&&!occ&&segments.has(claim)?allScopedRows.filter(r=>pairKey(r.a,r.b)===claim):null;
+ const unlinkedEventRows=items=>items.filter(({edge})=>edge&&!meta.rows[edge[0]]?.[3]);
+ const measures=(items,scopeName)=><div className="my-2 grid gap-3 sm:grid-cols-3" data-integral-measures="" aria-label={scopeName}>
+  {weightLevels.map(([es,eng,keys])=><div key={es} className="min-w-0 rounded border border-outline-variant/40 p-3"><h4 className="font-semibold text-primary text-xs mb-2">{en?eng:es}</h4><dl className="space-y-2">{keys.map(k=><div key={k} className="flex flex-wrap items-baseline justify-between gap-x-2" data-measure={k}><dt className="text-sm">{weights.unit(k)}</dt><dd className="font-bold tabular-nums" data-measure-value="">{weights.count(items,k)}</dd></div>)}</dl></div>)}
+  {unlinkedEventRows(items).length>0&&<p className="sm:col-span-3 text-xs">{weights.count(unlinkedEventRows(items),"source")} {t("afirmaciones sin acontecimiento identificado; no cuentan como eventos. Esto no demuestra que ningún acontecimiento ocurriera.","assertions have no identified event and do not count as events. This does not establish that no event occurred.")}</p>}
+ </div>;
+ const selectedEvidence=selectedDirectRows||(segments.get(claim)?.items||links.filter(r=>r.hub===claim));
  const tabs=[["people",t("Personas y expedientes","People and dossiers")],["network",t("Redes","Networks")],["timeline",t("Cronología y composición","Chronology and composition")],["documents",t("Documentos","Documents")],["stats",t("Estadísticas","Statistics")],["method",t("Metodología","Methodology")],["sources",t("Fuentes y datos","Sources and data")]];
  const [copied,setCopied]=useState(false)
  const inventory=new Map()
@@ -174,7 +187,7 @@ export default function AtlasView({model,slots}){
  <div data-atlas-controls="" className="my-4 grid gap-3 sm:grid-cols-2">
  {!occ&&selectNet("mode",t("Tipo de relación","Relationship type"),gene?"network":tab,k=>{setTab(k);search("");setScale(1)},modes.slice(0,2),"")}
  {!aff&&!occ&&<>
- <label className="min-w-0 text-sm">{t("¿Qué queremos medir?","What do we want to measure?")}<select data-net="directWeight" aria-describedby="weight-explanation" className={cls+" mt-1 w-full min-w-0"} value={directWeight} onChange={e=>{setDirectWeight(e.target.value);setClaim("")}}>{weightLevels.map(([es,eng,keys])=><optgroup key={es} label={en?eng:es}>{keys.map(k=><option key={k} value={k}>{weights.unit(k)}</option>)}</optgroup>)}</select></label>
+ <label className="min-w-0 text-sm">{t("Medición y ponderación de los vínculos","Measurement and weighting of ties")}<select data-net="directWeight" aria-describedby="weight-explanation" className={cls+" mt-1 w-full min-w-0"} value={directWeight} onChange={e=>setDirectWeight(e.target.value)}><option value={defaultWeight}>{integralWeightLabel[en?1:0]}</option>{weightLevels.map(([es,eng,keys])=><optgroup key={es} label={en?eng:es}>{keys.map(k=><option key={k} value={k}>{weights.unit(k)}</option>)}</optgroup>)}</select></label>
  {selectNet("grade",t("Fundamento de la afirmación","Evidential basis"),evidenceGrade,setGrade,weights.grades)}
  {selectNet("effect",t("Eficacia jurídica documentada","Documented legal effect"),effect,setEffect,weights.effects)}
  </>}
@@ -196,17 +209,18 @@ export default function AtlasView({model,slots}){
  {!occ&&!aff&&<><label className="text-sm self-end flex items-center gap-2 py-2 min-h-11"><input type="checkbox" data-net="strict" checked={strictMode} onChange={e=>{setClaim("");setStrictMode(e.target.checked)}}/> {t("Solo red estricta","Strict network only")}</label>
 <div className="sm:col-span-2 text-sm leading-6 border-l-2 border-primary pl-3" data-weight-help="">
 {strictMode&&<p>{t("La red estricta conserva las formulaciones expresas y excluye alegaciones, negaciones, previsiones, cancelaciones, anulaciones y revocaciones. Una petición sigue siendo una petición.","The strict network retains explicit assertions and excludes allegations, denials, contingencies, cancellations, annulments and revocations. A request remains a request.")}</p>}
-<p id="weight-explanation" aria-live="polite" aria-atomic="true"><span className="block text-xs font-semibold text-primary">{weightLevels.find(g=>g[2].includes(directWeight))?.[en?1:0]} · {weights.unit(directWeight)}</span><strong>{weightInfo[directWeight][1][en?1:0]}</strong> {weightInfo[directWeight][2][en?1:0]} {t("El grosor de la línea no mide la intensidad social.","Line width does not measure social intensity.")}</p>
+<p id="weight-explanation" aria-live="polite" aria-atomic="true">{integral?<><strong>{integralWeightLabel[en?1:0]}</strong> · {t("Explore todos los vínculos admisibles de la selección. Las líneas tienen grosor uniforme; consulte por separado las seis medidas o seleccione una para ponderar el grafo.","Explore all eligible ties in the selection. Lines have uniform width; inspect the six measures separately or choose one to weight the graph.")}</>:<><span className="block text-xs font-semibold text-primary">{weightLevels.find(g=>g[2].includes(directWeight))?.[en?1:0]} · {weights.unit(directWeight)}</span><strong>{weightInfo[directWeight][1][en?1:0]}</strong> {weightInfo[directWeight][2][en?1:0]} {t("El grosor de la línea no mide la intensidad social.","Line width does not measure social intensity.")}</>}</p>
 <details><summary className="cursor-pointer text-primary underline">{example[0]}</summary>
 <p>{example[1]}</p>
-<button type="button" data-example="pair" className={btn} onClick={()=>{clearNet();reset();chooseSection("");choose(example[2]);setTab("network");setDirectWeight(directWeight)}}>{t("Ver ejemplo sin filtros","View unfiltered example")}</button></details></div></>}
+<button type="button" data-example="pair" className={btn} onClick={()=>{clearNet();reset();chooseSection("");choose(example[2]);setTab("network")}}>{t("Ver ejemplo sin filtros","View unfiltered example")}</button></details></div></>}
  </div>
  <button className={btn} onClick={()=>{clearNet();chooseSection("");setStrictMode(false)}}>{t("Quitar filtros","Clear filters")}</button>
  
  <p className="my-3 text-sm">{occ?t("Coincidir en una entrada no demuestra contacto ni copresencia. Cada par cuenta una vez por entrada.","Sharing an entry does not establish contact or co-presence. Each pair counts once per entry."):aff&&projection?(weightMode==="document"?t("Cada episodio documental cuenta una vez por pareja, aunque el acto se repita en otra entrada.","Each documentary episode counts once per pair, even if another entry repeats the act."):t("El grosor cuenta acontecimientos compartidos. Las versiones paralelas del mismo acto cuentan una vez según el criterio elegido. Seleccione una línea para comparar las fuentes. La afiliación por sí sola no demuestra copresencia física.","Line width counts shared events. Parallel accounts of the same act count once under the selected criterion. Select a line to compare sources. Affiliation alone does not establish physical co-presence.")):aff?t("Cada línea conecta a un actante con un episodio. Al proyectar la red se conservan solo las parejas respaldadas por sus papeles. La copresencia se evalúa por separado.","Each line connects an actor to an episode. The projection retains only pairs supported by their roles. Co-presence is assessed separately."):gene?t("Esta vista ordena por generación las filiaciones, los vínculos entre abuelos y nietos, entre hermanos y entre tíos y sobrinos que se pueden situar. Para consultar la afinidad o los grados inciertos, vuelva a la red de parentesco.","This view arranges identifiable parent–child, grandparent–grandchild, sibling and aunt or uncle relationships by generation. Return to the kinship network for affinity or uncertain degrees of kinship."):t("Seleccione un vínculo para consultar su dirección, formulación y fuente.","Select a tie to see its direction, wording and source.")}</p>
  {!aff&&!occ&&<div className="mb-3 rounded border border-outline-variant/40 p-3 text-sm" data-net="direct-count" aria-live="polite">
- <strong>{weights.unit(directWeight)} · {weightOf(pool.filter(r=>!gene||!branch||(branch==="side")===isSide(r)))}</strong>
- <p>{t("Total del ámbito filtrado antes de centrar la red. Pulse una línea para ver sus testimonios.","Filtered total before centring the network. Select a line to inspect its evidence.")}</p>
+ <strong>{integral?t("Medidas del ámbito filtrado","Measures of the filtered scope"):weights.unit(directWeight)+" · "+weightOf(pool.filter(inBranch))}</strong>
+ <p>{t("Total de unidades distintas del ámbito filtrado antes de centrar la red. Pulse una línea para ver sus testimonios.","Distinct units in the filtered scope before centring the network. Select a line to inspect its evidence.")}</p>
+ {integral&&measures(allScopedRows,t("Medidas del ámbito filtrado","Measures of the filtered scope"))}
  {directWeight==="family"&&<p>{t("Las entradas sin paralelo conocido cuentan provisionalmente por separado. La independencia no está demostrada.","Entries without a known parallel count separately on a provisional basis. Independence is not established.")}</p>}
  {directWeight==="event"&&<p>{t("Se muestran solo los vínculos con episodio identificado. La genealogía puede quedar vacía.","Only ties with an identified episode are shown. The genealogy may be empty.")}</p>}
  </div>}
@@ -224,7 +238,7 @@ export default function AtlasView({model,slots}){
   const parent=descendants.size===1;
   const child=parent?[...descendants][0]:"";
   const side=child===b ? .66 : .34;
-  return <g key={k} data-weight={weight} data-pair={k} role="button" tabIndex={0} aria-label={labelNode(a)+" / "+labelNode(b)+" · "+weight} onKeyDown={e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();setClaim(k)}}} className="cursor-pointer outline-none focus-visible:outline-2 focus-visible:outline-primary" onClick={()=>setClaim(k)}><title>{labelNode(a)+" / "+labelNode(b)+" · "+weight}</title><path d={path} stroke="transparent" vectorEffect="non-scaling-stroke" strokeWidth={18} fill="none"/><path d={path} stroke={claim===k?"#bd4a1a":occ?"#69768c":aff?"#337970":"#65365c"} strokeWidth={lineWidth(weight)} opacity={claim===k?1:projected?(segments.has(claim) ? 0.24 : visible.size>16 ? .35 : .66):.62} strokeDasharray={occ||items.some(r=>r.edge&&meta.sub[r.edge[0]]==="spouse")?"5 4":undefined} fill="none"/>{parent&&(gene||p.x!==z.x)&&<circle cx={p.x+(z.x-p.x)*side} cy={p.y+(z.y-p.y)*side} r="4" fill="#65365c"/>}</g>
+  return <g key={k} data-weight={integral?undefined:weight} data-pair={k} role="button" tabIndex={0} aria-label={labelNode(a)+" / "+labelNode(b)+(integral?"":" · "+weight)} onKeyDown={e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();setClaim(k)}}} className="cursor-pointer outline-none focus-visible:outline-2 focus-visible:outline-primary" onClick={()=>setClaim(k)}><title>{labelNode(a)+" / "+labelNode(b)+(integral?"":" · "+weight)}</title><path d={path} stroke="transparent" vectorEffect="non-scaling-stroke" strokeWidth={18} fill="none"/><path d={path} stroke={claim===k?"#bd4a1a":occ?"#69768c":aff?"#337970":"#65365c"} strokeWidth={integral?1.5:lineWidth(weight)} opacity={claim===k?1:projected?(segments.has(claim) ? 0.24 : visible.size>16 ? .35 : .66):.62} strokeDasharray={occ||items.some(r=>r.edge&&meta.sub[r.edge[0]]==="spouse")?"5 4":undefined} fill="none"/>{parent&&(gene||p.x!==z.x)&&<circle cx={p.x+(z.x-p.x)*side} cy={p.y+(z.y-p.y)*side} r="4" fill="#65365c"/>}</g>
  })}
  {[...visible,...(bip?hubs:[])].map(id=>{
   const {x,y}=point(id),actor=visible.has(id),label=labelNode(id),action=()=>actor?pick(id):setClaim(id);
@@ -237,11 +251,11 @@ export default function AtlasView({model,slots}){
   <text textAnchor="middle" y={actor?-2:4} fontSize="12" fill={id===focusId?"white":"#31122e"}>{label.length>23?label.slice(0,21)+"…":label}</text>{actor&&<text textAnchor="middle" y="11" fontSize="10" fill={id===focusId?"white":"#65495e"}>§{byId.get(id)?.[2].split(",")[0]}</text>}</>}</g>
  })}
  </svg></div>
- {!bip&&<div className="my-3 flex flex-wrap items-center gap-3 text-xs" data-net="legend"><span>{t("Grosor según el número de ","Line width by number of ")}{unitOfWeight}</span>
- {[1,2,3,5].map(n=><span key={n} className="inline-flex items-center gap-1"><svg width="33" height="12" aria-hidden="true"><path d="M0 6H33" stroke={occ?"#69768c":aff?"#337970":"#65365c"} strokeWidth={lineWidth(n)} strokeDasharray={occ?"5 4":undefined}/></svg>{n}</span>)}</div>}
+ {!bip&&<div className="my-3 flex flex-wrap items-center gap-3 text-xs" data-net="legend">{integral?<span className="inline-flex items-center gap-2"><svg width="33" height="12" aria-hidden="true"><path d="M0 6H33" stroke="#65365c" strokeWidth="1.5"/></svg>{t("Grosor uniforme · sin ponderación cuantitativa","Uniform line width · no quantitative weighting")}</span>:<><span>{t("Grosor según el número de ","Line width by number of ")}{unitOfWeight}</span>
+ {[1,2,3,5].map(n=><span key={n} className="inline-flex items-center gap-1"><svg width="33" height="12" aria-hidden="true"><path d="M0 6H33" stroke={occ?"#69768c":aff?"#337970":"#65365c"} strokeWidth={lineWidth(n)} strokeDasharray={occ?"5 4":undefined}/></svg>{n}</span>)}</>}</div>}
  {!aff&&!occ&&<p className="mt-2 text-xs">{t("El punto, cuando aparece, señala al descendiente. El trazo discontinuo señala una referencia conyugal. Consulte su fundamento y su eficacia antes de interpretar el vínculo.","A dot, where shown, marks the descendant. A dashed line indicates a conjugal reference. Check the evidence and legal effect before interpreting the tie.")}</p>}
  <p className="mt-2 text-xs">{t("Pulse un nombre para centrar la red. Pulse una línea para ver la evidencia.","Select a name to centre the network or a line to inspect the evidence.")}</p>
-{claim&&<div className="my-3 max-h-64 overflow-auto bg-primary/5 p-3 text-sm" aria-live="polite">{!bip&&segments.has(claim)&&<p className="font-bold">{t("Peso","Weight")} · {weightOf(segments.get(claim).items)}{projected&&<> · {t("Episodios documentales","Documentary episodes")} · {new Set(segments.get(claim).items.map(r=>r.hub)).size}</>}</p>}{(segments.get(claim)?.items||links.filter(r=>r.hub===claim)).map((r,i)=><p key={i} className="mb-2">{describe(r)} · {source(r.e)} · {materialLabel(r.e)} {chronLabel(r.e)}</p>)}</div>}
+{claim&&<div className="my-3 max-h-96 overflow-auto bg-primary/5 p-3 text-sm" aria-live="polite">{!bip&&segments.has(claim)&&<p className="font-bold">{integral?t("Vínculo seleccionado","Selected tie"):t("Peso","Weight")+" · "+weightOf(segments.get(claim).items)}{projected&&<> · {t("Episodios documentales","Documentary episodes")} · {new Set(segments.get(claim).items.map(r=>r.hub)).size}</>}</p>}{selectedDirectRows&&<><p>{labelNode(segments.get(claim).a)} / {labelNode(segments.get(claim).b)}</p>{measures(selectedDirectRows,t("Medidas del vínculo seleccionado","Measures of the selected tie"))}<p className="mb-2 text-xs">{t("Medidas de las afirmaciones admisibles de la pareja bajo los filtros vigentes, independientemente de la ponderación elegida.","Measures of eligible statements for the pair under the current filters, regardless of the selected weighting.")}</p></>}{!aff&&!occ&&!segments.has(claim)&&<p>{t("El vínculo seleccionado no está visible con la medida o ámbito actual. Puede volver a la vista integral.","The selected tie is not visible with the current measure or scope. Return to the integrated view.")}</p>}{selectedEvidence.map((r,i)=><p key={i} className="mb-2">{describe(r)} · {source(r.e)} · {materialLabel(r.e)} {chronLabel(r.e)}</p>)}</div>}
  <details className="my-4 text-sm"><summary className="cursor-pointer font-bold">{occ?t("Tabla de coincidencias","Co-occurrence table"):t("Tabla de vínculos visibles","Visible ties table")}</summary>
  {links.map((r,i)=><button key={i} className="block border-b py-2 text-left text-primary" onClick={()=>setClaim(bip?r.hub:pairKey(r.a,r.b))}>{describe(r)} · {source(r.e)}</button>)}</details>
  </>}
