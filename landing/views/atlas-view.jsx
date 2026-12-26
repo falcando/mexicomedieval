@@ -4,6 +4,7 @@ import {weightLevels,weightInfo} from "./ponderacion";
 import Link from "next/link";
 export default function AtlasView({model,slots}){
  const {edges,multipleCount,cases,section,scoped44,layers,historyCount,families,familyLabel,byId,activeNetwork,occ,catalog,matchesEntry,freq,pairKey,aff,groups44,layer,proof,sectionEdges,weights,directWeight,evidenceGrade,effect,gene,networkFamily,meta,kinshipStep,tab,scope,netEntry,data,strictMode,branch,collateral,query,norm,name,searchAlias,en,focusId,depth,projection,historical,weightMode,t,search,choose,cls,setClaim,err,people,docs,directTotal,componentCount,panel,setTab,lastMode,setTimeOnlySelected,setTimeGroup,setTimeQuery,setTimeEntry,setTimePage,btn,documentGroup,chooseSection,manuscriptSections,sectionEntries,unitFilter,unitLabel,manuscriptUnits,title,modes,setScale,setDirectWeight,setGrade,setEffect,setNetworkFamily,directCategories,setLayer,affiliationTypes,setBranch,setFreq,proofFilter,setProof,setWeightMode,setIncidence,setDocProjection,setNetEntry,source,setDepth,registerTitle,registerValue,changeRegister,phases,dating,setDating,temporalGroups,setStrictMode,example,clearNet,reset,selected,scale,descendantsOf,claim,describe,materialLabel,chronLabel,shownDoc,setDoc44,docList,docMembers,open44,total44,links36,entries36,chosen36,setEventEntry,layerLabel,reconciliation,proofName,q,setQ,setPage,searchHint,kind,setKind,setStatus,setVia,setPersonProof,setFamily,setTerm,setRole,categories,groupTitle,entry,setEntry,via,family,role,options,roleLabel,personProof,terms,term,referent,setReferent,referentOptions,status,modalityOptions,filtered,matches,page,setUnitFilter,sectionLabel,current,corpusName,sortDoc,renderFact,showTime}=model;
+ const isSide=r=>meta.sub[r.edge?.[0]]==="collateral"||collateral(r)
  const [domainKey,subKey=""]=networkFamily.split(":")
  const subOptions=!domainKey?[]:Object.entries(meta.labels).filter(([key])=>edges.some(e=>meta.rows[e[0]]?.[4]===domainKey&&meta.sub[e[0]]===key)).map(([key,label])=>[key,label[en?1:0]])
  const networkRows=useMemo(()=>{
@@ -37,8 +38,8 @@ export default function AtlasView({model,slots}){
    if(gene&&meta.rows[edge[0]]?.[4]!=="kin")continue;
    if(!gene){add(a,b,e,"",0,edge);continue}
 
-   const step=kinshipStep(k);
-   if(step!==undefined)add(step<0?b:a,step<0?a:b,e,"",Math.abs(step),edge);
+   const step=Object.prototype.hasOwnProperty.call(meta.steps||{},edge[0])?meta.steps[edge[0]]:kinshipStep(k);
+   if(step!=null)add(step<0?b:a,step<0?a:b,e,"",Math.abs(step),edge);
   }
   }
   return rows;
@@ -51,7 +52,7 @@ export default function AtlasView({model,slots}){
   const index=new Map();
   function indexRow(id,row){if(!index.has(id))index.set(id,[]);index.get(id).push(row)}
   for(const r of pool){
-   if(gene&&branch&&(branch==="side")!==collateral(r))continue;
+   if(gene&&branch&&(branch==="side")!==isSide(r))continue;
    if(!gene||branch!=="up")indexRow(r.a,r);
    if(!gene||branch!=="down")indexRow(r.b,r);
   }
@@ -68,7 +69,7 @@ export default function AtlasView({model,slots}){
   }
  }
  const visible=new Set([...hops.keys()].slice(0,90)),bip=(aff||occ)&&!projection;
- const links=pool.filter(r=>visible.has(r.a)&&visible.has(r.b)&&(!gene||!branch||(branch==="side")===collateral(r)));
+ const links=pool.filter(r=>visible.has(r.a)&&visible.has(r.b)&&(!gene||!branch||(branch==="side")===isSide(r)));
  const hubs=[...new Set(links.map(r=>r.hub))].filter(Boolean);
  const segments=new Map();
  const segment=(a,b,r)=>{
@@ -204,7 +205,7 @@ export default function AtlasView({model,slots}){
  
  <p className="my-3 text-sm">{occ?t("Coincidir en una entrada no demuestra contacto ni copresencia. Cada par cuenta una vez por entrada.","Sharing an entry does not establish contact or co-presence. Each pair counts once per entry."):aff&&projection?(weightMode==="document"?t("Cada episodio documental cuenta una vez por pareja, aunque el acto se repita en otra entrada.","Each documentary episode counts once per pair, even if another entry repeats the act."):t("El grosor cuenta acontecimientos compartidos. Las versiones paralelas del mismo acto cuentan una vez según el criterio elegido. Seleccione una línea para comparar las fuentes. La afiliación por sí sola no demuestra copresencia física.","Line width counts shared events. Parallel accounts of the same act count once under the selected criterion. Select a line to compare sources. Affiliation alone does not establish physical co-presence.")):aff?t("Cada línea conecta a un actante con un episodio. Al proyectar la red se conservan solo las parejas respaldadas por sus papeles. La copresencia se evalúa por separado.","Each line connects an actor to an episode. The projection retains only pairs supported by their roles. Co-presence is assessed separately."):gene?t("Esta vista ordena por generación las filiaciones, los vínculos entre abuelos y nietos, entre hermanos y entre tíos y sobrinos que se pueden situar. Para consultar la afinidad o los grados inciertos, vuelva a la red de parentesco.","This view arranges identifiable parent–child, grandparent–grandchild, sibling and aunt or uncle relationships by generation. Return to the kinship network for affinity or uncertain degrees of kinship."):t("Seleccione un vínculo para consultar su dirección, formulación y fuente.","Select a tie to see its direction, wording and source.")}</p>
  {!aff&&!occ&&<div className="mb-3 rounded border border-outline-variant/40 p-3 text-sm" data-net="direct-count" aria-live="polite">
- <strong>{weights.unit(directWeight)} · {weightOf(pool.filter(r=>!gene||!branch||(branch==="side")===collateral(r)))}</strong>
+ <strong>{weights.unit(directWeight)} · {weightOf(pool.filter(r=>!gene||!branch||(branch==="side")===isSide(r)))}</strong>
  <p>{t("Total del ámbito filtrado antes de centrar la red. Pulse una línea para ver sus testimonios.","Filtered total before centring the network. Select a line to inspect its evidence.")}</p>
  {directWeight==="family"&&<p>{t("Las entradas sin paralelo conocido cuentan provisionalmente por separado. La independencia no está demostrada.","Entries without a known parallel count separately on a provisional basis. Independence is not established.")}</p>}
  {directWeight==="event"&&<p>{t("Se muestran solo los vínculos con episodio identificado. La genealogía puede quedar vacía.","Only ties with an identified episode are shown. The genealogy may be empty.")}</p>}
