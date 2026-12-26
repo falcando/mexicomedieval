@@ -394,7 +394,7 @@ function revise61(d:Data){
  d.X.f8533=[["Lu tenni, lu fusticai, ’nde lu iettai. La corona pide el juramento del servu de clesia. Petru responde en primera persona, lo que sugiere que era ese servu.","Lu tenni, lu fusticai, ’nde lu iettai. The corona calls for the oath of the servu de clesia. Petru answers in the first person, suggesting that he was that servu."]]
  d.X.f8212=[["Parthone de Maria Flaca. Véase §318. La adquisición de bienes por Maria no determina si era libre o serva.","Parthone de Maria Flaca. See §318. Maria’s acquisition of property does not establish whether she was free or a serva."]]
  d.X.f8793=[["El §85 distingue cuotas y jornadas. Menciona dos días en Iusta de Vare y dos en su hijo Ianne.","§85 distinguishes shares from days. It specifies two days in Iusta de Vare and two in her son Ianne."]]
- if(d.R.length!==3028||d.R.filter(r=>meta.rows[r[0]]).length!==2834)throw Error("Silki R61")
+ if(d.R.length!==3028||d.R.filter(r=>meta.rows[r[0]]).length!==2839)throw Error("Silki R61")
  const bonus="s6e184",key="share184",giver="SP-184.2",elene="SP-184.5"
  d.N["SP-184.u2"]=["Ankilla de la promesa · probablemente Elene Thinnogesa","Ankilla in the promise · probably Elene Thinnogesa"]
  d.V[key]=["promete una cuota equivalente a la de un hijo a","promises a share equivalent to that of a son to"]
@@ -473,6 +473,19 @@ function revise61(d:Data){
    target[2]=Array.from(new Set([...target[2].split(","),"397"])).sort((a,b)=>Number(a)-Number(b)).join(",")
  }
  d.P=d.P.filter(p=>!equiv397[p[0]])
+ const sanctu109=people.get("I109.165")!
+ const local109="LOC24.109.Petru_sin_desambiguar"
+ for(const r of d.R)if(r[0]==="f9778")r[4]=sanctu109[0]
+ for(const f of people.get("SP-109.5")![4])if(f[5]==="f9778")f[3]=sanctu109[0]
+ sanctu109[4].push(...people.get(local109)![4]);sanctu109[3]=sanctu109[4].length
+ d.P=d.P.filter(p=>p[0]!==local109)
+ d.N[sanctu109[0]]=["Sanctu Petru de Silki","Sanctu Petru de Silki"]
+ annotate7("f9778",["In Balsamu aveat Petru iii pedes. Petru se identifica probablemente con Sanctu Petru por el contexto y el paralelo de §110. Las otras dos iglesias comparten un solo cuarto.","In Balsamu aveat Petru iii pedes. The context and §110 suggest that Petru refers to Sanctu Petru. The two other churches share one quarter."])
+ annotate7("f8351",["Latus dessu fiiu Istefane se interpreta como la mitad del hijo de Inbenia, Istefane. El nombre está en aposición, como en §§20, 184, 199, 315 y 347.","Latus dessu fiiu Istefane is read as a half-share in Inbenia’s son Istefane. The name stands in apposition, as in §§20, 184, 199, 315 and 347."])
+ annotate7("f9393",["Kertait mecu identifica al adversario. El obispo recibe a los cinco descendientes de Suvia.","Kertait mecu identifies the opposing party. The bishop receives all five children of Suvia."])
+ annotate7("f9292",["Turiu adelanta media libra. La obligación de Frevari no acredita un segundo pago en plata.","Turiu advances half a pound. Frevari’s obligation does not establish a second payment in silver."])
+ annotate7("f8875",["La libertad de Iorgia figura como alegato. La dispensa del juramento precede a la victoria sobre la condición de los hijos.","Iorgia’s freedom is asserted in a plea. The oath is waived before the victory concerning the children’s status."])
+ add7("s942","42","SX-42.6","SX-42.1",["Mi los torrait indica restitución tras el primer litigio. Antes se había negado la entrega. La segunda devolución incluye a la prole.","Mi los torrait records restitution following the first dispute. An initial request had been refused. The second return includes the children."])
 
 }
 export default function SilkiAtlasPage(){
