@@ -1,4 +1,5 @@
 "use client";
+import {defaultWeight} from "./ponderacion";
 import AtlasView from "./atlas-view";
 import projection from "./bonarcado.json";
 import {engine,Guide,familiesRF,normaliseRF,type Projection} from "./ponderacion";
@@ -340,13 +341,13 @@ export default function BonarcadoAtlasPage(){
  const activeNetwork=modes.some(([id])=>id===tab),gene=tab==="genealogy",aff=tab==="affiliation",occ=tab==="occurrence";
  const focusId=aff||occ?selected:weights.node(selected);
  const [weightMode,setWeightMode]=useState("history");
- const [directWeight,setDirectWeight]=useState("source");
+ const [directWeight,setDirectWeight]=useState(String(defaultWeight));
  const [evidenceGrade,setGrade]=useState(""),[effect,setEffect]=useState("");
  const [lastMode,remember]=useState("network"),[netEntry,setNetEntry]=useState(""),[dating,setDating]=useState(""),[branch,setBranch]=useState(""),[freq,setFreq]=useState(1),[showIncidence,setIncidence]=useState(false),[docProjection,setDocProjection]=useState(false),[query,search]=useState("");
  const projection=aff?!showIncidence:docProjection;
  useEffect(()=>{if(activeNetwork&&!occ)remember(tab)},[activeNetwork,tab,occ]);
  const [strictMode,setStrictMode]=useState(false);
- const clearNet=()=>{setStrictMode(false);setDirectWeight("source");setGrade("");setEffect("");setWeightMode("history");setNetEntry("");setDating("");setBranch("");setFreq(1);setProof("");setLayer("");setNetworkFamily("");setClaim("");search("");setScale(1);setDepth(1)};
+ const clearNet=()=>{setStrictMode(false);setDirectWeight(defaultWeight);setGrade("");setEffect("");setWeightMode("history");setNetEntry("");setDating("");setBranch("");setFreq(1);setProof("");setLayer("");setNetworkFamily("");setClaim("");search("");setScale(1);setDepth(1)};
 
  const phases=manuscriptUnits.map(u=>[u.id,unitLabel(u,en)]);
  const scope=useMemo(()=>new Set([...sectionEntries].filter(e=>(!dating||temporalGroup(byTime.get(e))===dating))),[sectionEntries,dating,byTime]);

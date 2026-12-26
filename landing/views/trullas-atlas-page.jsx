@@ -1,4 +1,5 @@
 "use client";
+import {defaultWeight,WeightGuide} from "./ponderacion";
 import AtlasView from "./atlas-view";
 import {useState,useMemo,useEffect} from "react";
 import {useTranslations} from "@/components/i18n/LocaleProvider";
@@ -21,22 +22,13 @@ const temporalGroups=[["context","Marco documental","Documentary context"],["lim
 const temporalGroup=h=>h?.[1]||"context";
 const forwardDescent=new Set(["padre","madre"]);
 const reverseDescent=k=>["hijo","hija","hijas","descendiente","descendiente de"].includes(k);
-const units={
- source:["Afirmaciones","Assertions"],entry:["Entradas","Entries"],family:["Grupos documentales","Documentary groups"],unique:["Vínculos reconstruidos","Reconstructed ties"],event:["Acontecimientos identificados","Identified events"],multi:["Dimensiones de la relación","Relationship dimensions"]
-}
+
 function Guide({en,bon}){
  const t=(a,b)=>en?b:a
  return <section data-method="direct-weight" className="mt-5 border-t border-outline-variant/50 pt-4 leading-7">
  <h3 className="font-headline text-lg font-bold text-primary">{t("Qué mide una línea de la red","What a network line measures")}</h3>
  <p className="mt-3">{t("Cada línea reúne dos actantes. Primero se filtran los testimonios por ámbito documental, cronología y calificación. Después se cuentan las unidades distintas dentro de la pareja. Al pulsar la línea se pueden leer todos los respaldos seleccionados. El total anterior a la elección del actante cuenta las unidades distintas del conjunto filtrado. Un acontecimiento con varios participantes puede sostener varias líneas.","Each line joins two actors. Documentary scope, chronology and evidential filters apply before distinct units are counted for each pair. Select a line to inspect all matching statements. The total before choosing an actor counts distinct units across the filtered selection. One event can support several lines.")}</p>
- <ol className="my-3 list-decimal space-y-2 pl-6">{Object.keys(units).map((k,i)=><li key={k}><strong>{units[k][en?1:0]}</strong> · {[
- t("Cada afirmación relacional admisible cuenta una vez, aunque otra versión la repita.","Each eligible relational assertion counts once, including repetitions in other accounts."),
- t("Cada entrada cuenta una vez, aunque formule varias afirmaciones.","Each entry counts once, even if it contains several assertions."),
- t("F agrupa versiones concordantes. Una entrada sin paralelo establecido forma una unidad provisional. El resultado aproxima el número de tradiciones independientes. La independencia exige crítica de transmisión.","F groups parallel accounts. An entry without an established parallel forms a provisional unit. This approximates the number of independent traditions. Independence requires an assessment of transmission."),
- t("R reúne formulaciones equivalentes atendiendo a participantes, dirección, objeto y fase. Las identificaciones probables nuevas se mantienen aparte. Dos propiedades o dos cuotas sucesivas pueden dar lugar a relaciones distintas.","R groups equivalent statements by participants, direction, object and phase. New tentative identifications remain separate. Distinct assets or successive shares may represent different ties."),
- t("E cuenta episodios identificados o reconstruidos a partir de los papeles y del pasaje. Quedan fuera los vínculos sin episodio identificable. La filiación, por sí sola, no fecha un nacimiento. La cobertura varía según la fuente.","E counts episodes identified or reconstructed from roles and passage context. Ties without an identifiable episode are excluded. A statement of parentage alone cannot date a birth. Coverage varies by source."),
- t("Cada dimensión relacional representada cuenta una vez. Parentesco y dependencia aportan dos dimensiones aunque se reiteren en muchos pasajes.","Each represented relationship dimension counts once. Kinship and dependency contribute two dimensions however often they recur.")
- ][i]}</li>)}</ol>
+ <WeightGuide en={en}/>
  <p>{t("Un testimonio expreso recoge lo que afirma el texto. Una inferencia se apoya en el contexto. Probable señala una lectura preferente y posible una alternativa admisible. Controvertido identifica versiones en disputa. La falta de fundamento suficiente se indica aparte. La calificación procede de dictámenes y de una clasificación asistida de las modalidades documentales. La marca de eficacia es independiente y su ausencia no acredita ejecución. Una cuota sobre una persona y una prestación de trabajo se registran por separado.","Explicit records what the text states. An inference rests on context. Probable indicates a preferred reading and possible a viable alternative. Disputed flags conflicting accounts. Insufficient grounds are marked separately. Grades derive from historical assessments and assisted classification of documentary wording. Effect is flagged separately. An unflagged statement does not prove performance. Shares in a person and labour obligations are recorded separately.")}</p>
  <h4 className="mt-4 font-bold">{t("Eficacia jurídica y alcance de la prueba","Legal effect and scope of evidence")}</h4>
  <p>{t("El filtro distingue lo pedido o alegado, la tramitación, el consentimiento, el fallo y la disposición o ejecución que el relato atribuye a las partes. Una orden de restituir no prueba la entrega. Una obligación futura puede haberse pactado sin que conste su cumplimiento. La cancelación de un testimonio y la revocación del negocio se codifican por separado. El parentesco y los estados descritos no constituyen actos por sí solos.","The filter distinguishes requests and claims, procedural steps, consent, rulings and reported dispositions or performance. A restitution order does not establish delivery. A future obligation may be agreed without evidence of performance. Cancellation of a record and revocation of a transaction are coded separately. Kinship and reported status are not events in themselves.")}</p>
@@ -84,7 +76,7 @@ export default function TrullasAtlasPage(){
  
  const terms=Array.from(new Set(people.flatMap(p=>p[4].filter(f=>f[0]==="A"&&f[2]===role).map(f=>f[3])))).sort();
  const sectionEntries=useMemo(()=>new Set(docs.filter(d=>(!section||d[2]===section)&&(!unitFilter||data?.U[d[0]]?.includes(unitFilter))).map(d=>d[0])),[data,docs,section,unitFilter]);
- const [directWeight,setDirectWeight]=useState("source"); const sectionEdges=useMemo(()=>edges.filter(e=>sectionEntries.has(e[1])),[edges,sectionEntries]);
+ const [directWeight,setDirectWeight]=useState(String(defaultWeight)); const sectionEdges=useMemo(()=>edges.filter(e=>sectionEntries.has(e[1])),[edges,sectionEntries]);
  const [evidenceGrade,setGrade]=useState(""),[effect,setEffect]=useState("");
 
  const name=id=>data?.N[id]?.[en?1:0]||id;
@@ -141,7 +133,7 @@ return <details className="my-2 text-xs"><summary>{t("Seis temporalidades","Six 
  const [lastMode,remember]=useState("network"),[netEntry,setNetEntry]=useState(""),[period,setPeriod]=useState(""),[dating,setDating]=useState(""),[branch,setBranch]=useState(""),[freq,setFreq]=useState(1),[showIncidence,setIncidence]=useState(false),[docProjection,setDocProjection]=useState(false),[query,search]=useState("");
  const projection=aff?!showIncidence:docProjection;
  useEffect(()=>{if(activeNetwork&&!occ)remember(tab)},[activeNetwork,tab,occ]);
- const clearNet=()=>{setStrictMode(false);setDirectWeight("source");setGrade("");setEffect("");setWeightMode("history");setNetEntry("");setPeriod("");setDating("");setBranch("");setFreq(1);setProof("");setLayer("");setNetworkFamily("");setClaim("");search("");setScale(1);setDepth(1)};
+ const clearNet=()=>{setStrictMode(false);setDirectWeight(defaultWeight);setGrade("");setEffect("");setWeightMode("history");setNetEntry("");setPeriod("");setDating("");setBranch("");setFreq(1);setProof("");setLayer("");setNetworkFamily("");setClaim("");search("");setScale(1);setDepth(1)};
 
  const phases=manuscriptUnits.map(u=>[u.id,unitLabel(u,en)]);
  const scope=useMemo(()=>new Set([...sectionEntries].filter(e=>(!dating||temporalGroup(byTime.get(e))===dating)&&(!period||raw.U[e].includes(period)))),[sectionEntries,period,dating,byTime]);

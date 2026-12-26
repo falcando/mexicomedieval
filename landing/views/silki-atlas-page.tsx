@@ -1,4 +1,5 @@
 "use client";
+import {defaultWeight} from "./ponderacion";
 import AtlasView from "./atlas-view";
 import projection from "./silki.json";
 import {engine,Guide,familiesRF,normaliseRF,type Projection} from "./ponderacion";
@@ -445,7 +446,7 @@ export default function SilkiAtlasPage(){
  
  const terms=Array.from(new Set(people.flatMap(p=>p[4].filter(f=>f[0]==="A"&&f[2]===role).map(f=>f[3])))).sort();
  const sectionEntries=useMemo(()=>new Set(docs.filter(d=>(!section||d[2]===section)&&(!unitFilter||data?.U[d[0]]?.includes(unitFilter))).map(d=>d[0])),[data,docs,section,unitFilter]);
- const [directWeight,setDirectWeight]=useState("source"); const sectionEdges=useMemo(()=>edges.filter(e=>sectionEntries.has(e[1])),[edges,sectionEntries]);
+ const [directWeight,setDirectWeight]=useState(String(defaultWeight)); const sectionEdges=useMemo(()=>edges.filter(e=>sectionEntries.has(e[1])),[edges,sectionEntries]);
  const [evidenceGrade,setGrade]=useState(""),[effect,setEffect]=useState("");
  const name=(id:string)=>{
  if(data?.N[id])return data.N[id][en?1:0];
@@ -509,7 +510,7 @@ export default function SilkiAtlasPage(){
  const projection=aff?!showIncidence:docProjection;
  useEffect(()=>{if(activeNetwork&&!occ)remember(tab)},[activeNetwork,tab,occ]);
  const [strictMode,setStrictMode]=useState(false);
- const clearNet=()=>{setStrictMode(false);setDirectWeight("source");setGrade("");setEffect("");setWeightMode("history");setNetEntry("");setPeriod("");setDating("");setBranch("");setFreq(1);setProof("");setLayer("");setNetworkFamily("");setClaim("");search("");setScale(1);setDepth(1)};
+ const clearNet=()=>{setStrictMode(false);setDirectWeight(defaultWeight);setGrade("");setEffect("");setWeightMode("history");setNetEntry("");setPeriod("");setDating("");setBranch("");setFreq(1);setProof("");setLayer("");setNetworkFamily("");setClaim("");search("");setScale(1);setDepth(1)};
  const phases=[["fragment",t("San Pedro · antepuesto, primera mitad del XIII","St Peter · prefixed, first half of 13th c.")],["CSP1",t("San Pedro · renovación iniciada en 1147–54 y continuaciones","St Peter · renewal begun in 1147–54 and additions")],["CSM","Sancta Maria de Cotronianu · c. 1147–54"],["CSQ","Sanctu Imbiricu de Sauren · 1154–70"],["CSP2",t("San Pedro · nuevo registro desde 1180","St Peter · new register from 1180")]];
  const scope=useMemo(()=>new Set([...sectionEntries].filter(e=>(!dating||temporalGroup(byTime.get(e))===dating)&&(!period||data?.U[e]?.some(id=>(id==="F1"?"fragment":manuscriptUnits.find(u=>u.id===id)?.register)===period)))),[sectionEntries,dating,period,byTime,data]);
  const matchesEntry=(e:string)=>scope.has(e)&&(!netEntry||e===netEntry);

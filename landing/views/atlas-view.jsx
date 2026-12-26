@@ -1,5 +1,6 @@
 "use client";
 import {useMemo,useEffect,useState} from "react";
+import {weightLevels,weightInfo} from "./ponderacion";
 import Link from "next/link";
 export default function AtlasView({model,slots}){
  const {multipleCount,cases,section,scoped44,layers,historyCount,families,familyLabel,byId,activeNetwork,occ,catalog,matchesEntry,freq,pairKey,aff,groups44,layer,proof,sectionEdges,weights,directWeight,evidenceGrade,effect,gene,networkFamily,meta,kinshipStep,tab,scope,netEntry,data,strictMode,branch,collateral,query,norm,name,searchAlias,en,focusId,depth,projection,historical,weightMode,t,search,choose,cls,setClaim,err,people,docs,directTotal,componentCount,panel,setTab,lastMode,setTimeOnlySelected,setTimeGroup,setTimeQuery,setTimeEntry,setTimePage,btn,documentGroup,chooseSection,manuscriptSections,sectionEntries,unitFilter,unitLabel,manuscriptUnits,title,modes,setScale,setDirectWeight,setGrade,setEffect,setNetworkFamily,directCategories,setLayer,affiliationTypes,setBranch,setFreq,proofFilter,setProof,setWeightMode,setIncidence,setDocProjection,setNetEntry,source,setDepth,registerTitle,registerValue,changeRegister,phases,dating,setDating,temporalGroups,setStrictMode,example,clearNet,reset,selected,scale,descendantsOf,claim,describe,materialLabel,chronLabel,shownDoc,setDoc44,docList,docMembers,open44,total44,links36,entries36,chosen36,setEventEntry,layerLabel,reconciliation,proofName,q,setQ,setPage,searchHint,kind,setKind,setStatus,setVia,setPersonProof,setFamily,setTerm,setRole,categories,groupTitle,entry,setEntry,via,family,role,options,roleLabel,personProof,terms,term,referent,setReferent,referentOptions,status,modalityOptions,filtered,matches,page,setUnitFilter,sectionLabel,current,corpusName,sortDoc,renderFact,showTime}=model;
@@ -168,7 +169,7 @@ export default function AtlasView({model,slots}){
  <div data-atlas-controls="" className="my-4 grid gap-3 sm:grid-cols-2">
  {!occ&&selectNet("mode",t("Tipo de relación","Relationship type"),gene?"network":tab,k=>{setTab(k);search("");setScale(1)},modes.slice(0,2),"")}
  {!aff&&!occ&&<>
- {selectNet("directWeight",t("Unidad de ponderación","Weighting unit"),directWeight,setDirectWeight,weights.units,"")}
+ <label className="min-w-0 text-sm">{t("¿Qué queremos medir?","What do we want to measure?")}<select data-net="directWeight" aria-describedby="weight-explanation" className={cls+" mt-1 w-full min-w-0"} value={directWeight} onChange={e=>{setDirectWeight(e.target.value);setClaim("")}}>{weightLevels.map(([es,eng,keys])=><optgroup key={es} label={en?eng:es}>{keys.map(k=><option key={k} value={k}>{weights.unit(k)}</option>)}</optgroup>)}</select></label>
  {selectNet("grade",t("Fundamento de la afirmación","Evidential basis"),evidenceGrade,setGrade,weights.grades)}
  {selectNet("effect",t("Eficacia jurídica documentada","Documented legal effect"),effect,setEffect,weights.effects)}
  </>}
@@ -189,14 +190,7 @@ export default function AtlasView({model,slots}){
  {!occ&&!aff&&<><label className="text-sm self-end flex items-center gap-2 py-2 min-h-11"><input type="checkbox" data-net="strict" checked={strictMode} onChange={e=>{setClaim("");setStrictMode(e.target.checked)}}/> {t("Solo red estricta","Strict network only")}</label>
 <div className="sm:col-span-2 text-sm leading-6 border-l-2 border-primary pl-3" data-weight-help="">
 {strictMode&&<p>{t("La red estricta conserva las formulaciones expresas y excluye alegaciones, negaciones, previsiones, cancelaciones, anulaciones y revocaciones. Una petición sigue siendo una petición.","The strict network retains explicit assertions and excludes allegations, denials, contingencies, cancellations, annulments and revocations. A request remains a request.")}</p>}
-<p aria-live="polite"><strong>{t("¿Qué cuenta cada línea?","What does each line count?")}</strong> {({
-source:t("Cada afirmación sobre la pareja, incluso si otra entrada la repite.","Each assertion about the pair, including repetitions in other entries."),
-entry:t("Cada entrada que documenta la relación, una sola vez.","Each entry documenting the tie, counted once."),
-family:t("Las entradas que transmiten versiones paralelas de un mismo acto o pasaje cuentan como un solo grupo.","Entries transmitting parallel accounts of the same act or passage count as one group."),
-unique:t("Cada vínculo distinto. Se reúnen las versiones equivalentes atendiendo a dirección, objeto y fase.","Each distinct tie. Equivalent accounts are grouped by direction, object and stage."),
-event:t("Cada episodio identificado. La misma donación repetida cuenta una vez. Una filiación por sí sola no añade un episodio.","Each identified episode. A gift recorded twice counts once. Parentage alone adds no episode."),
-multi:t("Cuántos ámbitos distintos de relación comparten los dos actantes, por ejemplo, parentesco y economía espiritual.","How many distinct dimensions connect the pair, such as kinship and spiritual economy.")
-})[directWeight]} {t("El grosor no mide la intensidad social.","Line width does not measure social intensity.")}</p>
+<p id="weight-explanation" aria-live="polite" aria-atomic="true"><span className="block text-xs font-semibold text-primary">{weightLevels.find(g=>g[2].includes(directWeight))?.[en?1:0]} · {weights.unit(directWeight)}</span><strong>{weightInfo[directWeight][1][en?1:0]}</strong> {weightInfo[directWeight][2][en?1:0]} {t("El grosor de la línea no mide la intensidad social.","Line width does not measure social intensity.")}</p>
 <details><summary className="cursor-pointer text-primary underline">{example[0]}</summary>
 <p>{example[1]}</p>
 <button type="button" data-example="pair" className={btn} onClick={()=>{clearNet();reset();chooseSection("");choose(example[2]);setTab("network");setDirectWeight(directWeight)}}>{t("Ver ejemplo sin filtros","View unfiltered example")}</button></details></div></>}
