@@ -1,4 +1,4 @@
-// Exercise the exported site locally. No network dependencies or user databases.
+// Check the static export by default, or its public production pages with --live.
 import {createServer} from 'node:http'
 import {readFileSync,mkdtempSync,rmSync} from 'node:fs'
 import {resolve,extname} from 'node:path'
@@ -17,7 +17,7 @@ const web=createServer((req,res)=>{
  }catch{res.writeHead(404);res.end()}
 })
 await new Promise(done=>web.listen(0,'127.0.0.1',done))
-const origin='http://127.0.0.1:'+web.address().port
+const origin=process.argv.includes("--live")?"https://www.mexicomedieval.org":'http://127.0.0.1:'+web.address().port
 const chrome=spawn('google-chrome',['--headless','--disable-dev-shm-usage','--disable-background-networking','--no-first-run','--user-data-dir='+dir,'--remote-debugging-port=0','about:blank'],{stdio:'ignore'})
 let ws
 try{
@@ -40,19 +40,21 @@ try{
   await call('Emulation.setDeviceMetricsOverride',{width,height:880,deviceScaleFactor:1,mobile:width<500})
   await call('Emulation.setTouchEmulationEnabled',{enabled:width<500})
   await call('Network.setCookie',{name:'mm_locale',value:lang,url:origin})
-  await call('Page.navigate',{url:origin+'/recursos/'+site+'-prosopografia.html'})
-  await wait(350)
+  if(origin.startsWith('https:'))await call('Network.setCookie',{name:'mm_locale',value:lang,url:'https://mexicomedieval.org'})
+  await call('Page.navigate',{url:origin+'/recursos/'+site+'-prosopografia'+(origin.startsWith('https:')?'?edition=16.1':'.html')})
+  await wait(650)
   let ready=false
   for(let i=0;i<100&&!ready;i++){await wait(100);ready=await run('document.querySelector("[data-atlas-tab=network]")?.textContent===' + JSON.stringify(lang==='en'?'Networks':'Redes'))}
   if(!ready)throw Error(JSON.stringify(errors)+await run('document.body.innerText.slice(0,500)'))
+  await run('document.querySelector("main[data-edition]") !== null').then(ok=>assert.ok(ok,'v16.1'))
   const res=await run('('+exercise.toString()+')()')
-  console.log('Atlas result',JSON.stringify(res))
+  console.log("Atlas result",JSON.stringify(res))
   assert.deepEqual(res.measures,counts)
   assert.equal(res.views.length,7)
   assert.ok(res.views.every(v=>v[1]<=2),'horizontal overflow')
   const key=width+lang
-  if(baseline.has(key))assert.deepEqual(res.controls,baseline.get(key))
-  else baseline.set(key,res.controls)
+  if(baseline.has(key))assert.deepEqual([res.controls,res.style],baseline.get(key))
+  else baseline.set(key,[res.controls,res.style])
   assert.deepEqual(errors,[])
  }}
  console.log('ATLAS PASS 12 configurations, 84 views')
@@ -61,19 +63,29 @@ async function exercise(){
  const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)]
  const after=()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>done())))
  const pick=async(k,value)=>{const el=$('[data-net="'+k+'"]');el.value=value;el.dispatchEvent(new Event('change',{bubbles:true}));await after();if($('[data-net="'+k+'"]')?.value!==value)throw Error('Control '+k+' '+value)}
- const views=[],buttons=$$('[data-atlas-tab]').map(x=>x.dataset.atlasTab)
+ const style=[],views=[],buttons=$$('[data-atlas-tab]').map(x=>x.dataset.atlasTab)
  await document.fonts.ready
  for(const name of buttons){
   $('[data-atlas-tab="'+name+'"]').click();await after()
   if(!$('main[data-view="'+name+'"]'))throw Error(name)
   views.push([name,document.documentElement.scrollWidth-innerWidth])
+  const main=$("main[data-edition]"),nav=main.querySelector("nav"),button=nav.querySelector("button")
+  style.push([main.clientWidth,nav.clientWidth,getComputedStyle(button).fontSize,getComputedStyle(button).backgroundColor])
+  if(name==="people"){
+   const actor=main.querySelector("tbody button")
+   actor.click();await after()
+   if(!main.querySelector("aside"))throw Error("Dossier")
+  }
+  if(name==="network"){
+   style.push($$("[data-atlas-controls] select").map(x=>[x.offsetLeft,x.offsetWidth,x.offsetHeight,getComputedStyle(x).fontSize]))
+  }
  }
  $('[data-atlas-tab=network]').click();await after()
  const controls=$$('[data-atlas-controls] [data-net]').map(x=>x.dataset.net)
  const measures=$$('[data-measure-value]').slice(0,6).map(x=>Number(x.textContent))
  for(const option of $$('[data-net=directWeight] option'))await pick('directWeight',option.value)
  await pick('directWeight','integral')
- const first=$('[data-net=actor] option:nth-child(2)').value
+ const first=location.pathname.includes('silki')?'SP-380.4':location.pathname.includes('bonarcado')?'B69-3e182b1ea':'T211.r2.5'
  await pick('actor',first)
  if(!$('[data-net=graph] [data-pair]'))throw Error('No graph')
  $('[data-net=graph] [data-pair]').dispatchEvent(new MouseEvent('click',{bubbles:true}));await after()
@@ -83,5 +95,8 @@ async function exercise(){
  if(!$('[data-net=branch]'))throw Error('Genealogy')
  await pick('mode','affiliation')
  if(!$('[data-net=type]'))throw Error('Affiliation')
- return {views,measures,controls}
+ $('[data-atlas-tab=documents]').click();await after()
+ $('[data-net=co]').click();await after()
+ if(!$('[data-net=frequency]'))throw Error('Co-occurrence')
+ return {views,measures,controls,style}
 }
