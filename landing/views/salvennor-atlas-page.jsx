@@ -95,7 +95,7 @@ const sortDoc=(a,b)=>parseInt(a)-parseInt(b)||a.localeCompare(b);
 export default function SalvennorAtlasPage(){
  const [preview,setPreview]=useState(0);
  useEffect(()=>{const width=Number(new URLSearchParams(window.location.search).get("mobile"));if(window.self===window.top&&[320,360,390,412].includes(width))setPreview(width)},[]);
- return preview?<iframe title="Salvennor" width={preview} height="844" style={{display:"block",maxWidth:"100%",margin:"auto",border:0}} src="/recursos/salvennor-prosopografia?revision=120-473"/>:<SalvennorContent/>
+ return preview?<iframe title="Salvennor" width={preview} height="844" style={{display:"block",maxWidth:"100%",margin:"auto",border:0}} src="/recursos/salvennor-prosopografia?revision=120-3701"/>:<SalvennorContent/>
 }
 function SalvennorContent(){
  const {locale}=useTranslations();const en=locale==="en";const t=(es,eng)=>en?eng:es;
@@ -260,7 +260,7 @@ header:()=><>
 </>,
 summary:()=>!data?null:<>
 
-<p className="mb-4 text-xs">{t("R1.20 · 473 acontecimientos · 321 entradas · 1.763 expedientes con evidencia. Incluye personas, colectivos e instituciones.","R1.20 · 473 events · 321 entries · 1,763 dossiers with evidence. Includes individuals, groups and institutions.")}</p>
+<p className="mb-4 text-xs">{t("R1.20 · 473 acontecimientos · 321 entradas · 1.766 expedientes con evidencia. Incluye personas, colectivos e instituciones.","R1.20 · 473 events · 321 entries · 1,766 dossiers with evidence. Includes individuals, groups and institutions.")}</p>
 </>,
 editorial:(copy,guideLinks)=>!data?null:<>
 {tab==="method"?<section className={panel}><div className="mx-auto max-w-3xl">
