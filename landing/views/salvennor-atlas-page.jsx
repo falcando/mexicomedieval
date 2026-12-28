@@ -94,7 +94,7 @@ const sortDoc=(a,b)=>parseInt(a)-parseInt(b)||a.localeCompare(b);
 export default function SalvennorAtlasPage(){
  const [preview,setPreview]=useState(0);
  useEffect(()=>{const width=Number(new URLSearchParams(window.location.search).get("mobile"));if(window.self===window.top&&[320,360,390,412].includes(width))setPreview(width)},[]);
- return preview?<iframe title="Salvennor" width={preview} height="844" style={{display:"block",maxWidth:"100%",margin:"auto",border:0}} src="/recursos/salvennor-prosopografia?revision=119-1753"/>:<SalvennorContent/>
+ return preview?<iframe title="Salvennor" width={preview} height="844" style={{display:"block",maxWidth:"100%",margin:"auto",border:0}} src="/recursos/salvennor-prosopografia?revision=119-473"/>:<SalvennorContent/>
 }
 function SalvennorContent(){
  const {locale}=useTranslations();const en=locale==="en";const t=(es,eng)=>en?eng:es;
@@ -259,7 +259,7 @@ header:()=><>
 </>,
 summary:()=>!data?null:<>
 
-<p className="mb-4 text-xs">{t("R1.19 · 470 acontecimientos · 321 entradas · 1.753 expedientes con evidencia. Incluye personas, colectivos e instituciones.","R1.19 · 470 events · 321 entries · 1,753 dossiers with evidence. Includes individuals, groups and institutions.")}</p>
+<p className="mb-4 text-xs">{t("R1.19 · 473 acontecimientos · 321 entradas · 1.753 expedientes con evidencia. Incluye personas, colectivos e instituciones.","R1.19 · 473 events · 321 entries · 1,753 dossiers with evidence. Includes individuals, groups and institutions.")}</p>
 </>,
 editorial:(copy,guideLinks)=>!data?null:<>
 {tab==="method"?<section className={panel}><div className="mx-auto max-w-3xl">
@@ -268,7 +268,7 @@ editorial:(copy,guideLinks)=>!data?null:<>
 
 <p className="my-3">{t("Partimos de la versión castellana y de los testimonios sardos conservados. La elección de esclavo o siervo pertenece también a la historia de la traducción. Mantenemos las palabras documentadas sin atribuir automáticamente una categoría jurídica moderna.","We use the Castilian version and surviving Sardinian witnesses. The choice between esclavo and siervo also forms part of the history of translation. Source terms do not automatically determine a modern legal category.")}</p>
 <p className="my-3">{sara[en?1:0]}</p>
-<p>{t("De los 470 acontecimientos, 430 tienen representación en la red directa antes de aplicar filtros. En Cronología, abra una entrada para ver sus acontecimientos. E identifica una actuación narrada, incluso si es anterior al negocio principal. En §39 los hermanos venden juntos y reciben cosas distintas. En §§145 y 176 probablemente se repite la compra a Gunari, mientras que el don de Dorgotori se registra aparte. El recuento de red exige un vínculo directo asociado. Una pretensión cuenta como parte del pleito y no acredita la transferencia. Las jornadas mantienen la frecuencia que expresa el texto.","Of 470 events, 430 are represented in the direct network before filtering. In Chronology, open an entry to see its events. E identifies a reported act, including earlier transactions. In §39 the brothers sell jointly but receive different goods. The sale by Gunari probably recurs in §§145 and 176. Dorgotori’s gift is separate. Network counts require an associated direct tie. A claim forms part of the lawsuit and does not establish a transfer. Days retain the frequency given in the text.")}</p>
+<p>{t("De los 473 acontecimientos, 430 tienen representación en la red directa antes de aplicar filtros. En Cronología, abra una entrada para ver sus acontecimientos. E identifica una actuación narrada, incluso si es anterior al negocio principal. En §39 los hermanos venden juntos y reciben cosas distintas. En §§145 y 176 probablemente se repite la compra a Gunari, mientras que el don de Dorgotori se registra aparte. El recuento de red exige un vínculo directo asociado. Una pretensión cuenta como parte del pleito y no acredita la transferencia. Las jornadas mantienen la frecuencia que expresa el texto.","Of 473 events, 430 are represented in the direct network before filtering. In Chronology, open an entry to see its events. E identifies a reported act, including earlier transactions. In §39 the brothers sell jointly but receive different goods. The sale by Gunari probably recurs in §§145 and 176. Dorgotori’s gift is separate. Network counts require an associated direct tie. A claim forms part of the lawsuit and does not establish a transfer. Days retain the frequency given in the text.")}</p>
 <p>{t("La red directa reúne 1.589 testimonios de 1.581 unidades. R agrupa por referentes ordenados y predicado dentro de una categoría. F identifica el grupo documental. E se reserva a episodios individualizados. Una mención sin E queda fuera de esa ponderación. El filtro estricto califica el enunciado, sin convertir en segura la identidad del expediente.","The direct network contains 1,589 attestations of 1,581 units. R groups ordered referents and predicate within a category. F marks a documentary group. E is reserved for identified episodes. Mentions without E are excluded from that measure. The strict filter qualifies statements without making dossier identity certain.")}</p>
 <p className="my-3"><Link className="underline" href="/recursos/ontologia-relacional-factoids">{t("Ontología relacional","Relational ontology")}</Link></p>
 
