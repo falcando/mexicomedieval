@@ -94,7 +94,7 @@ const sortDoc=(a,b)=>parseInt(a)-parseInt(b)||a.localeCompare(b);
 export default function SalvennorAtlasPage(){
  const [preview,setPreview]=useState(0);
  useEffect(()=>{const width=Number(new URLSearchParams(window.location.search).get("mobile"));if(window.self===window.top&&[320,360,390,412].includes(width))setPreview(width)},[]);
- return preview?<iframe title="Salvennor" width={preview} height="844" style={{display:"block",maxWidth:"100%",margin:"auto",border:0}} src="/recursos/salvennor-prosopografia"/>:<SalvennorContent/>
+ return preview?<iframe title="Salvennor" width={preview} height="844" style={{display:"block",maxWidth:"100%",margin:"auto",border:0}} src="/recursos/salvennor-prosopografia?revision=119-1753"/>:<SalvennorContent/>
 }
 function SalvennorContent(){
  const {locale}=useTranslations();const en=locale==="en";const t=(es,eng)=>en?eng:es;
