@@ -70,6 +70,17 @@ export const RESEARCH_RESOURCES: ResearchResource[] = [
     },
   },
   {
+    slug: "carte-volgari-prosopografia",
+    href: "/recursos/carte-volgari-prosopografia",
+    icon: "hub",
+    kicker: { es: "Base de datos de investigación", en: "Research database" },
+    title: { es: "Atlas prosopográfico de la servidumbre y la sujeción personal en las Carte volgari de Cálari", en: "Prosopographical Atlas of Servitude and Personal Bondage in the Carte volgari of Cálari" },
+    description: {
+      es: "Explora las relaciones de parentesco, dependencia y propiedad en las 21 cartas y los ocho suplementos de las Carte volgari de Cálari. Los expedientes, las redes y la cronología permiten distinguir las actuaciones de las personas de la historia de los documentos que las atestiguan.",
+      en: "Explore kinship, dependency and property across the 21 charters and eight supplements of the Carte volgari of Cálari. Dossiers, networks and a timeline distinguish the actions of individuals from the history of the documents that record them.",
+    },
+  },
+  {
     slug: "cronicas-conquista",
     href: "/recursos/cronicas-conquista",
     icon: "account_tree",
