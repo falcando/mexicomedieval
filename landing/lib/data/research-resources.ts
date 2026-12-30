@@ -81,6 +81,14 @@ export const RESEARCH_RESOURCES: ResearchResource[] = [
     },
   },
   {
+    slug: "cds-fadda-piras-prosopografia",
+    href: "/recursos/cds-fadda-piras-prosopografia",
+    icon: "hub",
+    kicker: { es: "Base de datos de investigación", en: "Research database" },
+    title: { es: "Atlas prosopográfico de la servidumbre y la sujeción personal en la documentación diplomática sarda", en: "Prosopographical Atlas of Servitude and Personal Bondage in Sardinian Charters" },
+    description: { es: "Explora los vínculos de parentesco, dependencia y propiedad en el Codex diplomaticus Sardiniae y las ediciones de Fadda y Piras. La cronología permite distinguir la época de los iudicatos de los testimonios posteriores.", en: "Explore kinship, dependency and property in the Codex diplomaticus Sardiniae and the editions of Fadda and Piras. The timeline distinguishes the period of the iudicati from later evidence." },
+  },
+  {
     slug: "cronicas-conquista",
     href: "/recursos/cronicas-conquista",
     icon: "account_tree",
