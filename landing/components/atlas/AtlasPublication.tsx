@@ -23,7 +23,23 @@ export default function AtlasPublication({ record: r }: { record: Publication })
   const title = t(r.title,r.english);
   const kind = t("Atlas digital interactivo","Interactive digital atlas");
   const citation = "Fernández Aceves, Hervin (2026). " + title + " [" + kind + "]. México Medieval. " + doi;
-  const evidence = [r.title,r.english,"Fernández Aceves, Hervin",orcid,"2026","México Medieval",kind,"Zenodo · v1 · CC BY-NC-SA 4.0",r.doi,doi,r.zen,address,t(r.es,r.en)].join("\n");
+  const procedures: Record<string, [string, string]> = {
+    "25842518":["Reconstrucción del orden de los folios y consulta por registro monástico.","Reconstruction of folio order and consultation by monastic register."],
+    "25842703":["Control de admisibilidad de cláusulas y contraste de versiones paralelas.","Assessment of clause admissibility and comparison of parallel witnesses."],
+    "25842705":["Indización de entradas por varias manos y separación de las fechas del acto y la copia.","Indexing by multiple scribal hands and separation of act and copying dates."],
+    "25842640":["Control de variantes, lecturas alternativas y su efecto en la red.","Tracking variant readings, alternatives and their effect on the network."],
+    "25842651":["Conciliación de episodios, bloques de derechos e intervalos de datación.","Reconciliation of episodes, sets of rights and dating intervals."],
+    "25842658":["Clasificación de la eficacia de los actos y del parentesco por episodio.","Classification of the legal effect of acts and kinship by episode."],
+    "25842723":["Cotejo de pasajes entre ediciones y búsqueda exacta por identificador.","Comparison of passages across editions and exact identifier retrieval."],
+    "25842725":["Integración de siete corpus y distinción entre contexto territorial y localización física.","Integration of seven corpora and distinction between territorial context and physical location."]
+  };
+  const procedure = procedures[r.doi.split(".").pop() || ""];
+  const validation = procedure ? [
+    t("Hervin Fernández Aceves es el único autor y responsable de la dirección científica, el modelo de datos y el diseño funcional. La programación y las pruebas contaron con asistencia de IA.","Hervin Fernández Aceves is the sole author and is responsible for research direction, data modelling and functional design. Programming and testing were AI-assisted."),
+    procedure[en ? 1 : 0],
+    t("El 31 de diciembre de 2026 se verificó la consulta en cuatro sesiones simultáneas en tres rondas sobre una copia local de la versión publicada. Dos sesiones abrieron Documentos en español y dos abrieron Estadísticas en inglés. Este ensayo no mide la audiencia ni la capacidad del servidor.","On 31 December 2026, three rounds of testing on a local copy of the published release verified four concurrent sessions per round. Two sessions opened Documents in Spanish and two opened Statistics in English. This test does not measure readership or server capacity.")
+  ] : [];
+  const evidence = [r.title,r.english,"Fernández Aceves, Hervin",orcid,"2026","México Medieval",kind,"Zenodo · v1 · CC BY-NC-SA 4.0",r.doi,doi,r.zen,address,t(r.es,r.en),...validation].join("\n");
   const pdf = r.zen + "/files/" + encodeURIComponent(r.filename) + "?download=1";
   useEffect(() => {
     const reveal = () => {
@@ -98,6 +114,7 @@ export default function AtlasPublication({ record: r }: { record: Publication })
       <p>{t("La ficha de Zenodo permite cotejar autoría, año, título, método y archivo depositado. La huella corresponde al PDF. El atlas interactivo se consulta en México Medieval.","The Zenodo record documents authorship, year, title, method and the deposited file. The checksum identifies the PDF. México Medieval hosts the interactive atlas.")}</p>
       <h3>{t("Método y trazabilidad","Method and traceability")}</h3>
       <p>{t("A partir del modelo de ","Building on the factoid model of ")}<a href="https://doi.org/10.1093/llc/fqi022">John Bradley {t("y","and")} Harold Short</a>{t(", Hervin Fernández Aceves distingue el factoide atribucional del relacional. El primero registra lo que un testimonio atribuye a un referente. El segundo precisa a quiénes vincula la fuente, de qué forma y en qué circunstancias. Para comprobar una afirmación, localiza su ficha y coteja el identificador, el pasaje y la datación. ",", Hervin Fernández Aceves distinguishes attributional from relational factoids. The former record what a source attributes to a referent. The latter identify whom it connects, how and under what circumstances. To verify a claim, locate its record and check the identifier, passage and dating. ")}<a href="https://www.mexicomedieval.org/recursos/ontologia-relacional-factoids">RFPO</a></p>
+      {procedure && <><h3>{t("Responsabilidades y validación técnica","Responsibilities and technical validation")}</h3><p>{validation.join(" ")}</p></>}
     </div>
   </details>;
 }
