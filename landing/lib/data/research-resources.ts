@@ -89,6 +89,14 @@ export const RESEARCH_RESOURCES: ResearchResource[] = [
     description: { es: "Explora los vínculos de parentesco, dependencia y propiedad en el Codex diplomaticus Sardiniae y las ediciones de Fadda y Piras. La cronología permite distinguir la época de los iudicatos de los testimonios posteriores.", en: "Explore kinship, dependency and property in the Codex diplomaticus Sardiniae and the editions of Fadda and Piras. The timeline distinguishes the period of the iudicati from later evidence." },
   },
   {
+    slug: "servidumbre-prosopografia",
+    href: "/recursos/servidumbre-prosopografia",
+    icon: "hub",
+    kicker: { es: "Base de datos de investigación", en: "Research database" },
+    title: { es: "Atlas prosopográfico de la servidumbre y la sujeción personal en la Cerdeña medieval", en: "Prosopographical Atlas of Servitude and Personal Dependence in Medieval Sardinia" },
+    description: { es: "Explora los vínculos de parentesco, las prestaciones y las disputas por la libertad en la Cerdeña medieval. Cada expediente reúne los testimonios sobre una persona y permite consultar la procedencia y la cronología de cada afirmación.", en: "Explore kinship, service obligations and disputes over freedom in medieval Sardinia. Each dossier brings together the evidence for an individual and traces each assertion to its source and chronological context." },
+  },
+  {
     slug: "cronicas-conquista",
     href: "/recursos/cronicas-conquista",
     icon: "account_tree",

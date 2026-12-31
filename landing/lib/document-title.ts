@@ -45,6 +45,9 @@ export function documentTitleForPath(
   if (path === "/papers" || path.startsWith("/papers/")) {
     return formatSectionTitle(m.nav.papers);
   }
+  if (path === "/recursos/servidumbre-prosopografia") {
+    return formatSectionTitle(locale === "es" ? "Atlas prosopográfico de la servidumbre y la sujeción personal en la Cerdeña medieval" : "Prosopographical Atlas of Servitude and Personal Dependence in Medieval Sardinia");
+  }
   if (path === "/recursos/silki-prosopografia") {
     return formatSectionTitle(locale === "es" ? "Atlas prosopográfico de la servidumbre y la sujeción personal en Silki" : "Prosopographical Atlas of Servitude and Personal Bondage in Silki");
   }
