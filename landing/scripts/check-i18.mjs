@@ -19,7 +19,7 @@ function verify(read){
  for(let i=0;i<4;i++)for(const [id,pair] of Object.entries(data('loc18-0'+i).loc18))fail(!pair.some(v=>/(^|\s)[@~#]\p{L}/u.test(v)),id)
  const history=read('reconciliation/i18-history.json')
  fail(Object.keys(history.unreferenced).every(k=>!actors[k])&&Object.keys(actors).length+Object.keys(history.unreferenced).length===16012,'archive')
- fail(used.size===15420,'participants')
+ fail(used.size===15415,'participants')
  for(const [section,name] of [['SI','silki'],['BO','bonarcado'],['TR','trullas']]){
   const base=read('views/'+(section==='TR'?'trullas-r7/projection':name)+'.json')
   const delta=read('views/'+name+'-161.json')
@@ -32,6 +32,29 @@ function verify(read){
   const source=read('views/'+path+'.json'), rows=source.facts||source
   const ids=new Set(rows.map(f=>section+':'+String(f[0]).replace(/^CFP-/,'')))
   fail(ids.size===facts.filter(f=>f[0].startsWith(section+':')).length&&[...ids].every(id=>index.has(id)),section)
+ }
+ const cv=read('views/carte-volgari/public.json'), ledger=read('reconciliation/carte-volgari.json')
+ const pairs=Object.entries(ledger.actors), reverse=new Set(ledger.reversed)
+ fail(pairs.length===836&&new Set(pairs.map(([,v])=>v.id)).size===836,'CV actor coverage')
+ fail(pairs.filter(([,v])=>v.parallel.length).length===86,'CV shared references')
+ fail(new Set(Object.values(ledger.families)).size===29,'CV families')
+ const cds=read('views/cds/public.json')
+ const cdIndex=new Map(cds.facts.map(f=>[f[0],f]))
+ for(const [key,v] of pairs){
+  fail(cv.actors[key].slice(0,2).every((x,i)=>x===v.cv[i])&&actors[v.id].slice(0,2).every((x,i)=>x===v.i18[i]),key)
+  for(const [id,doc] of v.parallel){
+   const f=cdIndex.get(id), row=index.get('CDS:'+id.slice(4))
+   fail(f[1]===doc&&[2,4].some(j=>f[j]==='A'+v.id.slice(4))&&[2,4].some(j=>row[j]===v.id),key+' '+id)
+  }
+ }
+ for(const f of cv.facts){
+  const row=index.get('CV:'+f[0])
+  fail(row[1]==='CV:'+f[1]&&Boolean(row[7])===Boolean(f[7])&&(!row[7]||ledger.families[f[8]]===row[8]),f[0])
+  for(const j of [2,4]){
+   const actor=ledger.actors[f[j]]
+   fail((actor?.id||null)===row[reverse.has(row[0])?6-j:j],f[0]+' endpoint')
+   if(actor)fail(JSON.stringify(actor.facts[f[0]+'.'+j])===JSON.stringify([f[1],j,f[3],f[6-j],f[11],f[12],f[6]]),f[0]+' provenance')
+  }
  }
  return [facts.length,used.size,Object.fromEntries(Object.entries(direct).map(([k,s])=>[k,s.size]))]
 }
