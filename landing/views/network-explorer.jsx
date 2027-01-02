@@ -1,3 +1,47 @@
+import revision22 from "./Redes22.json"
+const paths22={silki:"SI",bonarcado:"BO",trullas:"TR",bosove:"BS","carte-volgari":"CV","cds-fadda-piras":"CDS",salvennor:"SA",servidumbre:"I"}
+function model22(m,consolidated,path){
+ const scope=consolidated?"I":paths22[path.split("/").pop().split("-prosopografia")[0]]
+ if(!scope)return m
+ const docs={},anchors=new Map(),labels=new Map(),keys=new Map(),seen=new Set(m.people.map(p=>p[0])),people=m.people.slice(),omissions=new Set(),extra20=m.extra20.slice()
+ const full=scope==="I"
+ for(const [p,entries] of Object.entries(revision22.docs)){
+  if(!full&&scope!==p)continue
+  for(const [local,rows] of Object.entries(entries)){
+   const e=p+":"+local,k=full?e:local,ids=[]
+   for(const [id,w,ref] of rows){
+    const a=full?id:w||id.slice(p.length+1)
+    keys.set(e+"|"+id,a)
+    if(revision22.names[id])labels.set(a,revision22.names[id])
+    if(!seen.has(a)){seen.add(a);people.push([a])}
+    anchors.set(k+"|"+a,p+":"+ref)
+    ids.push(a)
+   }
+   docs[k]=ids
+  }
+ }
+ for(const [id,e,a,b,la,lb] of revision22.omit){
+  const p=e.split(":")[0]
+  if(!full&&scope!==p)continue
+  const local=full?e:e.slice(p.length+1)
+  omissions.add(local+"|"+(full?id:id.slice(p.length+1)))
+  const u=full?a:la,v=full?b:lb
+  omissions.add(local+"|"+u+"|"+v)
+  if(!full)omissions.add(local+"|"+v+"|"+u)
+ }
+ for(const [id,entry,x,y,es,en,grade,ref] of revision22.extra){
+  const code=entry.split(":")[0]
+  if(!full&&scope!==code)continue
+  const endpoint=id=>keys.get(entry+"|"+id)||(full?id:id.slice(code.length+1))
+  const a=endpoint(x),b=endpoint(y)
+  if(!a||!b)continue
+  const k=full?entry:entry.slice(entry.indexOf(":")+1),e=m.sectionEntries.has(k)?k:Number(k)
+  if(!m.sectionEntries.has(e))continue
+  extra20.push({id,e,a,b,cat:entry.startsWith("CDS:")?"diplomacy":"office",review:{id,es,en,grade,refs:[ref],excerpt:revision22.refs[ref]}})
+ }
+ const original=new Set(m.people.map(p=>p[0]))
+ return {...m,extra20,people,original,anchors,omissions,catalog:{...m.catalog,documentary:docs},name:k=>labels.get(k)||(original.has(k)?m.name(k):k),searchAlias:k=>original.has(k)?m.searchAlias?.(k):""}
+}
 import revision20 from "./revision20.json"
 import reserved from "./reserva19.json"
 const excluded=new Set(reserved)
@@ -37,6 +81,7 @@ function build(m,mode,root,depth,flags,dim,entry,episode,neighbours,kindFilter="
  const allowed=e=>sectionEntries.has(e)&&(!entry||String(e)===entry)
  for(const edge of sectionEdges){
   const [id,e,k,a,b,g]=edge,row=meta.rows[id],cat=row?.[4]||m.data.M?.[k]||"other"
+  if(m.omissions?.has(e+"|"+id)||m.omissions?.has(e+"|"+a+"|"+b))continue
   if(!allowed(e)||dim&&dim!==cat)continue
   const strict=(meta.strict?.[id]??true)&&(row?.[0]??g)==="E"&&!["alegación","negado","eventual","cancelado","anulacion","revocado"].includes(row?.[5])
   if(!flags[0]||!social(a)||!social(b)||!social(weights.node(a))||!social(weights.node(b)))continue
@@ -44,7 +89,7 @@ function build(m,mode,root,depth,flags,dim,entry,episode,neighbours,kindFilter="
  }
  if(flags[0])for(const r of m.extra20||[])if(allowed(r.e)&&(!dim||r.cat===dim))add(r)
  function hub(b,e,ids,extra){
-  ids=ids.filter(social);if(new Set(ids).size<2)return;hubs.set(b,{e,...extra})
+  if(!m.anchors)ids=ids.filter(social);if(new Set(ids).size<2)return;hubs.set(b,{e,...extra})
   for(const a of new Set(ids))add({a,b,e,id:JSON.stringify([b,a]),cat:extra.cat,hub:true,extra})
  }
  if(flags[2])groups44.forEach(([e,kind,ids,proof,pairs,num,sources],i)=>{
@@ -221,14 +266,16 @@ function short(s,n){return s.length>n?s.slice(0,n-1)+"…":s}
 function splitName(n){if(n.length<=23)return [n];let i=n.lastIndexOf(" ",23);if(i<8)i=22;return [n.slice(0,i),short(n.slice(i).trim(),23)]}
 
 export default function NetworkExplorer({model:m,advanced,consolidated=false}){
- m=useMemo(()=>reviewModel(m,consolidated),[m,consolidated,m.people,m.sectionEntries,m.groups44])
+ const [path,pathSet]=useState(""),[local22,setLocal22]=useState("")
+ useEffect(()=>pathSet(window.location.pathname.replace(/\/$/,"")),[])
+ m=useMemo(()=>model22(reviewModel(m,consolidated),consolidated,path),[path,m,consolidated,m.people,m.sectionEntries,m.groups44])
  const {t,en,data,meta,byId,sectionEdges,sectionEntries,groups44,catalog,weights,btn,cls,panel}=m
- const [mode,M]=useState(0),[depth,D]=useState(1),[dim,F]=useState(""),[entry,E]=useState(""),[flags,L]=useState([true,false,true,false]),[near,N]=useState(false),[query,Q]=useState(""),[filter,R]=useState(""),[page,P]=useState(0),[picked,S]=useState(""),[episode,G]=useState(-1),[history,B]=useState([])
+ const [mode,M]=useState(0),[depth,D]=useState(1),[dim,F]=useState(""),[entry,E]=useState(""),[flags,L]=useState([true,false,true,true]),[near,N]=useState(false),[query,Q]=useState(""),[filter,R]=useState(""),[page,P]=useState(0),[picked,S]=useState(""),[episode,G]=useState(-1),[history,B]=useState([])
  const lang=en?1:0,proof=useRef(null)
  const [kindFilter,setKind]=useState("")
  const active=useMemo(()=>build(m,2,"",1,flags,dim,entry,-1,true,kindFilter),[flags,dim,entry,kindFilter,sectionEdges,sectionEntries,groups44,catalog,meta,weights])
  const eligible=useMemo(()=>new Set(active.nodes.filter(x=>!active.hubs.has(x))),[active])
- const home=m.selected||m.current?.[0]
+ const home=local22||m.selected||m.current?.[0]
  const root=home&&eligible.has(home)?home:home&&eligible.has(weights.node(home))?weights.node(home):eligible.values().next().value||""
  const kinds=[...new Set(groups44.filter(g=>sectionEntries.has(g[0])).flatMap(g=>g[1].split("+")))]
  const groups=useMemo(()=>groups44.map((g,i)=>[i,g]).filter(([,g])=>sectionEntries.has(g[0])&&(!entry||String(g[0])===entry)&&(!kindFilter||g[1].split("+").includes(kindFilter))&&g[4].some(([x,y])=>social(g[2][x])&&social(g[2][y]))),[groups44,sectionEntries,entry,kindFilter])
@@ -242,7 +289,7 @@ export default function NetworkExplorer({model:m,advanced,consolidated=false}){
  const layer=k=>({wit:t("Testimonio conjunto","Joint witnessing"),court:t("Participación procesal","Court proceedings"),goods:t("Relaciones económicas","Economic ties"),act:t("Participación en un acto","Participation in an act"),assembly:t("Asistencia conjunta","Joint attendance")})[k]||m.layerLabel(k)
  const groupTitle=g=>"§ "+g[0]+" · "+layer(g[1])+" · "+g[5]
  const label=k=>{const hub=hubs.get(k);return String(hub?(hub.cat==="group"?groupTitle(groups44[hub.i]):"§ "+hub.e):m.name(k)||k)}
- const category=k=>k==="group"?t("Indirectas","Indirect ties"):k==="document"?t("Copresencia","Co-occurrence"):m.familyLabel(k)||k
+ const category=k=>k==="group"?t("Indirectas","Indirect ties"):k==="document"?t("Mención en","Mentioned in"):k==="office"?t("Cargo","Office"):k==="diplomacy"?t("Diplomacia","Diplomacy"):m.familyLabel(k)||k
  const verb=r=>r.review?r.review[en?"en":"es"]:String(r.indirect?m.layerLabel(r.extra.kind):r.hub?category(r.cat):meta.override?.[r.id]?.[lang]||data.V?.[r.edge[2]]?.[lang]||category(r.cat))
  const cats=Array.from(new Set(rows.map(r=>r.cat)))
  const color=r=>r.cat==="group"?"#657692":r.cat==="document"?"#82684b":palette[cats.indexOf(r.cat)%palette.length]
@@ -260,25 +307,26 @@ export default function NetworkExplorer({model:m,advanced,consolidated=false}){
  const pages=Math.ceil(list.length/30),p=Math.max(0,Math.min(page,pages-1))
  function select(r){S(r.id);const index=list.indexOf(r);if(index<0)R("");P(Math.floor((index<0?rows.indexOf(r):index)/30));if(window.innerWidth<1280)requestAnimationFrame(()=>proof.current?.scrollIntoView({block:"start"}))}
  function clear(){C("");P(0);S("");R("")}
+ function choose22(k){if(m.original&&!m.original.has(k)){setLocal22(k)}else{setLocal22("");m.choose(k)}}
  function open(k){
   clear();Q("")
   if(hubs.has(k)){
    const h=hubs.get(k)
    if(h.cat==="group"){G(h.i);M(1)}else{E(String(h.e));M(2)}
-  }else{if(k!==root&&root)B(h=>[...h,root]);m.choose(k);M(0)}
+  }else{if(k!==root&&root)B(h=>[...h,root]);choose22(k);M(0)}
  }
  const modes=[t("Egocéntricas","Ego networks"),t("Grupos y acontecimientos","Groups and events"),t("Generales","Whole networks")]
- const checks=[t("Directas","Direct ties"),null,t("Indirectas","Indirect ties"),t("Copresencia documental","Document co-occurrence")]
+ const checks=[t("Directas","Direct ties"),null,t("Indirectas","Indirect ties"),t("Coocurrencia documental","Document co-occurrence")]
  const act=(on=false)=>btn+(on?" !bg-primary !text-on-primary":"")
  const a=chosen?.edge,h=chosen?.extra
  const refs=h?.sources?.length?h.sources:h?.ref==null?[]:[h.ref].flat(2).filter(x=>typeof x==="string"||typeof x==="number")
  const support=!chosen?.review&&(chosen?.hub||chosen?.indirect)?[...new Set([...(byId.get(chosen.a)?.[4]||[]),...(byId.get(chosen.b)?.[4]||[])])].filter(f=>String(f[1])===String(chosen.e)&&(h.cat==="document"||chosen.indirect&&!String(f[5]).startsWith("group:")&&/testig|witnes/i.test(String(data.V?.[f[2]]?.[0]))||refs.includes(f[5])||!chosen.indirect&&f[5]==="group:"+h.i)):[]
  const detail=id=>Array.from(new Set((data.X?.[id]||[]).map(v=>typeof v==="string"?v:v?.[lang]).filter(v=>typeof v==="string"))).map(v=><p key={v}>{v}</p>)
- return <div data-ego="" className="mb-5">
+ return <div data-ego="" data-edition="R22" className="mb-5">
  <div className="flex flex-wrap gap-2 items-center mb-4"><h2 className={m.title}>{t("Redes","Networks")}</h2>{modes.map((v,i)=><button key={i} className={act(mode===i)} aria-pressed={mode===i} onClick={()=>{M(i);clear();if(i===1)L(x=>x.map((b,j)=>j===2||b))}}>{v}</button>)}
- <button className={btn} onClick={()=>{if(consolidated)m.chooseSection("");M(0);F("");setKind("");D(1);E("");L([true,false,true,false]);Q("");N(false);clear()}}>{t("Restablecer filtros","Reset filters")}</button>
+ <button className={btn} onClick={()=>{if(consolidated)m.chooseSection("");M(0);F("");setKind("");D(1);E("");L([true,false,true,true]);Q("");N(false);clear()}}>{t("Restablecer filtros","Reset filters")}</button>
  <button className={btn} onClick={advanced}>{t("Análisis avanzado","Advanced analysis")}</button></div>
- <p className="text-sm mb-3">{t("R20 · Revisión parcial. Las cifras de cabecera y el análisis avanzado corresponden a la base anterior. Vínculos añadidos a Redes en esta selección","R20 · Partial review. Header totals and advanced analysis refer to the previous edition. Ties added to Networks in this selection")} · {active.rows.filter(r=>r.review).length} <button className={btn} onClick={()=>{M(2);clear();R("R20-")}}>{t("Ver adiciones en la lista","Show additions in the list")}</button></p>
+ <p className="text-sm mb-3">{t("R22 · Coocurrencia por entrada. Las cifras de cabecera y el análisis avanzado corresponden a la base anterior. Adiciones directas R22 en esta selección","R22 · Co-occurrence by entry. Header totals and advanced analysis refer to the previous edition. R22 direct additions in this selection")} · {active.rows.filter(r=>r.review?.id.startsWith("R22-")).length} <button className={btn} onClick={()=>{M(2);clear();R("R22-")}}>{t("Ver adiciones en la lista","Show additions in the list")}</button></p>
  {mode===0&&home&&home!==root&&weights.node(home)!==root&&<p role="status" className="mb-2">{m.name(home)} · {t("Fuera de la selección actual. Se muestra el primer resultado disponible.","Outside the current selection. Showing the first available result.")}</p>}
  <div className="grid gap-4 grid-cols-1 lg:grid-cols-[235px_minmax(0,1fr)] xl:grid-cols-[240px_minmax(0,1fr)_320px]">
  <div className={panel+" min-w-0 text-sm space-y-4"}>
@@ -288,11 +336,11 @@ export default function NetworkExplorer({model:m,advanced,consolidated=false}){
  <option disabled value="">{t("Selecciona","Select")}</option>
  {optionElements}</select></label>
  {!options.length&&<p role="status">{t("Sin coincidencias en este ámbito.","No matches in this scope.")}</p>}
- {root&&<button className={btn} onClick={()=>{m.choose(root);m.setTab("people")}}>{t("Ver ficha","View dossier")}</button>}
- {!!history.length&&<button className={btn} onClick={()=>{m.choose(history.at(-1));B(history.slice(0,-1));clear();Q("")}}>{t("Anterior","Previous")}</button>}
+ {root&&(!m.original||m.original.has(root))&&<button className={btn} onClick={()=>{m.choose(root);m.setTab("people")}}>{t("Ver ficha","View dossier")}</button>}
+ {!!history.length&&<button className={btn} onClick={()=>{choose22(history.at(-1));B(history.slice(0,-1));clear();Q("")}}>{t("Anterior","Previous")}</button>}
  <div><p>{t("Distancia máxima","Maximum distance")}</p><div className="flex gap-1 flex-wrap mt-1">{[1,2,3,4,5].map(n=><button className={act(n===depth)} aria-pressed={depth===n} key={n} onClick={()=>{D(n);clear()}}>{n}</button>)}</div></div>
  <label className="flex gap-2 items-center"><input type="checkbox" style={{width:22,height:22,flexShrink:0,accentColor:"#481d40"}} checked={near} onChange={()=>{N(!near);clear()}}/>{t("Vínculos entre nodos del mismo grado","Ties between nodes at the same distance")}</label>
- <p className="text-xs">{t("Cada línea cuenta como un paso. Un vínculo indirecto corresponde a una pareja documentada en un episodio. La copresencia documental requiere dos pasos.","Each line counts as one step. An indirect tie represents a documented pair in an episode. Document co-occurrence takes two steps.")}</p></>}
+ <p className="text-xs">{t("Cada línea cuenta como un paso. Un vínculo indirecto corresponde a una pareja documentada en un episodio. La coocurrencia requiere dos pasos a través de la entrada. Compartir texto no prueba presencia física.","Each line counts as one step. An indirect tie represents a documented pair in an episode. Documentary co-occurrence takes two steps via the entry. Shared mention does not prove physical presence.")}</p></>}
  {consolidated&&<label className="block">{t("Fuente","Source")}<select data-network-source="" className={cls+" mt-1 w-full"} value={m.documentGroup} onChange={e=>{m.chooseSection(e.target.value);E("");G(-1);clear()}}><option value="">{t("Todas las fuentes","All sources")}</option>{m.manuscriptSections.map(x=><option key={x[0]} value={x[0]}>{x[en?2:1]} · {x[3]}</option>)}</select><small>{sectionEntries.size} {t("entradas","entries")}</small>{m.unitFilter&&<button className={btn} onClick={()=>m.chooseSection("")}>{t("Quitar filtro documental","Clear documentary filter")}</button>}</label>}
  <label className="block">{t("Entrada","Entry")}<select className={cls+" mt-1 w-full"} value={entry} onChange={e=>{E(e.target.value);G(-1);clear()}}><option value="">{t("Todas","All")}</option>{m.docs.filter(d=>sectionEntries.has(d[0])).map(d=><option key={d[0]} value={d[0]}>{m.source(d[0])}</option>)}</select></label>
  {mode===1&&<label className="block">{t("Grupo documental","Documentary group")}<select className={cls+" w-full"} value={gi} onChange={e=>{G(+e.target.value);clear()}}>{groups.map(([i,g])=><option key={i} value={i}>{groupTitle(g)}</option>)}</select></label>}
@@ -317,9 +365,9 @@ export default function NetworkExplorer({model:m,advanced,consolidated=false}){
  <h3 className="font-headline text-xl text-primary">{t("Evidencia del vínculo","Evidence for this tie")}</h3>
  {chosen&&<><button className="text-primary underline" onClick={()=>open(chosen.a)}>{label(chosen.a)}</button><p className="font-bold">{verb(chosen)}</p><button className="text-primary underline" onClick={()=>open(chosen.b)}>{label(chosen.b)}</button>
  <p>§{m.source(chosen.e)}</p>
- {chosen.review&&<div className="text-sm space-y-2 break-words"><p>{chosen.review.id} · {chosen.indirect?layer(h.kind):category(chosen.cat)}</p><p>{t("Calificación de la lectura","Reading status")} · {chosen.review.grade.split(" / ").map(g=>({D:t("alegación en litigio","claim in litigation"),I:t("interpretación de los papeles","interpretation of roles"),afirma:t("afirmación","assertion"),expreso:t("expreso","explicit"),"lectura local":t("lectura local","local reading"),"referencia contextual":t("referencia contextual","contextual reference"),relato:t("relato","narrative")})[g]||g).join(" / ")}</p>{chosen.indirect&&<p>{t("El episodio compartido no acredita trato personal.","A shared episode does not establish personal contact.")}</p>}<p>{chosen.review.refs.join(" · ")}</p>{chosen.review.refs.map(id=><div key={id}>{detail(id)}{detail(id.slice(id.indexOf(":")+1))}</div>)}</div>}
+ {chosen.review&&<div className="text-sm space-y-2 break-words"><p>{chosen.review.id} · {chosen.indirect?layer(h.kind):category(chosen.cat)}</p><p>{t("Calificación de la lectura","Reading status")} · {chosen.review.grade.split(" / ").map(g=>({E:t("expresa","explicit"),proyecto:t("proyecto","proposal"),promesa:t("promesa","promise"),condicional:t("condicional","conditional"),D:t("alegación en litigio","claim in litigation"),I:t("interpretación de los papeles","interpretation of roles"),afirma:t("afirmación","assertion"),expreso:t("expreso","explicit"),"lectura local":t("lectura local","local reading"),"referencia contextual":t("referencia contextual","contextual reference"),relato:t("relato","narrative")})[g]||g).join(" / ")}</p>{chosen.indirect&&<p>{t("El episodio compartido no acredita trato personal.","A shared episode does not establish personal contact.")}</p>}{chosen.review.excerpt&&<blockquote>{chosen.review.excerpt}</blockquote>}<p>{chosen.review.refs.join(" · ")}</p>{chosen.review.refs.map(id=><div key={id}>{detail(id)}{detail(id.slice(id.indexOf(":")+1))}</div>)}</div>}
  {chosen.indirect&&!chosen.review&&<p>{t("Participación compartida en el episodio","Shared participation in episode")} {h.num} · {m.proofName(h.proof)}. {t("No presupone trato personal.","Personal contact is not implied.")}</p>}
- {chosen.hub&&<p>{t("Vínculo de participación, no una relación interpersonal inferida.","Participation only. No personal relationship is inferred.")}</p>}
+ {chosen.hub&&<div className="space-y-2"><p>{t("Mención en la misma entrada. No acredita trato personal.","Mention in the same entry. This does not establish personal contact.")}</p><p>{m.anchors?.get(chosen.e+"|"+chosen.a)}</p><details open><summary>{t("Otras menciones","Other mentions")} · {(catalog.documentary[chosen.e]||[]).length-1}</summary><ul className="max-h-64 overflow-auto">{(catalog.documentary[chosen.e]||[]).filter(i=>i!==chosen.a).map(i=><li key={i}><button className="underline" onClick={()=>open(i)}>{label(i)}</button> <small>{m.anchors?.get(chosen.e+"|"+i)}</small></li>)}</ul></details></div>}
  {a&&<><p>{chosen.strict?t("Directa expresa","Explicit direct tie"):t("Directa calificada","Qualified direct tie")}</p><p>{m.describe({edge:a,e:a[1],a:chosen.a,b:chosen.b})}</p><p>{data.Q?.[a[5]]?.[lang]||a[5]} · {a[0]}</p>{detail(a[0])}{m.showTime?.(a[0],a[1])}</>}
  {h&&!chosen.review&&<>{refs.map(id=><div key={id}>{id}{detail(id)}</div>)}{support.map((f,i)=><div key={i}>{String(f[5]).startsWith("group:")?m.layerLabel(f[2].slice(2)):m.renderFact(f)} · {f[5]}{detail(f[5])}</div>)}</>}
  </>}
