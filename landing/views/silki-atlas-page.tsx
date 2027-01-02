@@ -549,7 +549,10 @@ export default function SilkiAtlasPage(){
    const readings60:Record<string,Pair55>={"f8522": ["Restituye la prole de las colivertas", "Returns the offspring of the colivertas"], "f9757": ["Entrega de Iusta atribuida a Cane", "Handover of Iusta attributed to Cane"], "f8863": ["Nieto de (nepote, avu tuo)", "Grandson of (nepote, avu tuo)"], "f9185": ["Entrega tierras a", "Conveys land to"], "f9186": ["Entrega tierras a", "Conveys land to"], "f9183": ["Pago conjunto que incluye a", "Joint payment including"], "f9184": ["Pago conjunto que incluye a", "Joint payment including"], "f9865": ["Prestación conjunta que incluye a", "Joint performance including"], "f9866": ["Prestación conjunta que incluye a", "Joint performance including"], "f8212": ["Litiga por la parte de", "Litigates over the share of"], "f7759": ["Restituye la prole a la parte de", "Returns the offspring to the side of"], "f11034": ["Compra a según §443", "Buys from according to §443"]};
    for(const row of d.R){const key=row[0];if(readings60[key]){row[2]="r60"+key;d.V[row[2]]=readings60[key]}}
    revise61(d);d.F=familiesRF;normaliseRF(d.M,d.R,meta);d.V["silki23_Z"]=["Recibe un latus de","Receives a half-share in"];d.version="R61";d.blocked=d.R.filter(r=>!meta.rows[r[0]]).map(r=>r[0]);
-   apply161(d,u,meta,delta161,"silki");setData(d);setGroups44(u.groups);setCatalog(u);
+   apply161(d,u,meta,delta161,"silki");const attested19:Record<string,string>={"SX-102.12":"SX-158.3","SX-189.6":"SX-158.3","SX-254.3":"SX-158.3","SX-279.5":"SX-158.3","SX-102.13":"SX-158.4","SX-159.6":"SX-158.4","SX-189.8":"SX-158.4","SX-259.3":"SX-158.4","SX-279.4":"SX-158.4","SX-189.7":"SX-159.5","SX-254.2":"SX-159.5","SX-259.4":"SX-159.5","SX-279.6":"SX-159.5"}
+   for(const g of u.groups)g[2]=g[2].map(id=>attested19[id]||id)
+   for(const e of Object.keys(u.documentary))u.documentary[e]=Array.from(new Set(u.documentary[e].map(id=>attested19[id]||id)))
+   setData(d);setGroups44(u.groups);setCatalog(u);
   }).catch(e=>{if(active)setErr(String(e))});
   return ()=>{active=false};
  },[]);
