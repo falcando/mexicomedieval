@@ -550,8 +550,8 @@ export default function SilkiAtlasPage(){
    for(const row of d.R){const key=row[0];if(readings60[key]){row[2]="r60"+key;d.V[row[2]]=readings60[key]}}
    revise61(d);d.F=familiesRF;normaliseRF(d.M,d.R,meta);d.V["silki23_Z"]=["Recibe un latus de","Receives a half-share in"];d.version="R61";d.blocked=d.R.filter(r=>!meta.rows[r[0]]).map(r=>r[0]);
    apply161(d,u,meta,delta161,"silki");const attested19:Record<string,string>={"SX-102.12":"SX-158.3","SX-189.6":"SX-158.3","SX-254.3":"SX-158.3","SX-279.5":"SX-158.3","SX-102.13":"SX-158.4","SX-159.6":"SX-158.4","SX-189.8":"SX-158.4","SX-259.3":"SX-158.4","SX-279.4":"SX-158.4","SX-189.7":"SX-159.5","SX-254.2":"SX-159.5","SX-259.4":"SX-159.5","SX-279.6":"SX-159.5"}
-   for(const g of u.groups)g[2]=g[2].map(id=>attested19[id]||id)
-   for(const e of Object.keys(u.documentary))u.documentary[e]=Array.from(new Set(u.documentary[e].map(id=>attested19[id]||id)))
+   for(const g of u.groups)g[2]=g[2].map((id:string)=>attested19[id]||id)
+   for(const e of Object.keys(u.documentary))u.documentary[e]=Array.from(new Set(u.documentary[e].map((id:string)=>attested19[id]||id)))
    setData(d);setGroups44(u.groups);setCatalog(u);
   }).catch(e=>{if(active)setErr(String(e))});
   return ()=>{active=false};
