@@ -1,9 +1,19 @@
+import reserved from "./reserva19.json"
+const excluded=new Set(reserved)
+export const social=id=>!excluded.has(id)
+export function counts19(edges){
+ const parent=new Map()
+ function find(x){if(!parent.has(x))parent.set(x,x);while(parent.get(x)!==x){parent.set(x,parent.get(parent.get(x)));x=parent.get(x)}return x}
+ let n=0
+ for(const [,,,a,b] of edges)if(social(a)&&social(b)){n++;parent.set(find(a),find(b))}
+ return [n,new Set([...parent.keys()].map(find)).size]
+}
 import {useMemo,useState,useRef,useEffect} from "react"
 
 const palette=["#186c62","#965821","#714888","#385c92","#9a424b","#487128","#5d536d"]
 const fold=s=>String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()
 const member=(map,k,v)=>{if(!map.has(k))map.set(k,[]);map.get(k).push(v)}
-function build(m,mode,root,depth,flags,dim,entry,episode,neighbours){
+function build(m,mode,root,depth,flags,dim,entry,episode,neighbours,kindFilter=""){
  const {meta,weights,groups44,catalog,sectionEntries,sectionEdges}=m
  const all=[], hubs=new Map(),adj=new Map()
  const add=r=>{all.push(r);member(adj,r.a,r);member(adj,r.b,r)}
@@ -12,15 +22,20 @@ function build(m,mode,root,depth,flags,dim,entry,episode,neighbours){
   const [id,e,k,a,b,g]=edge,row=meta.rows[id],cat=row?.[4]||m.data.M?.[k]||"other"
   if(!allowed(e)||dim&&dim!==cat)continue
   const strict=(meta.strict?.[id]??true)&&(row?.[0]??g)==="E"&&!["alegación","negado","eventual","cancelado","anulacion","revocado"].includes(row?.[5])
-  if(!flags[strict?0:1])continue
+  if(!flags[0]||!social(a)||!social(b)||!social(weights.node(a))||!social(weights.node(b)))continue
   add({id,e,a:weights.node(a),b:weights.node(b),edge,cat,strict})
  }
  function hub(b,e,ids,extra){
-  hubs.set(b,{e,...extra})
+  ids=ids.filter(social);if(new Set(ids).size<2)return;hubs.set(b,{e,...extra})
   for(const a of new Set(ids))add({a,b,e,id:JSON.stringify([b,a]),cat:extra.cat,hub:true,extra})
  }
- if(flags[2])groups44.forEach(([e,kind,ids,proof,pairs,num],i)=>{
-  if(allowed(e))hub("~group"+i,e,ids,{cat:"group",kind,proof,num,i,ref:catalog?.groupRefs?.[i]})
+ if(flags[2])groups44.forEach(([e,kind,ids,proof,pairs,num,sources],i)=>{
+  if(!allowed(e)||kindFilter&&!kind.split("+").includes(kindFilter))return
+  pairs.forEach(([x,y],j)=>{
+   const a=ids[x],b=ids[y]
+   if(a===b||!social(a)||!social(b))return
+   add({a,b,e,id:"pair/"+i+"/"+j,cat:"group",indirect:true,extra:{cat:"group",kind,proof,num,i,sources,ref:catalog?.groupRefs?.[i]}})
+  })
  })
  if(flags[3])for(const [e,ids] of Object.entries(catalog?.documentary||{})){
   const key=sectionEntries.has(e)?e:Number(e)
@@ -29,10 +44,10 @@ function build(m,mode,root,depth,flags,dim,entry,episode,neighbours){
  if(mode===2)return {rows:all,nodes:[...adj.keys()],hubs}
  if(mode===1){
   const group=groups44[episode],members=new Set(group?.[2]||[])
-  const rows=all.filter(r=>r.e===group?.[0]&&members.has(r.a)&&(r.hub?r.cat==="document"||r.extra.i===episode:members.has(r.b)))
-  return {rows,nodes:[...new Set([...members,...rows.flatMap(r=>[r.a,r.b])])],hubs}
+  const rows=all.filter(r=>r.e===group?.[0]&&members.has(r.a)&&(r.indirect?r.extra.i===episode:r.hub||members.has(r.b)))
+  return {rows,nodes:[...new Set([...rows.flatMap(r=>[r.a,r.b])])],hubs}
  }
- const dist=new Map(root?[[root,0]]:[])
+ const dist=new Map(root&&adj.has(root)?[[root,0]]:[])
  for(const [id,d] of dist)if(d<depth)for(const r of adj.get(id)||[]){
   const next=id===r.a?r.b:r.a
   if(!dist.has(next))dist.set(next,d+1)
@@ -135,7 +150,7 @@ function Plot({graph,root,label,color,verb,select,open,chosen,t}){
   const el=canvas.current;if(!el||!dense)return
   const c=el.getContext("2d");c.setTransform(size,0,0,size,0,0);c.clearRect(0,0,720,490)
   for(const {r,x,y,cx,cy,u,v} of curves){
-   c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(cx,cy,u,v);c.strokeStyle=color(r);c.lineWidth=nodes.length>2500?.38:.65;c.globalAlpha=.38;c.stroke()
+   c.setLineDash(r.indirect?[4,3]:r.hub?[2,3]:[]);c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(cx,cy,u,v);c.strokeStyle=color(r);c.lineWidth=nodes.length>2500?.38:.65;c.globalAlpha=.38;c.stroke()
   }
   c.globalAlpha=1
   for(const [k,[x,y]] of pos){
@@ -169,7 +184,7 @@ function Plot({graph,root,label,color,verb,select,open,chosen,t}){
   if(dense&&!active)return null
   const title=label(r.a)+" · "+verb(r)+" · "+label(r.b),d=r.a===r.b?"M"+x+" "+y+"c-100 -100 100 -100 0 0":"M"+x+" "+y+"Q"+cx+" "+cy+" "+u+" "+v
   return <g key={r.id} role="button" tabIndex={dense?-1:0} aria-label={title} className="cursor-pointer" onKeyDown={key(()=>select(r))} onClick={()=>select(r)}>
-   <title>{title}</title><path d={d} stroke={color(r)} strokeWidth={active?4:small?2:1} strokeDasharray={r.hub?"4 5":!r.strict?"10 4":""} fill="none"/><path d={d} stroke="transparent" strokeWidth={12} fill="none"/>
+   <title>{title}</title><path d={d} stroke={color(r)} strokeWidth={active?4:small?2:1} strokeDasharray={r.hub?"4 5":r.indirect?"10 4":""} fill="none"/><path d={d} stroke="transparent" strokeWidth={12} fill="none"/>
    {((nodes.length<=3&&rows.length<=5&&r.a!==r.b&&lx>60&&lx<660&&ly>20&&ly<470))&&<g transform={"translate("+lx+" "+ly+")"}><rect x="-57" y="-14" width="114" height="28" rx="7" fill={active?color(r):"#fff"} stroke={color(r)}/><text y="5" fontSize="14" fill={active?"white":color(r)}>{short(verb(r),15)}</text></g>}
   </g>
  })}
@@ -189,37 +204,35 @@ function splitName(n){if(n.length<=23)return [n];let i=n.lastIndexOf(" ",23);if(
 
 export default function NetworkExplorer({model:m,advanced,consolidated=false}){
  const {t,en,data,meta,byId,sectionEdges,sectionEntries,groups44,catalog,weights,btn,cls,panel}=m
- const [mode,M]=useState(0),[depth,D]=useState(1),[dim,F]=useState(""),[entry,E]=useState(""),[flags,L]=useState([true,false,false,false]),[near,N]=useState(false),[query,Q]=useState(""),[filter,R]=useState(""),[page,P]=useState(0),[picked,S]=useState(""),[episode,G]=useState(-1),[history,B]=useState([])
+ const [mode,M]=useState(0),[depth,D]=useState(1),[dim,F]=useState(""),[entry,E]=useState(""),[flags,L]=useState([true,false,true,false]),[near,N]=useState(false),[query,Q]=useState(""),[filter,R]=useState(""),[page,P]=useState(0),[picked,S]=useState(""),[episode,G]=useState(-1),[history,B]=useState([])
  const lang=en?1:0,proof=useRef(null)
- const home=m.selected||m.current?.[0]||sectionEdges.find(e=>meta.rows[e[0]]?.[0]==="E")?.[3]||m.people[0]?.[0]
- const root=home?weights.node(home):""
- const groups=useMemo(()=>groups44.map((g,i)=>[i,g]).filter(([,g])=>sectionEntries.has(g[0])&&(!entry||String(g[0])===entry)),[groups44,sectionEntries,entry])
+ const [kindFilter,setKind]=useState("")
+ const active=useMemo(()=>build(m,2,"",1,flags,dim,entry,-1,true,kindFilter),[flags,dim,entry,kindFilter,sectionEdges,sectionEntries,groups44,catalog,meta,weights])
+ const eligible=useMemo(()=>new Set(active.nodes.filter(x=>!active.hubs.has(x))),[active])
+ const home=m.selected||m.current?.[0]
+ const root=home&&eligible.has(home)?home:home&&eligible.has(weights.node(home))?weights.node(home):eligible.values().next().value||""
+ const kinds=[...new Set(groups44.filter(g=>sectionEntries.has(g[0])).flatMap(g=>g[1].split("+")))]
+ const groups=useMemo(()=>groups44.map((g,i)=>[i,g]).filter(([,g])=>sectionEntries.has(g[0])&&(!entry||String(g[0])===entry)&&(!kindFilter||g[1].split("+").includes(kindFilter))&&g[4].some(([x,y])=>social(g[2][x])&&social(g[2][y]))),[groups44,sectionEntries,entry,kindFilter])
  const gi=groups.find(([i])=>i===episode)?.[0]??groups.find(([,g])=>g[2].includes(root))?.[0]??groups[0]?.[0]??-1
- useEffect(()=>{C("");E("");G(-1);P(0);S("")},[m.documentGroup,m.unitFilter])
- const whole=useMemo(()=>build(m,mode,root,depth,flags,dim,entry,gi,near),[mode,root,depth,flags,dim,entry,gi,near,sectionEdges,sectionEntries,groups44,catalog,meta,weights])
+ useEffect(()=>{C("");E("");setKind("");G(-1);P(0);S("")},[m.documentGroup,m.unitFilter])
+ const whole=useMemo(()=>mode===2?active:build(m,mode,root,depth,flags,dim,entry,gi,near,kindFilter),[active,mode,root,depth,flags,dim,entry,gi,near,sectionEdges,sectionEntries,groups44,catalog,meta,weights])
  const [component,C]=useState("")
  const islands=useMemo(()=>mode===2?components(whole.nodes,whole.rows):[],[whole,mode])
  const graph=useMemo(()=>{const ids=component!==""&&islands[Number(component)];if(!ids)return whole;const keys=new Set(ids);return {...whole,nodes:ids,rows:whole.rows.filter(r=>keys.has(r.a))}},[component,islands,whole])
  const {nodes,rows,hubs}=graph
  const groupTitle=g=>"§ "+g[0]+" · "+m.layerLabel(g[1])+" · "+g[5]
  const label=k=>{const hub=hubs.get(k);return String(hub?(hub.cat==="group"?groupTitle(groups44[hub.i]):"§ "+hub.e):m.name(k)||k)}
- const category=k=>k==="group"?t("Afiliación","Affiliation"):k==="document"?t("Copresencia","Co-occurrence"):m.familyLabel(k)||k
- const verb=r=>String(r.hub?category(r.cat):meta.override?.[r.id]?.[lang]||data.V?.[r.edge[2]]?.[lang]||category(r.cat))
+ const category=k=>k==="group"?t("Indirectas","Indirect ties"):k==="document"?t("Copresencia","Co-occurrence"):m.familyLabel(k)||k
+ const verb=r=>String(r.indirect?m.layerLabel(r.extra.kind):r.hub?category(r.cat):meta.override?.[r.id]?.[lang]||data.V?.[r.edge[2]]?.[lang]||category(r.cat))
  const cats=Array.from(new Set(rows.map(r=>r.cat)))
  const color=r=>r.cat==="group"?"#657692":r.cat==="document"?"#82684b":palette[cats.indexOf(r.cat)%palette.length]
  const directory=useMemo(()=>{
   const cmp=new Intl.Collator(en?"en":"es",{sensitivity:"base",numeric:true,ignorePunctuation:true})
-  const scoped=m.documentGroup||m.unitFilter||entry
-  const members=scoped?new Set():null
-  if(scoped){
-   for(const p of m.people)if(p[4]?.some(f=>sectionEntries.has(f[1])&&(!entry||entry===String(f[1]))))members.add(p[0])
-   for(const r of sectionEdges)if(!entry||entry===String(r[1])){members.add(weights.node(r[3]));members.add(weights.node(r[4]))}
-  }
-  return m.people.filter(p=>!members||members.has(p[0])).map(([id])=>{
+  return m.people.filter(p=>eligible.has(p[0])).map(([id])=>{
    const text=String(m.name(id)||id)
    return {id,text,search:fold([text,id,m.searchAlias?.(id)].join(" "))}
   }).sort((a,b)=>cmp.compare(a.text,b.text)||cmp.compare(a.id,b.id))
- },[m.people,sectionEntries,sectionEdges,entry,en,m.documentGroup,m.unitFilter,weights])
+ },[eligible,m.people,sectionEntries,sectionEdges,entry,en,m.documentGroup,m.unitFilter,weights])
  const options=useMemo(()=>{const q=fold(query.trim());return directory.filter(x=>!q||x.search.includes(q)).map(x=>x.id)},[directory,query])
  const optionElements=useMemo(()=>options.map(k=><option key={k} value={k}>{label(k)} · {k}</option>),[options,en])
  const list=useMemo(()=>!filter?rows:rows.filter(r=>fold([label(r.a),label(r.b),verb(r),category(r.cat),r.e,r.id].join(" ")).includes(fold(filter))),[rows,filter,en])
@@ -235,16 +248,17 @@ export default function NetworkExplorer({model:m,advanced,consolidated=false}){
   }else{if(k!==root&&root)B(h=>[...h,root]);m.choose(k);M(0)}
  }
  const modes=[t("Egocéntricas","Ego networks"),t("Grupos y acontecimientos","Groups and events"),t("Generales","Whole networks")]
- const checks=[t("Directas expresas · criterio estricto","Explicit direct ties · strict criteria"),t("Otras directas y lecturas calificadas","Other direct ties and qualified readings"),t("Afiliación por episodio","Episode affiliation"),t("Copresencia documental","Document co-occurrence")]
+ const checks=[t("Directas","Direct ties"),null,t("Indirectas","Indirect ties"),t("Copresencia documental","Document co-occurrence")]
  const act=(on=false)=>btn+(on?" !bg-primary !text-on-primary":"")
  const a=chosen?.edge,h=chosen?.extra
- const refs=h?.ref==null?[]:[h.ref].flat(2).filter(x=>typeof x==="string"||typeof x==="number")
- const support=chosen?.hub?(byId.get(chosen.a)?.[4]||[]).filter(f=>String(f[1])===String(chosen.e)&&(h.cat==="document"||refs.includes(f[5])||f[5]==="group:"+h.i)):[]
+ const refs=h?.sources?.length?h.sources:h?.ref==null?[]:[h.ref].flat(2).filter(x=>typeof x==="string"||typeof x==="number")
+ const support=chosen?.hub||chosen?.indirect?[...new Set([...(byId.get(chosen.a)?.[4]||[]),...(byId.get(chosen.b)?.[4]||[])])].filter(f=>String(f[1])===String(chosen.e)&&(h.cat==="document"||chosen.indirect&&!String(f[5]).startsWith("group:")&&/testig|witnes/i.test(String(data.V?.[f[2]]?.[0]))||refs.includes(f[5])||!chosen.indirect&&f[5]==="group:"+h.i)):[]
  const detail=id=>Array.from(new Set((data.X?.[id]||[]).map(v=>typeof v==="string"?v:v?.[lang]).filter(v=>typeof v==="string"))).map(v=><p key={v}>{v}</p>)
  return <div data-ego="" className="mb-5">
  <div className="flex flex-wrap gap-2 items-center mb-4"><h2 className={m.title}>{t("Redes","Networks")}</h2>{modes.map((v,i)=><button key={i} className={act(mode===i)} aria-pressed={mode===i} onClick={()=>{M(i);clear();if(i===1)L(x=>x.map((b,j)=>j===2||b))}}>{v}</button>)}
- <button className={btn} onClick={()=>{if(consolidated)m.chooseSection("");M(0);F("");D(1);E("");L([true,false,false,false]);Q("");N(false);clear()}}>{t("Restablecer filtros","Reset filters")}</button>
+ <button className={btn} onClick={()=>{if(consolidated)m.chooseSection("");M(0);F("");setKind("");D(1);E("");L([true,false,true,false]);Q("");N(false);clear()}}>{t("Restablecer filtros","Reset filters")}</button>
  <button className={btn} onClick={advanced}>{t("Análisis avanzado","Advanced analysis")}</button></div>
+ {mode===0&&home&&home!==root&&weights.node(home)!==root&&<p role="status" className="mb-2">{m.name(home)} · {t("Fuera de la selección actual. Se muestra el primer resultado disponible.","Outside the current selection. Showing the first available result.")}</p>}
  <div className="grid gap-4 grid-cols-1 lg:grid-cols-[235px_minmax(0,1fr)] xl:grid-cols-[240px_minmax(0,1fr)_320px]">
  <div className={panel+" min-w-0 text-sm space-y-4"}>
  {mode===0&&<>
@@ -256,23 +270,24 @@ export default function NetworkExplorer({model:m,advanced,consolidated=false}){
  {root&&<button className={btn} onClick={()=>{m.choose(root);m.setTab("people")}}>{t("Ver ficha","View dossier")}</button>}
  {!!history.length&&<button className={btn} onClick={()=>{m.choose(history.at(-1));B(history.slice(0,-1));clear();Q("")}}>{t("Anterior","Previous")}</button>}
  <div><p>{t("Distancia máxima","Maximum distance")}</p><div className="flex gap-1 flex-wrap mt-1">{[1,2,3,4,5].map(n=><button className={act(n===depth)} aria-pressed={depth===n} key={n} onClick={()=>{D(n);clear()}}>{n}</button>)}</div></div>
- <label className="flex gap-2 items-center"><input type="checkbox" checked={near} onChange={()=>{N(!near);clear()}}/>{t("Vínculos entre nodos del mismo grado","Ties between nodes at the same distance")}</label>
- <p className="text-xs">{t("Cada línea cuenta como un paso. Compartir un documento o episodio requiere dos pasos.","Each line counts as one step. A shared document or episode takes two steps.")}</p></>}
+ <label className="flex gap-2 items-center"><input type="checkbox" style={{width:22,height:22,flexShrink:0,accentColor:"#481d40"}} checked={near} onChange={()=>{N(!near);clear()}}/>{t("Vínculos entre nodos del mismo grado","Ties between nodes at the same distance")}</label>
+ <p className="text-xs">{t("Cada línea cuenta como un paso. Un vínculo indirecto corresponde a una pareja documentada en un episodio. La copresencia documental requiere dos pasos.","Each line counts as one step. An indirect tie represents a documented pair in an episode. Document co-occurrence takes two steps.")}</p></>}
  {consolidated&&<label className="block">{t("Fuente","Source")}<select data-network-source="" className={cls+" mt-1 w-full"} value={m.documentGroup} onChange={e=>{m.chooseSection(e.target.value);E("");G(-1);clear()}}><option value="">{t("Todas las fuentes","All sources")}</option>{m.manuscriptSections.map(x=><option key={x[0]} value={x[0]}>{x[en?2:1]} · {x[3]}</option>)}</select><small>{sectionEntries.size} {t("entradas","entries")}</small>{m.unitFilter&&<button className={btn} onClick={()=>m.chooseSection("")}>{t("Quitar filtro documental","Clear documentary filter")}</button>}</label>}
  <label className="block">{t("Entrada","Entry")}<select className={cls+" mt-1 w-full"} value={entry} onChange={e=>{E(e.target.value);G(-1);clear()}}><option value="">{t("Todas","All")}</option>{m.docs.filter(d=>sectionEntries.has(d[0])).map(d=><option key={d[0]} value={d[0]}>{m.source(d[0])}</option>)}</select></label>
  {mode===1&&<label className="block">{t("Grupo documental","Documentary group")}<select className={cls+" w-full"} value={gi} onChange={e=>{G(+e.target.value);clear()}}>{groups.map(([i,g])=><option key={i} value={i}>{groupTitle(g)}</option>)}</select></label>}
  {mode===2&&islands.length>1&&<label className="block">{t("Componente","Component")}<select className={cls+" mt-1 w-full"} value={component} onChange={e=>{clear();C(e.target.value)}}><option value="">{t("Mapa completo","Full map")} · {islands.length}</option>{islands.map((ids,i)=><option key={i} value={i}>{i+1} · {label(ids[0])} · {ids.length} {t("nodos","nodes")}</option>)}</select></label>}
- <fieldset className="space-y-2"><legend className="font-semibold mb-2">{t("Capas","Layers")}</legend>{checks.map((v,i)=><label className="flex gap-2 items-center" key={i}><input type="checkbox" checked={flags[i]} onChange={()=>{L(flags.map((b,j)=>i===j?!b:b));clear()}}/>{v}</label>)}</fieldset>
+ <fieldset className="space-y-2"><legend className="font-semibold mb-2">{t("Capas","Layers")}</legend>{checks.map((v,i)=>v&&<label className="flex gap-3 py-2 items-center text-base cursor-pointer" key={i}><input type="checkbox" style={{width:22,height:22,flexShrink:0,accentColor:"#481d40"}} checked={flags[i]} onChange={()=>{L(flags.map((b,j)=>i===j?!b:b));clear()}}/>{v}</label>)}</fieldset>
+ {flags[2]&&<label className="block">{t("Tipo de relación indirecta","Type of indirect tie")}<select value={kindFilter} className={cls+" w-full mt-1"} onChange={e=>{setKind(e.target.value);G(-1);clear()}}><option value="">{t("Todas","All")}</option>{kinds.map(k=><option value={k} key={k}>{m.layerLabel(k)}</option>)}</select></label>}
  <label className="block">{t("Dimensión directa","Direct dimension")}<select className={cls+" mt-1 w-full"} value={dim} onChange={e=>{F(e.target.value);clear()}}><option value="">{t("Todas","All")}</option>{m.directCategories.map(([k,v])=><option key={k} value={k}>{v}</option>)}</select></label>
  </div>
  <div className={panel+" min-w-0 text-sm"}>
  <h3 className="font-headline text-xl text-primary break-words">{mode===0&&root?label(root):mode===1&&gi>=0?groupTitle(groups44[gi]):consolidated&&m.documentGroup?m.manuscriptSections.find(x=>x[0]===m.documentGroup)?.[en?2:1]:modes[mode]}</h3>
- <p role="status">{nodes.length-hubsCount(nodes,hubs)} {t("actantes","actors")} · {rows.filter(r=>!r.hub).length} {t("relaciones directas","direct ties")} · {rows.filter(r=>r.hub).length} {t("participaciones","memberships")}</p>
+ <p role="status">{nodes.length-hubsCount(nodes,hubs)} {t("actantes","actors")} · {rows.filter(r=>!r.hub&&!r.indirect).length} {t("relaciones directas","direct ties")} · {rows.filter(r=>r.indirect).length} {t("relaciones indirectas","indirect ties")} · {rows.filter(r=>r.hub).length} {t("menciones documentales","document mentions")}</p>
  {mode===0&&root&&m.searchAlias?.(root)&&<details className="break-words"><summary>{t("Variantes y referencias de búsqueda","Variants and search references")}</summary>{m.searchAlias(root)}</details>}
  {nodes.length>110&&<p className="text-xs mt-2">{t("Red densa. Amplía el gráfico o busca en la tabla completa.","Dense network. Zoom in or search the complete table.")}</p>}
  {rows.length?<Plot {...{graph,label,color,verb,select,open,chosen,t}} root={mode===0?root:""}/>:<p className="my-6">{t("Sin vínculos con estos filtros. Prueba otra capa o entrada.","No ties match these filters. Try another layer or entry.")}</p>}
  <div className="flex gap-3 flex-wrap text-xs my-3">{cats.map(cat=><span key={cat}><b style={{color:color({cat})}}>● </b>{category(cat)}</span>)}</div>
- <p className="text-xs">{t("El trazo discontinuo distingue capas adicionales. Compartir un grupo o una entrada no acredita trato personal.","Dashed lines distinguish additional layers. Sharing a group or entry does not establish personal contact.")}</p>
+ <p className="text-xs">{t("El trazo discontinuo indica relaciones indirectas o copresencia. Compartir un grupo o una entrada no acredita trato personal. Los actos y las referencias devocionales se conservan en los expedientes.","Dashed lines indicate indirect ties or co-occurrence. Sharing a group or entry does not establish personal contact. Transactions and devotional references remain in dossiers.")}</p>
  <label className="block my-3">{t("Buscar en los vínculos","Search ties")} · {list.length}<input className={cls+" w-full"} type="search" value={filter} onChange={e=>{R(e.target.value);P(0);S("")}}/></label>
  {pages>1&&<div className="flex items-center gap-3"><button className={btn} disabled={!p} onClick={()=>P(p-1)}>←</button>{p+1} / {pages}<button className={btn} disabled={p+1>=pages} onClick={()=>P(p+1)}>→</button></div>}
  <div className="overflow-auto max-h-80">{list.slice(p*30,p*30+30).map(r=><button key={r.id} className={"block w-full border-b text-left py-3 px-2 break-words "+(chosen===r?"bg-primary/10":"")} onClick={()=>select(r)}>{label(r.a)} · <b>{verb(r)}</b> · {label(r.b)} · §{r.e}</button>)}</div>
@@ -281,9 +296,10 @@ export default function NetworkExplorer({model:m,advanced,consolidated=false}){
  <h3 className="font-headline text-xl text-primary">{t("Evidencia del vínculo","Evidence for this tie")}</h3>
  {chosen&&<><button className="text-primary underline" onClick={()=>open(chosen.a)}>{label(chosen.a)}</button><p className="font-bold">{verb(chosen)}</p><button className="text-primary underline" onClick={()=>open(chosen.b)}>{label(chosen.b)}</button>
  <p>§{m.source(chosen.e)}</p>
+ {chosen.indirect&&<p>{t("Participación compartida en el episodio","Shared participation in episode")} {h.num} · {m.proofName(h.proof)}. {t("No presupone trato personal.","Personal contact is not implied.")}</p>}
  {chosen.hub&&<p>{t("Vínculo de participación, no una relación interpersonal inferida.","Participation only. No personal relationship is inferred.")}</p>}
- {a&&<><p>{m.describe({edge:a,e:a[1],a:chosen.a,b:chosen.b})}</p><p>{data.Q?.[a[5]]?.[lang]||a[5]} · {a[0]}</p>{detail(a[0])}{m.showTime?.(a[0],a[1])}</>}
- {h&&<>{h.cat==="group"&&<p>{m.layerLabel(h.kind)} · {m.proofName(h.proof)}</p>}{refs.map(id=><div key={id}>{id}{detail(id)}</div>)}{support.map((f,i)=><div key={i}>{m.renderFact(f)} · {f[5]}{detail(f[5])}</div>)}</>}
+ {a&&<><p>{chosen.strict?t("Directa expresa","Explicit direct tie"):t("Directa calificada","Qualified direct tie")}</p><p>{m.describe({edge:a,e:a[1],a:chosen.a,b:chosen.b})}</p><p>{data.Q?.[a[5]]?.[lang]||a[5]} · {a[0]}</p>{detail(a[0])}{m.showTime?.(a[0],a[1])}</>}
+ {h&&<>{refs.map(id=><div key={id}>{id}{detail(id)}</div>)}{support.map((f,i)=><div key={i}>{String(f[5]).startsWith("group:")?m.layerLabel(f[2].slice(2)):m.renderFact(f)} · {f[5]}{detail(f[5])}</div>)}</>}
  </>}
  </div></div></div>
 }
