@@ -25,6 +25,8 @@ function model22(m,consolidated,path){
   if(!full&&scope!==p)continue
   const local=full?e:e.slice(p.length+1)
   omissions.add(local+"|"+(full?id:id.slice(p.length+1)))
+  // A dedication and a grant can share both endpoints in the same entry.
+  if(id==="BO:B7.109.2576"||id==="CV:CV-F00295")continue
   const u=full?a:la,v=full?b:lb
   omissions.add(local+"|"+u+"|"+v)
   if(!full)omissions.add(local+"|"+v+"|"+u)
@@ -291,6 +293,10 @@ export default function NetworkExplorer({model:m,advanced,consolidated=false}){
  const label=k=>{const hub=hubs.get(k);return String(hub?(hub.cat==="group"?groupTitle(groups44[hub.i]):"§ "+hub.e):m.name(k)||k)}
  const category=k=>k==="group"?t("Indirectas","Indirect ties"):k==="document"?t("Mención en","Mentioned in"):k==="office"?t("Cargo","Office"):k==="diplomacy"?t("Diplomacia","Diplomacy"):m.familyLabel(k)||k
  const verb=r=>r.review?r.review[en?"en":"es"]:String(r.indirect?m.layerLabel(r.extra.kind):r.hub?category(r.cat):meta.override?.[r.id]?.[lang]||data.V?.[r.edge[2]]?.[lang]||category(r.cat))
+ const coactors=useMemo(()=>{const others=new Set()
+  if(mode===0&&flags[3])for(const r of rows)if(r.hub&&r.a===root)for(const id of catalog.documentary[r.e]||[])if(id!==root)others.add(id)
+  return others.size
+ },[mode,flags,rows,root,catalog])
  const cats=Array.from(new Set(rows.map(r=>r.cat)))
  const color=r=>r.cat==="group"?"#657692":r.cat==="document"?"#82684b":palette[cats.indexOf(r.cat)%palette.length]
  const directory=useMemo(()=>{
@@ -352,6 +358,7 @@ export default function NetworkExplorer({model:m,advanced,consolidated=false}){
  <div className={panel+" min-w-0 text-sm"}>
  <h3 className="font-headline text-xl text-primary break-words">{mode===0&&root?label(root):mode===1&&gi>=0?groupTitle(groups44[gi]):consolidated&&m.documentGroup?m.manuscriptSections.find(x=>x[0]===m.documentGroup)?.[en?2:1]:modes[mode]}</h3>
  <p role="status">{nodes.length-hubsCount(nodes,hubs)} {t("actantes","actors")} · {rows.filter(r=>!r.hub&&!r.indirect).length} {t("relaciones directas","direct ties")} · {rows.filter(r=>r.indirect).length} {t("relaciones indirectas","indirect ties")} · {rows.filter(r=>r.hub).length} {t("menciones documentales","document mentions")}</p>
+ {mode===0&&coactors>0&&<p className="my-2 text-sm">{t("Otros actantes en las mismas entradas","Other actors in the same entries")} · {coactors} {depth===1&&<button className={btn} onClick={()=>{D(2);clear()}}>{t("Mostrar a dos pasos","Show at two steps")}</button>}</p>}
  {mode===0&&root&&m.searchAlias?.(root)&&<details className="break-words"><summary>{t("Variantes y referencias de búsqueda","Variants and search references")}</summary>{m.searchAlias(root)}</details>}
  {nodes.length>110&&<p className="text-xs mt-2">{t("Red densa. Amplía el gráfico o busca en la tabla completa.","Dense network. Zoom in or search the complete table.")}</p>}
  {rows.length?<Plot {...{graph,label,color,verb,select,open,chosen,t}} root={mode===0?root:""}/>:<p className="my-6">{t("Sin vínculos con estos filtros. Prueba otra capa o entrada.","No ties match these filters. Try another layer or entry.")}</p>}
