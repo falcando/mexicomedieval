@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "node scripts/assemble-masterclass-pdf.mjs && next build",
+    "build": "node scripts/check-i18.mjs && node scripts/assemble-masterclass-pdf.mjs && next build",
     "start": "next start",
     "lint": "eslint"
   },
