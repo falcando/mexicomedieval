@@ -2,7 +2,10 @@
 import {useMemo,useEffect,useState} from "react";
 import {defaultWeight,integralWeightLabel,weightLevels,weightInfo} from "./ponderacion";
 import Link from "next/link";
+import NetworkExplorer from "./network-explorer";
 export default function AtlasView({model,slots}){
+ const [explore,setExplore]=useState(true)
+ useEffect(()=>{if(model.tab==="stats")setExplore(false)},[model.tab])
  const {edges,multipleCount,cases,section,scoped44,layers,historyCount,families,familyLabel,byId,activeNetwork,occ,catalog,matchesEntry,freq,pairKey,aff,groups44,layer,proof,sectionEdges,weights,directWeight,evidenceGrade,effect,gene,networkFamily,meta,kinshipStep,tab,scope,netEntry,data,strictMode,branch,collateral,query,norm,name,searchAlias,en,focusId,depth,projection,historical,weightMode,t,search,choose,cls,setClaim,err,people,docs,directTotal,componentCount,panel,setTab,lastMode,setTimeOnlySelected,setTimeGroup,setTimeQuery,setTimeEntry,setTimePage,btn,documentGroup,chooseSection,manuscriptSections,sectionEntries,unitFilter,unitLabel,manuscriptUnits,title,modes,setScale,setDirectWeight,setGrade,setEffect,setNetworkFamily,directCategories,setLayer,affiliationTypes,setBranch,setFreq,proofFilter,setProof,setWeightMode,setIncidence,setDocProjection,setNetEntry,source,setDepth,registerTitle,registerValue,changeRegister,phases,dating,setDating,temporalGroups,setStrictMode,example,clearNet,reset,selected,scale,descendantsOf,claim,describe,materialLabel,chronLabel,shownDoc,setDoc44,docList,docMembers,open44,total44,links36,entries36,chosen36,setEventEntry,layerLabel,reconciliation,proofName,q,setQ,setPage,searchHint,kind,setKind,setStatus,setVia,setPersonProof,setFamily,setTerm,setRole,categories,groupTitle,entry,setEntry,via,family,role,options,roleLabel,personProof,terms,term,referent,setReferent,referentOptions,status,modalityOptions,filtered,matches,page,setUnitFilter,sectionLabel,current,corpusName,sortDoc,renderFact,showTime}=model;
  const isSide=r=>meta.sub[r.edge?.[0]]==="collateral"||collateral(r)
  const [domainKey,subKey=""]=networkFamily.split(":")
@@ -179,12 +182,13 @@ export default function AtlasView({model,slots}){
  <p className="my-2">{t("La vista integral muestra seis medidas por separado. Una entrada puede contener varias afirmaciones. Las versiones paralelas pueden documentar un mismo vínculo. La multiplexidad cuenta categorías diferentes por pareja. Las subcategorías de parentesco no suman otra categoría.","The integrated view shows six separate measures. An entry may contain several assertions. Parallel accounts may document the same tie. Multiplexity counts distinct categories per pair. Kinship subcategories do not add another category.")}</p>
  <p>{t("La red amplia incluye interpretaciones calificadas. La red estricta se limita a afirmaciones expresas y excluye alegaciones, negaciones, condiciones futuras, cancelaciones y revocaciones. La inclusión de un testimonio no certifica su eficacia histórica.","The broader graph includes qualified interpretations. The strict graph uses explicit assertions and excludes claims, denials, future conditions, cancellations and revocations. Including a statement does not establish its historical effect.")}</p>
  </details>
- <nav style={{scrollMarginTop:115}} className="mb-5 flex flex-wrap gap-2" aria-label={t("Herramientas","Tools")}>{tabs.map(([id,l])=><button key={id} data-atlas-tab={id} type="button" onClick={()=>{setTab(id==="network"?lastMode:id);if(id!=="method"&&id!=="sources")setClaim("");if(id==="timeline"){setTimeOnlySelected(false);setTimeGroup("");setTimeQuery("");setTimeEntry("");setTimePage(0)}}} aria-pressed={(id==="network"?activeNetwork&&!occ:id==="documents"?tab==="documents"||occ:tab===id)} className={btn+((id==="network"?activeNetwork&&!occ:id==="documents"?tab==="documents"||occ:tab===id)?" !bg-primary !text-on-primary":"")}>{l}</button>)}</nav>
+ <nav style={{scrollMarginTop:115}} className="mb-5 flex flex-wrap gap-2" aria-label={t("Herramientas","Tools")}>{tabs.map(([id,l])=><button key={id} data-atlas-tab={id} type="button" onClick={()=>{if(id==="network")setExplore(true);setTab(id);if(id!=="method"&&id!=="sources")setClaim("");if(id==="timeline"){setTimeOnlySelected(false);setTimeGroup("");setTimeQuery("");setTimeEntry("");setTimePage(0)}}} aria-pressed={(id==="network"?activeNetwork&&!occ:id==="documents"?tab==="documents"||occ:tab===id)} className={btn+((id==="network"?activeNetwork&&!occ:id==="documents"?tab==="documents"||occ:tab===id)?" !bg-primary !text-on-primary":"")}>{l}</button>)}</nav>
  {tab==="method"||tab==="sources"?slots.editorial(copy,guideLinks):<>
  {slots.instructions()}
  <div className="mb-5 flex flex-wrap items-center gap-3"><label className="min-w-0 max-w-full text-sm font-medium">{(model.documentarySeries?t("Serie documental","Documentary series"):t("Sección del manuscrito","Manuscript section"))} <select className={cls+" w-full sm:w-80"} value={documentGroup} onChange={e=>chooseSection(e.target.value)}><option value="">{t("Todas las secciones","All sections")}</option>{manuscriptSections.map(s=><option key={s[0]} value={s[0]}>{s[en?2:1]} · {s[3]}</option>)}</select></label><span className="text-xs text-on-surface-variant">{sectionEntries.size} {t("entradas en el ámbito seleccionado","entries in the selected scope")}</span>
  {unitFilter&&<button type="button" className={btn} data-unit-scope="" onClick={()=>chooseSection("")}>{unitLabel(manuscriptUnits.find(u=>u.id===unitFilter),en)} · {t("Quitar filtro documental","Clear documentary filter")}</button>}</div>
- <div className="grid grid-cols-1 gap-5 xl:grid-cols-[minmax(0,1fr)_340px]"><section className={panel}>
+ {tab==="network"&&explore?<NetworkExplorer model={model} advanced={()=>setExplore(false)}/>:<div className="grid grid-cols-1 gap-5 xl:grid-cols-[minmax(0,1fr)_340px]"><section className={panel}>
+ {activeNetwork&&!occ&&<button className={btn} onClick={()=>{setExplore(true);setTab("network")}}>{t("Volver al explorador de redes","Back to network explorer")}</button>}
  {activeNetwork&&<>
  <h2 className={title}>{occ?modes[3][1]:t("Redes","Networks")}</h2>
  {occ&&<button className={btn+" mt-3"} onClick={()=>setTab("documents")}>{t("Volver a documentos","Back to documents")}</button>}
@@ -296,6 +300,7 @@ export default function AtlasView({model,slots}){
 <p className="my-3">{t("Cada modalidad cuenta una sola vez cada identificador de afirmación de las fichas del ámbito seleccionado. Se excluyen las afiliaciones derivadas. Pulse una modalidad para ver los expedientes correspondientes.","Each modality counts distinct assertion identifiers in dossiers within the selected scope. Derived affiliations are excluded. Select a modality to open the relevant dossiers.")}</p>
 <div className="grid gap-2 sm:grid-cols-2">{modalityOptions.map(([k,l])=>inventory.get(k)?.size?<button className={btn+" break-words"} key={k} onClick={()=>{reset();setStatus(k);setTab("people")}}>{l} · {inventory.get(k).size}</button>:null)}</div></details></>}
  </section><aside style={{scrollMarginTop:96}} className={panel}>{current&&<button className={btn+" mb-2 xl:hidden"} onClick={()=>document.querySelector("main[data-atlas] nav")?.scrollIntoView({block:"center"})}>{t("Volver a las herramientas","Back to tools")}</button>}<h2 className={title}>{t("Ficha prosopográfica","Prosopographic dossier")}</h2>{current?<><p data-dossier-scope="" className="mt-2 text-xs">{t("Ficha completa","Full dossier")}{tab==="people"&&!filtered.includes(current)&&t(" · fuera de los resultados actuales"," · outside the current results")}</p><p className="mt-3 font-headline text-xl text-primary">{name(current[0])}</p>
+{tab==="people"&&<button type="button" className={btn+" my-3"} onClick={()=>{setExplore(true);choose(current[0]);setTab("network");requestAnimationFrame(()=>document.querySelector("main[data-atlas] nav")?.scrollIntoView())}}>{t("Explorar red egocéntrica","Explore ego network")}</button>}
 {slots.context()}
 {(()=>{
  const groups=new Map()
@@ -319,6 +324,6 @@ export default function AtlasView({model,slots}){
     {Array.from(new Set(data.X[f[5]].map(v=>v[en?1:0]))).map(x=><p key={x}>{x}</p>)}</details>}
   {showTime?.(f[5],f[1])}</div>)}</div>:null})}
 {slots.dossier()}</>:<p className="mt-3 text-sm">{t("Seleccione un expediente para consultar su ficha.","Select a dossier to view its contents.")}</p>}
-{slots.claim()}</aside></div></>}</>}
+{slots.claim()}</aside></div>}</>}</>}
 </main>
 }

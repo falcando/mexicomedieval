@@ -1,0 +1,209 @@
+import {useMemo,useState,useRef,useEffect} from "react"
+
+const palette=["#186c62","#965821","#714888","#385c92","#9a424b","#487128","#5d536d"]
+const fold=s=>String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()
+const member=(map,k,v)=>{if(!map.has(k))map.set(k,[]);map.get(k).push(v)}
+function build(m,mode,root,depth,flags,dim,entry,episode,neighbours){
+ const {meta,weights,groups44,catalog,sectionEntries,sectionEdges}=m
+ const all=[], hubs=new Map(),adj=new Map()
+ const add=r=>{all.push(r);member(adj,r.a,r);member(adj,r.b,r)}
+ const allowed=e=>sectionEntries.has(e)&&(!entry||String(e)===entry)
+ for(const edge of sectionEdges){
+  const [id,e,k,a,b,g]=edge,row=meta.rows[id],cat=row?.[4]||m.data.M?.[k]||"other"
+  if(!allowed(e)||dim&&dim!==cat)continue
+  const strict=(meta.strict?.[id]??true)&&(row?.[0]??g)==="E"&&!["alegación","negado","eventual","cancelado","anulacion","revocado"].includes(row?.[5])
+  if(!flags[strict?0:1])continue
+  add({id,e,a:weights.node(a),b:weights.node(b),edge,cat,strict})
+ }
+ function hub(b,e,ids,extra){
+  hubs.set(b,{e,...extra})
+  for(const a of new Set(ids))add({a,b,e,id:JSON.stringify([b,a]),cat:extra.cat,hub:true,extra})
+ }
+ if(flags[2])groups44.forEach(([e,kind,ids,proof,pairs,num],i)=>{
+  if(allowed(e))hub("~group"+i,e,ids,{cat:"group",kind,proof,num,i,ref:catalog?.groupRefs?.[i]})
+ })
+ if(flags[3])for(const [e,ids] of Object.entries(catalog?.documentary||{})){
+  const key=sectionEntries.has(e)?e:Number(e)
+  if(allowed(key))hub("~doc"+e,key,ids,{cat:"document"})
+ }
+ if(mode===2)return {rows:all,nodes:[...adj.keys()],hubs}
+ if(mode===1){
+  const group=groups44[episode],members=new Set(group?.[2]||[])
+  const rows=all.filter(r=>r.e===group?.[0]&&members.has(r.a)&&(r.hub?r.cat==="document"||r.extra.i===episode:members.has(r.b)))
+  return {rows,nodes:[...new Set([...members,...rows.flatMap(r=>[r.a,r.b])])],hubs}
+ }
+ const dist=new Map(root?[[root,0]]:[])
+ for(const [id,d] of dist)if(d<depth)for(const r of adj.get(id)||[]){
+  const next=id===r.a?r.b:r.a
+  if(!dist.has(next))dist.set(next,d+1)
+ }
+ const rows=all.filter(r=>dist.has(r.a)&&dist.has(r.b)&&(neighbours||dist.get(r.a)!==dist.get(r.b)||r.a===r.b))
+ return {rows,nodes:[...dist.keys()],hubs,dist}
+}
+
+function layout(nodes,rows,root){
+ const pos=new Map(),degree=new Map(),pairs=new Map()
+ for(const r of rows){
+  for(const id of [r.a,r.b])degree.set(id,(degree.get(id)||0)+1)
+  member(pairs,JSON.stringify([r.a,r.b].sort()),r)
+ }
+ const order=nodes.slice().sort((a,b)=>(degree.get(b)||0)-(degree.get(a)||0))
+ const center=root||order[0],rest=order.filter(n=>n!==center)
+ pos.set(center,[360,245])
+ rest.forEach((id,i)=>{
+  const small=nodes.length<=11,a=small?Math.PI*2*i/rest.length-Math.PI/2:i*2.39996323
+  const r=small?1:Math.sqrt((i+1)/rest.length)
+  pos.set(id,[360+Math.cos(a)*r*(small?247:334),245+Math.sin(a)*r*203])
+ })
+ const curves=[]
+ for(const list of pairs.values())list.forEach((r,i)=>{
+  const [x,y]=pos.get(r.a),[u,v]=pos.get(r.b),l=Math.hypot(u-x,v-y)||1
+  const shift=(i-(list.length-1)/2)*Math.min(nodes.length<6?240:52,520/list.length)*(r.a<r.b?1:-1)
+  const cx=(x+u)/2+(v-y)/l*shift,cy=(y+v)/2-(u-x)/l*shift
+  curves.push({r,x,y,u,v,cx,cy,lx:(x+2*cx+u)/4,ly:(y+2*cy+v)/4})
+ })
+ return {pos,curves,center}
+}
+function Plot({graph,root,label,color,verb,select,open,chosen,t}){
+ const canvas=useRef(null),[zoom,Z]=useState(1),[hover,H]=useState("")
+ const {nodes,rows,hubs}=graph,dense=nodes.length>110||rows.length>420,small=nodes.length<=8
+ const {pos,curves}=useMemo(()=>layout(nodes,rows,root),[graph,root])
+ const size=dense?Math.min(5,zoom):zoom
+ useEffect(()=>{
+  const el=canvas.current;if(!el||!dense)return
+  const c=el.getContext("2d");c.setTransform(size,0,0,size,0,0);c.clearRect(0,0,720,490)
+  for(const {r,x,y,cx,cy,u,v} of curves){
+   c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(cx,cy,u,v);c.strokeStyle=color(r);c.lineWidth=.65;c.globalAlpha=.22;c.stroke()
+  }
+  c.globalAlpha=1
+  for(const [k,[x,y]] of pos){
+   c.fillStyle=k===root?"#481d40":hubs.has(k)?"#967441":"#19685d"
+   c.beginPath();c.arc(x,y,k===root?7:nodes.length>900?1.25:3,0,7);c.fill()
+  }
+ },[dense,curves,pos,size,root,hubs,color,nodes.length])
+ function hit(e,click){
+  const rect=e.currentTarget.getBoundingClientRect(),x=720*(e.clientX-rect.left)/rect.width,y=490*(e.clientY-rect.top)/rect.height
+  let best=10/zoom,id
+  for(const [k,[u,v]] of pos){const d=Math.hypot(u-x,v-y);if(d<best){id=k;best=d}}
+  if(id){if(click)open(id);else H(label(id));return}
+  let link;best=6/zoom
+  for(const a of curves){
+   const dx=a.u-a.x,dy=a.v-a.y,p=((x-a.x)*dx+(y-a.y)*dy)/(dx*dx+dy*dy)
+   if(p<0||p>1)continue
+   const d=Math.hypot(x-((1-p)**2*a.x+2*(1-p)*p*a.cx+p*p*a.u),y-((1-p)**2*a.y+2*(1-p)*p*a.cy+p*p*a.v))
+   if(d<best){link=a.r;best=d}
+  }
+  if(click&&link)select(link);else if(!click)H(link?verb(link):"")
+ }
+ const key=fn=>e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();fn()}}
+ return <>
+ <div className="flex gap-2 items-center my-2 text-xs"><button onClick={()=>Z(Math.max(1,zoom/2))}>−</button><button onClick={()=>Z(1)}>{zoom}×</button><button onClick={()=>Z(Math.min(16,zoom*2))}>+</button><span>{dense?hover:t("Pulsa un nodo o un vínculo","Select a node or tie")}</span></div>
+ <div className="overflow-auto max-h-[620px] rounded-xl border border-outline-variant/40" style={{background:"#faf9f4"}}>
+ <div style={{position:"relative",width:zoom*100+"%",minWidth:zoom*340,aspectRatio:"720 / 490"}}>
+ {dense&&<canvas ref={canvas} width={720*size} height={490*size} style={{width:"100%",height:"100%",cursor:"pointer"}} onClick={e=>hit(e,true)} onMouseMove={e=>hit(e,false)}/>}
+ <svg viewBox="0 0 720 490" style={{position:"absolute",inset:0,width:"100%",height:"100%",pointerEvents:dense?"none":"auto"}} textAnchor="middle" aria-label={t("Grafo de relaciones","Relationship graph")}>
+ {curves.map(({r,x,y,u,v,cx,cy,lx,ly})=>{
+  const active=r===chosen
+  if(dense&&!active)return null
+  const title=label(r.a)+" · "+verb(r)+" · "+label(r.b),d=r.a===r.b?"M"+x+" "+y+"c-100 -100 100 -100 0 0":"M"+x+" "+y+"Q"+cx+" "+cy+" "+u+" "+v
+  return <g key={r.id} role="button" tabIndex={dense?-1:0} aria-label={title} className="cursor-pointer" onKeyDown={key(()=>select(r))} onClick={()=>select(r)}>
+   <title>{title}</title><path d={d} stroke={color(r)} strokeWidth={active?4:small?2:1} strokeDasharray={r.hub?"4 5":!r.strict?"10 4":""} fill="none"/><path d={d} stroke="transparent" strokeWidth={12} fill="none"/>
+   {nodes.length<=3&&rows.length<=5&&<g transform={"translate("+lx+" "+ly+")"}><rect x="-57" y="-14" width="114" height="28" rx="7" fill={active?color(r):"#fff"} stroke={color(r)}/><text y="5" fontSize="14" fill={active?"white":color(r)}>{short(verb(r),15)}</text></g>}
+  </g>
+ })}
+ {nodes.map(id=>{
+  const active=id===root,lit=chosen&&(chosen.a===id||chosen.b===id)
+  if(dense&&!active&&!lit)return null
+  const [x,y]=pos.get(id),n=label(id)
+  return <g role="button" key={id} transform={"translate("+x+" "+y+")"} tabIndex={dense?-1:0} aria-label={n} className="cursor-pointer" onClick={()=>open(id)} onKeyDown={key(()=>open(id))}>
+   <title>{n}</title>
+   {small?<><rect x="-100" y="-25" width="200" height="50" rx={hubs.has(id)?6:24} fill={active?"#481d40":"#fff"} stroke={hubs.has(id)?"#997240":"#186c62"} strokeWidth="2"/><text fill={active?"white":"#302532"} fontSize="15">{splitName(n).map((l,i,a)=><tspan key={i} x="0" y={a.length===1?5:i*18-4}>{l}</tspan>)}</text></>:<><circle r={active?10:lit?7:5} stroke="white" fill={active?"#481d40":hubs.has(id)?"#997240":"#186c62"}/>{(active||lit||nodes.length<=20||zoom>=4)&&<text y="-13" x={Math.max(85,Math.min(635,x))-x} stroke="#faf9f4" strokeWidth="4" paintOrder="stroke" fontSize={dense?10:13} fill="#351730">{short(n,24)}</text>}</>}
+  </g>
+ })}
+ </svg></div></div></>
+}
+function short(s,n){return s.length>n?s.slice(0,n-1)+"…":s}
+function splitName(n){if(n.length<=23)return [n];let i=n.lastIndexOf(" ",23);if(i<8)i=22;return [n.slice(0,i),short(n.slice(i).trim(),23)]}
+
+export default function NetworkExplorer({model:m,advanced}){
+ const {t,en,data,meta,byId,sectionEdges,sectionEntries,groups44,catalog,weights,btn,cls,panel}=m
+ const [mode,M]=useState(0),[depth,D]=useState(1),[dim,F]=useState(""),[entry,E]=useState(""),[flags,L]=useState([true,false,false,false]),[near,N]=useState(false),[query,Q]=useState(""),[filter,R]=useState(""),[page,P]=useState(0),[picked,S]=useState(""),[episode,G]=useState(-1),[history,B]=useState([])
+ const lang=en?1:0,proof=useRef(null)
+ const home=m.selected||m.current?.[0]||sectionEdges.find(e=>meta.rows[e[0]]?.[0]==="E")?.[3]||m.people[0]?.[0]
+ const root=home?weights.node(home):""
+ const groups=useMemo(()=>groups44.map((g,i)=>[i,g]).filter(([,g])=>sectionEntries.has(g[0])&&(!entry||String(g[0])===entry)),[groups44,sectionEntries,entry])
+ const gi=groups.find(([i])=>i===episode)?.[0]??groups.find(([,g])=>g[2].includes(root))?.[0]??groups[0]?.[0]??-1
+ useEffect(()=>{E("");G(-1);P(0);S("")},[m.documentGroup,m.unitFilter])
+ const graph=useMemo(()=>build(m,mode,root,depth,flags,dim,entry,gi,near),[mode,root,depth,flags,dim,entry,gi,near,sectionEdges,sectionEntries,groups44,catalog,meta,weights])
+ const {nodes,rows,hubs}=graph
+ const groupTitle=g=>"§ "+g[0]+" · "+m.layerLabel(g[1])+" · "+g[5]
+ const label=k=>{const hub=hubs.get(k);return String(hub?(hub.cat==="group"?groupTitle(groups44[hub.i]):"§ "+hub.e):m.name(k)||k)}
+ const category=k=>k==="group"?t("Afiliación","Affiliation"):k==="document"?t("Copresencia","Co-occurrence"):m.familyLabel(k)||k
+ const verb=r=>String(r.hub?category(r.cat):meta.override?.[r.id]?.[lang]||data.V?.[r.edge[2]]?.[lang]||category(r.cat))
+ const cats=Array.from(new Set(rows.map(r=>r.cat)))
+ const color=r=>r.cat==="group"?"#657692":r.cat==="document"?"#82684b":palette[cats.indexOf(r.cat)%palette.length]
+ const options=useMemo(()=>m.people.map(p=>p[0]).filter(k=>!query||fold([m.name(k),k,m.searchAlias?.(k)].join(" ")).includes(fold(query))),[m.people,query,en])
+ const list=useMemo(()=>!filter?rows:rows.filter(r=>fold([label(r.a),label(r.b),verb(r),category(r.cat),r.e,r.id].join(" ")).includes(fold(filter))),[rows,filter,en])
+ const chosen=list.find(r=>r.id===picked)||list[0]
+ const pages=Math.ceil(list.length/30),p=Math.max(0,Math.min(page,pages-1))
+ function select(r){S(r.id);const index=list.indexOf(r);if(index<0)R("");P(Math.floor((index<0?rows.indexOf(r):index)/30));if(window.innerWidth<1280)requestAnimationFrame(()=>proof.current?.scrollIntoView({block:"start"}))}
+ function clear(){P(0);S("");R("")}
+ function open(k){
+  clear();Q("")
+  if(hubs.has(k)){
+   const h=hubs.get(k)
+   if(h.cat==="group"){G(h.i);M(1)}else{E(String(h.e));M(2)}
+  }else{if(k!==root&&root)B(h=>[...h,root]);m.choose(k);M(0)}
+ }
+ const modes=[t("Egocéntricas","Ego networks"),t("Grupos y acontecimientos","Groups and events"),t("Generales","Whole networks")]
+ const checks=[t("Directas expresas · criterio estricto","Explicit direct ties · strict criteria"),t("Otras directas y lecturas calificadas","Other direct ties and qualified readings"),t("Afiliación por episodio","Episode affiliation"),t("Copresencia documental","Document co-occurrence")]
+ const act=(on=false)=>btn+(on?" !bg-primary !text-on-primary":"")
+ const a=chosen?.edge,h=chosen?.extra
+ const refs=h?.ref==null?[]:[h.ref].flat(2).filter(x=>typeof x==="string"||typeof x==="number")
+ const support=chosen?.hub?(byId.get(chosen.a)?.[4]||[]).filter(f=>String(f[1])===String(chosen.e)&&(h.cat==="document"||refs.includes(f[5])||f[5]==="group:"+h.i)):[]
+ const detail=id=>Array.from(new Set((data.X?.[id]||[]).map(v=>typeof v==="string"?v:v?.[lang]).filter(v=>typeof v==="string"))).map(v=><p key={v}>{v}</p>)
+ return <div data-ego="" className="mb-5">
+ <div className="flex flex-wrap gap-2 items-center mb-4"><h2 className={m.title}>{t("Redes","Networks")}</h2>{modes.map((v,i)=><button key={i} className={act(mode===i)} aria-pressed={mode===i} onClick={()=>{M(i);clear();if(i===1)L(x=>x.map((b,j)=>j===2||b))}}>{v}</button>)}
+ <button className={btn} onClick={()=>{M(0);F("");D(1);E("");L([true,false,false,false]);Q("");N(false);clear()}}>{t("Restablecer filtros","Reset filters")}</button>
+ <button className={btn} onClick={advanced}>{t("Análisis avanzado","Advanced analysis")}</button></div>
+ <div className="grid gap-4 grid-cols-1 lg:grid-cols-[235px_minmax(0,1fr)] xl:grid-cols-[240px_minmax(0,1fr)_320px]">
+ <div className={panel+" min-w-0 text-sm space-y-4"}>
+ {mode===0&&<>
+ <label className="block">{t("Buscar actante o variante","Find an actor or variant")}<input type="search" className={cls+" w-full mt-1"} value={query} onChange={e=>Q(e.target.value)}/></label>
+ <label className="block">{t("Actante central","Focal actor")} · {options.length}<select className={cls+" w-full mt-1"} value={options.includes(root)?root:""} onChange={e=>open(e.target.value)}>
+ <option disabled value="">{t("Selecciona","Select")}</option>
+ {options.slice(0,250).concat(options.indexOf(root)>=250?[root]:[]).map(k=><option key={k} value={k}>{label(k)} · {k}</option>)}</select></label>
+ {options.length>250&&<p className="text-xs">{t("Primeros 250 resultados. Busca por nombre o identificador.","First 250 results. Search by name or identifier.")}</p>}
+ {root&&<button className={btn} onClick={()=>{m.choose(root);m.setTab("people")}}>{t("Ver ficha","View dossier")}</button>}
+ {!!history.length&&<button className={btn} onClick={()=>{m.choose(history.at(-1));B(history.slice(0,-1));clear();Q("")}}>{t("Anterior","Previous")}</button>}
+ <div><p>{t("Distancia máxima","Maximum distance")}</p><div className="flex gap-1 flex-wrap mt-1">{[1,2,3,4,5].map(n=><button className={act(n===depth)} aria-pressed={depth===n} key={n} onClick={()=>{D(n);clear()}}>{n}</button>)}</div></div>
+ <label className="flex gap-2 items-center"><input type="checkbox" checked={near} onChange={()=>{N(!near);clear()}}/>{t("Vínculos entre nodos del mismo grado","Ties between nodes at the same distance")}</label>
+ <p className="text-xs">{t("Cada línea cuenta como un paso. Compartir un documento o episodio requiere dos pasos.","Each line counts as one step. A shared document or episode takes two steps.")}</p></>}
+ <label className="block">{t("Entrada","Entry")}<select className={cls+" mt-1 w-full"} value={entry} onChange={e=>{E(e.target.value);G(-1);clear()}}><option value="">{t("Todas","All")}</option>{m.docs.filter(d=>sectionEntries.has(d[0])).map(d=><option key={d[0]} value={d[0]}>{m.source(d[0])}</option>)}</select></label>
+ {mode===1&&<label className="block">{t("Grupo documental","Documentary group")}<select className={cls+" w-full"} value={gi} onChange={e=>{G(+e.target.value);clear()}}>{groups.map(([i,g])=><option key={i} value={i}>{groupTitle(g)}</option>)}</select></label>}
+ <fieldset className="space-y-2"><legend className="font-semibold mb-2">{t("Capas","Layers")}</legend>{checks.map((v,i)=><label className="flex gap-2 items-center" key={i}><input type="checkbox" checked={flags[i]} onChange={()=>{L(flags.map((b,j)=>i===j?!b:b));clear()}}/>{v}</label>)}</fieldset>
+ <label className="block">{t("Dimensión directa","Direct dimension")}<select className={cls+" mt-1 w-full"} value={dim} onChange={e=>{F(e.target.value);clear()}}><option value="">{t("Todas","All")}</option>{m.directCategories.map(([k,v])=><option key={k} value={k}>{v}</option>)}</select></label>
+ </div>
+ <div className={panel+" min-w-0 text-sm"}>
+ <h3 className="font-headline text-xl text-primary break-words">{mode===0&&root?label(root):mode===1&&gi>=0?groupTitle(groups44[gi]):modes[mode]}</h3>
+ <p role="status">{nodes.length-hubsCount(nodes,hubs)} {t("actantes","actors")} · {rows.filter(r=>!r.hub).length} {t("relaciones directas","direct ties")} · {rows.filter(r=>r.hub).length} {t("participaciones","memberships")}</p>
+ {mode===0&&root&&m.searchAlias?.(root)&&<details className="break-words"><summary>{t("Variantes y referencias de búsqueda","Variants and search references")}</summary>{m.searchAlias(root)}</details>}
+ {nodes.length>110&&<p className="text-xs mt-2">{t("Red densa. Amplía el gráfico o busca en la tabla completa.","Dense network. Zoom in or search the complete table.")}</p>}
+ {rows.length?<Plot {...{graph,label,color,verb,select,open,chosen,t}} root={mode===0?root:""}/>:<p className="my-6">{t("Sin vínculos con estos filtros. Prueba otra capa o entrada.","No ties match these filters. Try another layer or entry.")}</p>}
+ <div className="flex gap-3 flex-wrap text-xs my-3">{cats.map(cat=><span key={cat}><b style={{color:color({cat})}}>● </b>{category(cat)}</span>)}</div>
+ <p className="text-xs">{t("El trazo discontinuo distingue capas adicionales. Compartir un grupo o una entrada no acredita trato personal.","Dashed lines distinguish additional layers. Sharing a group or entry does not establish personal contact.")}</p>
+ <label className="block my-3">{t("Buscar en los vínculos","Search ties")} · {list.length}<input className={cls+" w-full"} type="search" value={filter} onChange={e=>{R(e.target.value);P(0);S("")}}/></label>
+ {pages>1&&<div className="flex items-center gap-3"><button className={btn} disabled={!p} onClick={()=>P(p-1)}>←</button>{p+1} / {pages}<button className={btn} disabled={p+1>=pages} onClick={()=>P(p+1)}>→</button></div>}
+ <div className="overflow-auto max-h-80">{list.slice(p*30,p*30+30).map(r=><button key={r.id} className={"block w-full border-b text-left py-3 px-2 break-words "+(chosen===r?"bg-primary/10":"")} onClick={()=>select(r)}>{label(r.a)} · <b>{verb(r)}</b> · {label(r.b)} · §{r.e}</button>)}</div>
+ </div>
+ <div ref={proof} style={{scrollMarginTop:110,overflowWrap:"anywhere"}} className={panel+" min-w-0 space-y-3 text-sm lg:col-span-2 xl:col-span-1"}>
+ <h3 className="font-headline text-xl text-primary">{t("Evidencia del vínculo","Evidence for this tie")}</h3>
+ {chosen&&<><button className="text-primary underline" onClick={()=>open(chosen.a)}>{label(chosen.a)}</button><p className="font-bold">{verb(chosen)}</p><button className="text-primary underline" onClick={()=>open(chosen.b)}>{label(chosen.b)}</button>
+ <p>§{m.source(chosen.e)}</p>
+ {chosen.hub&&<p>{t("Vínculo de participación, no una relación interpersonal inferida.","Participation only. No personal relationship is inferred.")}</p>}
+ {a&&<><p>{m.describe({edge:a,e:a[1],a:chosen.a,b:chosen.b})}</p><p>{data.Q?.[a[5]]?.[lang]||a[5]} · {a[0]}</p>{detail(a[0])}{m.showTime?.(a[0],a[1])}</>}
+ {h&&<>{h.cat==="group"&&<p>{m.layerLabel(h.kind)} · {m.proofName(h.proof)}</p>}{refs.map(id=><div key={id}>{id}{detail(id)}</div>)}{support.map((f,i)=><div key={i}>{m.renderFact(f)} · {f[5]}{detail(f[5])}</div>)}</>}
+ </>}
+ </div></div></div>
+}
+function hubsCount(ids,hubs){return ids.filter(id=>hubs.has(id)).length}
