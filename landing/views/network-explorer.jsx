@@ -41,6 +41,67 @@ function build(m,mode,root,depth,flags,dim,entry,episode,neighbours){
  return {rows,nodes:[...dist.keys()],hubs,dist}
 }
 
+// Keep disconnected components in separate regions. Position is not a distance measure.
+function components(nodes,rows){
+ const adj=new Map(nodes.map(k=>[k,[]]))
+ for(const {a,b} of rows){adj.get(a).push(b);adj.get(b).push(a)}
+ const seen=new Set(),groups=[]
+ for(const k of nodes.slice().sort((a,b)=>adj.get(b).length-adj.get(a).length)){
+  if(seen.has(k))continue
+  const ids=[k];seen.add(k)
+  for(const id of ids)for(const other of adj.get(id))if(!seen.has(other)){ids.push(other);seen.add(other)}
+  groups.push(ids)
+ }
+ return groups.sort((a,b)=>b.length-a.length)
+}
+function pack(pos,nodes,rows){
+ const groups=components(nodes,rows),adj=new Map(nodes.map(k=>[k,[]]))
+ for(const {a,b} of rows){adj.get(a).push(b);adj.get(b).push(a)}
+ function partition(items,x,y,w,h,place){
+  if(!items.length)return
+  if(items.length===1){place(items[0],x,y,w,h);return}
+  const total=items.reduce((s,a)=>s+a.length,0)
+  let cut=1,used=items[0].length
+  while(cut<items.length-1&&used+items[cut].length/2<total/2)used+=items[cut++].length
+  const f=used/total,dx=w>=h?w*f:0,dy=w<h?h*f:0
+  partition(items.slice(0,cut),x,y,dx||w,dy||h,place)
+  partition(items.slice(cut),x+dx,y+dy,w-dx,h-dy,place)
+ }
+ function place(ids,x,y,w,h){
+  const cx=x+w/2,cy=y+h/2
+  if(ids.length<13){
+   ids.forEach((id,i)=>{
+    const a=2*Math.PI*(i-1)/Math.max(1,ids.length-1)
+    pos.set(id,ids.length===2?[cx+(i-.5)*w*.49,cy+(i-.5)*h*.45]:i?[cx+.36*w*Math.cos(a),cy+.36*h*Math.sin(a)]:[cx,cy])
+   });return
+  }
+  // Place the breadth-first branches contiguously, then relax towards actual neighbours.
+  const allowed=new Set(ids),seed=ids[0],parts=new Map([[seed,[seed]]]),owner=new Map([[seed,seed]])
+  for(const id of ids)for(const b of adj.get(id))if(allowed.has(b)&&!owner.has(b)){
+   const k=id===seed?b:owner.get(id)
+   owner.set(b,k);member(parts,k,b)
+  }
+  const clusters=[...parts.values()].sort((a,b)=>b.length-a.length)
+  partition(clusters,x+.04*w,y+.04*h,w*.92,h*.92,(arr,X,Y,W,H)=>{
+   arr.forEach((id,i)=>{
+    const a=i*2.399963,r=.47*Math.sqrt(i/arr.length)
+    pos.set(id,[X+W*(.5+r*Math.cos(a)),Y+H*(.5+r*Math.sin(a))])
+   })
+  })
+  pos.set(seed,[cx,cy])
+  const anchors=new Map(ids.map(k=>[k,pos.get(k)]))
+  for(let step=0;step<5;step++)for(const id of ids){
+   if(id===seed)continue
+   const base=anchors.get(id),ns=adj.get(id)
+   let u=0,v=0
+   for(const k of ns){let q=pos.get(k);u+=q[0];v+=q[1]}
+   const rate=ns.length===1?.12:.47
+   pos.set(id,[base[0]*(1-rate)+rate*u/ns.length,base[1]*(1-rate)+rate*v/ns.length])
+  }
+ }
+ partition(groups,14,19,692,452,place)
+}
+
 function layout(nodes,rows,root){
  const pos=new Map(),degree=new Map(),pairs=new Map()
  for(const r of rows){
@@ -55,17 +116,18 @@ function layout(nodes,rows,root){
   const r=small?1:Math.sqrt((i+1)/rest.length)
   pos.set(id,[360+Math.cos(a)*r*(small?247:334),245+Math.sin(a)*r*203])
  })
+ if(!root&&nodes.length>11)pack(pos,nodes,rows)
  const curves=[]
  for(const list of pairs.values())list.forEach((r,i)=>{
   const [x,y]=pos.get(r.a),[u,v]=pos.get(r.b),l=Math.hypot(u-x,v-y)||1
-  const shift=(i-(list.length-1)/2)*Math.min(nodes.length<6?240:52,520/list.length)*(r.a<r.b?1:-1)
+  const shift=(i-(list.length-1)/2)*(nodes.length<=3&&rows.length<=5?248:Math.min(nodes.length<6?128:34,280/list.length))*(r.a<r.b?1:-1)
   const cx=(x+u)/2+(v-y)/l*shift,cy=(y+v)/2-(u-x)/l*shift
   curves.push({r,x,y,u,v,cx,cy,lx:(x+2*cx+u)/4,ly:(y+2*cy+v)/4})
  })
  return {pos,curves,center}
 }
 function Plot({graph,root,label,color,verb,select,open,chosen,t}){
- const canvas=useRef(null),[zoom,Z]=useState(1),[hover,H]=useState("")
+ const viewport=useRef(null),canvas=useRef(null),[zoom,Z]=useState(1),[hover,H]=useState("")
  const {nodes,rows,hubs}=graph,dense=nodes.length>110||rows.length>420,small=nodes.length<=8
  const {pos,curves}=useMemo(()=>layout(nodes,rows,root),[graph,root])
  const size=dense?Math.min(5,zoom):zoom
@@ -73,12 +135,12 @@ function Plot({graph,root,label,color,verb,select,open,chosen,t}){
   const el=canvas.current;if(!el||!dense)return
   const c=el.getContext("2d");c.setTransform(size,0,0,size,0,0);c.clearRect(0,0,720,490)
   for(const {r,x,y,cx,cy,u,v} of curves){
-   c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(cx,cy,u,v);c.strokeStyle=color(r);c.lineWidth=.65;c.globalAlpha=.22;c.stroke()
+   c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(cx,cy,u,v);c.strokeStyle=color(r);c.lineWidth=nodes.length>2500?.38:.65;c.globalAlpha=.38;c.stroke()
   }
   c.globalAlpha=1
   for(const [k,[x,y]] of pos){
    c.fillStyle=k===root?"#481d40":hubs.has(k)?"#967441":"#19685d"
-   c.beginPath();c.arc(x,y,k===root?7:nodes.length>900?1.25:3,0,7);c.fill()
+   c.beginPath();c.arc(x,y,k===root?7:nodes.length>5000?.72:nodes.length>900?1.25:2.3,0,7);c.fill()
   }
  },[dense,curves,pos,size,root,hubs,color,nodes.length])
  function hit(e,click){
@@ -96,9 +158,9 @@ function Plot({graph,root,label,color,verb,select,open,chosen,t}){
   if(click&&link)select(link);else if(!click)H(link?verb(link):"")
  }
  const key=fn=>e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();fn()}}
- return <>
- <div className="flex gap-2 items-center my-2 text-xs"><button onClick={()=>Z(Math.max(1,zoom/2))}>−</button><button onClick={()=>Z(1)}>{zoom}×</button><button onClick={()=>Z(Math.min(16,zoom*2))}>+</button><span>{dense?hover:t("Pulsa un nodo o un vínculo","Select a node or tie")}</span></div>
- <div className="overflow-auto max-h-[620px] rounded-xl border border-outline-variant/40" style={{background:"#faf9f4"}}>
+ return <div ref={viewport} className="bg-white overflow-auto p-1">
+ <div className="flex flex-wrap gap-2 items-center my-2 text-xs"><button className="underline" onClick={()=>document.fullscreenElement?document.exitFullscreen():viewport.current?.requestFullscreen?.().catch(()=>{})}>{t("Pantalla completa","Full screen")}</button><button onClick={()=>Z(Math.max(1,zoom/2))}>−</button><button onClick={()=>Z(1)}>{zoom}×</button><button onClick={()=>Z(Math.min(16,zoom*2))}>+</button><span>{dense?hover:t("Pulsa un nodo o un vínculo","Select a node or tie")}</span></div>
+ <div className="overflow-auto max-h-[84vh] rounded-xl border border-outline-variant/40" style={{background:"#faf9f4"}}>
  <div style={{position:"relative",width:zoom*100+"%",minWidth:zoom*340,aspectRatio:"720 / 490"}}>
  {dense&&<canvas ref={canvas} width={720*size} height={490*size} style={{width:"100%",height:"100%",cursor:"pointer"}} onClick={e=>hit(e,true)} onMouseMove={e=>hit(e,false)}/>}
  <svg viewBox="0 0 720 490" style={{position:"absolute",inset:0,width:"100%",height:"100%",pointerEvents:dense?"none":"auto"}} textAnchor="middle" aria-label={t("Grafo de relaciones","Relationship graph")}>
@@ -108,7 +170,7 @@ function Plot({graph,root,label,color,verb,select,open,chosen,t}){
   const title=label(r.a)+" · "+verb(r)+" · "+label(r.b),d=r.a===r.b?"M"+x+" "+y+"c-100 -100 100 -100 0 0":"M"+x+" "+y+"Q"+cx+" "+cy+" "+u+" "+v
   return <g key={r.id} role="button" tabIndex={dense?-1:0} aria-label={title} className="cursor-pointer" onKeyDown={key(()=>select(r))} onClick={()=>select(r)}>
    <title>{title}</title><path d={d} stroke={color(r)} strokeWidth={active?4:small?2:1} strokeDasharray={r.hub?"4 5":!r.strict?"10 4":""} fill="none"/><path d={d} stroke="transparent" strokeWidth={12} fill="none"/>
-   {nodes.length<=3&&rows.length<=5&&<g transform={"translate("+lx+" "+ly+")"}><rect x="-57" y="-14" width="114" height="28" rx="7" fill={active?color(r):"#fff"} stroke={color(r)}/><text y="5" fontSize="14" fill={active?"white":color(r)}>{short(verb(r),15)}</text></g>}
+   {((nodes.length<=3&&rows.length<=5&&r.a!==r.b&&lx>60&&lx<660&&ly>20&&ly<470))&&<g transform={"translate("+lx+" "+ly+")"}><rect x="-57" y="-14" width="114" height="28" rx="7" fill={active?color(r):"#fff"} stroke={color(r)}/><text y="5" fontSize="14" fill={active?"white":color(r)}>{short(verb(r),15)}</text></g>}
   </g>
  })}
  {nodes.map(id=>{
@@ -120,12 +182,12 @@ function Plot({graph,root,label,color,verb,select,open,chosen,t}){
    {small?<><rect x="-100" y="-25" width="200" height="50" rx={hubs.has(id)?6:24} fill={active?"#481d40":"#fff"} stroke={hubs.has(id)?"#997240":"#186c62"} strokeWidth="2"/><text fill={active?"white":"#302532"} fontSize="15">{splitName(n).map((l,i,a)=><tspan key={i} x="0" y={a.length===1?5:i*18-4}>{l}</tspan>)}</text></>:<><circle r={active?10:lit?7:5} stroke="white" fill={active?"#481d40":hubs.has(id)?"#997240":"#186c62"}/>{(active||lit||nodes.length<=20||zoom>=4)&&<text y="-13" x={Math.max(85,Math.min(635,x))-x} stroke="#faf9f4" strokeWidth="4" paintOrder="stroke" fontSize={dense?10:13} fill="#351730">{short(n,24)}</text>}</>}
   </g>
  })}
- </svg></div></div></>
+ </svg></div></div></div>
 }
 function short(s,n){return s.length>n?s.slice(0,n-1)+"…":s}
 function splitName(n){if(n.length<=23)return [n];let i=n.lastIndexOf(" ",23);if(i<8)i=22;return [n.slice(0,i),short(n.slice(i).trim(),23)]}
 
-export default function NetworkExplorer({model:m,advanced}){
+export default function NetworkExplorer({model:m,advanced,consolidated=false}){
  const {t,en,data,meta,byId,sectionEdges,sectionEntries,groups44,catalog,weights,btn,cls,panel}=m
  const [mode,M]=useState(0),[depth,D]=useState(1),[dim,F]=useState(""),[entry,E]=useState(""),[flags,L]=useState([true,false,false,false]),[near,N]=useState(false),[query,Q]=useState(""),[filter,R]=useState(""),[page,P]=useState(0),[picked,S]=useState(""),[episode,G]=useState(-1),[history,B]=useState([])
  const lang=en?1:0,proof=useRef(null)
@@ -133,8 +195,11 @@ export default function NetworkExplorer({model:m,advanced}){
  const root=home?weights.node(home):""
  const groups=useMemo(()=>groups44.map((g,i)=>[i,g]).filter(([,g])=>sectionEntries.has(g[0])&&(!entry||String(g[0])===entry)),[groups44,sectionEntries,entry])
  const gi=groups.find(([i])=>i===episode)?.[0]??groups.find(([,g])=>g[2].includes(root))?.[0]??groups[0]?.[0]??-1
- useEffect(()=>{E("");G(-1);P(0);S("")},[m.documentGroup,m.unitFilter])
- const graph=useMemo(()=>build(m,mode,root,depth,flags,dim,entry,gi,near),[mode,root,depth,flags,dim,entry,gi,near,sectionEdges,sectionEntries,groups44,catalog,meta,weights])
+ useEffect(()=>{C("");E("");G(-1);P(0);S("")},[m.documentGroup,m.unitFilter])
+ const whole=useMemo(()=>build(m,mode,root,depth,flags,dim,entry,gi,near),[mode,root,depth,flags,dim,entry,gi,near,sectionEdges,sectionEntries,groups44,catalog,meta,weights])
+ const [component,C]=useState("")
+ const islands=useMemo(()=>mode===2?components(whole.nodes,whole.rows):[],[whole,mode])
+ const graph=useMemo(()=>{const ids=component!==""&&islands[Number(component)];if(!ids)return whole;const keys=new Set(ids);return {...whole,nodes:ids,rows:whole.rows.filter(r=>keys.has(r.a))}},[component,islands,whole])
  const {nodes,rows,hubs}=graph
  const groupTitle=g=>"§ "+g[0]+" · "+m.layerLabel(g[1])+" · "+g[5]
  const label=k=>{const hub=hubs.get(k);return String(hub?(hub.cat==="group"?groupTitle(groups44[hub.i]):"§ "+hub.e):m.name(k)||k)}
@@ -142,12 +207,26 @@ export default function NetworkExplorer({model:m,advanced}){
  const verb=r=>String(r.hub?category(r.cat):meta.override?.[r.id]?.[lang]||data.V?.[r.edge[2]]?.[lang]||category(r.cat))
  const cats=Array.from(new Set(rows.map(r=>r.cat)))
  const color=r=>r.cat==="group"?"#657692":r.cat==="document"?"#82684b":palette[cats.indexOf(r.cat)%palette.length]
- const options=useMemo(()=>m.people.map(p=>p[0]).filter(k=>!query||fold([m.name(k),k,m.searchAlias?.(k)].join(" ")).includes(fold(query))),[m.people,query,en])
+ const directory=useMemo(()=>{
+  const cmp=new Intl.Collator(en?"en":"es",{sensitivity:"base",numeric:true,ignorePunctuation:true})
+  const scoped=m.documentGroup||m.unitFilter||entry
+  const members=scoped?new Set():null
+  if(scoped){
+   for(const p of m.people)if(p[4]?.some(f=>sectionEntries.has(f[1])&&(!entry||entry===String(f[1]))))members.add(p[0])
+   for(const r of sectionEdges)if(!entry||entry===String(r[1])){members.add(weights.node(r[3]));members.add(weights.node(r[4]))}
+  }
+  return m.people.filter(p=>!members||members.has(p[0])).map(([id])=>{
+   const text=String(m.name(id)||id)
+   return {id,text,search:fold([text,id,m.searchAlias?.(id)].join(" "))}
+  }).sort((a,b)=>cmp.compare(a.text,b.text)||cmp.compare(a.id,b.id))
+ },[m.people,sectionEntries,sectionEdges,entry,en,m.documentGroup,m.unitFilter,weights])
+ const options=useMemo(()=>{const q=fold(query.trim());return directory.filter(x=>!q||x.search.includes(q)).map(x=>x.id)},[directory,query])
+ const optionElements=useMemo(()=>options.map(k=><option key={k} value={k}>{label(k)} · {k}</option>),[options,en])
  const list=useMemo(()=>!filter?rows:rows.filter(r=>fold([label(r.a),label(r.b),verb(r),category(r.cat),r.e,r.id].join(" ")).includes(fold(filter))),[rows,filter,en])
  const chosen=list.find(r=>r.id===picked)||list[0]
  const pages=Math.ceil(list.length/30),p=Math.max(0,Math.min(page,pages-1))
  function select(r){S(r.id);const index=list.indexOf(r);if(index<0)R("");P(Math.floor((index<0?rows.indexOf(r):index)/30));if(window.innerWidth<1280)requestAnimationFrame(()=>proof.current?.scrollIntoView({block:"start"}))}
- function clear(){P(0);S("");R("")}
+ function clear(){C("");P(0);S("");R("")}
  function open(k){
   clear();Q("")
   if(hubs.has(k)){
@@ -164,7 +243,7 @@ export default function NetworkExplorer({model:m,advanced}){
  const detail=id=>Array.from(new Set((data.X?.[id]||[]).map(v=>typeof v==="string"?v:v?.[lang]).filter(v=>typeof v==="string"))).map(v=><p key={v}>{v}</p>)
  return <div data-ego="" className="mb-5">
  <div className="flex flex-wrap gap-2 items-center mb-4"><h2 className={m.title}>{t("Redes","Networks")}</h2>{modes.map((v,i)=><button key={i} className={act(mode===i)} aria-pressed={mode===i} onClick={()=>{M(i);clear();if(i===1)L(x=>x.map((b,j)=>j===2||b))}}>{v}</button>)}
- <button className={btn} onClick={()=>{M(0);F("");D(1);E("");L([true,false,false,false]);Q("");N(false);clear()}}>{t("Restablecer filtros","Reset filters")}</button>
+ <button className={btn} onClick={()=>{if(consolidated)m.chooseSection("");M(0);F("");D(1);E("");L([true,false,false,false]);Q("");N(false);clear()}}>{t("Restablecer filtros","Reset filters")}</button>
  <button className={btn} onClick={advanced}>{t("Análisis avanzado","Advanced analysis")}</button></div>
  <div className="grid gap-4 grid-cols-1 lg:grid-cols-[235px_minmax(0,1fr)] xl:grid-cols-[240px_minmax(0,1fr)_320px]">
  <div className={panel+" min-w-0 text-sm space-y-4"}>
@@ -172,20 +251,22 @@ export default function NetworkExplorer({model:m,advanced}){
  <label className="block">{t("Buscar actante o variante","Find an actor or variant")}<input type="search" className={cls+" w-full mt-1"} value={query} onChange={e=>Q(e.target.value)}/></label>
  <label className="block">{t("Actante central","Focal actor")} · {options.length}<select className={cls+" w-full mt-1"} value={options.includes(root)?root:""} onChange={e=>open(e.target.value)}>
  <option disabled value="">{t("Selecciona","Select")}</option>
- {options.slice(0,250).concat(options.indexOf(root)>=250?[root]:[]).map(k=><option key={k} value={k}>{label(k)} · {k}</option>)}</select></label>
- {options.length>250&&<p className="text-xs">{t("Primeros 250 resultados. Busca por nombre o identificador.","First 250 results. Search by name or identifier.")}</p>}
+ {optionElements}</select></label>
+ {!options.length&&<p role="status">{t("Sin coincidencias en este ámbito.","No matches in this scope.")}</p>}
  {root&&<button className={btn} onClick={()=>{m.choose(root);m.setTab("people")}}>{t("Ver ficha","View dossier")}</button>}
  {!!history.length&&<button className={btn} onClick={()=>{m.choose(history.at(-1));B(history.slice(0,-1));clear();Q("")}}>{t("Anterior","Previous")}</button>}
  <div><p>{t("Distancia máxima","Maximum distance")}</p><div className="flex gap-1 flex-wrap mt-1">{[1,2,3,4,5].map(n=><button className={act(n===depth)} aria-pressed={depth===n} key={n} onClick={()=>{D(n);clear()}}>{n}</button>)}</div></div>
  <label className="flex gap-2 items-center"><input type="checkbox" checked={near} onChange={()=>{N(!near);clear()}}/>{t("Vínculos entre nodos del mismo grado","Ties between nodes at the same distance")}</label>
  <p className="text-xs">{t("Cada línea cuenta como un paso. Compartir un documento o episodio requiere dos pasos.","Each line counts as one step. A shared document or episode takes two steps.")}</p></>}
+ {consolidated&&<label className="block">{t("Fuente","Source")}<select data-network-source="" className={cls+" mt-1 w-full"} value={m.documentGroup} onChange={e=>{m.chooseSection(e.target.value);E("");G(-1);clear()}}><option value="">{t("Todas las fuentes","All sources")}</option>{m.manuscriptSections.map(x=><option key={x[0]} value={x[0]}>{x[en?2:1]} · {x[3]}</option>)}</select><small>{sectionEntries.size} {t("entradas","entries")}</small>{m.unitFilter&&<button className={btn} onClick={()=>m.chooseSection("")}>{t("Quitar filtro documental","Clear documentary filter")}</button>}</label>}
  <label className="block">{t("Entrada","Entry")}<select className={cls+" mt-1 w-full"} value={entry} onChange={e=>{E(e.target.value);G(-1);clear()}}><option value="">{t("Todas","All")}</option>{m.docs.filter(d=>sectionEntries.has(d[0])).map(d=><option key={d[0]} value={d[0]}>{m.source(d[0])}</option>)}</select></label>
  {mode===1&&<label className="block">{t("Grupo documental","Documentary group")}<select className={cls+" w-full"} value={gi} onChange={e=>{G(+e.target.value);clear()}}>{groups.map(([i,g])=><option key={i} value={i}>{groupTitle(g)}</option>)}</select></label>}
+ {mode===2&&islands.length>1&&<label className="block">{t("Componente","Component")}<select className={cls+" mt-1 w-full"} value={component} onChange={e=>{clear();C(e.target.value)}}><option value="">{t("Mapa completo","Full map")} · {islands.length}</option>{islands.map((ids,i)=><option key={i} value={i}>{i+1} · {label(ids[0])} · {ids.length} {t("nodos","nodes")}</option>)}</select></label>}
  <fieldset className="space-y-2"><legend className="font-semibold mb-2">{t("Capas","Layers")}</legend>{checks.map((v,i)=><label className="flex gap-2 items-center" key={i}><input type="checkbox" checked={flags[i]} onChange={()=>{L(flags.map((b,j)=>i===j?!b:b));clear()}}/>{v}</label>)}</fieldset>
  <label className="block">{t("Dimensión directa","Direct dimension")}<select className={cls+" mt-1 w-full"} value={dim} onChange={e=>{F(e.target.value);clear()}}><option value="">{t("Todas","All")}</option>{m.directCategories.map(([k,v])=><option key={k} value={k}>{v}</option>)}</select></label>
  </div>
  <div className={panel+" min-w-0 text-sm"}>
- <h3 className="font-headline text-xl text-primary break-words">{mode===0&&root?label(root):mode===1&&gi>=0?groupTitle(groups44[gi]):modes[mode]}</h3>
+ <h3 className="font-headline text-xl text-primary break-words">{mode===0&&root?label(root):mode===1&&gi>=0?groupTitle(groups44[gi]):consolidated&&m.documentGroup?m.manuscriptSections.find(x=>x[0]===m.documentGroup)?.[en?2:1]:modes[mode]}</h3>
  <p role="status">{nodes.length-hubsCount(nodes,hubs)} {t("actantes","actors")} · {rows.filter(r=>!r.hub).length} {t("relaciones directas","direct ties")} · {rows.filter(r=>r.hub).length} {t("participaciones","memberships")}</p>
  {mode===0&&root&&m.searchAlias?.(root)&&<details className="break-words"><summary>{t("Variantes y referencias de búsqueda","Variants and search references")}</summary>{m.searchAlias(root)}</details>}
  {nodes.length>110&&<p className="text-xs mt-2">{t("Red densa. Amplía el gráfico o busca en la tabla completa.","Dense network. Zoom in or search the complete table.")}</p>}
