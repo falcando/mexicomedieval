@@ -268,6 +268,7 @@ function short(s,n){return s.length>n?s.slice(0,n-1)+"…":s}
 function splitName(n){if(n.length<=23)return [n];let i=n.lastIndexOf(" ",23);if(i<8)i=22;return [n.slice(0,i),short(n.slice(i).trim(),23)]}
 
 export default function NetworkExplorer({model:m,advanced,consolidated=false}){
+ const [range,setRange]=useState(null)
  const [path,pathSet]=useState(""),[local22,setLocal22]=useState("")
  useEffect(()=>pathSet(window.location.pathname.replace(/\/$/,"")),[])
  m=useMemo(()=>model22(reviewModel(m,consolidated),consolidated,path),[path,m,consolidated,m.people,m.sectionEntries,m.groups44])
@@ -282,7 +283,7 @@ export default function NetworkExplorer({model:m,advanced,consolidated=false}){
  const kinds=[...new Set(groups44.filter(g=>sectionEntries.has(g[0])).flatMap(g=>g[1].split("+")))]
  const groups=useMemo(()=>groups44.map((g,i)=>[i,g]).filter(([,g])=>sectionEntries.has(g[0])&&(!entry||String(g[0])===entry)&&(!kindFilter||g[1].split("+").includes(kindFilter))&&g[4].some(([x,y])=>social(g[2][x])&&social(g[2][y]))),[groups44,sectionEntries,entry,kindFilter])
  const gi=groups.find(([i])=>i===episode)?.[0]??groups.find(([,g])=>g[2].includes(root))?.[0]??groups[0]?.[0]??-1
- useEffect(()=>{C("");E("");setKind("");G(-1);P(0);S("")},[m.documentGroup,m.unitFilter])
+ useEffect(()=>{setRange(null);C("");E("");setKind("");G(-1);P(0);S("")},[m.documentGroup,m.unitFilter])
  const whole=useMemo(()=>mode===2?active:build(m,mode,root,depth,flags,dim,entry,gi,near,kindFilter),[active,mode,root,depth,flags,dim,entry,gi,near,sectionEdges,sectionEntries,groups44,catalog,meta,weights])
  const [component,C]=useState("")
  const islands=useMemo(()=>mode===2?components(whole.nodes,whole.rows):[],[whole,mode])
@@ -307,13 +308,21 @@ export default function NetworkExplorer({model:m,advanced,consolidated=false}){
   }).sort((a,b)=>cmp.compare(a.text,b.text)||cmp.compare(a.id,b.id))
  },[eligible,m.people,sectionEntries,sectionEdges,entry,en,m.documentGroup,m.unitFilter,weights])
  const options=useMemo(()=>{const q=fold(query.trim());return directory.filter(x=>!q||x.search.includes(q)).map(x=>x.id)},[directory,query])
- const optionElements=useMemo(()=>options.map(k=><option key={k} value={k}>{label(k)} · {k}</option>),[options,en])
+ // Bound the native select size. Search still spans every eligible actor.
+ const size22=options.length>4000?400:Math.max(1,options.length)
+ const page22=Math.min(Math.max(0,Math.ceil(options.length/size22)-1),range??Math.max(0,Math.floor(options.indexOf(root)/size22)))
+ const visible22=options.slice(page22*size22,(page22+1)*size22)
+ const optionElements=visible22.map(k=><option key={k} value={k}>{label(k)} · {k}</option>)
+ const ranges22=Array.from({length:Math.ceil(options.length/size22)},(_,i)=>{
+  const start=i*size22,end=Math.min(options.length,start+size22)-1
+  return <option key={i} value={i}>{start+1}–{end+1} · {short(label(options[start]),16)} / {short(label(options[end]),16)}</option>
+ })
  const list=useMemo(()=>!filter?rows:rows.filter(r=>fold([label(r.a),label(r.b),verb(r),category(r.cat),r.e,r.id,r.review?.id,...(r.review?.refs||[])].join(" ")).includes(fold(filter))),[rows,filter,en])
  const chosen=list.find(r=>r.id===picked)||list[0]
  const pages=Math.ceil(list.length/30),p=Math.max(0,Math.min(page,pages-1))
  function select(r){S(r.id);const index=list.indexOf(r);if(index<0)R("");P(Math.floor((index<0?rows.indexOf(r):index)/30));if(window.innerWidth<1280)requestAnimationFrame(()=>proof.current?.scrollIntoView({block:"start"}))}
- function clear(){C("");P(0);S("");R("")}
- function choose22(k){if(m.original&&!m.original.has(k)){setLocal22(k)}else{setLocal22("");m.choose(k)}}
+ function clear(){setRange(null);C("");P(0);S("");R("")}
+ function choose22(k){setRange(null);if(m.original&&!m.original.has(k)){setLocal22(k)}else{setLocal22("");m.choose(k)}}
  function open(k){
   clear();Q("")
   if(hubs.has(k)){
@@ -337,8 +346,9 @@ export default function NetworkExplorer({model:m,advanced,consolidated=false}){
  <div className="grid gap-4 grid-cols-1 lg:grid-cols-[235px_minmax(0,1fr)] xl:grid-cols-[240px_minmax(0,1fr)_320px]">
  <div className={panel+" min-w-0 text-sm space-y-4"}>
  {mode===0&&<>
- <label className="block">{t("Buscar actante o variante","Find an actor or variant")}<input type="search" className={cls+" w-full mt-1"} value={query} onChange={e=>Q(e.target.value)}/></label>
- <label className="block">{t("Actante central","Focal actor")} · {options.length}<select className={cls+" w-full mt-1"} value={options.includes(root)?root:""} onChange={e=>open(e.target.value)}>
+ <label className="block">{t("Buscar actante o variante","Find an actor or variant")}<input type="search" className={cls+" w-full mt-1"} value={query} onChange={e=>{Q(e.target.value);setRange(null)}}/></label>
+ {ranges22.length>1&&<label className="block">{t("Tramo alfabético","Alphabetical range")} · {options.length}<select className={cls+" w-full mt-1"} value={page22} onChange={e=>setRange(Number(e.target.value))}>{ranges22}</select><small>{t("La búsqueda abarca todos los tramos.","Search covers all ranges.")}</small></label>}
+ <label className="block">{t("Actante central","Focal actor")} · {options.length}<select className={cls+" w-full mt-1"} value={visible22.includes(root)?root:""} onChange={e=>open(e.target.value)}>
  <option disabled value="">{t("Selecciona","Select")}</option>
  {optionElements}</select></label>
  {!options.length&&<p role="status">{t("Sin coincidencias en este ámbito.","No matches in this scope.")}</p>}
