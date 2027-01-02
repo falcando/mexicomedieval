@@ -1,3 +1,4 @@
+import revision20 from "./revision20.json"
 import reserved from "./reserva19.json"
 const excluded=new Set(reserved)
 export const social=id=>!excluded.has(id)
@@ -12,6 +13,22 @@ import {useMemo,useState,useRef,useEffect} from "react"
 
 const palette=["#186c62","#965821","#714888","#385c92","#9a424b","#487128","#5d536d"]
 const fold=s=>String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()
+export function reviewModel(m,consolidated){
+ const ids=new Set(m.people.map(p=>p[0])),groups44=[...m.groups44],extra20=[],index=new Map()
+ for(const r of revision20){
+  const a=consolidated?r.a:r.la,b=consolidated?r.b:r.lb,raw=consolidated?r.e:r.e.split(":")[1],e=m.sectionEntries.has(raw)?raw:Number(raw)
+  if(!m.sectionEntries.has(e)||!ids.has(a)||!ids.has(b))continue
+  if(!r.group){extra20.push({a,b,e,review:r,id:r.id,cat:r.cat});continue}
+  if(!index.has(r.group)){
+   const g=[e,r.cat,[],"R20",[],r.id,[],[]]
+   groups44.push(g);index.set(r.group,g)
+  }
+  const g=index.get(r.group)
+  for(const id of [a,b])if(!g[2].includes(id))g[2].push(id)
+  g[4].push([g[2].indexOf(a),g[2].indexOf(b)]);g[7].push(r)
+ }
+ return {...m,groups44,extra20}
+}
 const member=(map,k,v)=>{if(!map.has(k))map.set(k,[]);map.get(k).push(v)}
 function build(m,mode,root,depth,flags,dim,entry,episode,neighbours,kindFilter=""){
  const {meta,weights,groups44,catalog,sectionEntries,sectionEdges}=m
@@ -25,6 +42,7 @@ function build(m,mode,root,depth,flags,dim,entry,episode,neighbours,kindFilter="
   if(!flags[0]||!social(a)||!social(b)||!social(weights.node(a))||!social(weights.node(b)))continue
   add({id,e,a:weights.node(a),b:weights.node(b),edge,cat,strict})
  }
+ if(flags[0])for(const r of m.extra20||[])if(allowed(r.e)&&(!dim||r.cat===dim))add(r)
  function hub(b,e,ids,extra){
   ids=ids.filter(social);if(new Set(ids).size<2)return;hubs.set(b,{e,...extra})
   for(const a of new Set(ids))add({a,b,e,id:JSON.stringify([b,a]),cat:extra.cat,hub:true,extra})
@@ -34,7 +52,7 @@ function build(m,mode,root,depth,flags,dim,entry,episode,neighbours,kindFilter="
   pairs.forEach(([x,y],j)=>{
    const a=ids[x],b=ids[y]
    if(a===b||!social(a)||!social(b))return
-   add({a,b,e,id:"pair/"+i+"/"+j,cat:"group",indirect:true,extra:{cat:"group",kind,proof,num,i,sources,ref:catalog?.groupRefs?.[i]}})
+   add({a,b,e,review:proof==="R20"?groups44[i][7][j]:null,id:"pair/"+i+"/"+j,cat:"group",indirect:true,extra:{cat:"group",kind,proof,num,i,sources,ref:catalog?.groupRefs?.[i]}})
   })
  })
  if(flags[3])for(const [e,ids] of Object.entries(catalog?.documentary||{})){
@@ -203,6 +221,7 @@ function short(s,n){return s.length>n?s.slice(0,n-1)+"…":s}
 function splitName(n){if(n.length<=23)return [n];let i=n.lastIndexOf(" ",23);if(i<8)i=22;return [n.slice(0,i),short(n.slice(i).trim(),23)]}
 
 export default function NetworkExplorer({model:m,advanced,consolidated=false}){
+ m=useMemo(()=>reviewModel(m,consolidated),[m,consolidated,m.people,m.sectionEntries,m.groups44])
  const {t,en,data,meta,byId,sectionEdges,sectionEntries,groups44,catalog,weights,btn,cls,panel}=m
  const [mode,M]=useState(0),[depth,D]=useState(1),[dim,F]=useState(""),[entry,E]=useState(""),[flags,L]=useState([true,false,true,false]),[near,N]=useState(false),[query,Q]=useState(""),[filter,R]=useState(""),[page,P]=useState(0),[picked,S]=useState(""),[episode,G]=useState(-1),[history,B]=useState([])
  const lang=en?1:0,proof=useRef(null)
@@ -220,10 +239,11 @@ export default function NetworkExplorer({model:m,advanced,consolidated=false}){
  const islands=useMemo(()=>mode===2?components(whole.nodes,whole.rows):[],[whole,mode])
  const graph=useMemo(()=>{const ids=component!==""&&islands[Number(component)];if(!ids)return whole;const keys=new Set(ids);return {...whole,nodes:ids,rows:whole.rows.filter(r=>keys.has(r.a))}},[component,islands,whole])
  const {nodes,rows,hubs}=graph
- const groupTitle=g=>"§ "+g[0]+" · "+m.layerLabel(g[1])+" · "+g[5]
+ const layer=k=>({wit:t("Testimonio conjunto","Joint witnessing"),court:t("Participación procesal","Court proceedings"),goods:t("Relaciones económicas","Economic ties"),act:t("Participación en un acto","Participation in an act"),assembly:t("Asistencia conjunta","Joint attendance")})[k]||m.layerLabel(k)
+ const groupTitle=g=>"§ "+g[0]+" · "+layer(g[1])+" · "+g[5]
  const label=k=>{const hub=hubs.get(k);return String(hub?(hub.cat==="group"?groupTitle(groups44[hub.i]):"§ "+hub.e):m.name(k)||k)}
  const category=k=>k==="group"?t("Indirectas","Indirect ties"):k==="document"?t("Copresencia","Co-occurrence"):m.familyLabel(k)||k
- const verb=r=>String(r.indirect?m.layerLabel(r.extra.kind):r.hub?category(r.cat):meta.override?.[r.id]?.[lang]||data.V?.[r.edge[2]]?.[lang]||category(r.cat))
+ const verb=r=>r.review?r.review[en?"en":"es"]:String(r.indirect?m.layerLabel(r.extra.kind):r.hub?category(r.cat):meta.override?.[r.id]?.[lang]||data.V?.[r.edge[2]]?.[lang]||category(r.cat))
  const cats=Array.from(new Set(rows.map(r=>r.cat)))
  const color=r=>r.cat==="group"?"#657692":r.cat==="document"?"#82684b":palette[cats.indexOf(r.cat)%palette.length]
  const directory=useMemo(()=>{
@@ -235,7 +255,7 @@ export default function NetworkExplorer({model:m,advanced,consolidated=false}){
  },[eligible,m.people,sectionEntries,sectionEdges,entry,en,m.documentGroup,m.unitFilter,weights])
  const options=useMemo(()=>{const q=fold(query.trim());return directory.filter(x=>!q||x.search.includes(q)).map(x=>x.id)},[directory,query])
  const optionElements=useMemo(()=>options.map(k=><option key={k} value={k}>{label(k)} · {k}</option>),[options,en])
- const list=useMemo(()=>!filter?rows:rows.filter(r=>fold([label(r.a),label(r.b),verb(r),category(r.cat),r.e,r.id].join(" ")).includes(fold(filter))),[rows,filter,en])
+ const list=useMemo(()=>!filter?rows:rows.filter(r=>fold([label(r.a),label(r.b),verb(r),category(r.cat),r.e,r.id,r.review?.id,...(r.review?.refs||[])].join(" ")).includes(fold(filter))),[rows,filter,en])
  const chosen=list.find(r=>r.id===picked)||list[0]
  const pages=Math.ceil(list.length/30),p=Math.max(0,Math.min(page,pages-1))
  function select(r){S(r.id);const index=list.indexOf(r);if(index<0)R("");P(Math.floor((index<0?rows.indexOf(r):index)/30));if(window.innerWidth<1280)requestAnimationFrame(()=>proof.current?.scrollIntoView({block:"start"}))}
@@ -252,12 +272,13 @@ export default function NetworkExplorer({model:m,advanced,consolidated=false}){
  const act=(on=false)=>btn+(on?" !bg-primary !text-on-primary":"")
  const a=chosen?.edge,h=chosen?.extra
  const refs=h?.sources?.length?h.sources:h?.ref==null?[]:[h.ref].flat(2).filter(x=>typeof x==="string"||typeof x==="number")
- const support=chosen?.hub||chosen?.indirect?[...new Set([...(byId.get(chosen.a)?.[4]||[]),...(byId.get(chosen.b)?.[4]||[])])].filter(f=>String(f[1])===String(chosen.e)&&(h.cat==="document"||chosen.indirect&&!String(f[5]).startsWith("group:")&&/testig|witnes/i.test(String(data.V?.[f[2]]?.[0]))||refs.includes(f[5])||!chosen.indirect&&f[5]==="group:"+h.i)):[]
+ const support=!chosen?.review&&(chosen?.hub||chosen?.indirect)?[...new Set([...(byId.get(chosen.a)?.[4]||[]),...(byId.get(chosen.b)?.[4]||[])])].filter(f=>String(f[1])===String(chosen.e)&&(h.cat==="document"||chosen.indirect&&!String(f[5]).startsWith("group:")&&/testig|witnes/i.test(String(data.V?.[f[2]]?.[0]))||refs.includes(f[5])||!chosen.indirect&&f[5]==="group:"+h.i)):[]
  const detail=id=>Array.from(new Set((data.X?.[id]||[]).map(v=>typeof v==="string"?v:v?.[lang]).filter(v=>typeof v==="string"))).map(v=><p key={v}>{v}</p>)
  return <div data-ego="" className="mb-5">
  <div className="flex flex-wrap gap-2 items-center mb-4"><h2 className={m.title}>{t("Redes","Networks")}</h2>{modes.map((v,i)=><button key={i} className={act(mode===i)} aria-pressed={mode===i} onClick={()=>{M(i);clear();if(i===1)L(x=>x.map((b,j)=>j===2||b))}}>{v}</button>)}
  <button className={btn} onClick={()=>{if(consolidated)m.chooseSection("");M(0);F("");setKind("");D(1);E("");L([true,false,true,false]);Q("");N(false);clear()}}>{t("Restablecer filtros","Reset filters")}</button>
  <button className={btn} onClick={advanced}>{t("Análisis avanzado","Advanced analysis")}</button></div>
+ <p className="text-sm mb-3">{t("R20 · Revisión parcial. Las cifras de cabecera y el análisis avanzado corresponden a la base anterior. Vínculos añadidos a Redes en esta selección","R20 · Partial review. Header totals and advanced analysis refer to the previous edition. Ties added to Networks in this selection")} · {active.rows.filter(r=>r.review).length} <button className={btn} onClick={()=>{M(2);clear();R("R20-")}}>{t("Ver adiciones en la lista","Show additions in the list")}</button></p>
  {mode===0&&home&&home!==root&&weights.node(home)!==root&&<p role="status" className="mb-2">{m.name(home)} · {t("Fuera de la selección actual. Se muestra el primer resultado disponible.","Outside the current selection. Showing the first available result.")}</p>}
  <div className="grid gap-4 grid-cols-1 lg:grid-cols-[235px_minmax(0,1fr)] xl:grid-cols-[240px_minmax(0,1fr)_320px]">
  <div className={panel+" min-w-0 text-sm space-y-4"}>
@@ -277,7 +298,7 @@ export default function NetworkExplorer({model:m,advanced,consolidated=false}){
  {mode===1&&<label className="block">{t("Grupo documental","Documentary group")}<select className={cls+" w-full"} value={gi} onChange={e=>{G(+e.target.value);clear()}}>{groups.map(([i,g])=><option key={i} value={i}>{groupTitle(g)}</option>)}</select></label>}
  {mode===2&&islands.length>1&&<label className="block">{t("Componente","Component")}<select className={cls+" mt-1 w-full"} value={component} onChange={e=>{clear();C(e.target.value)}}><option value="">{t("Mapa completo","Full map")} · {islands.length}</option>{islands.map((ids,i)=><option key={i} value={i}>{i+1} · {label(ids[0])} · {ids.length} {t("nodos","nodes")}</option>)}</select></label>}
  <fieldset className="space-y-2"><legend className="font-semibold mb-2">{t("Capas","Layers")}</legend>{checks.map((v,i)=>v&&<label className="flex gap-3 py-2 items-center text-base cursor-pointer" key={i}><input type="checkbox" style={{width:22,height:22,flexShrink:0,accentColor:"#481d40"}} checked={flags[i]} onChange={()=>{L(flags.map((b,j)=>i===j?!b:b));clear()}}/>{v}</label>)}</fieldset>
- {flags[2]&&<label className="block">{t("Tipo de relación indirecta","Type of indirect tie")}<select value={kindFilter} className={cls+" w-full mt-1"} onChange={e=>{setKind(e.target.value);G(-1);clear()}}><option value="">{t("Todas","All")}</option>{kinds.map(k=><option value={k} key={k}>{m.layerLabel(k)}</option>)}</select></label>}
+ {flags[2]&&<label className="block">{t("Tipo de relación indirecta","Type of indirect tie")}<select value={kindFilter} className={cls+" w-full mt-1"} onChange={e=>{setKind(e.target.value);G(-1);clear()}}><option value="">{t("Todas","All")}</option>{kinds.map(k=><option value={k} key={k}>{layer(k)}</option>)}</select></label>}
  <label className="block">{t("Dimensión directa","Direct dimension")}<select className={cls+" mt-1 w-full"} value={dim} onChange={e=>{F(e.target.value);clear()}}><option value="">{t("Todas","All")}</option>{m.directCategories.map(([k,v])=><option key={k} value={k}>{v}</option>)}</select></label>
  </div>
  <div className={panel+" min-w-0 text-sm"}>
@@ -296,10 +317,11 @@ export default function NetworkExplorer({model:m,advanced,consolidated=false}){
  <h3 className="font-headline text-xl text-primary">{t("Evidencia del vínculo","Evidence for this tie")}</h3>
  {chosen&&<><button className="text-primary underline" onClick={()=>open(chosen.a)}>{label(chosen.a)}</button><p className="font-bold">{verb(chosen)}</p><button className="text-primary underline" onClick={()=>open(chosen.b)}>{label(chosen.b)}</button>
  <p>§{m.source(chosen.e)}</p>
- {chosen.indirect&&<p>{t("Participación compartida en el episodio","Shared participation in episode")} {h.num} · {m.proofName(h.proof)}. {t("No presupone trato personal.","Personal contact is not implied.")}</p>}
+ {chosen.review&&<div className="text-sm space-y-2 break-words"><p>{chosen.review.id} · {chosen.indirect?layer(h.kind):category(chosen.cat)}</p><p>{t("Calificación de la lectura","Reading status")} · {chosen.review.grade.split(" / ").map(g=>({D:t("alegación en litigio","claim in litigation"),I:t("interpretación de los papeles","interpretation of roles"),afirma:t("afirmación","assertion"),expreso:t("expreso","explicit"),"lectura local":t("lectura local","local reading"),"referencia contextual":t("referencia contextual","contextual reference"),relato:t("relato","narrative")})[g]||g).join(" / ")}</p>{chosen.indirect&&<p>{t("El episodio compartido no acredita trato personal.","A shared episode does not establish personal contact.")}</p>}<p>{chosen.review.refs.join(" · ")}</p>{chosen.review.refs.map(id=><div key={id}>{detail(id)}{detail(id.slice(id.indexOf(":")+1))}</div>)}</div>}
+ {chosen.indirect&&!chosen.review&&<p>{t("Participación compartida en el episodio","Shared participation in episode")} {h.num} · {m.proofName(h.proof)}. {t("No presupone trato personal.","Personal contact is not implied.")}</p>}
  {chosen.hub&&<p>{t("Vínculo de participación, no una relación interpersonal inferida.","Participation only. No personal relationship is inferred.")}</p>}
  {a&&<><p>{chosen.strict?t("Directa expresa","Explicit direct tie"):t("Directa calificada","Qualified direct tie")}</p><p>{m.describe({edge:a,e:a[1],a:chosen.a,b:chosen.b})}</p><p>{data.Q?.[a[5]]?.[lang]||a[5]} · {a[0]}</p>{detail(a[0])}{m.showTime?.(a[0],a[1])}</>}
- {h&&<>{refs.map(id=><div key={id}>{id}{detail(id)}</div>)}{support.map((f,i)=><div key={i}>{String(f[5]).startsWith("group:")?m.layerLabel(f[2].slice(2)):m.renderFact(f)} · {f[5]}{detail(f[5])}</div>)}</>}
+ {h&&!chosen.review&&<>{refs.map(id=><div key={id}>{id}{detail(id)}</div>)}{support.map((f,i)=><div key={i}>{String(f[5]).startsWith("group:")?m.layerLabel(f[2].slice(2)):m.renderFact(f)} · {f[5]}{detail(f[5])}</div>)}</>}
  </>}
  </div></div></div>
 }
